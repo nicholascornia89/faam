@@ -1,0 +1,81 @@
+site_name: Flemish Archive for Annotated Music
+site_author: Nicholas Cornia
+site_url: https://nicholascornia89.github.io/faam
+repo_url: https://github.com/nicholascornia89/faam
+nav:
+  - Home: index.md
+  - Explore: explore.md
+  - Special Collections: special_collections.md
+  - Publications: publications.md
+  - Music Annotation Ontology: music_annotation_ontology.md
+  - Acknowledgements: acknowledgements.md
+
+plugins:
+  - search
+
+extra_css:
+  - assets/css/extras.css
+
+extra_javascript:
+  - assets/js/CETEI.js
+  - https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/openseadragon.min.js
+  - https://d3js.org/d3.v7.min.js 
+  - assets/js/kb-init.js
+
+
+theme:
+  name: material
+  favicon: assets/images/favicon.ico
+  logo: assets/images/faam-logo-white.png
+  # custom_dir: overrides
+  language: en
+  icon:
+    previous: fontawesome/solid/angle-left
+    next: fontawesome/solid/angle-right
+    admonition:
+      abstract: fontawesome/solid/book
+      note: fontawesome/solid/note-sticky
+      quote: fontawesome/solid/quote-left
+
+  font:
+      text: Poppins
+  palette:
+    - scheme: default
+      primary: custom
+      default: custom
+      footer: custom
+      accent: amber
+      
+  features:
+    - navigation.prune
+    - search.share
+    - toc.follow
+
+
+copyright: Copyright &copy; 2025 Royal Conservatoire of Antwerp, Artesis Plantijn University College
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/nicholascornia89/faam
+      name: GitHub repository
+  social:
+    - icon: material/music-note
+      link: https://ap-arts.be/index.php/en/research/faam-flemish-archive-annotated-music
+      name: FAAM
+
+markdown_extensions:
+  - footnotes
+  - tables
+  - attr_list
+  - admonition
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  # icons extension!
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
