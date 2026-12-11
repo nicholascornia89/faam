@@ -1,0 +1,83 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aYjhXpRD-CB2QsaLGDANm a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SnTwYr4w ;
+    rdf:predicate <> ;
+    rdf:subject faam:aYjhXpRD .
+
+faam:aYjhXpRD-CRRfgqkhajdE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jihjgQpH ;
+    rdf:predicate <> ;
+    rdf:subject faam:aYjhXpRD .
+
+faam:aYjhXpRD-Hds8zxjE4fpa a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1823" ;
+    rdf:object faam:nWLWhZxg ;
+    rdf:predicate <> ;
+    rdf:subject faam:aYjhXpRD ;
+    wdt:P131 faam:96rVh94r .
+
+faam:aYjhXpRD-QvYLfy4GwThf a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:aYjhXpRD .
+
+faam:aYjhXpRD-SqoNQZBphc8u a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DpgviBL9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:aYjhXpRD .
+
+faam:aYjhXpRD-bDnRh5CHqrDm a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BHzSccaL ;
+    rdf:predicate <> ;
+    rdf:subject faam:aYjhXpRD .
+
+faam:aYjhXpRD a rdfs:Resource ;
+    rdfs:label "Exercises for the Voice. Consisting of Various Solfeggi, Collected from Manuscripts of the Late Veneziano Rauzzini, to which Are Added Specimens of Several Favorite Modern Songs" ;
+    <> faam:BHzSccaL,
+        faam:DDH7fEFM,
+        faam:DpgviBL9,
+        faam:SnTwYr4w,
+        faam:jihjgQpH,
+        faam:nWLWhZxg ;
+    bf:PublisherNumber "15992800",
+        "63610699779395",
+        "ORP-20140284a" ;
+    bf:ShelfMark "KTS1 C2.60 Map.021a" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6hfQXjrV,
+        faam:93GDD9ND,
+        faam:DawBtzdU ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:93GDD9ND,
+        faam:J6Z67n8w,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:mMrUGL4h,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://www.cageweb.be/catalog/orp01:000004921> .
+

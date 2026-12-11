@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Qi9t5Cvz",
+      "label": "Klindworth-Scharwenka Conservatory",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "label": "Germany",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AaF6WQEA",
+      "label": "Hans von Bülow",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cx7ihbM4",
+      "label": "Hugo Kaun",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Qi9t5Cvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AaF6WQEA",
+      "target": "https://nicholascornia89.github.io/faam/entity/Qi9t5Cvz",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cx7ihbM4",
+      "target": "https://nicholascornia89.github.io/faam/entity/Qi9t5Cvz",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AaF6WQEA",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "nationality"
+    }
+  ]
+}

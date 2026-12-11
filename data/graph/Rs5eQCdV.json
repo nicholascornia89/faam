@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Rs5eQCdV",
+      "label": "Charles University",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "label": "Czech Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/k9sUmmyE",
+      "label": "Václav Tomášek",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YzjPcQbA",
+      "label": "Johann Stamitz",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/C3NTYuH8",
+      "label": "Christoph Willibald von Gluck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "label": "Prague",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Rs5eQCdV",
+      "target": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Rs5eQCdV",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/k9sUmmyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/Rs5eQCdV",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YzjPcQbA",
+      "target": "https://nicholascornia89.github.io/faam/entity/Rs5eQCdV",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/C3NTYuH8",
+      "target": "https://nicholascornia89.github.io/faam/entity/Rs5eQCdV",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/k9sUmmyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    }
+  ]
+}

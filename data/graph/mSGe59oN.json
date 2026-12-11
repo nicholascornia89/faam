@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "label": "De Herbergprinses",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QcVdBfZF",
+      "label": "Princesse d'Auberge: lied de Reinilde: pour mezzo-soprano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4GaPWMoJ",
+      "label": "Lied van Reinilde: voor soprano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "label": "Jan Blockx",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6CUJ8TZy",
+      "label": "Lied van Reinilde: voor mezzo-soprano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Q2yxnA9u",
+      "label": "Lied van Reinilde: voor soprano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QcVdBfZF",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4GaPWMoJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6CUJ8TZy",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q2yxnA9u",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSGe59oN",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QcVdBfZF",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QcVdBfZF",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4GaPWMoJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4GaPWMoJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6CUJ8TZy",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6CUJ8TZy",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q2yxnA9u",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q2yxnA9u",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "contributor"
+    }
+  ]
+}

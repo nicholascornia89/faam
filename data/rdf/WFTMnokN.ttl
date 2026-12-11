@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WFTMnokN a rdfs:Resource ;
+    rdfs:label "Michael Haydn" ;
+    bf:PublisherNumber "55198234786196" ;
+    dc:description "Austrian composer, brother of Joseph Haydn, (1737-1806)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Michael Haydn",
+        "Salzburger Haydn" ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:E6SxNHju ;
+    schema:birthDate "1737-09",
+        "1737-09-14",
+        "1737-09-17" ;
+    schema:birthPlace faam:cCgKxF8R ;
+    schema:deathDate "1806-08-10" ;
+    schema:deathPlace faam:JCkvuhys ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3,
+        faam:aB6ga3Wq ;
+    schema:nationality faam:noqdfS8y .
+

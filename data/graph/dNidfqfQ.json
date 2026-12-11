@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "label": "lute",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jq6qS77b",
+      "label": "Arnold Dolmetsch",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5WLcbQoY",
+      "label": "Carlo Gesualdo",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jQm7fsD8",
+      "label": "plucked string necked bowl lute",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/daYt6piq",
+      "label": "Walter Gerwig",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "label": "Julian Bream",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "label": "Robert Allen Spencer",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/jQm7fsD8",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jq6qS77b",
+      "target": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5WLcbQoY",
+      "target": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/daYt6piq",
+      "target": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "target": "https://nicholascornia89.github.io/faam/entity/dNidfqfQ",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "target": "https://nicholascornia89.github.io/faam/entity/daYt6piq",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "target": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "property": "influenced_by"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EomjUFQk-Q3z7wtxspLzT a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1836" ;
+    rdf:object faam:27wfWKrp ;
+    rdf:predicate <> ;
+    rdf:subject faam:EomjUFQk ;
+    wdt:P131 faam:96rVh94r .
+
+faam:EomjUFQk-QC9PKVWDJB6g a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NhSRnx7u ;
+    rdf:predicate <> ;
+    rdf:subject faam:EomjUFQk .
+
+faam:EomjUFQk a rdfs:Resource ;
+    rdfs:label "Musurgia vocalis: an essay on the history and theory of music, and on the qualities, capabilities, and management of the human voice." ;
+    <> faam:27wfWKrp,
+        faam:NhSRnx7u ;
+    bf:PublisherNumber "16004259",
+        "25028420457564",
+        "UTL-976896233" ;
+    bf:ShelfMark "ML160 .N27 1836" ;
+    bf:heldBy faam:DwfPL64F ;
+    ns1:editiorial_annotation faam:2qoBxv5j ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://librarysearch.library.utoronto.ca/permalink/01UTORONTO_INST/14bjeso/alma991106490514006196> .
+

@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SRWiu6xt a rdfs:Resource ;
+    rdfs:label "Manuel de Falla" ;
+    bf:PublisherNumber "15996100",
+        "47723637201962" ;
+    dc:description "Spanish composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "M. de Falla",
+        "Man-nu-yüeh-tê Fa-ya",
+        "Manuel De Falla",
+        "Manuel Maria de los Dolores Falla Matheu",
+        "Manuel María de los Dolores Falla Matheu",
+        "Manuel de Falla y Matheu",
+        "Manueru de Farya" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:4qkTmvrk ;
+    wdt:P737 faam:PDGPZL68,
+        faam:SN5baita,
+        faam:kXNArq5N,
+        faam:oFku4NNZ ;
+    schema:birthDate "1876-11-23" ;
+    schema:birthPlace faam:NXDYdjm8 ;
+    schema:deathDate "1946-11-14" ;
+    schema:deathPlace faam:mfA9JDV2 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:fKBqCJio ;
+    schema:nationality faam:FLkzgv4J .
+

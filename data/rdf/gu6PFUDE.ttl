@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gu6PFUDE a rdfs:Resource ;
+    rdfs:label "Edgard Tinel" ;
+    bf:PublisherNumber "16002448",
+        "76037854487904" ;
+    dc:description "Belgian composer and pianist (1854-1912)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Edgar Pierre Joseph Tinel",
+        "Edgar Tinel" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:9KaZaaso,
+        faam:bDTxxMMK,
+        faam:dtZ7QiSY ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1854-03-27" ;
+    schema:birthPlace faam:5kDYYyu7 ;
+    schema:deathDate "1912-10-28" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:KgyiaBt3 .
+

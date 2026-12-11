@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VQYpXFhd",
+      "label": "musical instrument maker",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NvWjU4r5",
+      "label": "Victor-Charles Mahillon",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jq6qS77b",
+      "label": "Arnold Dolmetsch",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HsBKvvFf",
+      "label": "Iwan Müller",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NvWjU4r5",
+      "target": "https://nicholascornia89.github.io/faam/entity/VQYpXFhd",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jq6qS77b",
+      "target": "https://nicholascornia89.github.io/faam/entity/VQYpXFhd",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HsBKvvFf",
+      "target": "https://nicholascornia89.github.io/faam/entity/VQYpXFhd",
+      "property": "occupation"
+    }
+  ]
+}

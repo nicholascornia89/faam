@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VVNY89Aj a rdfs:Resource ;
+    rdfs:label "Louis Antoine Ponchard" ;
+    bf:PublisherNumber "53720588047502" ;
+    dc:description "French singer, opera singer, voice teacher and music educator" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1787-08-31" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1866-06-06" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:L7DPWnnr,
+        faam:LrBEtxcy ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UnrnLejN a rdfs:Resource ;
+    rdfs:label "August De Boeck" ;
+    bf:PublisherNumber "16002469",
+        "52365727637549" ;
+    dc:description "Flemish composer, organist and music pedagogue (1865-1937)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Julianus Marie August De Boeck" ;
+    wdt:P108 faam:K4cyR6ei,
+        faam:SGA8i9nK ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:6JFxsUoR,
+        faam:dtZ7QiSY ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1865-05-09" ;
+    schema:birthPlace faam:kWBNtuJY ;
+    schema:deathDate "1937-10-09" ;
+    schema:deathPlace faam:kWBNtuJY ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:KgyiaBt3 .
+

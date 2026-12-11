@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "label": "Royal Conservatory of The Hague",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Jy8ns9kr",
+      "label": "Ton Koopman",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KJMivyK4",
+      "label": "Frans Brüggen",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GEHEKxzR",
+      "label": "Den Haag",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "label": "Netherlands",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Y8sPETaX",
+      "label": "Wilbert Hazelzet",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KtzL5gXa",
+      "label": "Sigiswald Kuijken",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "target": "https://nicholascornia89.github.io/faam/entity/GEHEKxzR",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Jy8ns9kr",
+      "target": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KJMivyK4",
+      "target": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Y8sPETaX",
+      "target": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KtzL5gXa",
+      "target": "https://nicholascornia89.github.io/faam/entity/H5vuG5rM",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GEHEKxzR",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Y8sPETaX",
+      "target": "https://nicholascornia89.github.io/faam/entity/GEHEKxzR",
+      "property": "place_of_birth"
+    }
+  ]
+}

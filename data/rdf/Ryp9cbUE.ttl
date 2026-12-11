@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ryp9cbUE a rdfs:Resource ;
+    rdfs:label "William Shakespeare" ;
+    bf:PublisherNumber "16002539",
+        "46876705074036" ;
+    dc:description "English playwright and poet (1564–1616)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bard of Avon",
+        "Swan of Avon",
+        "The Bard",
+        "The Bard of Avon" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8tVhNjhQ ;
+    wdt:P737 wdt:Q2054,
+        wdt:Q28975,
+        wdt:Q337082,
+        wdt:Q41523,
+        wdt:Q47160,
+        wdt:Q7198 ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1564-04" ;
+    schema:birthPlace faam:PVSh8RRs,
+        faam:Y6J8nUJ6 ;
+    schema:deathDate "1616-04-23" ;
+    schema:deathPlace faam:PVSh8RRs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:BPsUV5WT,
+        faam:YrCfZ8vh,
+        faam:fKBqCJio ;
+    schema:nationality faam:KmPGztnu,
+        faam:cR66R5HF .
+

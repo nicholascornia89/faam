@@ -1,0 +1,110 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "label": "Matinées Musicales des Elèves du Conservatoire de Musique de Gand (1836-1857)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "label": "music education",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7jH33jwQ",
+      "label": "Library Royal Conservatoire Ghent",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jSGDbTZp",
+      "label": "booklet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WJHHh56W",
+      "label": "Mechanical print",
+      "class": "ScoreComplexity",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KW3RZcDp",
+      "label": "Royal Conservatory of Ghent",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AYShtw7v",
+      "label": "Gent",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KEwR4rEs",
+      "label": "Text",
+      "class": "ScoreFormat",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "label": "publisher",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/KEwR4rEs",
+      "property": "score_format"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/WJHHh56W",
+      "property": "score_complexity"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/7jH33jwQ",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/jSGDbTZp",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/KW3RZcDp",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JZ3B9oda",
+      "target": "https://nicholascornia89.github.io/faam/entity/AYShtw7v",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7jH33jwQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/AYShtw7v",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KW3RZcDp",
+      "target": "https://nicholascornia89.github.io/faam/entity/AYShtw7v",
+      "property": "place"
+    }
+  ]
+}

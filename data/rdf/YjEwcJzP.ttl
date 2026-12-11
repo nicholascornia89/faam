@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:YjEwcJzP a rdfs:Resource ;
+    rdfs:label "duet" ;
+    bf:PublisherNumber "15990629",
+        "60060865257495" ;
+    dc:description "musical composition or arrangement for two performers" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "duetto",
+        "duo" .
+

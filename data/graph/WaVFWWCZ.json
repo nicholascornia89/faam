@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "label": "Austria-Hungary",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DDcZ9LJC",
+      "label": "Prague Conservatory",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "label": "Josef Suk",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JXgmU5ov",
+      "label": "Fritz Kreisler",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dMyrQyHE",
+      "label": "Arnold Schoenberg",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fVfY7Qza",
+      "label": "Liberec",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MVSxrEBT",
+      "label": "Bedřich Smetana",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6iVvX3mY",
+      "label": "Franz Liszt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Va5KisRw",
+      "label": "Johann Schrammel",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aovZZUxK",
+      "label": "Leopold Jansa",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DDcZ9LJC",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JXgmU5ov",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dMyrQyHE",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fVfY7Qza",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MVSxrEBT",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6iVvX3mY",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Va5KisRw",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aovZZUxK",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaVFWWCZ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "target": "https://nicholascornia89.github.io/faam/entity/DDcZ9LJC",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "target": "https://nicholascornia89.github.io/faam/entity/DDcZ9LJC",
+      "property": "employer"
+    }
+  ]
+}

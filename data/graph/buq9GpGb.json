@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/buq9GpGb",
+      "label": "Baden-Baden",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "label": "Germany",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fPqfRdZW",
+      "label": "Johann Peter Pixis",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PjmNW6zi",
+      "label": "Adolf Rebner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZDtcQUmJ",
+      "label": "Adolf Jensen",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HyU2Z63V",
+      "label": "Maurice Schlesinger",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/buq9GpGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fPqfRdZW",
+      "target": "https://nicholascornia89.github.io/faam/entity/buq9GpGb",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PjmNW6zi",
+      "target": "https://nicholascornia89.github.io/faam/entity/buq9GpGb",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZDtcQUmJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/buq9GpGb",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HyU2Z63V",
+      "target": "https://nicholascornia89.github.io/faam/entity/buq9GpGb",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HyU2Z63V",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "nationality"
+    }
+  ]
+}

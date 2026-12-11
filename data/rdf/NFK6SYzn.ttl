@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NFK6SYzn a rdfs:Resource ;
+    rdfs:label "Theodor Michaelis" ;
+    bf:PublisherNumber "16005222",
+        "39554079212408" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Theodore Michaelis" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1831",
+        "1831-03-15" ;
+    schema:deathDate "1887",
+        "1887-11-17" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:CTNhzr7a .
+

@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:NgZPcrXW-Ry5F74qmJsoC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1921" ;
+    rdf:object faam:U2NEfkwu ;
+    rdf:predicate <> ;
+    rdf:subject faam:NgZPcrXW .
+
+faam:NgZPcrXW-iqTboe2y3xfm a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:oG3kSVse ;
+    rdf:predicate <> ;
+    rdf:subject faam:NgZPcrXW .
+
+faam:NgZPcrXW a rdfs:Resource ;
+    rdfs:label "Het piknikje" ;
+    <> faam:U2NEfkwu,
+        faam:oG3kSVse ;
+    bf:PublisherNumber "15992295",
+        "40420095443305",
+        "KCA-030902137303" ;
+    bf:ShelfMark "MM-MS-ONTRO-piknikj-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:EXzrp8XT,
+        faam:hJoKsjEm,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12868012/N> .
+

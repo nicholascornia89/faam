@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZvMZmaVL-T75u5Bc8xBQW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TNHJFvC9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZvMZmaVL .
+
+faam:ZvMZmaVL a rdfs:Resource ;
+    rdfs:label "Ritournelle - Op. 83" ;
+    <> faam:TNHJFvC9 ;
+    bf:PublisherNumber "16005380",
+        "62397004999869",
+        "ORP-20143703p21" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """Resource available on IMSLP:
+https://imslp.org/wiki/Ritournelle,_Op.83_(Chaminade,_C%C3%A9cile)""" ;
+    dcterms:subject faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/F4JzR8jx",
+      "label": "Conservatorio Luigi Cherubini",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kZu2nCfq",
+      "label": "Luigi Dallapiccola",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "label": "Italy",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/F4JzR8jx",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kZu2nCfq",
+      "target": "https://nicholascornia89.github.io/faam/entity/F4JzR8jx",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kZu2nCfq",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "nationality"
+    }
+  ]
+}

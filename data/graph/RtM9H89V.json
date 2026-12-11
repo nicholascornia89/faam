@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "label": "24 études d'agilité et d'expression [pour piano] op. 45",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fCPKhUxw",
+      "label": "piano music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "label": "music education",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PRjsXYR5",
+      "label": "Bibliothèque Nationale de France",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WJHHh56W",
+      "label": "Mechanical print",
+      "class": "ScoreComplexity",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PyGNLcfw",
+      "label": "piano",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/guXbuHaq",
+      "label": "Parts",
+      "class": "ScoreFormat",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RnvRZsHk",
+      "label": "musical expression",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/guXbuHaq",
+      "property": "score_format"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/WJHHh56W",
+      "property": "score_complexity"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/PRjsXYR5",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/fCPKhUxw",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/RnvRZsHk",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RtM9H89V",
+      "target": "https://nicholascornia89.github.io/faam/entity/PyGNLcfw",
+      "property": "instrumentation"
+    }
+  ]
+}

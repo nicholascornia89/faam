@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:chVHcWVu a rdfs:Resource ;
+    rdfs:label "Andreas Moser" ;
+    bf:PublisherNumber "16002500",
+        "67820486625951" ;
+    dc:description "German violinist and musicologist (1859-1925)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:e8u6MvuW ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:PgtvMA6t ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1859-11-29" ;
+    schema:birthPlace faam:ber4Q6Y3 ;
+    schema:deathDate "1925-10-07" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:9CVVGZdo ;
+    schema:nationality faam:CTNhzr7a .
+

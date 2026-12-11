@@ -1,0 +1,197 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "label": "Mauro Giuliani",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4rgowLtK",
+      "label": "classical guitarist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "label": "Guitar Concerto No.1, Op.30",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PoJBawN7",
+      "label": "Variations sur les \"Folies d'Espagne\", op. 45",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "label": "Concerto per chitarra, archi e timpani, op. 30",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8HikEQ8k",
+      "label": "Barletta",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GTT3Hefh",
+      "label": "Große Sonate : für Flöte (Violine) und Gitarre, op. 85",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "label": "composer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "label": "Austria",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2nFJpnZ8",
+      "label": "cello",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "label": "male",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "label": "composer",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QE66HesX",
+      "label": "guitar",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JA5ymPqo",
+      "label": "Bisceglie",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mSVELu4H",
+      "label": "Napoli",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/4rgowLtK",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/JA5ymPqo",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/8HikEQ8k",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSVELu4H",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/QE66HesX",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "target": "https://nicholascornia89.github.io/faam/entity/2nFJpnZ8",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PoJBawN7",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GTT3Hefh",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PoJBawN7",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GTT3Hefh",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    }
+  ]
+}

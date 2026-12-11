@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Yaqy4rQR a rdfs:Resource ;
+    rdfs:label "Paul Otlet" ;
+    bf:PublisherNumber "15995795",
+        "59773271742107" ;
+    dc:description "Belgian author, librarian and anti-colonial thinker" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Paul Marie Otlet" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:KcPMsWh8,
+        faam:dEBzFsDJ,
+        faam:mWRawpgj ;
+    wdt:P737 wdt:Q190894,
+        wdt:Q2512563,
+        wdt:Q26879 ;
+    schema:birthDate "1868-08-23" ;
+    schema:birthPlace faam:4g8XzGFP ;
+    schema:deathDate "1944-12-10" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:AZ2LgTJN,
+        faam:MSqmiCXh,
+        faam:W4yL2jDA,
+        faam:YrCfZ8vh,
+        faam:ZR4bMGvs,
+        faam:avB62pGy,
+        faam:cuxAGzGF,
+        faam:dirajtns ;
+    schema:nationality faam:KgyiaBt3 .
+

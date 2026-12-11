@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ciYNKvcf-4YhXyZNpjU9K a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jtE66RbA ;
+    rdf:predicate <> ;
+    rdf:subject faam:ciYNKvcf .
+
+faam:ciYNKvcf-LwFpFZ7zAzRn a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1858" ;
+    rdf:object faam:NwoWGVoL ;
+    rdf:predicate <> ;
+    rdf:subject faam:ciYNKvcf ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:ciYNKvcf-RN3qSwqW72WB a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jihjgQpH ;
+    rdf:predicate <> ;
+    rdf:subject faam:ciYNKvcf .
+
+faam:ciYNKvcf a rdfs:Resource ;
+    rdfs:label "Symphonie : à grand Orchestre" ;
+    <> faam:NwoWGVoL,
+        faam:jihjgQpH,
+        faam:jtE66RbA ;
+    bf:PublisherNumber "15992633",
+        "67856637859456",
+        "KCG-000743756" ;
+    bf:ShelfMark "II-29-(1)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:mFzbREKH ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:8N6k5W5i,
+        faam:9tkKrhbM,
+        faam:DawBtzdU,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:QeqFpJLJ,
+        faam:QyAptNqX,
+        faam:TLaaNgbw,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:kxAqh9HR,
+        faam:nYFUSbbz ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000743756> .
+

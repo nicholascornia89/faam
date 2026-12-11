@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2yHpmJQV a rdfs:Resource ;
+    rdfs:label "Marinus de Jong" ;
+    bf:PublisherNumber "15996015",
+        "1895823572160" ;
+    dc:description "Belgian composer (1891-1984)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:SGA8i9nK ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1891-08-14" ;
+    schema:birthPlace faam:knXV6pvC ;
+    schema:deathDate "1984-06-13" ;
+    schema:deathPlace faam:bSzLPudk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:KgyiaBt3 .
+

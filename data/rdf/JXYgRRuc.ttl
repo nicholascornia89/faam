@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JXYgRRuc a rdfs:Resource ;
+    rdfs:label "musica ficta" ;
+    bf:PublisherNumber "16002129",
+        "32291413088164" ;
+    ns1:musical_parameter faam:2kxvrpzm ;
+    dc:description "renaissance European music theory term to describe pitches" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "Musica ficta" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:9QaFAsRL ;
+    wdt:P279 faam:8N6k5W5i ;
+    wdt:P31 faam:Dy8pmS8i,
+        faam:fxtj72S3 .
+

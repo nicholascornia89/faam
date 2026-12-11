@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Se7MShv3 a rdfs:Resource ;
+    rdfs:label "Emil von Sauer" ;
+    bf:PublisherNumber "16003954",
+        "48155425536208" ;
+    dc:description "German composer, pianist, score editor, and music (piano) teacher (1862-1942)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Emil Georg Conrad von Sauer",
+        "Emil Sauer" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:GjurMHUq ;
+    wdt:P737 faam:6iVvX3mY,
+        faam:G5rs66Rg ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1862-10-08" ;
+    schema:birthPlace faam:TrVTMFdZ ;
+    schema:deathDate "1942-04-27" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:CTNhzr7a,
+        faam:LKYcvgWo .
+

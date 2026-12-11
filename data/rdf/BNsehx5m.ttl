@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BNsehx5m a rdfs:Resource ;
+    rdfs:label "Kees Otten" ;
+    bf:PublisherNumber "18309876708733" ;
+    dc:description "Dutch recorder player (1924-2008)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:ktU2xaGm ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:T4A7duD6 ;
+    schema:birthDate "1924-11-28" ;
+    schema:birthPlace faam:d5Z68PVs ;
+    schema:deathDate "2008-09-25" ;
+    schema:deathPlace faam:d5Z68PVs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:L7DPWnnr,
+        faam:bX2aWAhB,
+        faam:k3FqQcee ;
+    schema:nationality faam:UjV2U7Sh .
+

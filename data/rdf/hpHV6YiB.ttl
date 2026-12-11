@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hpHV6YiB a rdfs:Resource ;
+    rdfs:label "Friedrich Burgmüller" ;
+    bf:PublisherNumber "16002619",
+        "77827950041394" ;
+    dc:description "German composer (1806–1874)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Friedrich Franz Burgmüller" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1806-12-04" ;
+    schema:birthPlace faam:77FYikdp ;
+    schema:deathDate "1874-02-13" ;
+    schema:deathPlace faam:RfK3bXUG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:CTNhzr7a,
+        faam:ksU5GpVW .
+

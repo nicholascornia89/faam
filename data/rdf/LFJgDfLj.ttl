@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LFJgDfLj a rdfs:Resource ;
+    rdfs:label "Jef Alpaerts" ;
+    bf:PublisherNumber "16005212",
+        "35644039051064" ;
+    dc:description "Belgian cellist and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:SGA8i9nK ;
+    ns1:role faam:oMERLdSN ;
+    schema:birthDate "1904" ;
+    schema:deathDate "1973" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7 ;
+    schema:nationality faam:KgyiaBt3 .
+

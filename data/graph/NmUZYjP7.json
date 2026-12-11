@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "label": "G. Schirmer Inc.",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ALFv8zHy",
+      "label": "Twenty elementary and progressive vocalises : op. 15bis : with Italian words : for the medium of the voice, the same transposed for alto",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7j5F7bbp",
+      "label": "Early keyboard music; a collection of pieces written for the virginal, spinet, harpsichord, and clavichord. / Edited by Louis Oesterle.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "label": "Pagina d'amore: eine Episode für Orchester, Op. 10 / Stucken, van der, Frank. - Berlin, [1891]",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HmGw8E8i",
+      "label": "music publishing company",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UYXfGxhi",
+      "label": "Pastorale / Domenico Scarlatti ; arranged for concert-use by Carl Tausig ; edited and fingered by G. Buonamici.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "label": "United States of America",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "label": "publisher",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "target": "https://nicholascornia89.github.io/faam/entity/HmGw8E8i",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ALFv8zHy",
+      "target": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7j5F7bbp",
+      "target": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "target": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UYXfGxhi",
+      "target": "https://nicholascornia89.github.io/faam/entity/NmUZYjP7",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ALFv8zHy",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7j5F7bbp",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UYXfGxhi",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    }
+  ]
+}

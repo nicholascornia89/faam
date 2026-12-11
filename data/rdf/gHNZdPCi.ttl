@@ -1,0 +1,59 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gHNZdPCi-Kkya7p5NcXMr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:gHNZdPCi .
+
+faam:gHNZdPCi-T3JTMxSD6H4V a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:ivLCrpn3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:gHNZdPCi .
+
+faam:gHNZdPCi-goM36bL4JzJm a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1876" ;
+    rdf:object faam:muPeVVwX ;
+    rdf:predicate <> ;
+    rdf:subject faam:gHNZdPCi .
+
+faam:gHNZdPCi-h9YQkrwzcP7h a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1876" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:gHNZdPCi ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:gHNZdPCi a rdfs:Resource ;
+    rdfs:label "Pierluigi da Palestrina's Werke. 7: Vier-, sechs-, acht- und zwölfstimmige Motetten aus dem Nachlaß : nebst e. Verzeichniß der in Bd. I - VII enth. Motetten" ;
+    <> faam:LQND7DE7,
+        faam:ivLCrpn3,
+        faam:muPeVVwX,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992771",
+        "74812919077834",
+        "BSB-991082708499707356" ;
+    bf:ShelfMark "S nv/Ol 2-7/9" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:editiorial_annotation faam:JXYgRRuc ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11346496/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11346496> .
+

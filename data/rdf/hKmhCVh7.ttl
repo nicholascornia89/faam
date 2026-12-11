@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hKmhCVh7 a rdfs:Resource ;
+    rdfs:label "Gustav Schreck" ;
+    bf:PublisherNumber "16002498",
+        "76850328222131" ;
+    dc:description "German composer, music educator, and choirmaster (1849–1918)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1849-09-08" ;
+    schema:birthPlace faam:NUxuYFQd ;
+    schema:deathDate "1918-01-22" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:R7KKRvQ6 ;
+    schema:nationality faam:CTNhzr7a,
+        faam:cAsZJwiM .
+

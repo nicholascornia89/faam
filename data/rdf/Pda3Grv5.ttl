@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Pda3Grv5 a rdfs:Resource ;
+    rdfs:label "Oscar Chilesotti" ;
+    bf:PublisherNumber "15995794",
+        "42272490464214" ;
+    dc:description "Italian musicologist (1848-1916)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1848-07-12" ;
+    schema:birthPlace faam:cM3skN56 ;
+    schema:deathDate "1916-06-23" ;
+    schema:deathPlace faam:cM3skN56 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw ;
+    schema:nationality faam:Fkfrx6rD .
+

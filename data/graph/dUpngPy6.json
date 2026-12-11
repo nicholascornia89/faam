@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "label": "Fr. Kistner & C. F. W. Siegel, Musikverlag und Sortiment",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "label": "Germany",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GcrjFznX",
+      "label": "Suite (Menuett, Gavotte, Siciliano und Gigue) für Violine allein : op. 43",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "label": "15 dreistimmige Inventionen : für Violine, Viola (oder Violine II) und Violoncell mit Stricharten und Fingersatz versehen und als Unterrichtsmaterial für das Zusammenspiel",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WnMVpjjE",
+      "label": "Weihnachts-Kantate, für Sopran- und Alt-Solo, weiblichen Chor und Pianoforte. Op. 170",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MwhmFC4w",
+      "label": "music publisher",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FhCDQaaU",
+      "label": "Sonate : n° 7 f moll: für Orgel, op. 127",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HmGw8E8i",
+      "label": "music publishing company",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "label": "publisher",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "target": "https://nicholascornia89.github.io/faam/entity/HmGw8E8i",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "target": "https://nicholascornia89.github.io/faam/entity/MwhmFC4w",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GcrjFznX",
+      "target": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WnMVpjjE",
+      "target": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FhCDQaaU",
+      "target": "https://nicholascornia89.github.io/faam/entity/dUpngPy6",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GcrjFznX",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WnMVpjjE",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FhCDQaaU",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "label": "buff stop",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "label": "performer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/M7uHYazb",
+      "label": "Galuppi-Tempo di Minuetto | N.o 26 (N.o19 del ms Catalogo)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4AMPVsN8",
+      "label": "timbre",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "label": "musical notation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6m3ZbnrF",
+      "label": "musical technique",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "label": "musical instrument part",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "target": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "target": "https://nicholascornia89.github.io/faam/entity/6m3ZbnrF",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "target": "https://nicholascornia89.github.io/faam/entity/4AMPVsN8",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M7uHYazb",
+      "target": "https://nicholascornia89.github.io/faam/entity/MYAXux6m",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M7uHYazb",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "target": "https://nicholascornia89.github.io/faam/entity/4AMPVsN8",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "used_by"
+    }
+  ]
+}

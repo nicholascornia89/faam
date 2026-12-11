@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FM4yWajx a rdfs:Resource ;
+    rdfs:label "Bernhard Molique" ;
+    bf:PublisherNumber "26067089165172" ;
+    dc:description "German violinist and composer (1802-1869)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Wilhelm Bernhard Molique" ;
+    wdt:P108 faam:9d9hmyrK,
+        faam:EVBcTsBB ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:9kMfPxdg,
+        faam:mi8RRxdb ;
+    schema:birthDate "1802-10-07" ;
+    schema:birthPlace faam:n3DCDSd4 ;
+    schema:deathDate "1869-05-10" ;
+    schema:deathPlace faam:LDYrJ2BQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:AxAVvEqV ;
+    schema:nationality faam:ksU5GpVW .
+

@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nTmL95bR a rdfs:Resource ;
+    rdfs:label "Robert Allen Spencer" ;
+    bf:PublisherNumber "16004139",
+        "86898964956188" ;
+    dc:description "UK lutenist (1932-1997)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Robert A. Spencer",
+        "Robert Spencer" ;
+    wdt:P108 faam:EVBcTsBB ;
+    wdt:P1303 faam:dNidfqfQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:AukVFY8z ;
+    wdt:P737 faam:LQPfukMQ,
+        faam:daYt6piq ;
+    ns1:role faam:oMERLdSN ;
+    schema:birthDate "1932-05-09" ;
+    schema:birthPlace faam:5pTGCYYY ;
+    schema:deathDate "1997-08-08" ;
+    schema:deathPlace faam:gieRSCuN ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:NwiqRLEM ;
+    schema:nationality faam:KmPGztnu .
+

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BcJmccvj",
+      "label": "Prussian Academy of Arts",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "label": "Germany",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dMyrQyHE",
+      "label": "Arnold Schoenberg",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BcJmccvj",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dMyrQyHE",
+      "target": "https://nicholascornia89.github.io/faam/entity/BcJmccvj",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dMyrQyHE",
+      "target": "https://nicholascornia89.github.io/faam/entity/CTNhzr7a",
+      "property": "nationality"
+    }
+  ]
+}

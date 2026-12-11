@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/o5HxTGRV",
+      "label": "University of Florence",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/n2KyzS34",
+      "label": "Fausto Torrefranca",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "label": "Italy",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Wk99hCAF",
+      "label": "Florence",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/o5HxTGRV",
+      "target": "https://nicholascornia89.github.io/faam/entity/Wk99hCAF",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/o5HxTGRV",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/n2KyzS34",
+      "target": "https://nicholascornia89.github.io/faam/entity/o5HxTGRV",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/n2KyzS34",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Wk99hCAF",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    }
+  ]
+}

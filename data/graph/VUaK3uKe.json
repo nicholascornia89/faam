@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VUaK3uKe",
+      "label": "Altamura",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "label": "Italy",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kv4NyzvW",
+      "label": "Saverio Mercadante",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/biGnSXZs",
+      "label": "Vincenzo Lavigna",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bZcGr8iX",
+      "label": "Giacomo Tritto",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VUaK3uKe",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kv4NyzvW",
+      "target": "https://nicholascornia89.github.io/faam/entity/VUaK3uKe",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/biGnSXZs",
+      "target": "https://nicholascornia89.github.io/faam/entity/VUaK3uKe",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bZcGr8iX",
+      "target": "https://nicholascornia89.github.io/faam/entity/VUaK3uKe",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kv4NyzvW",
+      "target": "https://nicholascornia89.github.io/faam/entity/bZcGr8iX",
+      "property": "influenced_by"
+    }
+  ]
+}

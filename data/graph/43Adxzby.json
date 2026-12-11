@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/43Adxzby",
+      "label": "3 Sonatas for Viola da Gamba and Harpsichord, BWV 1027-1029",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bnx7Dvt2",
+      "label": "Trois Sonates pour piano et viola da gamba ou violoncelle, composées par J. Seb. Bach. Edition nouvelle, revue, doigtée et enrichie de notes sur l'exécution par Fr. Grützmacher",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "label": "Johann Sebastian Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "label": "sonata",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DVfZGTfW",
+      "label": "Friedrich Grützmacher",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/43Adxzby",
+      "target": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/43Adxzby",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/43Adxzby",
+      "target": "https://nicholascornia89.github.io/faam/entity/DVfZGTfW",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bnx7Dvt2",
+      "target": "https://nicholascornia89.github.io/faam/entity/43Adxzby",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bnx7Dvt2",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bnx7Dvt2",
+      "target": "https://nicholascornia89.github.io/faam/entity/DVfZGTfW",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XtjRJ6FC-27qqgkffodkU a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:XtjRJ6FC .
+
+faam:XtjRJ6FC-7vzxh3SF2gxK a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:MvfpvWJh ;
+    rdf:predicate <> ;
+    rdf:subject faam:XtjRJ6FC .
+
+faam:XtjRJ6FC-dqgCKR4KWo27 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6UrJ5gwo ;
+    rdf:predicate <> ;
+    rdf:subject faam:XtjRJ6FC .
+
+faam:XtjRJ6FC a rdfs:Resource ;
+    rdfs:label "Sérénade de Milenka: pour ténor: (ton original)" ;
+    <> faam:6UrJ5gwo,
+        faam:DDH7fEFM,
+        faam:MvfpvWJh ;
+    bf:PublisherNumber "15992446",
+        "58431764804242",
+        "KCA-030902357885" ;
+    bf:ShelfMark "MM-ZL-BLOCK-serenad-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SogEdPnX ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee ;
+    ns1:handwritten_annotation faam:2mb4qe86,
+        faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:AB4X4hGP ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:6bssUuuV,
+        faam:8eHc2EdM,
+        faam:Hp9W6GY6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12939634/N> .
+

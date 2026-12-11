@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hL5KPmd7 a rdfs:Resource ;
+    rdfs:label "Adrien Talexy" ;
+    bf:PublisherNumber "16005260",
+        "76860326843957" ;
+    dc:description "French pianist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adrien Talexi" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1820",
+        "1821" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1881",
+        "1881-02-10" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

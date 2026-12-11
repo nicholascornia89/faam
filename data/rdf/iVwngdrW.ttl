@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iVwngdrW a rdfs:Resource ;
+    rdfs:label "Faustina Bordoni" ;
+    bf:PublisherNumber "15995845",
+        "79154265100321" ;
+    dc:description "opera singer (1697-1781)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5XQY3KU6,
+        faam:Kpwwy43U,
+        faam:SnTwYr4w ;
+    schema:birthDate "1697-03-30" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1781-11-04" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:E57MkHSb ;
+    schema:nationality faam:eYiHyUu4 .
+

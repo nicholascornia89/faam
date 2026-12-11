@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/N3zXzUfu",
+      "label": "articulation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ftmHEaq5",
+      "label": "staccatissimo",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eJhxFoas",
+      "label": "marcato",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6fQyHcwz",
+      "label": "accent",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8Au3ocED",
+      "label": "staccato",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7XBG3iZJ",
+      "label": "legato",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ftmHEaq5",
+      "target": "https://nicholascornia89.github.io/faam/entity/N3zXzUfu",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eJhxFoas",
+      "target": "https://nicholascornia89.github.io/faam/entity/N3zXzUfu",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6fQyHcwz",
+      "target": "https://nicholascornia89.github.io/faam/entity/N3zXzUfu",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8Au3ocED",
+      "target": "https://nicholascornia89.github.io/faam/entity/N3zXzUfu",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7XBG3iZJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/N3zXzUfu",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ftmHEaq5",
+      "target": "https://nicholascornia89.github.io/faam/entity/8Au3ocED",
+      "property": "subclass_of"
+    }
+  ]
+}

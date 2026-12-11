@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "label": "Concert aria : kerstnacht = Air de concert : nuit de Noël",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QsjMFntL",
+      "label": "Christmas music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "label": "composer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UMravioT",
+      "label": "alternative lyrics",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "label": "voice",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KxvTqqX5",
+      "label": "Manuscript sketch",
+      "class": "ScoreComplexity",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AedSA8fV",
+      "label": "Émile Wambach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2C9Fy8H6",
+      "label": "Heritage Library Royal Conservatoire Antwerp",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WAgLcNUe",
+      "label": "mezzo-soprano",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/guXbuHaq",
+      "label": "Parts",
+      "class": "ScoreFormat",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Rac3trHJ",
+      "label": "Concert aria",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/guXbuHaq",
+      "property": "score_format"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/KxvTqqX5",
+      "property": "score_complexity"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/UMravioT",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/2C9Fy8H6",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/QsjMFntL",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/Rac3trHJ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/WAgLcNUe",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/AedSA8fV",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kiBUJvwd",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AedSA8fV",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WAgLcNUe",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "subclass_of"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SgJFWhdM a rdfs:Resource ;
+    rdfs:label "Anton Reicha" ;
+    bf:PublisherNumber "15995941",
+        "48230574447148" ;
+    dc:description "Czech-born French composer" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:AdNoqEfD ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:WA5RLxHp ;
+    wdt:P737 faam:KeExYuiF,
+        faam:VQ9LnFAH,
+        faam:fsb4VmMa ;
+    schema:birthDate "1770-02-26" ;
+    schema:birthPlace faam:iR3nZ9nb ;
+    schema:deathDate "1836-05-28" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:bSHypyYG ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:RM9imfPD .
+

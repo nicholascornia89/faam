@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:biSvwyth-UsKML6tyfrAW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1930" ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:biSvwyth ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:biSvwyth-WRXSzeuvqoeT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YR7Z6wuB ;
+    rdf:predicate <> ;
+    rdf:subject faam:biSvwyth .
+
+faam:biSvwyth-nnf7tNb9k8Ja a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:hBcFSi6N ;
+    rdf:predicate <> ;
+    rdf:subject faam:biSvwyth .
+
+faam:biSvwyth a rdfs:Resource ;
+    rdfs:label "2 mélodies" ;
+    <> faam:X8CowJzi,
+        faam:YR7Z6wuB,
+        faam:hBcFSi6N ;
+    bf:PublisherNumber "16002824",
+        "65898474683562",
+        "KCA-030902653291" ;
+    bf:ShelfMark "MM-LEPP-SCHOE-melodie-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:EqtAuzbH ;
+    ns1:handwritten_annotation faam:7qCCArxX ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12925123/N> .
+

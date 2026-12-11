@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Xrs5Z39q a rdfs:Resource ;
+    rdfs:label "Jesu, meine Freude, BWV 227" ;
+    bf:PublisherNumber "16002028",
+        "58367777094023" ;
+    dc:creator faam:GecAsFfL ;
+    dc:description "motet by Johann Sebastian Bach" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "BWV 227",
+        "Jesu, meine Freude (BWV 227)" ;
+    wdt:P144 faam:XAcqsHQg ;
+    wdt:P5202 faam:jZ5Za9W2 ;
+    wdt:P7937 faam:ik3NwdWW .
+

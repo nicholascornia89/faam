@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "label": "Ruggiero Giovannelli",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/P7UxZTTv",
+      "label": "O quam suavis est",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ULtTJ7ux",
+      "label": "Velletri",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "label": "male",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "label": "composer",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4KdX6pir",
+      "label": "Antonio Cifra",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/D7zj8y2m",
+      "label": "Rome",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "label": "Liber motettorum. 3: Nr. XVII - XXIV",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "target": "https://nicholascornia89.github.io/faam/entity/ULtTJ7ux",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "target": "https://nicholascornia89.github.io/faam/entity/D7zj8y2m",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/P7UxZTTv",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4KdX6pir",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcmzqUy7",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4KdX6pir",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4KdX6pir",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4KdX6pir",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "target": "https://nicholascornia89.github.io/faam/entity/P7UxZTTv",
+      "property": "musical_work"
+    }
+  ]
+}

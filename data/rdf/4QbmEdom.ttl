@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4QbmEdom-9nZtifmG48LE a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:hpHV6YiB ;
+    rdf:predicate <> ;
+    rdf:subject faam:4QbmEdom .
+
+faam:4QbmEdom-GRbeN88du8Ev a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:4QbmEdom .
+
+faam:4QbmEdom a rdfs:Resource ;
+    rdfs:label "Grande Valse de Salon sur Le Pardon de Ploërmel" ;
+    <> faam:DDH7fEFM,
+        faam:hpHV6YiB ;
+    bf:PublisherNumber "16005370",
+        "4684628910427",
+        "ORP-20143703p11" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:EqtAuzbH,
+        faam:kxAqh9HR ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:HKyA3Qzz ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:PAqAtC7A,
+        faam:Qw4zjHnS,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fygECL6d ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

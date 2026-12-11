@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aeuURiR5",
+      "label": "Jean Beÿens",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/f3o8A3d3",
+      "label": "Mes Adieux, Mache Militaire",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "label": "composer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aeuURiR5",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aeuURiR5",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f3o8A3d3",
+      "target": "https://nicholascornia89.github.io/faam/entity/aeuURiR5",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f3o8A3d3",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3XCRxG4o",
+      "label": "Saxe-Eisenach",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "label": "Johann Sebastian Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "target": "https://nicholascornia89.github.io/faam/entity/3XCRxG4o",
+      "property": "nationality"
+    }
+  ]
+}

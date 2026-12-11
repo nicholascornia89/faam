@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "label": "Jeanne Dalliès",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/C7WiTTAH",
+      "label": "harp",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KsQFUkWz",
+      "label": "female",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VgmrzfPM",
+      "label": "French Third Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BpM59WrA",
+      "label": "Schola Cantorum de Paris",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Y7Uwiric",
+      "label": "Ancienne musique de luth (XVIe et XVIIe siècles) : adaptée pour l'exécution sur la harpe chromatique",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/49CMncTw",
+      "label": "musicologist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UczAjTSk",
+      "label": "harpist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6UPEJgTQ",
+      "label": "editor",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UPEJgTQ",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/UczAjTSk",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/49CMncTw",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/KsQFUkWz",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/VgmrzfPM",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/C7WiTTAH",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "target": "https://nicholascornia89.github.io/faam/entity/BpM59WrA",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Y7Uwiric",
+      "target": "https://nicholascornia89.github.io/faam/entity/DzK8Nnk8",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Y7Uwiric",
+      "target": "https://nicholascornia89.github.io/faam/entity/C7WiTTAH",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Y7Uwiric",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UPEJgTQ",
+      "property": "contributor"
+    }
+  ]
+}

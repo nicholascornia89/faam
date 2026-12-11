@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6zMfY2ZT a rdfs:Resource ;
+    rdfs:label "Maximilian Eschig" ;
+    bf:PublisherNumber "16002444",
+        "9752019297418" ;
+    dc:description "Czech-born French music publisher (1872-1927)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Max Eschig" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1872-05-27" ;
+    schema:birthPlace faam:jDhrg8SX ;
+    schema:deathDate "1927-09-03" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w .
+

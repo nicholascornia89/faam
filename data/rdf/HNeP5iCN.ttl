@@ -1,0 +1,93 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HNeP5iCN-8iS5CSun2aHL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6RuEaDAJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN-DMLSw9SSRTe7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:JmsQ8D5i ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN-SWAsoz6rQP4E a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:HNeP5iCN-gZ6ucifBjdNC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SfdhwsSz ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN-j8t9y6hHeYY7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:LLpPqfa8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN a rdfs:Resource ;
+    rdfs:label "Souvenirs Dramatiques : Arrangés en Trios pour Piano, Flûte et Violoncelle : 4e Don Jaun : Op. 86" ;
+    <> faam:6RuEaDAJ,
+        faam:JmsQ8D5i,
+        faam:LLpPqfa8,
+        faam:SfdhwsSz,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "16003985",
+        "30031274619077",
+        "KCG-000359822" ;
+    bf:ShelfMark "DS-4874" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:SW6dnY4F,
+        faam:YDUFYBeT ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:93GDD9ND,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:DT4vQExr,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:TK9UAG2p,
+        faam:c2dmjbDM,
+        faam:eSzqVmee,
+        faam:iyfjpyT2,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:hasPart """<ul>
+<li> N.1 </li>
+<li> N.2 </li>
+<li> N.3 </li>
+<li> N.4 </li>
+<li> N.5 </li>
+</ul>""" ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000359822> .
+

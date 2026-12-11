@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ehrsLmbA",
+      "label": "Robert le diable",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gW6tSWx3",
+      "label": "ROBERT LE DIABLE : Opéra en cinq actes : N° 3. Romance \"Va! va! va, dit-elle\"",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9pjEsA6m",
+      "label": "Giacomo Meyerbeer",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/96Uobb4a",
+      "label": "opéra comique",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ehrsLmbA",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ehrsLmbA",
+      "target": "https://nicholascornia89.github.io/faam/entity/96Uobb4a",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ehrsLmbA",
+      "target": "https://nicholascornia89.github.io/faam/entity/9pjEsA6m",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gW6tSWx3",
+      "target": "https://nicholascornia89.github.io/faam/entity/ehrsLmbA",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gW6tSWx3",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gW6tSWx3",
+      "target": "https://nicholascornia89.github.io/faam/entity/9pjEsA6m",
+      "property": "contributor"
+    }
+  ]
+}

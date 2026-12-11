@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5aNkY9Wj",
+      "label": "Le martyre de saint Sébastien",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Q9My2FwW",
+      "label": "Le martyre de Saint Sébastien : mystère en cinq actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EzW7C9iv",
+      "label": "Claude Debussy",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/h78pJhGf",
+      "label": "play",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5aNkY9Wj",
+      "target": "https://nicholascornia89.github.io/faam/entity/h78pJhGf",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5aNkY9Wj",
+      "target": "https://nicholascornia89.github.io/faam/entity/EzW7C9iv",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q9My2FwW",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aNkY9Wj",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q9My2FwW",
+      "target": "https://nicholascornia89.github.io/faam/entity/EzW7C9iv",
+      "property": "contributor"
+    }
+  ]
+}

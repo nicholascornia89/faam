@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DB24rWGv",
+      "label": "University of Lausanne",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GSD2sZS2",
+      "label": "Lausanne",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "label": "Switzerland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CHYcv62R",
+      "label": "Ernest Ansermet",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MjskrVov",
+      "label": "Maurice Abravanel",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DB24rWGv",
+      "target": "https://nicholascornia89.github.io/faam/entity/GSD2sZS2",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DB24rWGv",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CHYcv62R",
+      "target": "https://nicholascornia89.github.io/faam/entity/DB24rWGv",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MjskrVov",
+      "target": "https://nicholascornia89.github.io/faam/entity/DB24rWGv",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GSD2sZS2",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CHYcv62R",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "nationality"
+    }
+  ]
+}

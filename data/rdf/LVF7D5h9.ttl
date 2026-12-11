@@ -1,0 +1,15 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:LVF7D5h9 a rdfs:Resource ;
+    rdfs:label "priest" ;
+    bf:PublisherNumber "36122035779043" ;
+    dc:description "person who consecrates his life to some divinity and whose main functions are to direct religious rites and offer sacrifices to the divinity (for a minister use Q1423891)" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "priestess",
+        "reverend" .
+

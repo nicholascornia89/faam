@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EQmWnhpj-DN2B5Ad9Mikz a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YWvFQ75E ;
+    rdf:predicate <> ;
+    rdf:subject faam:EQmWnhpj .
+
+faam:EQmWnhpj-F3NsEYacSyRM a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:EQmWnhpj ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:EQmWnhpj-VmEWeJAX7aFU a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:EQmWnhpj ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:EQmWnhpj-do6apEpZiwtx a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1853" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:EQmWnhpj .
+
+faam:EQmWnhpj a rdfs:Resource ;
+    rdfs:label "Semiramide : duo \"Serbami ognor\" (Semiramide en Arsace) (I, 8)." ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:YWvFQ75E ;
+    bf:PublisherNumber "15992615",
+        "24239468362139",
+        "KCG-000365036" ;
+    bf:ShelfMark "II431" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:98LX5gcb ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:DT4vQExr,
+        faam:TK9UAG2p,
+        faam:eSzqVmee ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:TUdHPWU8,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:TicDHwYM,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000365036> .
+

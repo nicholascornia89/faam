@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "label": "Ernst Ferand",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/L7DPWnnr",
+      "label": "music teacher",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "label": "Basel",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Q8KpiYwX",
+      "label": "Budapest",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "label": "Hungary",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NCABARog",
+      "label": "Franz Liszt Academy of Music",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/49CMncTw",
+      "label": "musicologist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "label": "male",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/T3wMSaR4",
+      "label": "Budapest University of Technology and Economics",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/49CMncTw",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/L7DPWnnr",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/Q8KpiYwX",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/T3wMSaR4",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/NCABARog",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q8KpiYwX",
+      "target": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NCABARog",
+      "target": "https://nicholascornia89.github.io/faam/entity/Q8KpiYwX",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NCABARog",
+      "target": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/T3wMSaR4",
+      "target": "https://nicholascornia89.github.io/faam/entity/Q8KpiYwX",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/T3wMSaR4",
+      "target": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "property": "country"
+    }
+  ]
+}

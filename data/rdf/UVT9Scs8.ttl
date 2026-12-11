@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UVT9Scs8 a rdfs:Resource ;
+    rdfs:label "Friedrich Chrysander" ;
+    bf:PublisherNumber "15996256",
+        "51768459650070" ;
+    dc:description "German music historian (1826–1901)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Karl Franz Friedrich Chrysander" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:9etNxa5b ;
+    schema:birthDate "1826-07-08" ;
+    schema:birthPlace faam:7Qd9faLY ;
+    schema:deathDate "1901-09-03" ;
+    schema:deathPlace faam:Vqrd3CgV ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:ELKwPhtK,
+        faam:Ey9PYEqA,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:Pcu5hWGJ .
+

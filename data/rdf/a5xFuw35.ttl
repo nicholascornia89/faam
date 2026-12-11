@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:a5xFuw35 a rdfs:Resource ;
+    rdfs:label "natural sign" ;
+    bf:PublisherNumber "16002349",
+        "62692247340114" ;
+    dc:description "musical sign (accidental) cancelling previous accidentals returning the frequency of the note to the natural/original value" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "natural",
+        "♮",
+        "♮-sign" .
+

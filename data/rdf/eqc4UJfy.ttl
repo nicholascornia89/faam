@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eqc4UJfy a rdfs:Resource ;
+    rdfs:label "Modest Petrovich Mussorgsky" ;
+    bf:PublisherNumber "16002580",
+        "72008726286757" ;
+    dc:description "Russian composer (1839–1881)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Modest Petrovich Moussorgski",
+        "Mussorgsky" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:84sdmiWW,
+        faam:S49pP2jV ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1839-03-09" ;
+    schema:birthPlace faam:AJ9DsBeF,
+        faam:e4bM5vcc ;
+    schema:deathDate "1881-03-16" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:3iEGZFo6,
+        faam:DEbEnXwM .
+

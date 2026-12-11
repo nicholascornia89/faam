@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WaAiuf8M",
+      "label": "Berchem",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "label": "Belgium",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7GsKtem6",
+      "label": "Frédéric Bonzon",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WaAiuf8M",
+      "target": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7GsKtem6",
+      "target": "https://nicholascornia89.github.io/faam/entity/WaAiuf8M",
+      "property": "place_of_death"
+    }
+  ]
+}

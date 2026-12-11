@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BtEgXN5y a rdfs:Resource ;
+    rdfs:label "Dietrich Buxtehude" ;
+    bf:PublisherNumber "19316526669712" ;
+    dc:description "Danish-German organist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Buxtehude",
+        "Diderich Buxtehude",
+        "Dieterich Buxtehude" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:YGxnfi27 ;
+    schema:birthDate "1637" ;
+    schema:birthPlace faam:8h2wQ4YR ;
+    schema:deathDate "1707-05-09" ;
+    schema:deathPlace faam:5E9hgnEC ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3,
+        faam:kdzVcbUL ;
+    schema:nationality faam:BufA9J82,
+        faam:CTNhzr7a .
+

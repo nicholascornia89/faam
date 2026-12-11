@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5PuKvYa3 a rdfs:Resource ;
+    rdfs:label "Jules Massenet" ;
+    bf:PublisherNumber "16002360",
+        "6615793348063" ;
+    dc:description "French composer (1842–1912)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jules Emile Frederic Massenet",
+        "Jules Émile Frédéric Massenet" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:asaGcMEt,
+        faam:mNynReve ;
+    wdt:P737 faam:2FcSBEuK,
+        faam:C2HMXPaX,
+        faam:DCNt8Rng,
+        faam:WdvFtdB8,
+        faam:nW489mrZ ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1842-05-12" ;
+    schema:birthPlace faam:PHN9hMsa,
+        faam:mnJ5ETaC ;
+    schema:deathDate "1912-08-13" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

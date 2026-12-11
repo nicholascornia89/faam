@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cQjSTbFf a rdfs:Resource ;
+    rdfs:label "Franz Commer" ;
+    bf:PublisherNumber "16002790",
+        "67245964064221" ;
+    dc:description "German composer (1813-1887)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Franz Aloys Theodor Commer" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1813-01-23" ;
+    schema:birthPlace faam:cFR6nVXh ;
+    schema:deathDate "1887-08-17" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:Xz53gcgf ;
+    schema:nationality faam:CTNhzr7a .
+

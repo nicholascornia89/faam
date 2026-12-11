@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aMHPuLSn a rdfs:Resource ;
+    rdfs:label "pianissimo" ;
+    bf:PublisherNumber "15992196",
+        "63217608841520" ;
+    ns1:musical_parameter faam:4asnL3fC ;
+    dc:description "term used in musical notation to indicate a very low degree of sound intensity" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:UdAgYAUZ ;
+    wdt:P31 faam:fxtj72S3 .
+

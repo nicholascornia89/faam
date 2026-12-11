@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2LcGZ4ct a rdfs:Resource ;
+    rdfs:label "De profundis clamavi" ;
+    bf:PublisherNumber "16002051",
+        "637947113903" ;
+    dc:description "motet by Andrea Gabrieli" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P7937 faam:BdJHjaCE,
+        faam:ik3NwdWW .
+

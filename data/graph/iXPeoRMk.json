@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iXPeoRMk",
+      "label": "Reinaert de Vos",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/exwsFzTi",
+      "label": "Van den vos Reynaerde",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HXSqT8WK",
+      "label": "Reinaert de Vos Reinaert de Vos",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "label": "August De Boeck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iXPeoRMk",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iXPeoRMk",
+      "target": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iXPeoRMk",
+      "target": "https://nicholascornia89.github.io/faam/entity/exwsFzTi",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HXSqT8WK",
+      "target": "https://nicholascornia89.github.io/faam/entity/iXPeoRMk",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HXSqT8WK",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HXSqT8WK",
+      "target": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "property": "contributor"
+    }
+  ]
+}

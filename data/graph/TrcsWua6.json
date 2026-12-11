@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TrcsWua6",
+      "label": "diarist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WmRXBH5x",
+      "label": "Ignaz Moscheles",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DYgYnSpY",
+      "label": "Richard Wagner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WmRXBH5x",
+      "target": "https://nicholascornia89.github.io/faam/entity/TrcsWua6",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DYgYnSpY",
+      "target": "https://nicholascornia89.github.io/faam/entity/TrcsWua6",
+      "property": "occupation"
+    }
+  ]
+}

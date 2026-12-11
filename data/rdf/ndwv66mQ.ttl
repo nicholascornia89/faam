@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ndwv66mQ a rdfs:Resource ;
+    rdfs:label "München" ;
+    bf:PublisherNumber "10112914",
+        "87248304701521" ;
+    dc:description "capital and most populous city of Bavaria, Germany" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Minga",
+        "Monachium",
+        "Muenchen",
+        "Munchen",
+        "Munich",
+        "Munich, Germany",
+        "Münich" ;
+    wdt:P17 faam:CTNhzr7a .
+

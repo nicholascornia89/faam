@@ -1,0 +1,15 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:G4ULMV5q a rdfs:Resource ;
+    rdfs:label "Le chant des oiseaux" ;
+    bf:PublisherNumber "16004087",
+        "27452995407308" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:jZ5Za9W2 ;
+    wdt:P7937 faam:Jz7WgRXa,
+        faam:SD6SqrRC .
+

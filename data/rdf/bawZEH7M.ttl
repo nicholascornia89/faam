@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bawZEH7M-GSMsZqghujqp a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1900" ;
+    rdf:object faam:bksidguC ;
+    rdf:predicate <> ;
+    rdf:subject faam:bawZEH7M ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:bawZEH7M-VWdeEyjoRcFP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:a4zMCgWQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:bawZEH7M .
+
+faam:bawZEH7M a rdfs:Resource ;
+    rdfs:label "Nouvelle méthode de violoncelle, théorique et pratique, en trois parties, contenant de nombreuses photographies explicatives, des extraits et des cadences des concertos les plus connus, et suivie d'une étude symphonique par l'auteur" ;
+    <> faam:a4zMCgWQ,
+        faam:bksidguC ;
+    bf:PublisherNumber "16005042",
+        "65641322773744",
+        "BNF-42807018w" ;
+    bf:ShelfMark "VM8 E-49" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:GepDoTXn,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:kpGZyoEa ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:GqVyixZo,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9617722q/manifest.json> ;
+    wdt:P870 faam:2nFJpnZ8 ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb42807018w> .
+

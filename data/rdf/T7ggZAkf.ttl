@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:T7ggZAkf a rdfs:Resource ;
+    rdfs:label "Louis Varney" ;
+    bf:PublisherNumber "16005276",
+        "49067190761680" ;
+    dc:description "French composer (1844–1908)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1844-05-30",
+        "1845-05-31" ;
+    schema:birthPlace faam:6KPGTuk7 ;
+    schema:deathDate "1908-08-20" ;
+    schema:deathPlace faam:D4xdfGtX ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:fiWxEeqn .
+

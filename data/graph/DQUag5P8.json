@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DQUag5P8",
+      "label": "12 Canons, Op.50",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cA8NtYcD",
+      "label": "12 canons : für 3 Sopranstimmen mit Begleitung des Pianoforte, op. 50",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "label": "music education",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UuRrGkeE",
+      "label": "canon",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FRvAKw75",
+      "label": "Moritz Hauptmann",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DQUag5P8",
+      "target": "https://nicholascornia89.github.io/faam/entity/UuRrGkeE",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DQUag5P8",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DQUag5P8",
+      "target": "https://nicholascornia89.github.io/faam/entity/FRvAKw75",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cA8NtYcD",
+      "target": "https://nicholascornia89.github.io/faam/entity/DQUag5P8",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cA8NtYcD",
+      "target": "https://nicholascornia89.github.io/faam/entity/UuRrGkeE",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cA8NtYcD",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cA8NtYcD",
+      "target": "https://nicholascornia89.github.io/faam/entity/FRvAKw75",
+      "property": "contributor"
+    }
+  ]
+}

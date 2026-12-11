@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fyTYpvN6 a rdfs:Resource ;
+    rdfs:label "Joseph Czerny" ;
+    bf:PublisherNumber "74232879517261" ;
+    dc:description "Austrian composer (1785–1831)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Josef Černý" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1785-06-14" ;
+    schema:birthPlace faam:ezzopp4V ;
+    schema:deathDate "1831-09-22",
+        "1842-01-07" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:MwhmFC4w,
+        faam:T6nAVeGM,
+        faam:bSHypyYG,
+        faam:me4GX7oo ;
+    schema:nationality faam:PYaeFADo .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:n2KyzS34 a rdfs:Resource ;
+    rdfs:label "Fausto Torrefranca" ;
+    bf:PublisherNumber "15995781",
+        "86026309494359" ;
+    dc:description "Italian musicologist (1883–1955)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:ddK9YxZA,
+        faam:o5HxTGRV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:AchqdZCj ;
+    schema:birthDate "1883-02-01" ;
+    schema:birthPlace faam:jYJJdaMQ ;
+    schema:deathDate "1955-11-26" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:ELKwPhtK ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

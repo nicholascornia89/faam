@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gupBubEX",
+      "label": "Francesco Sangalli",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3FddhNGM",
+      "label": "Marco Enrico Bossi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PyGNLcfw",
+      "label": "piano",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "label": "male",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QChw63qm",
+      "label": "Alfredo Soffredini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gupBubEX",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gupBubEX",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gupBubEX",
+      "target": "https://nicholascornia89.github.io/faam/entity/PyGNLcfw",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3FddhNGM",
+      "target": "https://nicholascornia89.github.io/faam/entity/gupBubEX",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QChw63qm",
+      "target": "https://nicholascornia89.github.io/faam/entity/gupBubEX",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3FddhNGM",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3FddhNGM",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QChw63qm",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QChw63qm",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    }
+  ]
+}

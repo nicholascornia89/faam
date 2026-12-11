@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eiUir4tb a rdfs:Resource ;
+    rdfs:label "ma non troppo" ;
+    bf:PublisherNumber "15992218",
+        "71764242777075" ;
+    dc:description "musical symbol indicating \"but not too much\"" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "non troppo" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:mkCY9LDD ;
+    wdt:P31 faam:fxtj72S3 .
+

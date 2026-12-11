@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KuGVAhXq-EoYA2A5QNW5i a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BzfaYvCj ;
+    rdf:predicate <> ;
+    rdf:subject faam:KuGVAhXq .
+
+faam:KuGVAhXq-mA4wZAhv5Fqo a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:n2KyzS34 ;
+    rdf:predicate <> ;
+    rdf:subject faam:KuGVAhXq ;
+    wdt:P131 faam:CgZzMq22 .
+
+faam:KuGVAhXq a rdfs:Resource ;
+    rdfs:label "A | Collection of Lessons | for the Harpsicord | or Piano et Forte | Composed by | Ferdinando Tenducci | Dedicated to the Right Hon.ble | Lady Hope" ;
+    <> faam:BzfaYvCj,
+        faam:n2KyzS34 ;
+    bf:PublisherNumber "15992724",
+        "34991086504760",
+        "CBM-TORRMsA76" ;
+    bf:ShelfMark "TORR. Ms.A.76" ;
+    bf:heldBy faam:FqJJaJb7 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:Q8MBQBw7 .
+

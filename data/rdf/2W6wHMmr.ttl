@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2W6wHMmr a rdfs:Resource ;
+    rdfs:label "Jean Richafort" ;
+    bf:PublisherNumber "16002731",
+        "963269601378" ;
+    dc:description "Franco-Flemish composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:7ahVeGBq ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1480-01-01" ;
+    schema:birthPlace faam:auvpwejQ ;
+    schema:deathDate "1547-01-01" ;
+    schema:deathPlace faam:QRuTEdwa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

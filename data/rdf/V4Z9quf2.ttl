@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:V4Z9quf2 a rdfs:Resource ;
+    rdfs:label "Charles Laffillé" ;
+    bf:PublisherNumber "16005762",
+        "52869560428362" ;
+    dc:description "French composer, poet and theatre director" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Apetit",
+        "Charles Laffille" ;
+    wdt:P31 faam:HmGw8E8i ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1771-09-30" ;
+    schema:birthPlace faam:UaL7DKWF ;
+    schema:deathDate "1848-04-16" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:GnKPfQfS,
+        faam:MwhmFC4w,
+        faam:fJEZmAGU,
+        faam:fKBqCJio,
+        faam:jQjsdegi ;
+    schema:nationality faam:BJqUa5Kf .
+

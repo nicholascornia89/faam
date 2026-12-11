@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/H44dVBEk",
+      "label": "University of Salzburg",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "label": "Austria",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GFvC25Up",
+      "label": "Sigismund von Neukomm",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WnttmCCm",
+      "label": "Leopold Mozart",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/H44dVBEk",
+      "target": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GFvC25Up",
+      "target": "https://nicholascornia89.github.io/faam/entity/H44dVBEk",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WnttmCCm",
+      "target": "https://nicholascornia89.github.io/faam/entity/H44dVBEk",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GFvC25Up",
+      "target": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "property": "nationality"
+    }
+  ]
+}

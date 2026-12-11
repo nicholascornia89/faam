@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YpMGRYt3-4M6uDf9DUzzJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GDpGVns7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpMGRYt3 .
+
+faam:YpMGRYt3-U9bVdj5tUhkS a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1927" ;
+    rdf:object faam:9z8RdMRP ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpMGRYt3 .
+
+faam:YpMGRYt3-dEwRaqDn3SNB a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1927" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpMGRYt3 ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:YpMGRYt3 a rdfs:Resource ;
+    rdfs:label "Philippi de Monte. Motetum \"O bone Jesu\" tripartitum" ;
+    <> faam:9z8RdMRP,
+        faam:CGy68nTi,
+        faam:GDpGVns7 ;
+    bf:PublisherNumber "15996317",
+        "60236145662101",
+        "KCG-39.OP.OM.deMonte24" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:FayULDdv ;
+    ns1:editiorial_annotation faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:MR3kLpuM,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:atGzytDR,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:Jz7WgRXa,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

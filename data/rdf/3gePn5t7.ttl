@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3gePn5t7-4WjY8BqJakQ5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kFuM9vEH ;
+    rdf:predicate <> ;
+    rdf:subject faam:3gePn5t7 .
+
+faam:3gePn5t7-E4GAFTUaACxa a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Y7stG82h ;
+    rdf:predicate <> ;
+    rdf:subject faam:3gePn5t7 .
+
+faam:3gePn5t7-FQ2yYZRXU4de a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:E6UKKuHC ;
+    rdf:predicate <> ;
+    rdf:subject faam:3gePn5t7 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3gePn5t7 a rdfs:Resource ;
+    rdfs:label "Rondo du Hussard de Felsheim : Varié pour le Cor avec accompagnement de Piano" ;
+    <> faam:E6UKKuHC,
+        faam:Y7stG82h,
+        faam:kFuM9vEH ;
+    bf:PublisherNumber "15992731",
+        "3280053239822",
+        "KCG-000750004" ;
+    bf:ShelfMark "V-B-00439 (9)-HA" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:YKrUgzQN ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:hJoKsjEm,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:aEh85uRG ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000750004> .
+

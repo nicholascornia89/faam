@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6LQXxG6q",
+      "label": "Fondation Lambert Darchis",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "label": "Italy",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DpgviBL9",
+      "label": "André Grétry",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6LQXxG6q",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DpgviBL9",
+      "target": "https://nicholascornia89.github.io/faam/entity/6LQXxG6q",
+      "property": "educated_at"
+    }
+  ]
+}

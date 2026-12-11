@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cwHN8ZNv",
+      "label": "Nunziatella military academy",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "label": "Italy",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LjTkQJnC",
+      "label": "Michele Carafa",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mSVELu4H",
+      "label": "Napoli",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cwHN8ZNv",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSVELu4H",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cwHN8ZNv",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LjTkQJnC",
+      "target": "https://nicholascornia89.github.io/faam/entity/cwHN8ZNv",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LjTkQJnC",
+      "target": "https://nicholascornia89.github.io/faam/entity/mSVELu4H",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mSVELu4H",
+      "target": "https://nicholascornia89.github.io/faam/entity/fj46nffV",
+      "property": "country"
+    }
+  ]
+}

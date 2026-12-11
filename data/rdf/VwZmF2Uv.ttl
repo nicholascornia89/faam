@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VwZmF2Uv a rdfs:Resource ;
+    rdfs:label "Saint Petersburg Conservatory" ;
+    bf:PublisherNumber "15991094",
+        "54619052791261" ;
+    dc:description "music school in Saint Petersburg" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Leningrad Conservatory",
+        "N. A. Rimsky-Korsakov Saint Petersburg State Conservatory",
+        "Rimsky-Korsakov Saint Petersburg State Conservatory",
+        "Saint Petersburg State Conservatory named after N.A. Rimsky-Korsakov" ;
+    wdt:P131 faam:ZpwbPoZj ;
+    wdt:P17 faam:3iEGZFo6,
+        faam:DEbEnXwM,
+        faam:c4DdDGWx .
+

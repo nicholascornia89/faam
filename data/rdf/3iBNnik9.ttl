@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3iBNnik9-4W3YvtstAVRf a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:3iBNnik9 .
+
+faam:3iBNnik9-KtQrSaeAtbkw a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:XkmeaM49 ;
+    rdf:predicate <> ;
+    rdf:subject faam:3iBNnik9 .
+
+faam:3iBNnik9-NbyCZHvSosFn a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:3iBNnik9 ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:3iBNnik9-o5AsqN8YJZj2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:3iBNnik9 .
+
+faam:3iBNnik9 a rdfs:Resource ;
+    rdfs:label "Ik droomde!" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:X8CowJzi,
+        faam:XkmeaM49 ;
+    bf:PublisherNumber "15992435",
+        "3332390012539",
+        "KCA-030902354759" ;
+    bf:ShelfMark "MM-ZL-BENOI-ikdroom-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:AB4X4hGP,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:UJ57Ew5y,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6793327/N> .
+

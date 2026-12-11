@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wv7uTvYT a rdfs:Resource ;
+    rdfs:label "Massachusetts College of Art and Design" ;
+    bf:PublisherNumber "16004807",
+        "56524096683196" ;
+    dc:description "academic institution in Boston, Massachusetts, United States" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "MassArt",
+        "Massachusetts College of Art",
+        "Massachusetts Normal Art School",
+        "Massachusetts School of Art" ;
+    wdt:P131 faam:ZsURQGSW ;
+    wdt:P17 faam:fiWxEeqn .
+

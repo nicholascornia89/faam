@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Nh3UT45c",
+      "label": "Province of Antwerp",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/edLpYFer",
+      "label": "Lodewijk de Vocht",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "label": "Belgium",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Nh3UT45c",
+      "target": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/edLpYFer",
+      "target": "https://nicholascornia89.github.io/faam/entity/Nh3UT45c",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/edLpYFer",
+      "target": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "property": "nationality"
+    }
+  ]
+}

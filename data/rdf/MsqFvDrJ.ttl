@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MsqFvDrJ-UMwcmWhNVe5C a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bZGZXYMA ;
+    rdf:predicate <> ;
+    rdf:subject faam:MsqFvDrJ .
+
+faam:MsqFvDrJ a rdfs:Resource ;
+    rdfs:label "En revenant de la revue. Marche, Polka" ;
+    <> faam:bZGZXYMA ;
+    bf:Note "Resource available on IMSLP: https://imslp.org/wiki/En_revenant_de_la_revue_(Desormes%2C_Louis_C%C3%A9sar)" ;
+    bf:PublisherNumber "16005392",
+        "38852004709087",
+        "ORP-20143702p10" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

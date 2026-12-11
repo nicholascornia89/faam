@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8iD5f8Gf-3RjNizcspTBy a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:muPeVVwX ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf .
+
+faam:8iD5f8Gf-WWzoDc4pqXwA a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:ivLCrpn3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf .
+
+faam:8iD5f8Gf-YLxK7LvbWzj7 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1862" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:8iD5f8Gf-hmgVCCanqNKn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf .
+
+faam:8iD5f8Gf a rdfs:Resource ;
+    rdfs:label "Pierluigi da Palestrina's Werke. 2: Fünf-, sechs- und achtstimmige Motetten" ;
+    <> faam:LQND7DE7,
+        faam:ivLCrpn3,
+        faam:muPeVVwX,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "13107900002218",
+        "15992766",
+        "BSB-991082707169707356" ;
+    bf:ShelfMark "S nv/Ol 2-1/3" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:editiorial_annotation faam:JXYgRRuc ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11346491/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11346491> .
+

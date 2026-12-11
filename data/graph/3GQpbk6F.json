@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3GQpbk6F",
+      "label": "3 Gedichte, Op.29",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2TucE7F9",
+      "label": "Robert Schumann",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dzJH3DPT",
+      "label": "Les Bohémiens Op. 29 N° 3 : Drei Gedichte",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8eHc2EdM",
+      "label": "song",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3GQpbk6F",
+      "target": "https://nicholascornia89.github.io/faam/entity/8eHc2EdM",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3GQpbk6F",
+      "target": "https://nicholascornia89.github.io/faam/entity/2TucE7F9",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dzJH3DPT",
+      "target": "https://nicholascornia89.github.io/faam/entity/3GQpbk6F",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dzJH3DPT",
+      "target": "https://nicholascornia89.github.io/faam/entity/2TucE7F9",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BRwtWtpf",
+      "label": "school inspector",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WFtzHq9o",
+      "label": "Joannes Brans",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eVhiNHAn",
+      "label": "Adolf Duclos",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WFtzHq9o",
+      "target": "https://nicholascornia89.github.io/faam/entity/BRwtWtpf",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eVhiNHAn",
+      "target": "https://nicholascornia89.github.io/faam/entity/BRwtWtpf",
+      "property": "occupation"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7Vk5oKWH a rdfs:Resource ;
+    rdfs:label "Jacob Reiner" ;
+    bf:PublisherNumber "10725802666614",
+        "15996238" ;
+    dc:description "German composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jacobus Reiner",
+        "Jakob Reiner" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1560" ;
+    schema:deathDate "1606-08-12" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

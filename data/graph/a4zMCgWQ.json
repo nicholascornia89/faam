@@ -1,0 +1,163 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "label": "Luigi Abbiate",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BzgzuT8t",
+      "label": "Monaco",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bawZEH7M",
+      "label": "Nouvelle méthode de violoncelle, théorique et pratique, en trois parties, contenant de nombreuses photographies explicatives, des extraits et des cadences des concertos les plus connus, et suivie d'une étude symphonique par l'auteur",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "label": "composer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VwZmF2Uv",
+      "label": "Saint Petersburg Conservatory",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2nFJpnZ8",
+      "label": "cello",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "label": "Conservatoire de Paris",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "label": "male",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "label": "composer",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "label": "France",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/b7dYFHUa",
+      "label": "Vence",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/BzgzuT8t",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/BzgzuT8t",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/b7dYFHUa",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/2nFJpnZ8",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/VwZmF2Uv",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bawZEH7M",
+      "target": "https://nicholascornia89.github.io/faam/entity/a4zMCgWQ",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BzgzuT8t",
+      "target": "https://nicholascornia89.github.io/faam/entity/BzgzuT8t",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bawZEH7M",
+      "target": "https://nicholascornia89.github.io/faam/entity/2nFJpnZ8",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bawZEH7M",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/b7dYFHUa",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "country"
+    }
+  ]
+}

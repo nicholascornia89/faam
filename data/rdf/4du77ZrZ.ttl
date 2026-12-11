@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4du77ZrZ-RdU7tteoE24z a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:7GsKtem6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4du77ZrZ .
+
+faam:4du77ZrZ-YosZfzLfGvAc a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:7GsKtem6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4du77ZrZ .
+
+faam:4du77ZrZ a rdfs:Resource ;
+    rdfs:label "En Ardennes : scène pastorale pour hautbois avec accompagnement de piano" ;
+    <> faam:7GsKtem6 ;
+    bf:PublisherNumber "15992243",
+        "5140910744464",
+        "KCA-030902839330" ;
+    bf:ShelfMark "MM-BO-BONZO-enarden-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:93GDD9ND,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:6wpp746x,
+        faam:UM7y2NCo,
+        faam:YjEwcJzP ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:HcmSE474,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6738627/N> .
+

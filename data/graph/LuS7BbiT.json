@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "label": "Christus factus est pro nobis",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "label": "motet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/S5MqiAs8",
+      "label": "Archibald Thompson Davison",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mK2saWSr",
+      "label": "Charles Bordes",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CzyC8FNQ",
+      "label": "Pietro Alfieri",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6EMBp4Vk",
+      "label": "Felice Anerio",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "label": "ANTHOLOGIE DES MAITRES RELIGIEUX PRIMITIFS DES. . Livre des Motets. 1. Année -1893",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "target": "https://nicholascornia89.github.io/faam/entity/6EMBp4Vk",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "target": "https://nicholascornia89.github.io/faam/entity/mK2saWSr",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "target": "https://nicholascornia89.github.io/faam/entity/CzyC8FNQ",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "target": "https://nicholascornia89.github.io/faam/entity/S5MqiAs8",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/LuS7BbiT",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/mK2saWSr",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/6EMBp4Vk",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MkjtKGfB-DESUU8u3U9Em a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1839-01-27" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:MkjtKGfB ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:MkjtKGfB-ZUBMSyiLNApG a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1849-01-14" ;
+    rdf:object faam:V5nX7LRu ;
+    rdf:predicate <> ;
+    rdf:subject faam:MkjtKGfB ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:MkjtKGfB-aeL8gUK45jNJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SfdhwsSz ;
+    rdf:predicate <> ;
+    rdf:subject faam:MkjtKGfB .
+
+faam:MkjtKGfB-hz4nD85qnLiZ a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:MkjtKGfB ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:MkjtKGfB a rdfs:Resource ;
+    rdfs:label "6me Concert : [pour violon : Opus 70]" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:SfdhwsSz,
+        faam:V5nX7LRu ;
+    bf:Note "Violin solo: M. Ch. Houin (14/01/1849)" ;
+    bf:PublisherNumber "15992602",
+        "38608703525397",
+        "KCG-000334477" ;
+    bf:ShelfMark "II-1556" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:TmyEBmC5 ;
+    ns1:editiorial_annotation faam:DT4vQExr,
+        faam:TK9UAG2p,
+        faam:iyfjpyT2 ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:JwqBvu9Z,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334477> .
+

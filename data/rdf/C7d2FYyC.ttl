@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:C7d2FYyC-N8hmd6f39XMk a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:8ziidhix ;
+    rdf:predicate <> ;
+    rdf:subject faam:C7d2FYyC .
+
+faam:C7d2FYyC-nz8yWMjafVFj a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1916-12-25" ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:C7d2FYyC ;
+    wdt:P131 faam:96rVh94r .
+
+faam:C7d2FYyC a rdfs:Resource ;
+    rdfs:label "Hymne au roi (des belges) : air de concert : tenor ou mez. sop." ;
+    <> faam:8ziidhix,
+        faam:AedSA8fV ;
+    bf:PublisherNumber "15992304",
+        "19741518898294",
+        "KCA-030902584041" ;
+    bf:ShelfMark "MM-MS-WAMBA-hymne-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7WfWytMV,
+        faam:HKyA3Qzz,
+        faam:TUdHPWU8,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:hChNthvw,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:5aZz3L82,
+        faam:Hp9W6GY6,
+        faam:LmDaVvmF,
+        faam:Rac3trHJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:4YzWbco5,
+        faam:PyGNLcfw,
+        faam:WAgLcNUe ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13125770/N> .
+

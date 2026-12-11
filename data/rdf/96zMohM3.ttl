@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:96zMohM3 a rdfs:Resource ;
+    rdfs:label "Maria Yudina" ;
+    bf:PublisherNumber "13855372022038" ;
+    dc:description "Soviet pianist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Maria Veniaminovna Yudina",
+        "Mariya Veniaminovna Yudina",
+        "Mariya Yudina" ;
+    wdt:P108 faam:AJGqGYJy,
+        faam:GjurMHUq ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:VwZmF2Uv ;
+    wdt:P737 faam:8q6XYtqr,
+        faam:HHzk4yh3,
+        faam:HX8ujrS4,
+        faam:VNe4Xzes,
+        faam:ZFu3SiZv,
+        faam:biyCSdJp,
+        faam:brNxETm3,
+        faam:jhDovNPr,
+        faam:oJyuwdgt ;
+    schema:birthDate "1899-08-28" ;
+    schema:birthPlace faam:FmBmjpRS ;
+    schema:deathDate "1970-11-19" ;
+    schema:deathPlace faam:diUttN86 ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:AKfEoRof,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:DEbEnXwM,
+        faam:c4DdDGWx .
+

@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fMmiNPr6 a rdfs:Resource ;
+    rdfs:label "François-René Gebauer" ;
+    bf:PublisherNumber "15996082",
+        "73009138519192" ;
+    dc:description "French bassoonist and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:9t6BfJ2T ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1773-03-15" ;
+    schema:birthPlace faam:Wd8DrrAo ;
+    schema:deathDate "1845-06-28" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:VbnzDANi,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:CTNhzr7a .
+

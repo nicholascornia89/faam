@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:LB2kuRZu a rdfs:Resource ;
+    rdfs:label "film score composer" ;
+    bf:PublisherNumber "35497275776145" ;
+    dc:description "musical profession" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "film composer",
+        "film music composer",
+        "film scorer",
+        "motion picture music composer",
+        "motion picture music scorer",
+        "movie composer",
+        "movie music composer",
+        "soundtrack composer" .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nu6Thpo8 a rdfs:Resource ;
+    rdfs:label "Loïsa Puget" ;
+    bf:PublisherNumber "15996175",
+        "87767286552996" ;
+    dc:description "French composer (1810–1889)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louise Françoise Puget",
+        "Loïsa Pujet" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Y7stG82h ;
+    schema:birthDate "1810-02-11" ;
+    schema:birthPlace faam:BoNtyT2Z,
+        faam:dtkJhYLf ;
+    schema:deathDate "1889-10-24" ;
+    schema:deathPlace faam:Jt9xfuhH ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

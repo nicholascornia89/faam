@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BxCTxRNw",
+      "label": "Schola Cantorum Basiliensis",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7LbS5df2",
+      "label": "Gustav Leonhardt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "label": "Switzerland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ANygk75M",
+      "label": "Wanda Landowska",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BxCTxRNw",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7LbS5df2",
+      "target": "https://nicholascornia89.github.io/faam/entity/BxCTxRNw",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ANygk75M",
+      "target": "https://nicholascornia89.github.io/faam/entity/BxCTxRNw",
+      "property": "employer"
+    }
+  ]
+}

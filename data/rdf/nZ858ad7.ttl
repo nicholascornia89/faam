@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nZ858ad7 a rdfs:Resource ;
+    rdfs:label "Roberto Michelucci" ;
+    bf:PublisherNumber "15995894",
+        "87082322602682" ;
+    dc:description "Italian violinist (1922–2010)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1922-10-29" ;
+    schema:birthPlace faam:kW5V4cox ;
+    schema:deathDate "2010-11-01" ;
+    schema:deathPlace faam:njzjaCwQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9CVVGZdo,
+        faam:AxAVvEqV,
+        faam:L7DPWnnr ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nXRqon53 a rdfs:Resource ;
+    rdfs:label "Hugo Riemann" ;
+    bf:PublisherNumber "15996021",
+        "87024430196884" ;
+    dc:description "German musicologist (1849-1919)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Karl Wilhelm Julius Hugo Riemann" ;
+    wdt:P108 faam:8hu8F7Zd ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7pnGH4i6,
+        faam:PBdH8TpS,
+        faam:auG86feK ;
+    schema:birthDate "1849-07-18" ;
+    schema:birthPlace faam:dQKr7Ehk ;
+    schema:deathDate "1919-07-10" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:CTNhzr7a .
+

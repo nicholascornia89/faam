@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JuC9KczB a rdfs:Resource ;
+    rdfs:label "Xavier de Courville" ;
+    bf:PublisherNumber "15996232",
+        "33033572775312" ;
+    dc:description "French writer and historian (1894-1984)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1894-09-23" ;
+    schema:birthPlace faam:N7D2KQes ;
+    schema:deathDate "1984-08-01" ;
+    schema:deathPlace faam:YxJftKSw ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:CaE8K7ZF,
+        faam:YrCfZ8vh,
+        faam:fJEZmAGU,
+        faam:nrDVDBKf ;
+    schema:nationality faam:BJqUa5Kf .
+

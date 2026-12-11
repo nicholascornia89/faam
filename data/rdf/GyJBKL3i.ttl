@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GyJBKL3i a rdfs:Resource ;
+    rdfs:label "Carl Merseburger" ;
+    bf:PublisherNumber "16002792",
+        "29264594787178" ;
+    dc:description "German musicologist, music writer and music publisher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carl Wilhelm Merseburger",
+        "Paul Frank" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1816-05-12" ;
+    schema:birthPlace faam:4GU7NjmQ ;
+    schema:deathDate "1885-05-18" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:MwhmFC4w ;
+    schema:nationality faam:Bwqn3dni,
+        faam:CTNhzr7a,
+        faam:LKYcvgWo .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6a9xVJQB a rdfs:Resource ;
+    rdfs:label "National Museum in Kraków" ;
+    bf:PublisherNumber "15992250",
+        "8921863206651" ;
+    dc:description "museum in Krakow, Poland" ;
+    dcterms:rightsHolder "© National Museum in Kraków" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Muzeum Narodowe w Krakowie",
+        "National Museum Krakow",
+        "National Museum in Krakow",
+        "National Museum, Krakow" ;
+    wdt:P131 faam:n6U73ZoR ;
+    wdt:P17 faam:CGf6bUWt ;
+    wdt:P1813 "KNM" ;
+    wdt:P856 <https://mnk.pl/>,
+        <https://zbiory.mnk.pl/en/home-page> .
+

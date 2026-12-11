@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VaVtojpJ a rdfs:Resource ;
+    rdfs:label "Henry Holmes" ;
+    bf:PublisherNumber "53896500583300" ;
+    dc:description "English violinist and composer (1839–1905)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:L5BeZMkD ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:9kMfPxdg ;
+    schema:birthDate "1839-11-07" ;
+    schema:birthPlace faam:96rVh94r ;
+    schema:deathDate "1905-12-09" ;
+    schema:deathPlace faam:n6WNnSbH ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr ;
+    schema:nationality faam:6zGBQwwr .
+

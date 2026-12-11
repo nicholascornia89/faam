@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/csnuFiRq",
+      "label": "Various authors",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/G8YiQjSJ",
+      "label": "Album Musica N. 30",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mdHGNiYi",
+      "label": "term",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/W7vQ5NdU",
+      "label": "Album Musica N. 31",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GRgiQWwM",
+      "label": "L'Album Musical - Mars 1904",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/csnuFiRq",
+      "target": "https://nicholascornia89.github.io/faam/entity/mdHGNiYi",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G8YiQjSJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/csnuFiRq",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/W7vQ5NdU",
+      "target": "https://nicholascornia89.github.io/faam/entity/csnuFiRq",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GRgiQWwM",
+      "target": "https://nicholascornia89.github.io/faam/entity/csnuFiRq",
+      "property": "contributor"
+    }
+  ]
+}

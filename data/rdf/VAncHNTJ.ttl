@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VAncHNTJ a rdfs:Resource ;
+    rdfs:label "Raymond Chevreuille" ;
+    bf:PublisherNumber "15996293",
+        "53083440093061" ;
+    dc:description "Belgian composer (1901-1976)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1901-11-17" ;
+    schema:birthPlace faam:4g8XzGFP ;
+    schema:deathDate "1976-05-09" ;
+    schema:deathPlace faam:XevpVsQU ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ekkdF7Cw,
+        faam:gE5XQBSp ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BiMpVQUM a rdfs:Resource ;
+    rdfs:label "Charles-Marie Widor" ;
+    bf:PublisherNumber "16005339",
+        "18977858127016" ;
+    dc:description "French organist and composer (1844–1937)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles Marie Widor",
+        "Charles-Marie Jean Albert Widor",
+        "Charles-Marie-Jean-Albert Widor",
+        "Widor" ;
+    wdt:P108 faam:66Xpb5tT,
+        faam:TevRCpsV,
+        faam:d7ivsT2f,
+        faam:mNynReve ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:6gSjvNTk,
+        faam:koReuX6g ;
+    schema:birthDate "1844-02-21" ;
+    schema:birthPlace faam:bbhvKkZo ;
+    schema:deathDate "1937-03-12" ;
+    schema:deathPlace faam:LpahSk8R ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:GSNsghRd,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:XWcaJQty,
+        faam:ZhptKYF3,
+        faam:aB6ga3Wq ;
+    schema:nationality faam:BJqUa5Kf .
+

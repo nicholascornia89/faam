@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZcuAcbpG",
+      "label": "musical improvisation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mMrUGL4h",
+      "label": "ad libitum",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LtW88Gtx",
+      "label": "realization of figured bass",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FhbSUMKF",
+      "label": "passaggio",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/amkJ6EBs",
+      "label": "cadenza",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mMrUGL4h",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZcuAcbpG",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LtW88Gtx",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZcuAcbpG",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FhbSUMKF",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZcuAcbpG",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/amkJ6EBs",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZcuAcbpG",
+      "property": "instance_of"
+    }
+  ]
+}

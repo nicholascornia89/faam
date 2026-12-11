@@ -1,0 +1,304 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "label": "Eugène Sauzay",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "label": "Anton Reicha",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "label": "Paris",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "label": "Charles Bouvet",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/G8tgNnWV",
+      "label": "violin",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "label": "Théophile Laforge",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "label": "human",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "label": "Pierre Baillot",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "label": "Conservatoire de Paris",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "label": "male",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "label": "composer",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "label": "France",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9CVVGZdo",
+      "label": "violinist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/9CVVGZdo",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/G8tgNnWV",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/YUkiVYWU",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SgJFWhdM",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/9CVVGZdo",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/G8tgNnWV",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/9CVVGZdo",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2ZPtzYvZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/aJeJBesD",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aTYuVxp",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/9CVVGZdo",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/ku2dT5kg",
+      "property": "gender"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtkJhYLf",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/G8tgNnWV",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iV4jFpzQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mNynReve",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "country"
+    }
+  ]
+}

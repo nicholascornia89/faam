@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hxSVng2V",
+      "label": "Polish–Lithuanian Commonwealth",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ChZT6NPF",
+      "label": "Józef Elsner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PXYCpRXf",
+      "label": "Domenico Scarlatti",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9CUwP2xx",
+      "label": "Wojciech Żywny",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ChZT6NPF",
+      "target": "https://nicholascornia89.github.io/faam/entity/hxSVng2V",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PXYCpRXf",
+      "target": "https://nicholascornia89.github.io/faam/entity/hxSVng2V",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9CUwP2xx",
+      "target": "https://nicholascornia89.github.io/faam/entity/hxSVng2V",
+      "property": "nationality"
+    }
+  ]
+}

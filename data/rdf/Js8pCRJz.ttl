@@ -1,0 +1,59 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Js8pCRJz-AC6ZfnZdbg2G a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Js8pCRJz ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Js8pCRJz-bjFGMJsARZUJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:8EpC6dQ6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Js8pCRJz .
+
+faam:Js8pCRJz-e5ZXXSMxoYxf a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1871-09-08" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:Js8pCRJz ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Js8pCRJz a rdfs:Resource ;
+    rdfs:label "Concerto N° 1 in e : voor piano enOrchestra : Opus 11." ;
+    <> faam:8EpC6dQ6,
+        faam:DDH7fEFM,
+        faam:KW3RZcDp ;
+    bf:PublisherNumber "15992623",
+        "32962983462302",
+        "KCG-000339398" ;
+    bf:ShelfMark "II456" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:STmQ9ouS ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:X8NxipyB,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000339398> .
+

@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GRgiQWwM-6VyiKQ8owh6v a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:csnuFiRq ;
+    rdf:predicate <> ;
+    rdf:subject faam:GRgiQWwM .
+
+faam:GRgiQWwM a rdfs:Resource ;
+    rdfs:label "L'Album Musical - Mars 1904" ;
+    <> faam:csnuFiRq ;
+    bf:PublisherNumber "16005374",
+        "28180673897893",
+        "ORP-20143703p15" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

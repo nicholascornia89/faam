@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gfuKSoJs-Fsr6AMZQk8Co a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfuKSoJs .
+
+faam:gfuKSoJs-PSLWXqucn8QR a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfuKSoJs ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:gfuKSoJs-csVZf4eDhsYo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfuKSoJs .
+
+faam:gfuKSoJs a rdfs:Resource ;
+    rdfs:label "5e suite" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:VHEan89z ;
+    bf:PublisherNumber "15992370",
+        "75585943628269",
+        "KCA-030902565487" ;
+    bf:ShelfMark "MM-TP-BENOI-conte5-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SLsmnpYr ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:NRsZG792,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """[h=1]5me Suite[/h]
+<ol>
+<li> Conte </li>
+<li> Ballade </li>
+</ol>""" ;
+    dcterms:subject faam:kfpMKnYN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6805674/N> .
+

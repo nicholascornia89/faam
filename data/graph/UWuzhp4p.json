@@ -1,0 +1,103 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "label": "I Capuleti e i Montecchi",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MasDcY5m",
+      "label": "Potpourri, Op.55",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9ZLX7vME",
+      "label": "Romeo and Juliet",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PAzvCf6p",
+      "label": "Potpourri : pour la Flûte avec Accompagt de Piano sur des motifs de l'opéra I Montecchi ed I capuletti de Bellini : Op: 55.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FzuLDZCr",
+      "label": "Vincenzo Bellini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KuMf3k3f",
+      "label": "Giulio Briccialdi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "target": "https://nicholascornia89.github.io/faam/entity/FzuLDZCr",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "target": "https://nicholascornia89.github.io/faam/entity/KuMf3k3f",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "target": "https://nicholascornia89.github.io/faam/entity/9ZLX7vME",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MasDcY5m",
+      "target": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PAzvCf6p",
+      "target": "https://nicholascornia89.github.io/faam/entity/UWuzhp4p",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MasDcY5m",
+      "target": "https://nicholascornia89.github.io/faam/entity/KuMf3k3f",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PAzvCf6p",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PAzvCf6p",
+      "target": "https://nicholascornia89.github.io/faam/entity/MasDcY5m",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PAzvCf6p",
+      "target": "https://nicholascornia89.github.io/faam/entity/FzuLDZCr",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PAzvCf6p",
+      "target": "https://nicholascornia89.github.io/faam/entity/KuMf3k3f",
+      "property": "contributor"
+    }
+  ]
+}

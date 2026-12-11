@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:76zG4fZ5-huZKx5Uozog6 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:76zG4fZ5 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:76zG4fZ5-k7ck8dHTJ9Ma a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1904-05-14" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:76zG4fZ5 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:76zG4fZ5-kxpxfPfSTSE9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:mqpTBfp2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:76zG4fZ5 .
+
+faam:76zG4fZ5 a rdfs:Resource ;
+    rdfs:label "Berceuse" ;
+    <> faam:9JZUardt,
+        faam:mqpTBfp2 ;
+    bf:Note "L'Illustration, N. 3194" ;
+    bf:PublisherNumber "16005519",
+        "9945516286536",
+        "ORP-20143988p16" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

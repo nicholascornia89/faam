@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JLEkd6F7 a rdfs:Resource ;
+    rdfs:label "harmonica" ;
+    bf:PublisherNumber "15990845",
+        "31903366093793" ;
+    dc:description "free reed wind musical instrument" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "French harp",
+        "Louisiana saxophone",
+        "Mississippi sax",
+        "Mississippi saxophone",
+        "blues harp",
+        "gob iron",
+        "harp",
+        "harpoon",
+        "mouth harmonica",
+        "mouth harp",
+        "mouth organ",
+        "tin sandwich" ;
+    wdt:P279 faam:E2Sb746q,
+        faam:FChBtgiq ;
+    wdt:P31 faam:BnwWc34X .
+

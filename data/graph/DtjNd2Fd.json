@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DtjNd2Fd",
+      "label": "Violin Sonata No.2, Op.12 No.2",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Tf6tmSRP",
+      "label": "violin sonata",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GBEySAxU",
+      "label": "Carl Reinecke",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2h4QWJrH",
+      "label": "Sonates pour piano et violon / L. van Beethoven ; nouvelle édition complète par Carl Reinecke ; la partie de violon arrangée par Friedrich Hermann",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "label": "sonata",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TZfafBBe",
+      "label": "Ludwig van Beethoven",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DtjNd2Fd",
+      "target": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DtjNd2Fd",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tf6tmSRP",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DtjNd2Fd",
+      "target": "https://nicholascornia89.github.io/faam/entity/TZfafBBe",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DtjNd2Fd",
+      "target": "https://nicholascornia89.github.io/faam/entity/GBEySAxU",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2h4QWJrH",
+      "target": "https://nicholascornia89.github.io/faam/entity/DtjNd2Fd",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2h4QWJrH",
+      "target": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2h4QWJrH",
+      "target": "https://nicholascornia89.github.io/faam/entity/TZfafBBe",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2h4QWJrH",
+      "target": "https://nicholascornia89.github.io/faam/entity/GBEySAxU",
+      "property": "contributor"
+    }
+  ]
+}

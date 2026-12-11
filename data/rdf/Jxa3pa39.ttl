@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jxa3pa39 a rdfs:Resource ;
+    rdfs:label "Pietro Alessandro Guglielmi" ;
+    bf:PublisherNumber "33149641367269" ;
+    dc:description "Italian opera composer (1728–1804)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1728-12-09" ;
+    schema:birthPlace faam:M9RfkN6S ;
+    schema:deathDate "1804-11-19" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:hMYL5Z9b .
+

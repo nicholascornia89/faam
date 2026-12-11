@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "label": "Missa in A minor",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "label": "mass",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Y37RQzq9",
+      "label": "Stephan Lück",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FEMWybwN",
+      "label": "Pompeo Canniciari",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BdJHjaCE",
+      "label": "liturgical music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "label": "Sammlung ausgezeichneter Kompositionen für die Kirche",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/e48acoxH",
+      "label": "Felix Woyrsch",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "target": "https://nicholascornia89.github.io/faam/entity/BdJHjaCE",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "target": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "target": "https://nicholascornia89.github.io/faam/entity/FEMWybwN",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "target": "https://nicholascornia89.github.io/faam/entity/Y37RQzq9",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "target": "https://nicholascornia89.github.io/faam/entity/e48acoxH",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/AJRS4PAe",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/Y37RQzq9",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/FEMWybwN",
+      "property": "contributor"
+    }
+  ]
+}

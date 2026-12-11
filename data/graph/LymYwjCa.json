@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LymYwjCa",
+      "label": "Guildhall School of Music and Drama",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PZppXDuP",
+      "label": "Isidore de Lara",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Ne3VPM3y",
+      "label": "Orlando Morgan",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "label": "United Kingdom",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CsTXBZxd",
+      "label": "City of London",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LymYwjCa",
+      "target": "https://nicholascornia89.github.io/faam/entity/CsTXBZxd",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LymYwjCa",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PZppXDuP",
+      "target": "https://nicholascornia89.github.io/faam/entity/LymYwjCa",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Ne3VPM3y",
+      "target": "https://nicholascornia89.github.io/faam/entity/LymYwjCa",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Ne3VPM3y",
+      "target": "https://nicholascornia89.github.io/faam/entity/LymYwjCa",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PZppXDuP",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Ne3VPM3y",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CsTXBZxd",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "country"
+    }
+  ]
+}

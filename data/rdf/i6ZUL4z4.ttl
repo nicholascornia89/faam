@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:i6ZUL4z4 a rdfs:Resource ;
+    rdfs:label "double bass" ;
+    bf:PublisherNumber "15990827",
+        "78352015769675" ;
+    dc:description "acoustic stringed instrument of the violin family" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "bass (stringed instrument)",
+        "bass viol",
+        "bull fiddle",
+        "contrabass",
+        "doghouse bass",
+        "jazz bass",
+        "stand-up bass",
+        "string bass",
+        "upright bass" ;
+    wdt:P279 faam:hBQw3Ynu ;
+    wdt:P31 faam:BnwWc34X,
+        faam:Gf4RZLs5 .
+

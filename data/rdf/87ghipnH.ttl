@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:87ghipnH-3gmEcoMznTTz a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:87ghipnH .
+
+faam:87ghipnH-77vWXBHnepdZ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1906" ;
+    rdf:object faam:6zMfY2ZT ;
+    rdf:predicate <> ;
+    rdf:subject faam:87ghipnH ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:87ghipnH-FrB4bv4Jb9Fz a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Gj3w6SyS ;
+    rdf:predicate <> ;
+    rdf:subject faam:87ghipnH .
+
+faam:87ghipnH a rdfs:Resource ;
+    rdfs:label "Alborada del gracioso" ;
+    <> faam:6zMfY2ZT,
+        faam:DDH7fEFM,
+        faam:Gj3w6SyS ;
+    bf:PublisherNumber "11924150737305",
+        "15992703",
+        "KCA-030902377727" ;
+    bf:ShelfMark "MM-TP-RAVEL-alborad-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:FUaZbhYk ;
+    ns1:handwritten_annotation faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:8rovk6Ag,
+        faam:KdGKqPWR,
+        faam:T8imwPYo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkve/c:lvd:15354473/N> .
+

@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SC9Tasad a rdfs:Resource ;
+    rdfs:label "Simon Sechter" ;
+    bf:PublisherNumber "47264986140782" ;
+    dc:description "Austrian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:DRRhn6P7 ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:VQ9LnFAH ;
+    schema:birthDate "1788-10-11",
+        "1788-11-11" ;
+    schema:birthPlace faam:iENxGawq ;
+    schema:deathDate "1867-09-10" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:bSHypyYG ;
+    schema:nationality faam:PYaeFADo .
+

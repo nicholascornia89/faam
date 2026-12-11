@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/juLNDok7",
+      "label": "custos",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "label": "performer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "label": "musical notation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2kxvrpzm",
+      "label": "pitch",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6UPEJgTQ",
+      "label": "editor",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/juLNDok7",
+      "target": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/juLNDok7",
+      "target": "https://nicholascornia89.github.io/faam/entity/2kxvrpzm",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/juLNDok7",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UPEJgTQ",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/juLNDok7",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "used_by"
+    }
+  ]
+}

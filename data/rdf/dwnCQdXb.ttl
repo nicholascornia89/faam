@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dwnCQdXb-3kvSBkEN9Pwz a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YWvFQ75E ;
+    rdf:predicate <> ;
+    rdf:subject faam:dwnCQdXb .
+
+faam:dwnCQdXb-6Bjf4Q5xQJEv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SXsr2eC2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:dwnCQdXb .
+
+faam:dwnCQdXb-LihvThrYmg8K a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:3AQABnvw ;
+    rdf:predicate <> ;
+    rdf:subject faam:dwnCQdXb ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:dwnCQdXb a rdfs:Resource ;
+    rdfs:label "1er trio : pour Harpe Flute et COr: op. 14" ;
+    <> faam:3AQABnvw,
+        faam:SXsr2eC2,
+        faam:YWvFQ75E ;
+    bf:PublisherNumber "16003999",
+        "70265708166117",
+        "KCG-000750013" ;
+    bf:ShelfMark "V-B-00439 (12)-HA" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:8jWmnDKy,
+        faam:GbJxRv9X,
+        faam:N93BknU2 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7TfyuFpZ,
+        faam:7XBG3iZJ,
+        faam:D6RjeTWv,
+        faam:DawBtzdU,
+        faam:EXzrp8XT,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:LQE77nqs,
+        faam:QyAptNqX,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:iyfjpyT2,
+        faam:k6GNqQ5D,
+        faam:mkCY9LDD ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:QcMzBmwV,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:C7WiTTAH ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000750013> .
+

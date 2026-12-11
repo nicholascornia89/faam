@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:P3aLfgtb-9sMrr3zxScpj a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:7NUpzMVV ;
+    rdf:predicate <> ;
+    rdf:subject faam:P3aLfgtb .
+
+faam:P3aLfgtb-CjFngpQZQuvB a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1857" ;
+    rdf:object faam:ZaG64Piz ;
+    rdf:predicate <> ;
+    rdf:subject faam:P3aLfgtb ;
+    wdt:P131 faam:ZsURQGSW .
+
+faam:P3aLfgtb a rdfs:Resource ;
+    rdfs:label "Bassini's art of singing : an analytical, physiological and practical system for the cultivation of the voice" ;
+    <> faam:7NUpzMVV,
+        faam:ZaG64Piz ;
+    bf:PublisherNumber "16004173",
+        "41106594936630",
+        "BUL-ml-rare-sco_mt845-b36-a79-1857" ;
+    bf:ShelfMark "Crouch SpecColl MT845 .B36 A79 1857" ;
+    bf:heldBy faam:MiP8Tgm9 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://digitalcollections-baylor.quartexcollections.com/Documents/Detail/bassinis-art-of-singing-an-analytical-physiological-and-practical-system-for-the-cultivation-of-the-voice/2159622> .
+

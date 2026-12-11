@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KCMZA47c",
+      "label": "bookseller",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5q9U4tL9",
+      "label": "Ferdinand-Fleurus Amyot",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QsyS369D",
+      "label": "Johann Matthias Heberle",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5q9U4tL9",
+      "target": "https://nicholascornia89.github.io/faam/entity/KCMZA47c",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QsyS369D",
+      "target": "https://nicholascornia89.github.io/faam/entity/KCMZA47c",
+      "property": "occupation"
+    }
+  ]
+}

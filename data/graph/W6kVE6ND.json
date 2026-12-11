@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/W6kVE6ND",
+      "label": "John IV of Portugal",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "label": "composer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FsfRZapC",
+      "label": "Crux fidelis",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "label": "Sammlung ausgezeichneter Kompositionen für die Kirche",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/W6kVE6ND",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FsfRZapC",
+      "target": "https://nicholascornia89.github.io/faam/entity/W6kVE6ND",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/W6kVE6ND",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/FsfRZapC",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cet83jND a rdfs:Resource ;
+    rdfs:label "Piano Sonata No. 8 in C Minor, Op. 13" ;
+    bf:PublisherNumber "16005711",
+        "67731335127935" ;
+    dc:creator faam:TZfafBBe ;
+    dc:description "piano sonata written by Beethoven" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Pathétique",
+        "Piano Sonata No. 8",
+        "Sonata Pathétique" ;
+    wdt:P5202 faam:j4DJfCC2 ;
+    wdt:P7937 faam:FDSkv45i .
+

@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7LbS5df2 a rdfs:Resource ;
+    rdfs:label "Gustav Leonhardt" ;
+    bf:PublisherNumber "10411933369755",
+        "15995814" ;
+    dc:description "Dutch keyboard player, conductor, musicologist, teacher and editor (1928–2012)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Gustav Maria Leonhardt" ;
+    wdt:P108 faam:AdtLRLuK,
+        faam:DRRhn6P7,
+        faam:WyJDZYHT ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:BxCTxRNw,
+        faam:LKYUjWFc ;
+    wdt:P737 faam:DpFDFGMR ;
+    schema:birthDate "1928-05-30" ;
+    schema:birthPlace faam:BWX2VNz4,
+        faam:EVahdUGr ;
+    schema:deathDate "2012-01-16" ;
+    schema:deathPlace faam:d5Z68PVs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:R7KKRvQ6,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:UjV2U7Sh .
+

@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/U9A67JhV",
+      "label": "book publisher",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8RjeFw2P",
+      "label": "Friedrich Pustet KG",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8RjeFw2P",
+      "target": "https://nicholascornia89.github.io/faam/entity/U9A67JhV",
+      "property": "instance_of"
+    }
+  ]
+}

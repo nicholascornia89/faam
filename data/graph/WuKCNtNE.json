@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WuKCNtNE",
+      "label": "Oriel College",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Sfrz2XcR",
+      "label": "Edmund Fellowes",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/G55Yyhx6",
+      "label": "Oxford",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "label": "United Kingdom",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WuKCNtNE",
+      "target": "https://nicholascornia89.github.io/faam/entity/G55Yyhx6",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WuKCNtNE",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Sfrz2XcR",
+      "target": "https://nicholascornia89.github.io/faam/entity/WuKCNtNE",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Sfrz2XcR",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G55Yyhx6",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "country"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vup4ZmHU a rdfs:Resource ;
+    rdfs:label "Vasily Safonov" ;
+    bf:PublisherNumber "54559055954105" ;
+    dc:description "Russian pianist, teacher, conductor and composer (1852-1918)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Vasily Ilyich Safonov",
+        "Wassily Safonoff" ;
+    wdt:P108 faam:GjurMHUq ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:2hnWXN4U,
+        faam:UEvwnbkz,
+        faam:VwZmF2Uv ;
+    wdt:P737 faam:2jg6ozJX,
+        faam:9KaZaaso,
+        faam:fFoWvPUh ;
+    schema:birthDate "1852-01-25" ;
+    schema:birthPlace faam:hEcx5kVB ;
+    schema:deathDate "1918-02-27" ;
+    schema:deathPlace faam:2AvU6t2f ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:AKfEoRof,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:bSHypyYG ;
+    schema:nationality faam:DEbEnXwM .
+

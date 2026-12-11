@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BqcksJYr",
+      "label": "Petergof",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "label": "Russia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VjdWmWeW",
+      "label": "Anton Rubinstein",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BqcksJYr",
+      "target": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VjdWmWeW",
+      "target": "https://nicholascornia89.github.io/faam/entity/BqcksJYr",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VjdWmWeW",
+      "target": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "property": "nationality"
+    }
+  ]
+}

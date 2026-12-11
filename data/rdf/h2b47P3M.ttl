@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:h2b47P3M a rdfs:Resource ;
+    rdfs:label "Ave Maria" ;
+    bf:PublisherNumber "16002019",
+        "76260880178680" ;
+    dc:creator faam:3MHhcrj2,
+        faam:Mp2i2a2Q ;
+    dc:description "music forgery by Pierre-Louis Dietsch attributed to Jacques Arcadelt" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:Noe7Aw8w,
+        faam:PiHf7TsH,
+        faam:Y37RQzq9,
+        faam:jZ5Za9W2 ;
+    wdt:P7937 faam:7UGJWsQF,
+        faam:DrGjSfwU,
+        faam:YJViDXyp,
+        faam:ik3NwdWW .
+

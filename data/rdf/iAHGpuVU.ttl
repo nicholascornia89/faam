@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iAHGpuVU a rdfs:Resource ;
+    rdfs:label "Gabriel Dupont" ;
+    bf:PublisherNumber "16005320",
+        "78479453156723" ;
+    dc:description "French composer (1878-1914)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Gabriel Édouard Xavier Dupont" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1878-03-01" ;
+    schema:birthPlace faam:aP4sN24C ;
+    schema:deathDate "1914-08-01",
+        "1914-08-02",
+        "1914-08-03" ;
+    schema:deathPlace faam:kft7jDnj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

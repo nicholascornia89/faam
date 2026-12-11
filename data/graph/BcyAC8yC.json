@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BcyAC8yC",
+      "label": "Saint Petersburg – Warsaw Railway",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/G4nFfHhY",
+      "label": "Mily Balakirev",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "label": "Russian Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BcyAC8yC",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G4nFfHhY",
+      "target": "https://nicholascornia89.github.io/faam/entity/BcyAC8yC",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G4nFfHhY",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "nationality"
+    }
+  ]
+}

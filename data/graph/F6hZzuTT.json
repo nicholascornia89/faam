@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/F6hZzuTT",
+      "label": "Kingdom of Lombardy–Venetia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ",
+      "label": "Gaetano Donizetti",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BXMYmonQ",
+      "label": "Amilcare Ponchielli",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/biGnSXZs",
+      "label": "Vincenzo Lavigna",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/F6hZzuTT",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BXMYmonQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/F6hZzuTT",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/biGnSXZs",
+      "target": "https://nicholascornia89.github.io/faam/entity/F6hZzuTT",
+      "property": "nationality"
+    }
+  ]
+}

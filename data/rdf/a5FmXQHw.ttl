@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a5FmXQHw-7HAgXSvs2xpu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:a5FmXQHw .
+
+faam:a5FmXQHw-GYCiGvwbcTWq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:JR6gFKtX ;
+    rdf:predicate <> ;
+    rdf:subject faam:a5FmXQHw .
+
+faam:a5FmXQHw-k49FoFkxzSS9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Q9hzqiq3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:a5FmXQHw .
+
+faam:a5FmXQHw a rdfs:Resource ;
+    rdfs:label "32me Potpourri : pour Piano et Flûte ou Violon : sur des motifs de l'Opéra Gustave ou le bal masqué : Oeuv: 259." ;
+    <> faam:JR6gFKtX,
+        faam:Q9hzqiq3,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "16002345",
+        "62667890471690",
+        "KCG-000352632" ;
+    bf:ShelfMark "A1461BIS(25) A1461BIS(9)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:6UEXnNtj ;
+    ns1:handwritten_annotation faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:eyBy9fJP,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000352632> .
+

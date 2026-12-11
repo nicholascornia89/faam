@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DcPNiRN6 a rdfs:Resource ;
+    rdfs:label "Lorenzo Perosi" ;
+    bf:PublisherNumber "15996107",
+        "22682805768397" ;
+    dc:description "Italian composer (1872–1956)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Bt83smaN ;
+    wdt:P737 faam:HznvzWQP ;
+    schema:birthDate "1872-12-21" ;
+    schema:birthPlace faam:nQPc6GxJ ;
+    schema:deathDate "1956-10-12" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:R7KKRvQ6,
+        faam:eUa7qYMN ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

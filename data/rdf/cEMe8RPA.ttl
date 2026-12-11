@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cEMe8RPA a rdfs:Resource ;
+    rdfs:label "Pamplona" ;
+    bf:PublisherNumber "66889885487759" ;
+    dc:description "municipality in Spain, capital of Navarre and main municipality of the historical Kingdom of Navarre" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Iruña",
+        "Iruñea",
+        "Pampeluna",
+        "Pampelune" ;
+    wdt:P17 faam:FLkzgv4J .
+

@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vm36Bt6H-58JrN4bkXZoN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:HX9a7CfC ;
+    rdf:predicate <> ;
+    rdf:subject faam:Vm36Bt6H .
+
+faam:Vm36Bt6H a rdfs:Resource ;
+    rdfs:label "Stradella. Potpourri, Piano Solo" ;
+    <> faam:HX9a7CfC ;
+    bf:PublisherNumber "16005383",
+        "54257625293409",
+        "ORP-20143702p1" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart "Resource available on IMSLP: https://imslp.org/wiki/Alessandro_Stradella_(Flotow%2C_Friedrich_von)" ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

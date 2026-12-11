@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fsb4VmMa a rdfs:Resource ;
+    rdfs:label "Johann Georg Albrechtsberger" ;
+    bf:PublisherNumber "74031615254258" ;
+    dc:description "Austrian music educator, composer and organist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann George Albrechtsberger" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:BhNduccY ;
+    schema:birthDate "1736-02-03" ;
+    schema:birthPlace faam:KMZknZpn ;
+    schema:deathDate "1809-03-07" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:ZhptKYF3,
+        faam:bSHypyYG,
+        faam:bX2aWAhB .
+

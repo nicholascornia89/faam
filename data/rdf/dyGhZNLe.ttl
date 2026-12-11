@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dyGhZNLe a rdfs:Resource ;
+    rdfs:label "Carlo d'Angelo" ;
+    bf:PublisherNumber "16005239",
+        "70316558040312" ;
+    dc:description "Italian actor and voice actor (1919-1973)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carlo D'Angelo" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7ztHwefj ;
+    schema:birthDate "1919-02-02" ;
+    schema:birthPlace faam:CBAqGowo ;
+    schema:deathDate "1973-06-09" ;
+    schema:deathPlace faam:MxnLw4ay ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:E57MkHSb,
+        faam:F6jyWvcL,
+        faam:TwC8dFH4,
+        faam:aeRHq6HY ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

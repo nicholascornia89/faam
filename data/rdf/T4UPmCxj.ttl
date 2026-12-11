@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:T4UPmCxj a rdfs:Resource ;
+    rdfs:label "Robert Franz" ;
+    bf:PublisherNumber "15996142",
+        "48956903892734" ;
+    dc:description "German composer (1815-1892)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Robert Franz Julius Knauth",
+        "Robert Knauth" ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1815-06-28" ;
+    schema:birthPlace faam:WeaEEeU5 ;
+    schema:deathDate "1892-10-24" ;
+    schema:deathPlace faam:WeaEEeU5 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:WN5PAeAx .
+

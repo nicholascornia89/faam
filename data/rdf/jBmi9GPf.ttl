@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jBmi9GPf-JYG69kSyLAHP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NPPV2XtG ;
+    rdf:predicate <> ;
+    rdf:subject faam:jBmi9GPf .
+
+faam:jBmi9GPf-ikT7pDj6ycmd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NTvBj8eb ;
+    rdf:predicate <> ;
+    rdf:subject faam:jBmi9GPf .
+
+faam:jBmi9GPf-jdhePQ2Eq59b a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:PNsdjaKx ;
+    rdf:predicate <> ;
+    rdf:subject faam:jBmi9GPf ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:jBmi9GPf a rdfs:Resource ;
+    rdfs:label "Fantaisie : pour la Flûte avec Accomp. des Quatuor ou Piano : Sur la romance de Guido et Ginévra d'Halévy Op. 72" ;
+    <> faam:NPPV2XtG,
+        faam:NTvBj8eb,
+        faam:PNsdjaKx ;
+    bf:PublisherNumber "15992756",
+        "80485761587716",
+        "KCG-000372227" ;
+    bf:ShelfMark "A1461 (19)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:93GDD9ND,
+        faam:EXzrp8XT,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:jvLF4xd6,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000372227> .
+

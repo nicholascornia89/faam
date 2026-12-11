@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XRgokHR3-edtnHzoHRRMC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FTmkdBnA ;
+    rdf:predicate <> ;
+    rdf:subject faam:XRgokHR3 .
+
+faam:XRgokHR3-f9vtxskyhc9a a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:XRgokHR3 .
+
+faam:XRgokHR3-jXnqWLpAimo8 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:o8A78GYD ;
+    rdf:predicate <> ;
+    rdf:subject faam:XRgokHR3 .
+
+faam:XRgokHR3 a rdfs:Resource ;
+    rdfs:label "Faun und Schäferin: liedercyklus für Gesang und Klavier, op. 2 = Le faune et la bergère: suite pour chant et piano, opus 2" ;
+    <> faam:DDH7fEFM,
+        faam:FTmkdBnA,
+        faam:o8A78GYD ;
+    bf:PublisherNumber "15992282",
+        "57504192735688",
+        "KCA-030902642138" ;
+    bf:ShelfMark "MM-LEPP-STRAV-favn-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:Z9XqKKPC ;
+    ns1:handwritten_annotation faam:GfcsqPhn,
+        faam:PprjdkHE ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:SvYJwPJH,
+        faam:nhyHiCdi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12981801/N> .
+

@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:SD6SqrRC a rdfs:Resource ;
+    rdfs:label "chanson" ;
+    bf:PublisherNumber "16004067",
+        "47297469729967" ;
+    dc:description "polyphonic form of secular vocal music from the 15th and 16th centuries" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "polyphonic chanson",
+        "polyphonic chansons" .
+

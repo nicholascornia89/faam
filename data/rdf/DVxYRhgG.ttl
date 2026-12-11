@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DVxYRhgG a rdfs:Resource ;
+    rdfs:label "Jeanne Herscher-Clément" ;
+    bf:PublisherNumber "16005615",
+        "22462688940284" ;
+    dc:description "French musician" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ,
+        faam:YvQmwaaW ;
+    schema:birthDate "1878-07-01" ;
+    schema:deathDate "1941-01-01" ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

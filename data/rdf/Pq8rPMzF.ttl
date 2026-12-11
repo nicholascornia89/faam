@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Pq8rPMzF-3T4NaJ9Vb4en a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:JXgmU5ov ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pq8rPMzF .
+
+faam:Pq8rPMzF-CtCH7gx2ZgmF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1909" ;
+    rdf:object faam:8jDWaZXx ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pq8rPMzF ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Pq8rPMzF-TuF7KV2hYq8d a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SGB8L355 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pq8rPMzF .
+
+faam:Pq8rPMzF a rdfs:Resource ;
+    rdfs:label "Humoreska, op. 101 no. 7 = Célèbre humoresque" ;
+    <> faam:8jDWaZXx,
+        faam:JXgmU5ov,
+        faam:SGB8L355 ;
+    bf:PublisherNumber "16004381",
+        "42668901172135",
+        "KCA-030902758835" ;
+    bf:ShelfMark "MM-DUBP-DVORA-humores-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:9TgMT85T ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:QyAptNqX,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12955610/N> .
+

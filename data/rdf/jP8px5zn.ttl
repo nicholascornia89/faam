@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jP8px5zn a rdfs:Resource ;
+    rdfs:label "bowing" ;
+    bf:PublisherNumber "15992229",
+        "80875128354935" ;
+    ns1:musical_parameter faam:4AMPVsN8 ;
+    dc:description "a way of producing sound (articulation) on stringed instruments using a bow" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P279 faam:dcpEysXL ;
+    wdt:P31 faam:6m3ZbnrF,
+        faam:fxtj72S3 .
+

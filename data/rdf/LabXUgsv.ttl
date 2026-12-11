@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LabXUgsv a rdfs:Resource ;
+    rdfs:label "Antonio Boroni" ;
+    bf:PublisherNumber "36305808092677" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:HF5Ajps2 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:3KJ4atqX,
+        faam:9C5ZHtsW,
+        faam:UiHiauDj ;
+    schema:birthDate "1738-01-01" ;
+    schema:birthPlace faam:D7zj8y2m ;
+    schema:deathDate "1792-12-21" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:5eUMkMxY,
+        faam:L7DPWnnr .
+

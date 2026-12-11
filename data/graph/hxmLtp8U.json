@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hxmLtp8U",
+      "label": "Worms",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/brm7iEdB",
+      "label": "Friedrich Gernsheim",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bXZtPe5G",
+      "label": "Holy Roman Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hxmLtp8U",
+      "target": "https://nicholascornia89.github.io/faam/entity/bXZtPe5G",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/brm7iEdB",
+      "target": "https://nicholascornia89.github.io/faam/entity/hxmLtp8U",
+      "property": "place_of_birth"
+    }
+  ]
+}

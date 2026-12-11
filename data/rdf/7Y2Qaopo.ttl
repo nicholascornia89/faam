@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7Y2Qaopo a rdfs:Resource ;
+    rdfs:label "Gaetano Pugnani" ;
+    bf:PublisherNumber "10803619190505" ;
+    dc:description "Italian violinist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giulio Gaetano Pugnani",
+        "Pugnani" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:dFPDLKss,
+        faam:hw5QKdfV ;
+    schema:birthDate "1727",
+        "1731-11-27" ;
+    schema:birthPlace faam:B2uxVJLf ;
+    schema:deathDate "1798-07-15",
+        "1803" ;
+    schema:deathPlace faam:B2uxVJLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:AxAVvEqV .
+

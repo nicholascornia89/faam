@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dWs3zrCv a rdfs:Resource ;
+    rdfs:label "Estienne Roger" ;
+    bf:PublisherNumber "15995877",
+        "69411216778903" ;
+    dc:description "French-Dutch printer and publisher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Etienne Roger",
+        "Étienne Roger" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1665-01-01" ;
+    schema:birthPlace faam:aP4sN24C ;
+    schema:deathDate "1722-07-07" ;
+    schema:deathPlace faam:d5Z68PVs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w,
+        faam:jHCtHQzT ;
+    schema:nationality faam:SGUpZ6gd .
+

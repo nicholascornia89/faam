@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Yikf6B8p a rdfs:Resource ;
+    rdfs:label "Friedrich Conrad Griepenkerl" ;
+    bf:PublisherNumber "15996010",
+        "60044445094582" ;
+    dc:description "German philosopher, educationist, musicologist and musician (1782-1849)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Friedrich Konrad Griepenkerl" ;
+    wdt:P108 faam:RWHLZNrs ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1782-12-10" ;
+    schema:birthPlace faam:YiZwRWhH ;
+    schema:deathDate "1849-04-06" ;
+    schema:deathPlace faam:KBtiJzBc ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:6pfzESag,
+        faam:XWcaJQty,
+        faam:bSHypyYG,
+        faam:bX2aWAhB ;
+    schema:nationality faam:CTNhzr7a .
+

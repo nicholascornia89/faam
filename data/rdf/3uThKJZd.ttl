@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3uThKJZd a rdfs:Resource ;
+    rdfs:label "Ospedale della Pietà" ;
+    bf:PublisherNumber "15991073",
+        "3719473490423" ;
+    dc:description "convent, orphanage, and music school in Venice" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Pio Ospedale della Pietà" ;
+    wdt:P131 faam:CgZzMq22 ;
+    wdt:P17 faam:fj46nffV .
+

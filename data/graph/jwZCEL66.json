@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jwZCEL66",
+      "label": "Bergerac",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aNSXX54T",
+      "label": "Edmond Laurens",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "label": "France",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jwZCEL66",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aNSXX54T",
+      "target": "https://nicholascornia89.github.io/faam/entity/jwZCEL66",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aNSXX54T",
+      "target": "https://nicholascornia89.github.io/faam/entity/BJqUa5Kf",
+      "property": "nationality"
+    }
+  ]
+}

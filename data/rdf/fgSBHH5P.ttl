@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fgSBHH5P-2LmzsKu5F48A a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:j4DJfCC2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:fgSBHH5P .
+
+faam:fgSBHH5P-7SdytPSK8H2U a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bksidguC ;
+    rdf:predicate <> ;
+    rdf:subject faam:fgSBHH5P ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:fgSBHH5P a rdfs:Resource ;
+    rdfs:label "La Sonate pathétique de L. van Beethoven, op. 13. Edition rythmée et annotée par Mathis Lussy, (oeuvre posthume)" ;
+    <> faam:bksidguC,
+        faam:j4DJfCC2 ;
+    bf:PublisherNumber "16005718",
+        "73649010683802",
+        "BNF-13908155m" ;
+    bf:ShelfMark "4-VM12-59" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:cet83jND ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:QELJUJBf ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1501515v/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb13908155m> .
+

@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NCABARog a rdfs:Resource ;
+    rdfs:label "Franz Liszt Academy of Music" ;
+    bf:PublisherNumber "15991052",
+        "39445824435689" ;
+    dc:description "music conservatory in Budapest, Hungary" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Ferenc Liszt Academy of Music",
+        "Franz Liszt College of Music",
+        "Liszt Ferenc Zeneművészet Főiskola",
+        "Liszt Ferenc Zeneművészeti Egyetem",
+        "Music Academy",
+        "Royal National Hungarian Academy of Music",
+        "Zeneakadémia" ;
+    wdt:P131 faam:Q8KpiYwX ;
+    wdt:P17 faam:3U7ywGMJ .
+

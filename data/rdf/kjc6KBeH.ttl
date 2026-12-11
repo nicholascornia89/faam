@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kjc6KBeH a rdfs:Resource ;
+    rdfs:label "Bernhard Crusell" ;
+    bf:PublisherNumber "16004160",
+        "83532351984846" ;
+    dc:description "Swedish-Finnish clarinetist, composer and translator (1775–1838)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bernhard Henrik Crusell" ;
+    wdt:P108 faam:BzWe9XnY ;
+    wdt:P1303 faam:MVLRXXFR ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:93XWfcVS,
+        faam:G4co3etX,
+        faam:jzsis3MS,
+        faam:kypLEwJs ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1775-10-15" ;
+    schema:birthPlace faam:iEzw8EiF ;
+    schema:deathDate "1838-07-28" ;
+    schema:deathPlace faam:LUkcy3mi ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oKtB5xy,
+        faam:5aTYuVxp,
+        faam:TFAYYcQp,
+        faam:Tj5k8Dah ;
+    schema:nationality faam:3Ho9ctKq .
+

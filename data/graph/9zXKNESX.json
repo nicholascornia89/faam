@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "label": "Ireland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4GKCRDgx",
+      "label": "Limerick",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Dp6ZykXE",
+      "label": "John Field",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2MedQ7S4",
+      "label": "Charles Villiers Stanford",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FNpcYETu",
+      "label": "Royal Irish Academy of Music",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4GKCRDgx",
+      "target": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Dp6ZykXE",
+      "target": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2MedQ7S4",
+      "target": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FNpcYETu",
+      "target": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "property": "country"
+    }
+  ]
+}

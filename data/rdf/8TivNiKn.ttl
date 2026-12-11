@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:8TivNiKn a rdfs:Resource ;
+    rdfs:label "form of creative work" ;
+    bf:PublisherNumber "12611416569548",
+        "15998736" ;
+    dc:description "Wikidata metaclass" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "album format",
+        "album type",
+        "artistic form",
+        "creative form",
+        "creative format",
+        "format of creative work",
+        "literary form",
+        "painted format (landscape, portrait, tondo)",
+        "physical format" .
+

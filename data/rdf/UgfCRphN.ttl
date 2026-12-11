@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UgfCRphN a rdfs:Resource ;
+    rdfs:label "Jean-Vital Jammes" ;
+    bf:PublisherNumber "52152972395735" ;
+    dc:description "French opera singer (1825–1893)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean-Vital Ismaël Jammes" ;
+    wdt:P108 faam:XED8Jehz ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1825-04-28" ;
+    schema:birthPlace faam:9VZfV9hd ;
+    schema:deathDate "1893-06-13" ;
+    schema:deathPlace faam:Qbg9wtnb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy ;
+    schema:nationality faam:BJqUa5Kf .
+

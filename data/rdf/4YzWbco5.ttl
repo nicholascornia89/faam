@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4YzWbco5 a rdfs:Resource ;
+    rdfs:label "tenor" ;
+    bf:PublisherNumber "15990836",
+        "4972684951479" ;
+    dc:description "voice type, male singing voice" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "tenor (singer)",
+        "tenor voice" ;
+    wdt:P279 faam:gEbdzQmD,
+        faam:hrmxqtDZ,
+        faam:oJ9qmRVq ;
+    wdt:P31 faam:43UCrS3D,
+        faam:g3FMFoiZ .
+

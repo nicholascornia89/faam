@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gKnQ6ydt a rdfs:Resource ;
+    rdfs:label "Hans Adolf Eduard Driesch" ;
+    bf:PublisherNumber "74895851948609" ;
+    dc:description "German philosopher and biologist (1867 - 1941)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "H. A. E. Driesch",
+        "H. Driesch",
+        "Hans Driesch" ;
+    wdt:P108 faam:8hu8F7Zd,
+        faam:Yr3wwkgS,
+        faam:fAbjif4V ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:AbG5U9DD,
+        faam:BKmKvWTD,
+        faam:GtLWQSLe ;
+    schema:birthDate "1867-10-28" ;
+    schema:birthPlace faam:gy5TBtgk ;
+    schema:deathDate "1941-04-16" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:6pfzESag,
+        faam:VD8FAbzy,
+        faam:XWcaJQty,
+        faam:kHuJoonW ;
+    schema:nationality faam:HhczfENG,
+        faam:RLM4EQQP,
+        faam:hvMhmZAp .
+

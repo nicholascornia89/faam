@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cAKTcfFf a rdfs:Resource ;
+    rdfs:label "Antoine Taudou" ;
+    bf:PublisherNumber "66751385429101" ;
+    dc:description "French composer and music educator (1846-1925)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1846-08-24" ;
+    schema:birthPlace faam:6rNSbLYV ;
+    schema:deathDate "1925-07-06" ;
+    schema:deathPlace faam:ZC3PyamC ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

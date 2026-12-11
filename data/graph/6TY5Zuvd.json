@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6TY5Zuvd",
+      "label": "true board zithers with resonator box",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Q8MBQBw7",
+      "label": "harpsichord",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9tZzpwmB",
+      "label": "clavichord",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PyGNLcfw",
+      "label": "piano",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q8MBQBw7",
+      "target": "https://nicholascornia89.github.io/faam/entity/6TY5Zuvd",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9tZzpwmB",
+      "target": "https://nicholascornia89.github.io/faam/entity/6TY5Zuvd",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PyGNLcfw",
+      "target": "https://nicholascornia89.github.io/faam/entity/6TY5Zuvd",
+      "property": "subclass_of"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CRd75CMT-2LE9HbN5L42q a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NFK6SYzn ;
+    rdf:predicate <> ;
+    rdf:subject faam:CRd75CMT .
+
+faam:CRd75CMT-GjWJPoGHwhc3 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:eKVT4McV ;
+    rdf:predicate <> ;
+    rdf:subject faam:CRd75CMT ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:CRd75CMT-KyRHSPSSuZsq a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:CRd75CMT .
+
+faam:CRd75CMT a rdfs:Resource ;
+    rdfs:label "La Patrouille Turque - Op. 83" ;
+    <> faam:DDH7fEFM,
+        faam:NFK6SYzn,
+        faam:eKVT4McV ;
+    bf:PublisherNumber "16005372",
+        "20358905809834",
+        "ORP-20143703p13" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:handwritten_annotation faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:8rovk6Ag,
+        faam:jCP9njok ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fygECL6d ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

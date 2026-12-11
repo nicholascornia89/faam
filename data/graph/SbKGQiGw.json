@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SbKGQiGw",
+      "label": "La valse, M.72",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Gj3w6SyS",
+      "label": "Maurice Ravel",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Th5WvPTu",
+      "label": "ballet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QKa8jdiX",
+      "label": "La valse: poème choréographique",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SbKGQiGw",
+      "target": "https://nicholascornia89.github.io/faam/entity/Th5WvPTu",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SbKGQiGw",
+      "target": "https://nicholascornia89.github.io/faam/entity/Gj3w6SyS",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QKa8jdiX",
+      "target": "https://nicholascornia89.github.io/faam/entity/SbKGQiGw",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QKa8jdiX",
+      "target": "https://nicholascornia89.github.io/faam/entity/Th5WvPTu",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QKa8jdiX",
+      "target": "https://nicholascornia89.github.io/faam/entity/Gj3w6SyS",
+      "property": "contributor"
+    }
+  ]
+}

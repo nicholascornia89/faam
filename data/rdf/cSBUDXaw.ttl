@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cSBUDXaw a rdfs:Resource ;
+    rdfs:label "Stondon Massey" ;
+    bf:PublisherNumber "67295321320298" ;
+    dc:description "village and civil parish in the Brentwood borough of Essex, England" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Stondon Massey (civil parish), Essex",
+        "Stondon Massey, Essex" ;
+    wdt:P17 faam:KmPGztnu .
+

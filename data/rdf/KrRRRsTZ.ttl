@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KrRRRsTZ a rdfs:Resource ;
+    rdfs:label "Gilles van der Eeden" ;
+    bf:PublisherNumber "34893572977663" ;
+    dc:description "German organist, musician and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Gilles Vandeneet",
+        "Gilles van den Ede",
+        "Gilles van den Eden",
+        "Gilles van den Eeden",
+        "Gilles van den Eethe" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1708" ;
+    schema:birthPlace faam:cFR6nVXh,
+        faam:nSKgHevT ;
+    schema:deathDate "1782" ;
+    schema:deathPlace faam:G8KijfkK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:CTNhzr7a .
+

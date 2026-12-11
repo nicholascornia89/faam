@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hGP7rLvZ a rdfs:Resource ;
+    rdfs:label "Michel Richard Delalande" ;
+    bf:PublisherNumber "16005058",
+        "76733849759956" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Michel-Richard Delalande",
+        "Michel-Richard de Lalande" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1657-12-15" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1726-06-18" ;
+    schema:deathPlace faam:Wd8DrrAo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf .
+

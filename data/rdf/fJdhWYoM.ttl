@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fJdhWYoM-22uaWNSqYuyY a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:fJdhWYoM .
+
+faam:fJdhWYoM-FoyAWBuH7hPd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:CkvFyngt ;
+    rdf:predicate <> ;
+    rdf:subject faam:fJdhWYoM .
+
+faam:fJdhWYoM-RjLHqgDLgTSd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:CBhw6hUN ;
+    rdf:predicate <> ;
+    rdf:subject faam:fJdhWYoM .
+
+faam:fJdhWYoM a rdfs:Resource ;
+    rdfs:label "Het daghet in den Oosten: fantasie op oude Vlaamse volkmelodieën" ;
+    <> faam:CBhw6hUN,
+        faam:CkvFyngt,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992334",
+        "72901426595617",
+        "KCA-030902215612" ;
+    bf:ShelfMark "MM-SHH-DHAEY-daghet-41" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:E4rhHet3,
+        faam:EqtAuzbH,
+        faam:gb6MiJbD ;
+    ns1:handwritten_annotation faam:4bLsvwPs,
+        faam:8N6k5W5i,
+        faam:D6RjeTWv,
+        faam:DawBtzdU,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:6wpp746x ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7099493/N> .
+

@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:A7VAiBNL-6rfx3oop2mFW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:eVhiNHAn ;
+    rdf:predicate <> ;
+    rdf:subject faam:A7VAiBNL .
+
+faam:A7VAiBNL-9MyoHgpAFRNa a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1904" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:A7VAiBNL ;
+    wdt:P131 faam:DXnNuyxL .
+
+faam:A7VAiBNL a rdfs:Resource ;
+    rdfs:label "Introduction a l'exécution du chant Grégorien d'après les principes des Bénédictins de Solesmes" ;
+    <> faam:CGy68nTi,
+        faam:eVhiNHAn ;
+    bf:PublisherNumber "15826999753455",
+        "15992716",
+        "KCA-KGR127262" ;
+    bf:ShelfMark "KGR" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:AC7hDY3Z,
+        faam:GAs3H7s2,
+        faam:Gx3B7DJH,
+        faam:Mk25KX72,
+        faam:TKrPz99q,
+        faam:Vjk8Ra9n ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA .
+

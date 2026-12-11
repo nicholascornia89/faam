@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mDEpSGUY a rdfs:Resource ;
+    rdfs:label "allegro" ;
+    bf:PublisherNumber "15992209",
+        "84445563499398" ;
+    ns1:musical_parameter faam:R9hADWGS ;
+    dc:description "fast musical tempo" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:mkCY9LDD ;
+    wdt:P31 faam:fxtj72S3 .
+

@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eMp37r9z a rdfs:Resource ;
+    rdfs:label "August Mittag" ;
+    bf:PublisherNumber "71055631725674" ;
+    dc:description "* 25.12.1795 Kreischa bei Dresden/D, † 21.11.1867 Wien. Fagottist, Pianist, Pädagoge." ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1795-12-25" ;
+    schema:deathDate "1867-11-21" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:T6nAVeGM,
+        faam:VbnzDANi,
+        faam:bSHypyYG .
+

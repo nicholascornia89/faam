@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nHfR4BAi a rdfs:Resource ;
+    rdfs:label "Giovanni Pierluigi da Palestrina" ;
+    bf:PublisherNumber "15996128",
+        "86552442203482" ;
+    dc:description "Italian Renaissance composer (c. 1525–1594)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giovanni Pierluigi de Palestrina",
+        "Giovanni da Palestrina" ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:3rzdvLHA,
+        faam:5ht5Bst3,
+        faam:MRiTHats,
+        faam:SGtJYpLe,
+        faam:X5ZPuQuo,
+        faam:mi48Sqzj ;
+    schema:birthDate "1525" ;
+    schema:birthPlace faam:LYwZphct ;
+    schema:deathDate "1594-02-02" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:QJhBdvTq,
+        faam:R7KKRvQ6,
+        faam:ZhptKYF3,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:Bk3pdD3B .
+

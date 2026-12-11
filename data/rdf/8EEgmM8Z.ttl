@@ -1,0 +1,70 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8EEgmM8Z-TwBcPK3msLpS a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1823" ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:8EEgmM8Z .
+
+faam:8EEgmM8Z-fpXpBcCXMUrF a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:Vp4ucERe ;
+    rdf:predicate <> ;
+    rdf:subject faam:8EEgmM8Z .
+
+faam:8EEgmM8Z-gfJi78ZFB4zR a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1916" ;
+    rdf:object faam:9QJqvgm5 ;
+    rdf:predicate <> ;
+    rdf:subject faam:8EEgmM8Z .
+
+faam:8EEgmM8Z-iCmbMgrXuaP7 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:8EEgmM8Z .
+
+faam:8EEgmM8Z a rdfs:Resource ;
+    rdfs:label "Six ecossaises" ;
+    <> faam:9QJqvgm5,
+        faam:DDH7fEFM,
+        faam:TZfafBBe,
+        faam:Vp4ucERe ;
+    bf:PublisherNumber "12148571784271",
+        "15992352",
+        "KCA-030903994140" ;
+    bf:ShelfMark "MM-TP-BEETH-ecoss6-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:93GDD9ND,
+        faam:LBfWd2va,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:55SNFCoc,
+        faam:8N6k5W5i,
+        faam:EqtAuzbH,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:QeqFpJLJ,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:hJoKsjEm ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6709916/N> .
+

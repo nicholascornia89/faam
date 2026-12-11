@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nFRxeXYZ",
+      "label": "Canterbury",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5dnsPezu",
+      "label": "Orlando Gibbons",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "label": "United Kingdom",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "label": "Isaac Nathan",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nFRxeXYZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5dnsPezu",
+      "target": "https://nicholascornia89.github.io/faam/entity/nFRxeXYZ",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "target": "https://nicholascornia89.github.io/faam/entity/nFRxeXYZ",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5dnsPezu",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "nationality"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EtcgEowC a rdfs:Resource ;
+    rdfs:label "Gustave Doret" ;
+    bf:PublisherNumber "16005351",
+        "25194453310294" ;
+    dc:description "Swiss composer and conductor (1866-1943)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1866-09-20" ;
+    schema:birthPlace faam:Bxzts6ip ;
+    schema:deathDate "1943-04-19" ;
+    schema:deathPlace faam:GSD2sZS2 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:oHTSDFRc .
+

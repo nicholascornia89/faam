@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "label": "Canada",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LQirCjAD",
+      "label": "Laval University",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "label": "Toronto",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "label": "University of Toronto Libraries",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CziiZSde",
+      "label": "Quebec City",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VZbaoske",
+      "label": "Omer Létourneau",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQirCjAD",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CziiZSde",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VZbaoske",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "target": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VZbaoske",
+      "target": "https://nicholascornia89.github.io/faam/entity/CziiZSde",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VZbaoske",
+      "target": "https://nicholascornia89.github.io/faam/entity/CziiZSde",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VZbaoske",
+      "target": "https://nicholascornia89.github.io/faam/entity/LQirCjAD",
+      "property": "employer"
+    }
+  ]
+}

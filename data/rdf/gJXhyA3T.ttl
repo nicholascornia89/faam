@@ -1,0 +1,80 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gJXhyA3T-Mm4XFWYVWPpP a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:cZPgkFV4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:gJXhyA3T .
+
+faam:gJXhyA3T-Rr2ocAWmNsGn a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1944" ;
+    rdf:object faam:AV8ufSdP ;
+    rdf:predicate <> ;
+    rdf:subject faam:gJXhyA3T ;
+    wdt:P131 faam:CBAqGowo .
+
+faam:gJXhyA3T-Ve8VNm8gf3v7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YwdYGCWW ;
+    rdf:predicate <> ;
+    rdf:subject faam:gJXhyA3T .
+
+faam:gJXhyA3T-dt6tcKSoQPBK a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:gJXhyA3T .
+
+faam:gJXhyA3T a rdfs:Resource ;
+    rdfs:label "Sonatinen : für Pianoforte Solo" ;
+    <> faam:AV8ufSdP,
+        faam:DDH7fEFM,
+        faam:YwdYGCWW,
+        faam:cZPgkFV4 ;
+    bf:Note "Selection of pages with handwritten annotations." ;
+    bf:PublisherNumber "15992530",
+        "74852718862699",
+        "KCA-030902713814" ;
+    bf:ShelfMark "UM-TP-CLEME-sona-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:KrT6r94F,
+        faam:iq3yCMCe ;
+    ns1:editiorial_annotation faam:7XBG3iZJ,
+        faam:D6RjeTWv,
+        faam:EXzrp8XT,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<ol>
+<li> Op.26 N.3</li>
+<li> Op.25 N.2</li>
+<li> Op.36 N.1</li>
+<li> Op.39 N.2</li>
+<li> Op.34 N.1 </li>
+</ol>""" ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6709707/N> .
+

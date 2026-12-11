@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:4Jjg5FwX a rdfs:Resource ;
+    rdfs:label "string music" ;
+    bf:PublisherNumber "15990617",
+        "4483609245611" ;
+    dc:description "musical form/genre" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "string instrument music",
+        "stringed instrument music",
+        "stringed music" .
+

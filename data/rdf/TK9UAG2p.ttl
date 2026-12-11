@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TK9UAG2p a rdfs:Resource ;
+    rdfs:label "arco" ;
+    bf:PublisherNumber "15992225",
+        "49459964760559" ;
+    ns1:musical_parameter faam:4AMPVsN8,
+        faam:4asnL3fC ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P279 faam:48ukXYmB,
+        faam:dcpEysXL ;
+    wdt:P31 faam:6m3ZbnrF,
+        faam:fxtj72S3 .
+

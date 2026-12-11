@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:n3c9iRG3 a rdfs:Resource ;
+    rdfs:label "R. G. Collingwood" ;
+    bf:PublisherNumber "15995797",
+        "86070325052932" ;
+    dc:description "British historian and philosopher (1889–1943)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Robin Collingwood",
+        "Robin George Collingwood" ;
+    wdt:P108 faam:kadw32yr ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:LC9cCP45,
+        faam:TVtwBUu2 ;
+    schema:birthDate "1889-02-22" ;
+    schema:birthPlace faam:dvnv2bcc ;
+    schema:deathDate "1943-01-09" ;
+    schema:deathPlace faam:YRRq3WH3 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:6pfzESag,
+        faam:V9BqWe9x,
+        faam:XWcaJQty,
+        faam:nrDVDBKf ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu .
+

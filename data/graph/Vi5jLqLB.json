@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Vi5jLqLB",
+      "label": "Prince-Bishopric of Liège",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jFbpVqP8",
+      "label": "André-Joseph Blavier",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DpgviBL9",
+      "label": "André Grétry",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jFbpVqP8",
+      "target": "https://nicholascornia89.github.io/faam/entity/Vi5jLqLB",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DpgviBL9",
+      "target": "https://nicholascornia89.github.io/faam/entity/Vi5jLqLB",
+      "property": "nationality"
+    }
+  ]
+}

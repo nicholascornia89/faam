@@ -1,0 +1,13 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+faam:iiTHHqKK a rdfs:Resource ;
+    rdfs:label "accidental" ;
+    bf:PublisherNumber "15992172",
+        "79582961190704" ;
+    dc:description "note whose pitch is not a member of the scale or mode indicated by the most recently applied key signature" ;
+    dcterms:type "Concept" .
+

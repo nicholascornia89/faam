@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GcetycJn a rdfs:Resource ;
+    rdfs:label "Henri Warnots" ;
+    bf:PublisherNumber "16004252",
+        "28556843122307" ;
+    dc:description "Belgian operatic tenor and academic" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henry Warnots" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1832-07-11" ;
+    schema:deathDate "1893-02-27" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:L7DPWnnr ;
+    schema:nationality faam:KgyiaBt3 .
+

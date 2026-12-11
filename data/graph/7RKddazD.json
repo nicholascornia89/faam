@@ -1,0 +1,126 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "label": "classical guitar",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JAaw4r23",
+      "label": "Francisco Tárrega",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PoJBawN7",
+      "label": "Variations sur les \"Folies d'Espagne\", op. 45",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "label": "Concerto per chitarra, archi e timpani, op. 30",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GTT3Hefh",
+      "label": "Große Sonate : für Flöte (Violine) und Gitarre, op. 85",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eL6rC9yE",
+      "label": "Emilio Pujol",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/U7R3c65e",
+      "label": "Andrés Segovia Torres",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Mf9pMTv2",
+      "label": "acoustic guitar",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eLxUK2wE",
+      "label": "Julián Arcas",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "label": "Julian Bream",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "target": "https://nicholascornia89.github.io/faam/entity/Mf9pMTv2",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JAaw4r23",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PoJBawN7",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GTT3Hefh",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eL6rC9yE",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/U7R3c65e",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eLxUK2wE",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/7RKddazD",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JAaw4r23",
+      "target": "https://nicholascornia89.github.io/faam/entity/eLxUK2wE",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eL6rC9yE",
+      "target": "https://nicholascornia89.github.io/faam/entity/JAaw4r23",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/U7R3c65e",
+      "property": "influenced_by"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:koReuX6g a rdfs:Resource ;
+    rdfs:label "François-Joseph Fétis" ;
+    bf:PublisherNumber "16005741",
+        "83663263312988" ;
+    dc:description "Belgian composer (1784-1871)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "François Fétis" ;
+    wdt:P108 faam:K4cyR6ei,
+        faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:DE4nnG5T,
+        faam:iKVWPQEw ;
+    schema:birthDate "1784",
+        "1784-03-25" ;
+    schema:birthPlace faam:8cDaepGu ;
+    schema:deathDate "1871",
+        "1871-03-26" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:ULTyZNnY,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:avB62pGy,
+        faam:bSHypyYG,
+        faam:kKY7zLoa ;
+    schema:nationality faam:KgyiaBt3 .
+

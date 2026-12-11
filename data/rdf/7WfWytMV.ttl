@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7WfWytMV a rdfs:Resource ;
+    rdfs:label "ritenuto" ;
+    bf:PublisherNumber "10757356512249",
+        "15992216" ;
+    ns1:musical_parameter faam:R9hADWGS ;
+    dc:description "indication of tempo" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "rit." ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:YvQmwaaW,
+        faam:oMERLdSN ;
+    wdt:P279 faam:mkCY9LDD ;
+    wdt:P31 faam:fxtj72S3 .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EUtRFBeV a rdfs:Resource ;
+    rdfs:label "Johann Konrad Schlick" ;
+    bf:PublisherNumber "24380807376492" ;
+    dc:description "German cellist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1748",
+        "1759" ;
+    schema:birthPlace faam:cqAyJhdn ;
+    schema:deathDate "1818",
+        "1825" ;
+    schema:deathPlace faam:P4vjgvZT ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7 .
+

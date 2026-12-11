@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2Avwqfqe",
+      "label": "Stanco di pascolar",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "label": "Charles Auguste de Bériot",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DDH7fEFM",
+      "label": "Anonymous",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dRksXP4F",
+      "label": "traditional folk music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Ao8KGviV",
+      "label": "music of Venice",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5gwf9NzY",
+      "label": "12 Mélodies italiennes",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2Avwqfqe",
+      "target": "https://nicholascornia89.github.io/faam/entity/dRksXP4F",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2Avwqfqe",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ao8KGviV",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2Avwqfqe",
+      "target": "https://nicholascornia89.github.io/faam/entity/DDH7fEFM",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2Avwqfqe",
+      "target": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5gwf9NzY",
+      "target": "https://nicholascornia89.github.io/faam/entity/2Avwqfqe",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5gwf9NzY",
+      "target": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "property": "creator"
+    }
+  ]
+}

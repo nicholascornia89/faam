@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TNHJFvC9 a rdfs:Resource ;
+    rdfs:label "Cécile Chaminade" ;
+    bf:PublisherNumber "16005226",
+        "49567563128710" ;
+    dc:description "French composer and pianist (1857-1944)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Cécile Louise Stéphanie Chaminade" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:3AhNRhiw,
+        faam:CvHB5TxP,
+        faam:GweHCSvZ,
+        faam:HAYcLchV,
+        faam:mqpTBfp2 ;
+    schema:birthDate "1857-08-08" ;
+    schema:birthPlace faam:YEUtoF36,
+        faam:dtkJhYLf ;
+    schema:deathDate "1944-04-13",
+        "1944-04-18" ;
+    schema:deathPlace faam:8ZjT3cFP ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:RVTQxuie,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

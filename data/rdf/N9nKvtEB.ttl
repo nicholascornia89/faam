@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:N9nKvtEB-59p2gU6Mz42b a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:4XYe8Utf ;
+    rdf:predicate <> ;
+    rdf:subject faam:N9nKvtEB .
+
+faam:N9nKvtEB-7EGTpabkqyvn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:N9nKvtEB .
+
+faam:N9nKvtEB-NfD8JYQgwiUZ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:N9nKvtEB .
+
+faam:N9nKvtEB-SRaKuYgP9TsF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:W8EfwtH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:N9nKvtEB ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:N9nKvtEB a rdfs:Resource ;
+    rdfs:label "6 Suites : voor cello alleen : BWV 1007-1012" ;
+    <> faam:4XYe8Utf,
+        faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:W8EfwtH8 ;
+    bf:PublisherNumber "15992686",
+        "39364688690307",
+        "KCG-000332191" ;
+    bf:ShelfMark "A2602" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:62naNRmC ;
+    ns1:editiorial_annotation faam:93GDD9ND,
+        faam:EXzrp8XT,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:K4TocMAK,
+        faam:TUdHPWU8,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:K4TocMAK,
+        faam:aAsRZoVk,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:Gx3B7DJH,
+        faam:Y5VdxeTi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000332191> .
+

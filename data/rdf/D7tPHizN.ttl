@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D7tPHizN a rdfs:Resource ;
+    rdfs:label "King's College" ;
+    bf:PublisherNumber "16004741",
+        "21705663851306" ;
+    dc:description "college of the University of Cambridge" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "King's College of Our Lady and Saint Nicholas in Cambridge",
+        "King's College, Cambridge",
+        "University of Cambridge King's College" ;
+    wdt:P131 faam:5Vf3B6KY ;
+    wdt:P17 faam:KmPGztnu .
+

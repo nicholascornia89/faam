@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5vPvVrHJ a rdfs:Resource ;
+    rdfs:label "Sigismond Thalberg" ;
+    bf:PublisherNumber "15995974",
+        "7661297338810" ;
+    dc:description "Swiss composer and pianist (1812–1871)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Sigismund Thalberg" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8o65FHVv ;
+    wdt:P737 faam:WmRXBH5x,
+        faam:eMp37r9z,
+        faam:jm4QpjVW ;
+    schema:birthDate "1812-01-08" ;
+    schema:birthPlace faam:eJe565fW ;
+    schema:deathDate "1871-04-27" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:PYaeFADo .
+

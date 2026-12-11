@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7ScD2E2g-9ibUtYbnQoxb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bNbLTVDn ;
+    rdf:predicate <> ;
+    rdf:subject faam:7ScD2E2g ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:7ScD2E2g-ZLipBUBuvvtq a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:7ScD2E2g .
+
+faam:7ScD2E2g-mR8pBNtPy9KP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Y7stG82h ;
+    rdf:predicate <> ;
+    rdf:subject faam:7ScD2E2g .
+
+faam:7ScD2E2g a rdfs:Resource ;
+    rdfs:label "Le châlet : opéra-comique en un acte" ;
+    <> faam:DDH7fEFM,
+        faam:Y7stG82h,
+        faam:bNbLTVDn ;
+    bf:PublisherNumber "10618175884916",
+        "15992540",
+        "KCA-030901706033" ;
+    bf:ShelfMark "UM-ZP-ADAM-chalet-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:bCbsaKsW ;
+    ns1:handwritten_annotation faam:AB4X4hGP,
+        faam:UMravioT,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:3SXZtwXb,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6757352/N> .
+

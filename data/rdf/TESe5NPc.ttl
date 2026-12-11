@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TESe5NPc a rdfs:Resource ;
+    rdfs:label "Josina van Aerssen" ;
+    bf:PublisherNumber "15995882",
+        "49298815944007" ;
+    dc:description "Dutch composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Josina Anna Petronella van Aerssen" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1733-01-03" ;
+    schema:birthPlace faam:GEHEKxzR ;
+    schema:deathDate "1797-09-03" ;
+    schema:deathPlace faam:CmptxrAx ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:c7DJTAj9 ;
+    schema:nationality faam:foBZk7ps .
+

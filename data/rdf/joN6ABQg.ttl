@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:joN6ABQg-5QiZpcNH4Txq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:cSSAWxvC ;
+    rdf:predicate <> ;
+    rdf:subject faam:joN6ABQg .
+
+faam:joN6ABQg-PZ8v6T5raNzW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:joN6ABQg .
+
+faam:joN6ABQg a rdfs:Resource ;
+    rdfs:label "3 missae et quatuordecim motetta : ad 4, 5 et 8 voces composita ; op. 1-4. [2]. Missa Non est inventus : 4 v. ; mit Responsorium Ecce sacerdos magnus ; 4 v. ; op. 2. - 32 S." ;
+    <> faam:UJq8vYVd,
+        faam:cSSAWxvC ;
+    bf:PublisherNumber "16005031",
+        "81706214924339",
+        "BSB-991078961849707356" ;
+    bf:ShelfMark "4 Mus.pr. 485-1/4" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:EHXeMNgG,
+        faam:Gx3B7DJH,
+        faam:Rn2iLGJr,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11139859/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11139859> .
+

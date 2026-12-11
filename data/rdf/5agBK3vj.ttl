@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5agBK3vj a rdfs:Resource ;
+    rdfs:label "Nicolas Isouard" ;
+    bf:PublisherNumber "15995903",
+        "6985141248257" ;
+    dc:description "Maltese composer (1773–1818)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Niccolò Isonard",
+        "Nicolò Isouard" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:85Zxus9X,
+        faam:Jxa3pa39,
+        faam:MBofjcoj,
+        faam:P8TA9kab,
+        faam:egcX2NfV ;
+    schema:birthDate "1773-05-16" ;
+    schema:birthPlace faam:Mbv7BGvE,
+        faam:cnYxQJt9 ;
+    schema:deathDate "1818-03-23" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

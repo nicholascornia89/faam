@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RQcw73HY-3JbHsrvxdJSC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FzuLDZCr ;
+    rdf:predicate <> ;
+    rdf:subject faam:RQcw73HY .
+
+faam:RQcw73HY-4Nz2afka3yDU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:RgqCDeWo ;
+    rdf:predicate <> ;
+    rdf:subject faam:RQcw73HY .
+
+faam:RQcw73HY-T8hK8Yb3YDdH a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:E6UKKuHC ;
+    rdf:predicate <> ;
+    rdf:subject faam:RQcw73HY ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:RQcw73HY a rdfs:Resource ;
+    rdfs:label "Variations Brillantes : sur un thême du Pirate de Bellini : composées pour la Flûte avec accomp.t de Quatuor ou Piano : Op: 10." ;
+    <> faam:E6UKKuHC,
+        faam:FzuLDZCr,
+        faam:RgqCDeWo ;
+    bf:PublisherNumber "15992744",
+        "45738182111007",
+        "KCG-000340395" ;
+    bf:ShelfMark "DS4650" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:Tsts8u6R ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8rovk6Ag,
+        faam:PJUnFxn4,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000340395> .
+

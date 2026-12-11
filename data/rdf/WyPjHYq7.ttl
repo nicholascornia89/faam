@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WyPjHYq7-LGMcuoyRtwA7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2MgC5TwA ;
+    rdf:predicate <> ;
+    rdf:subject faam:WyPjHYq7 .
+
+faam:WyPjHYq7 a rdfs:Resource ;
+    rdfs:label "Giaour : mélodie Persane" ;
+    <> faam:2MgC5TwA ;
+    bf:PublisherNumber "15996304",
+        "56636505615386",
+        "KCA-030904381131" ;
+    bf:ShelfMark "MM-OO-DESME-giaour-9" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:6wpp746x,
+        faam:8rovk6Ag,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:HQVKy2Gm,
+        faam:HcmSE474,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:PyGNLcfw,
+        faam:SRXTUjuW,
+        faam:WfkJpufF,
+        faam:enxN2zip,
+        faam:i6ZUL4z4 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15140138/N> .
+

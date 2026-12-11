@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nq795uEn-AE5CYDuEEC5o a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FRcnihsa ;
+    rdf:predicate <> ;
+    rdf:subject faam:nq795uEn .
+
+faam:nq795uEn-b28vyrYH5LJw a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1841" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:nq795uEn ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:nq795uEn a rdfs:Resource ;
+    rdfs:label "Die alte Musiklehre im Streit mit unserer Zeit" ;
+    <> faam:FRcnihsa,
+        faam:LQND7DE7 ;
+    bf:PublisherNumber "16004208",
+        "87630505795493",
+        "BSB-991125040489707356" ;
+    bf:ShelfMark "Mus.th. 2203" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10599024/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10599024> .
+

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LQkGBRer",
+      "label": "L'Angelus, Op.46",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "label": "fantasia",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Xt8m8K6L",
+      "label": "Jean-Louis Tulou",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WJoMSgs5",
+      "label": "L'Angelus : Fantaisie : pour La Flûte avec Accompagnement de deux Violons, Alto, Basse, deux Clarinettes, deux Cors obligés et deux Bassons, (ou du Piano Forte) : Op. 46.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQkGBRer",
+      "target": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQkGBRer",
+      "target": "https://nicholascornia89.github.io/faam/entity/Xt8m8K6L",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WJoMSgs5",
+      "target": "https://nicholascornia89.github.io/faam/entity/LQkGBRer",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WJoMSgs5",
+      "target": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WJoMSgs5",
+      "target": "https://nicholascornia89.github.io/faam/entity/Xt8m8K6L",
+      "property": "contributor"
+    }
+  ]
+}

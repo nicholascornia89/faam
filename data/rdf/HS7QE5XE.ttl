@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HS7QE5XE-2oSBHHaDr3pR a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1916" ;
+    rdf:object faam:UnrnLejN ;
+    rdf:predicate <> ;
+    rdf:subject faam:HS7QE5XE .
+
+faam:HS7QE5XE-Fpb2K2RWbnhx a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:HS7QE5XE .
+
+faam:HS7QE5XE a rdfs:Resource ;
+    rdfs:label "Fantasia: voor Viola met klavier" ;
+    <> faam:DDH7fEFM,
+        faam:UnrnLejN ;
+    bf:PublisherNumber "15992333",
+        "30149820057906",
+        "KCA-030902126942" ;
+    bf:ShelfMark "MM-SA-DEBOE-fanta-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:3TH8dCwg,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:GepDoTXn,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:K9mQeF4d,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6722793/N> .
+

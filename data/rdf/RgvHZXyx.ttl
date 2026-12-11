@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RgvHZXyx-jE4tfeBHb79q a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:fY3iiCZh ;
+    rdf:predicate <> ;
+    rdf:subject faam:RgvHZXyx .
+
+faam:RgvHZXyx a rdfs:Resource ;
+    rdfs:label "Douze études caractéristiques de concert. Op. 2" ;
+    <> faam:fY3iiCZh ;
+    bf:Note "Resource available on IMSLP: https://imslp.org/wiki/12_%C3%89tudes_caract%C3%A9ristiques%2C_Op.2_(Henselt%2C_Adolf_von)" ;
+    bf:PublisherNumber "16005449",
+        "46297359504273",
+        "ORP-20143701p16" ;
+    bf:ShelfMark "KTS1 H.11.map.005" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22187> .
+

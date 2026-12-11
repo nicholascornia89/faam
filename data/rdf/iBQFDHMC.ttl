@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iBQFDHMC a rdfs:Resource ;
+    rdfs:label "Queen Elisabeth Music Chapel" ;
+    bf:PublisherNumber "78517944293179" ;
+    dc:description "Belgian music chapel" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Chapelle Musicale Reine Élisabeth",
+        "Muziekkapel Koningin Elisabeth" ;
+    wdt:P17 faam:KgyiaBt3 .
+

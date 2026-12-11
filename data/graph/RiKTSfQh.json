@@ -1,0 +1,109 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "label": "Exultate Deo, IGP 125",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "label": "Giovanni Pierluigi da Palestrina",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "label": "motet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mK2saWSr",
+      "label": "Charles Bordes",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ivLCrpn3",
+      "label": "Franz Espagne",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/muPeVVwX",
+      "label": "Theodor de Witt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "label": "Sammlung ausgezeichneter Kompositionen für die Kirche",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "label": "ANTHOLOGIE DES MAITRES RELIGIEUX PRIMITIFS DES. . Livre des Motets. 1. Année -1893",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "target": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "target": "https://nicholascornia89.github.io/faam/entity/mK2saWSr",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "target": "https://nicholascornia89.github.io/faam/entity/muPeVVwX",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "target": "https://nicholascornia89.github.io/faam/entity/ivLCrpn3",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/RiKTSfQh",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/S5RFKHbT",
+      "target": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/mK2saWSr",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGrwmsQj",
+      "target": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "property": "contributor"
+    }
+  ]
+}

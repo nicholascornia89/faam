@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Rb5yhFaJ-DEhybwbdWNZ9 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1842-12-24" ;
+    rdf:object faam:NwoWGVoL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rb5yhFaJ ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Rb5yhFaJ-GcyGrNgDygvx a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rb5yhFaJ .
+
+faam:Rb5yhFaJ-SVqD3jEJqGjR a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:iV4jFpzQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rb5yhFaJ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Rb5yhFaJ a rdfs:Resource ;
+    rdfs:label "Concerto : pour le violon Avec Accompagnement de 2 Violons, Alto, Flûte, 2 Hautbois, 2 Clarinettes, 2 cors, 2 Bassons, 2 trompettes, Timballe, Violoncelle et Basse : Op. 61" ;
+    <> faam:NwoWGVoL,
+        faam:TZfafBBe,
+        faam:iV4jFpzQ ;
+    bf:PublisherNumber "15992618",
+        "46096818025486",
+        "KCG-000333156" ;
+    bf:ShelfMark "B-40" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:QiWWZd7N ;
+    ns1:editiorial_annotation faam:gb6MiJbD ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:E4rhHet3,
+        faam:JwqBvu9Z,
+        faam:TUdHPWU8,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:m9rNaSAR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000333156> .
+

@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BF3ukx2D a rdfs:Resource ;
+    rdfs:label "glissando" ;
+    bf:PublisherNumber "15992169",
+        "18041079254645" ;
+    ns1:musical_parameter faam:2kxvrpzm,
+        faam:4AMPVsN8 ;
+    dc:description "glide from one pitch to another" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:oMERLdSN ;
+    wdt:P279 faam:93GDD9ND ;
+    wdt:P31 faam:6m3ZbnrF,
+        faam:fxtj72S3 .
+

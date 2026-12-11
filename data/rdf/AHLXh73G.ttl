@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AHLXh73G a rdfs:Resource ;
+    rdfs:label "Giovanni Maria Nanino" ;
+    bf:PublisherNumber "15996246",
+        "16164770474177" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:3rzdvLHA,
+        faam:nHfR4BAi ;
+    schema:birthDate "1544-01-01" ;
+    schema:birthPlace faam:CgnX9ayQ ;
+    schema:deathDate "1607-03-11" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq .
+

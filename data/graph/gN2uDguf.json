@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gN2uDguf",
+      "label": "Ohio State University Libraries",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UEnzixqE",
+      "label": "Columbus",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3S5K8umC",
+      "label": "The Principles of singing : a practical guide for vocalists and teachers, with vocal exercises / by Albert B. Bach",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "label": "United States of America",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gN2uDguf",
+      "target": "https://nicholascornia89.github.io/faam/entity/UEnzixqE",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gN2uDguf",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3S5K8umC",
+      "target": "https://nicholascornia89.github.io/faam/entity/gN2uDguf",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UEnzixqE",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    }
+  ]
+}

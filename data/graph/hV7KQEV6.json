@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hV7KQEV6",
+      "label": "De Standaard",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/U2NEfkwu",
+      "label": "Lodewijk Ontrop",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LLig8HvV",
+      "label": "Dilbeek",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "label": "Belgium",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hV7KQEV6",
+      "target": "https://nicholascornia89.github.io/faam/entity/LLig8HvV",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hV7KQEV6",
+      "target": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/U2NEfkwu",
+      "target": "https://nicholascornia89.github.io/faam/entity/hV7KQEV6",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/U2NEfkwu",
+      "target": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LLig8HvV",
+      "target": "https://nicholascornia89.github.io/faam/entity/KgyiaBt3",
+      "property": "country"
+    }
+  ]
+}

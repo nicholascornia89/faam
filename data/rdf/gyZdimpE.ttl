@@ -1,0 +1,74 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gyZdimpE-2CDtzSJ9BTjb a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:gyZdimpE .
+
+faam:gyZdimpE-Eh6wD2eBKkMu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:gyZdimpE .
+
+faam:gyZdimpE-iDd4rbrkWTcS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1863" ;
+    rdf:object faam:AUMMWhZm ;
+    rdf:predicate <> ;
+    rdf:subject faam:gyZdimpE ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:gyZdimpE-nNPCsd8EYQRc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1891" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:gyZdimpE ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:gyZdimpE a rdfs:Resource ;
+    rdfs:label "Kantate Nr. 60. O Ewigkeit, du Donnerwort" ;
+    <> faam:AUMMWhZm,
+        faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:LQND7DE7 ;
+    bf:PublisherNumber "15992777",
+        "76191438803892",
+        "ORP-20140284b" ;
+    bf:ShelfMark "KTS1 C2.60 Map.021b" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:aqYPswpD ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:eSzqVmee ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:NRsZG792,
+        faam:S8SxfonU,
+        faam:aAsRZoVk,
+        faam:bTYqbr5b,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:LmDaVvmF,
+        faam:QELJUJBf,
+        faam:WiBZjkbR,
+        faam:ZMpsLcpT,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://www.cageweb.be/catalog/orp01:000004922> .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZQSVUDec a rdfs:Resource ;
+    rdfs:label "Robert Bremner" ;
+    bf:PublisherNumber "15996202",
+        "61371074602699" ;
+    dc:description "British music publisher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Robert Brymer" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1713-09-09" ;
+    schema:deathDate "1789-05-12" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:L7DPWnnr,
+        faam:Q84RFgum,
+        faam:me4GX7oo .
+

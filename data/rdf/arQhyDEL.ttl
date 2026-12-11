@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:arQhyDEL a rdfs:Resource ;
+    rdfs:label "St Mark's Basilica" ;
+    bf:PublisherNumber "64216608381477" ;
+    dc:description "church in Venice, Italy" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Basilica San Marco",
+        "Basilica di San Marco",
+        "Patriarchal Cathedral Basilica of Saint Mark",
+        "Saint Mark's Basilica",
+        "Saint Marks Basilica",
+        "St Marks Basilica",
+        "St. Mark's Basilica",
+        "St. Marks Basilica",
+        "The Patriarchal Cathedral Basilica of Saint Mark" ;
+    wdt:P17 faam:fj46nffV .
+

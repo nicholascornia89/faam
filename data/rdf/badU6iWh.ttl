@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:badU6iWh a rdfs:Resource ;
+    rdfs:label "Raoul Laparra" ;
+    bf:PublisherNumber "16005357",
+        "65630438137725" ;
+    dc:description "French composer (1876–1943)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Raoul Louis-Felix-Émile-Marie Laparra" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:GsCCwH8o,
+        faam:S8cQ5LB8 ;
+    schema:birthDate "1876-05-13" ;
+    schema:birthPlace faam:8id9Fcsj ;
+    schema:deathDate "1943-04-04" ;
+    schema:deathPlace faam:2YnHSTKN,
+        faam:cUWLRRms ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:BJqUa5Kf .
+

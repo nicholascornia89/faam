@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GDpGVns7 a rdfs:Resource ;
+    rdfs:label "Philippe de Monte" ;
+    bf:PublisherNumber "15996171",
+        "27773656589042" ;
+    dc:description "Flemish musician and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Filip de Monte",
+        "Philipp de Mons",
+        "Philippus de Monte" ;
+    wdt:P108 faam:PuXct9sz ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1521" ;
+    schema:birthPlace faam:nE25pYEt ;
+    schema:deathDate "1603-07-04" ;
+    schema:deathPlace faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:bX2aWAhB ;
+    schema:nationality faam:5H75H4AJ .
+

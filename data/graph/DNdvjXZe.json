@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DNdvjXZe",
+      "label": "necked, flat-backed, plucked lutes",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jEHMuHtj",
+      "label": "vihuela",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QE66HesX",
+      "label": "guitar",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jEHMuHtj",
+      "target": "https://nicholascornia89.github.io/faam/entity/DNdvjXZe",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QE66HesX",
+      "target": "https://nicholascornia89.github.io/faam/entity/DNdvjXZe",
+      "property": "subclass_of"
+    }
+  ]
+}

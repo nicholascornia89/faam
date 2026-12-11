@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Zu83hTYV",
+      "label": "Glasgow",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "label": "United Kingdom",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Xqd8kuF3",
+      "label": "Eugen d'Albert",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Zu83hTYV",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xqd8kuF3",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zu83hTYV",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xqd8kuF3",
+      "target": "https://nicholascornia89.github.io/faam/entity/KmPGztnu",
+      "property": "nationality"
+    }
+  ]
+}

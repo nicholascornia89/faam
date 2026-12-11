@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nhPsm7TZ a rdfs:Resource ;
+    rdfs:label "Giuseppe Verdi" ;
+    bf:PublisherNumber "15995972",
+        "87366211901449" ;
+    dc:description "Italian opera composer (1813–1901)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giuseppe Fortunino Francesco Verdi",
+        "Verdi" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:TGu5LbY7,
+        faam:biGnSXZs ;
+    schema:birthDate "1813-04-10" ;
+    schema:birthPlace faam:TLBzhp5W,
+        faam:fj46nffV ;
+    schema:deathDate "1901-01-27" ;
+    schema:deathPlace faam:CBAqGowo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:7gohDEi3,
+        faam:TDF2knmi,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:kd7Eo5ct .
+

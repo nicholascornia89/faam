@@ -1,0 +1,80 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4DUXUR2w-3YEPGHAA7QsG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kCr22AfX ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
+
+faam:4DUXUR2w-CwtbyLv2jogy a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:PNsdjaKx ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:4DUXUR2w-J2A72AnDDMCk a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Zh2b6vBQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
+
+faam:4DUXUR2w-J98jvoVRze27 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kv4NyzvW ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
+
+faam:4DUXUR2w-JpNg7vR8R8rr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FzuLDZCr ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
+
+faam:4DUXUR2w-fUrKhaVTWKZZ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Z4Mej9De ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w ;
+    wdt:P131 faam:AkFJMLpt .
+
+faam:4DUXUR2w a rdfs:Resource ;
+    rdfs:label "ECRIN DES JEUNES FLUTISTES: trois airs variés sur des motifs de Donizetti, Mercadante, Bellini, pour flûte et piano/par Berbiguier [et A. Miné ?]." ;
+    <> faam:FzuLDZCr,
+        faam:PNsdjaKx,
+        faam:Z4Mej9De,
+        faam:Zh2b6vBQ,
+        faam:kCr22AfX,
+        faam:kv4NyzvW ;
+    bf:PublisherNumber "15992751",
+        "4303010913434",
+        "KCG-000334244" ;
+    bf:ShelfMark "A1461 (11);A1461 (BIS23)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:D6RjeTWv,
+        faam:hJoKsjEm,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:NkfcVjHM,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334244> .
+

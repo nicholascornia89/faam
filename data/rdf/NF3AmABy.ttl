@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NF3AmABy a rdfs:Resource ;
+    rdfs:label "Jacques De Broeck" ;
+    bf:PublisherNumber "16005214",
+        "39544497808021" ;
+    dc:description "Belgian composer (1828-1869)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jacques de Broeck" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1828-12-21" ;
+    schema:birthPlace faam:eS93EBjb ;
+    schema:deathDate "1869-02-06" ;
+    schema:deathPlace faam:eS93EBjb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XoovAvRj",
+      "label": "Musikverlag August Cranz",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/P3PA2yD6",
+      "label": "Miserere : (Psalm 50) ; für Doppelchor u. Soli ; op. 26",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HmGw8E8i",
+      "label": "music publishing company",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "label": "publisher",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XoovAvRj",
+      "target": "https://nicholascornia89.github.io/faam/entity/HmGw8E8i",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XoovAvRj",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/P3PA2yD6",
+      "target": "https://nicholascornia89.github.io/faam/entity/XoovAvRj",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/P3PA2yD6",
+      "target": "https://nicholascornia89.github.io/faam/entity/7tdgMgre",
+      "property": "contributor"
+    }
+  ]
+}

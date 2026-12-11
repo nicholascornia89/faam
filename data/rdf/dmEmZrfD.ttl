@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dmEmZrfD a rdfs:Resource ;
+    rdfs:label "Georges Haakman" ;
+    bf:PublisherNumber "16002641",
+        "69903839605244" ;
+    dc:description "Belgian composer and virtuoso pianist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Fréderic Georges Haakman" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1863" ;
+    schema:deathDate "1921" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:KgyiaBt3 .
+

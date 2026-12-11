@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:Mr4ByBuL a rdfs:Resource ;
+    rdfs:label "wind music" ;
+    bf:PublisherNumber "15990606",
+        "38790590444523" ;
+    dc:description "music written for wind instruments, including brass or woodwinds" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "brass & woodwinds",
+        "brass instrument music",
+        "brass music",
+        "brasswind music",
+        "wind band music",
+        "wind ensemble music",
+        "wind instrument music",
+        "woodwind music" .
+

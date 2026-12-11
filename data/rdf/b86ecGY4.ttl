@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:b86ecGY4 a rdfs:Resource ;
+    rdfs:label "Eugeen van Oye" ;
+    bf:PublisherNumber "16002820",
+        "64720189086887" ;
+    dc:description "Belgian doctor, writer, poet and publicist (1840-1926)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Eugeen Van Oye",
+        "Eugenius Josephus Marie van Oye",
+        "Eugène Van Oye" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:2wh72T2v,
+        faam:9U8LuxuX,
+        faam:KcPMsWh8 ;
+    wdt:P737 faam:Rz4AdCV3 ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1840-06-03" ;
+    schema:birthPlace faam:NQxGwfmZ ;
+    schema:deathDate "1926-06-04" ;
+    schema:deathPlace faam:RmK6m9pk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:fKBqCJio ;
+    schema:nationality faam:KgyiaBt3 .
+

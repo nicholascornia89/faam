@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7FTvdvo6 a rdfs:Resource ;
+    rdfs:label "Karl Davydov" ;
+    bf:PublisherNumber "10235939146951",
+        "16002372" ;
+    dc:description "Russian composer (1838–1889)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carl Davidoff",
+        "Karl Yulievich Davydov" ;
+    wdt:P108 faam:PBdH8TpS,
+        faam:VwZmF2Uv ;
+    wdt:P1303 faam:2nFJpnZ8,
+        faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:CNca7fBj,
+        faam:PBdH8TpS ;
+    wdt:P737 faam:FRvAKw75 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1838-03-03" ;
+    schema:birthPlace faam:Y59WH8ZP ;
+    schema:deathDate "1889-02-14" ;
+    schema:deathPlace faam:diUttN86 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:DEbEnXwM .
+

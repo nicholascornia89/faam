@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Mp2i2a2Q a rdfs:Resource ;
+    rdfs:label "Jacques Arcadelt" ;
+    bf:PublisherNumber "15996213",
+        "38721111288151" ;
+    dc:description "Netherlandish composer of the Renaissance" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jacques Arcadet",
+        "Jacques Archadelt",
+        "Jakob o Jacques Arcadelt" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1507-08-10" ;
+    schema:birthPlace faam:FJq4fJxc ;
+    schema:deathDate "1568-10-14" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:2E2PNYtF,
+        faam:5aTYuVxp ;
+    schema:nationality faam:eYiHyUu4 .
+

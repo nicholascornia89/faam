@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2B2JYjiN-AvgSDMEWiyGX a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bP49uHni ;
+    rdf:predicate <> ;
+    rdf:subject faam:2B2JYjiN .
+
+faam:2B2JYjiN a rdfs:Resource ;
+    rdfs:label "Symphonie (Es dur)" ;
+    <> faam:bP49uHni ;
+    bf:PublisherNumber "16005382",
+        "308842612556",
+        "ORP-20143703p23" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fygECL6d ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

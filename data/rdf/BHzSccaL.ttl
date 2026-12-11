@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BHzSccaL a rdfs:Resource ;
+    rdfs:label "George Frideric Handel" ;
+    bf:PublisherNumber "15995683",
+        "18142478655558" ;
+    dc:description "German-British Baroque composer (1685–1759)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "G. F. Handel",
+        "G. F. Händel",
+        "Georg Friedrich Händel",
+        "George Frederick Handel",
+        "George Frideric",
+        "Handel",
+        "Händel" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:HcmSE474,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:XMg9KkQJ ;
+    wdt:P737 faam:9SNg4hjN ;
+    schema:birthDate "1685-02-23" ;
+    schema:birthPlace faam:WeaEEeU5 ;
+    schema:deathDate "1759-04-14" ;
+    schema:deathPlace faam:7jcLcbUX,
+        faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:7yireTj5,
+        faam:9CVVGZdo,
+        faam:Gmyihe9r,
+        faam:XWcaJQty,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:2dtMESSn,
+        faam:TUxGjWrn,
+        faam:bXZtPe5G .
+

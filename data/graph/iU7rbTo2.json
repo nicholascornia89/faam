@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iU7rbTo2",
+      "label": "Allegro con fuoco",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FruzaB3V",
+      "label": "Allegro con fuoco",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WgWRP5cq",
+      "label": "organ music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8LeEsWRQ",
+      "label": "Allegro con fuoco",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "label": "August De Boeck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iU7rbTo2",
+      "target": "https://nicholascornia89.github.io/faam/entity/WgWRP5cq",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iU7rbTo2",
+      "target": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FruzaB3V",
+      "target": "https://nicholascornia89.github.io/faam/entity/iU7rbTo2",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8LeEsWRQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/iU7rbTo2",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FruzaB3V",
+      "target": "https://nicholascornia89.github.io/faam/entity/WgWRP5cq",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FruzaB3V",
+      "target": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8LeEsWRQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/WgWRP5cq",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8LeEsWRQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/UnrnLejN",
+      "property": "contributor"
+    }
+  ]
+}

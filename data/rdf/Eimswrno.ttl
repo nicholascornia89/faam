@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:Eimswrno-nCpp7zZK3YPH a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:Eimswrno .
+
+faam:Eimswrno a rdfs:Resource ;
+    rdfs:label "Offertoire : orgue ou harmonium" ;
+    <> faam:AedSA8fV ;
+    bf:PublisherNumber "15992312",
+        "24857027784510",
+        "KCA-030902593638" ;
+    bf:ShelfMark "MM-MS-WAMBA-offerto-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:H9peVKU2,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13152649/N> .
+

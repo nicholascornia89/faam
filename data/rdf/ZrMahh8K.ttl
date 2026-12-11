@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZrMahh8K a rdfs:Resource ;
+    rdfs:label "Nicolas Dalayrac" ;
+    bf:PublisherNumber "15996181",
+        "62259829047647" ;
+    dc:description "French musician and composer of comic operas (Muret 1753 - Paris 1809)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nicolas Alayrac",
+        "Nicolas d'Alayrac" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1753-06-08" ;
+    schema:birthPlace faam:EsKaWDS4 ;
+    schema:deathDate "1809-11-27" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:VVp4w8zT,
+        faam:cuxAGzGF ;
+    schema:nationality faam:BJqUa5Kf .
+

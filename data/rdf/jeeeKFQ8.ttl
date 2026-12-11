@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jeeeKFQ8 a rdfs:Resource ;
+    rdfs:label "Stanisław Moniuszko" ;
+    bf:PublisherNumber "81407513443743" ;
+    dc:description "Polish composer (1819–1872)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:23RU8kQt ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Y62HourG ;
+    wdt:P737 faam:JEMy3q2H,
+        faam:KfLN7gjL,
+        faam:LFzQn7oX ;
+    schema:birthDate "1819-05-05" ;
+    schema:birthPlace faam:dhJ9DysL ;
+    schema:deathDate "1872-04-04",
+        "1872-06-04" ;
+    schema:deathPlace faam:44272D3z ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:c5ZKjhf7 ;
+    schema:nationality faam:CGf6bUWt,
+        faam:DEbEnXwM .
+

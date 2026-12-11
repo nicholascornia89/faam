@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TtcwU9bJ",
+      "label": "Hlahol Prague",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "label": "Czech Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MVSxrEBT",
+      "label": "Bedřich Smetana",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "label": "Prague",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TtcwU9bJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TtcwU9bJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MVSxrEBT",
+      "target": "https://nicholascornia89.github.io/faam/entity/TtcwU9bJ",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MVSxrEBT",
+      "target": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iR3nZ9nb",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MuyMJDyz-CLMiAX5jtaKf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:KpakAMdR ;
+    rdf:predicate <> ;
+    rdf:subject faam:MuyMJDyz .
+
+faam:MuyMJDyz-Dk4PAwtCcbnz a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:MuyMJDyz .
+
+faam:MuyMJDyz-TkMmo5jEzsJL a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1920" ;
+    rdf:object faam:VMT5R4Gp ;
+    rdf:predicate <> ;
+    rdf:subject faam:MuyMJDyz ;
+    wdt:P131 faam:96rVh94r .
+
+faam:MuyMJDyz a rdfs:Resource ;
+    rdfs:label "Short festival Te Deum : for chorus and orchestra" ;
+    <> faam:DDH7fEFM,
+        faam:KpakAMdR,
+        faam:VMT5R4Gp ;
+    bf:PublisherNumber "15992273",
+        "38925467809538",
+        "KCA-030904711568" ;
+    bf:ShelfMark "MM-KM-HOLST-shortfe-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:PR5nAnkz ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:TLaaNgbw,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:YVdQHjKd ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15305966/N> .
+

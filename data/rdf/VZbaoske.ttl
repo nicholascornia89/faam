@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VZbaoske a rdfs:Resource ;
+    rdfs:label "Omer Létourneau" ;
+    bf:PublisherNumber "53865624306159" ;
+    dc:description "Canadian musician (1891-1983)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Omer Letourneau" ;
+    wdt:P108 faam:LQirCjAD ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2VRsSiFS,
+        faam:5Dh2cbYz,
+        faam:5rZmZPuR,
+        faam:CWqhNLeg,
+        faam:YbVtaBnQ,
+        faam:ihoN4CLP ;
+    schema:birthDate "1891-03-13" ;
+    schema:birthPlace faam:CziiZSde ;
+    schema:deathDate "1983-08-14" ;
+    schema:deathPlace faam:CziiZSde ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:MwhmFC4w,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:cLTo9Vvg .
+

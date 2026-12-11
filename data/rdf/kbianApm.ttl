@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kbianApm a rdfs:Resource ;
+    rdfs:label "Katechismus des Generalbass-Spiels 〈Harmonie-Übungen am Klavier〉 von Hugo Riemann" ;
+    bf:PublisherNumber "16004209",
+        "83261891124784",
+        "BSB-991131830199707356" ;
+    bf:ShelfMark "B.Sandb. 611" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11557012/manifest> ;
+    wdt:P870 faam:L9szjsBt ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11557012> .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D8BY5mjV a rdfs:Resource ;
+    rdfs:label "Stephen Heller" ;
+    bf:PublisherNumber "16005269",
+        "21715383714810" ;
+    dc:description "Classical pianist and composer (1813–1888)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Jk8XEGH5,
+        faam:jm4QpjVW ;
+    schema:birthDate "1813-05-15" ;
+    schema:birthPlace faam:ChYvViUD ;
+    schema:deathDate "1888-01-14" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM ;
+    schema:nationality faam:3U7ywGMJ,
+        faam:BJqUa5Kf .
+

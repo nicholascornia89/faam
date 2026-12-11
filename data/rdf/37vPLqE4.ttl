@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:37vPLqE4-2xLGTyCNWJkx a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:37vPLqE4 .
+
+faam:37vPLqE4-ntryAD8swiNb a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:CieeeqL8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:37vPLqE4 .
+
+faam:37vPLqE4 a rdfs:Resource ;
+    rdfs:label "Les Bonnes traditions du pianiste. Deuxième volume Les Bonnes traditions du pianiste. Deuxième volume" ;
+    <> faam:CieeeqL8,
+        faam:GecAsFfL ;
+    bf:PublisherNumber "16004007",
+        "2157892879286",
+        "BNF-44229251d" ;
+    bf:ShelfMark "VM7-2307 (2)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:QGRAMUu8,
+        faam:eSzqVmee,
+        faam:hJoKsjEm,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k11633179/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb44229251d> .
+

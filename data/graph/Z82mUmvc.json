@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z82mUmvc",
+      "label": "novelist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Q2RWCMd8",
+      "label": "Umberto Eco",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mwTt9mNa",
+      "label": "Sophie Gay",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bKr8ng86",
+      "label": "Jean Jacques Rousseau",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Q2RWCMd8",
+      "target": "https://nicholascornia89.github.io/faam/entity/Z82mUmvc",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mwTt9mNa",
+      "target": "https://nicholascornia89.github.io/faam/entity/Z82mUmvc",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bKr8ng86",
+      "target": "https://nicholascornia89.github.io/faam/entity/Z82mUmvc",
+      "property": "occupation"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VWxfQNha-Ssubjnw8Woxu a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:mNynReve ;
+    rdf:predicate <> ;
+    rdf:subject faam:VWxfQNha ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:VWxfQNha-VqhCfpXwgQWH a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FKvvzr9a ;
+    rdf:predicate <> ;
+    rdf:subject faam:VWxfQNha .
+
+faam:VWxfQNha-ZhZLcExPLRKN a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1852" ;
+    rdf:object faam:5q9U4tL9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:VWxfQNha ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:VWxfQNha a rdfs:Resource ;
+    rdfs:label "Théories complètes du chant / par M. Stéphen de La Madelaine..." ;
+    <> faam:5q9U4tL9,
+        faam:FKvvzr9a,
+        faam:mNynReve ;
+    bf:PublisherNumber "16005032",
+        "53775418923779",
+        "BNF-324059706" ;
+    bf:ShelfMark "V-43585" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:2qoBxv5j ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9671390z/manifest.json> ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb324059706> .
+

@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4grk3KZ5 a rdfs:Resource ;
+    rdfs:label "Julius Stockhausens Gesangs-Methode" ;
+    bf:PublisherNumber "16004210",
+        "5242384794822",
+        "BSB-991075924329707356" ;
+    bf:ShelfMark "4 B.Sandb. 69" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11472461/manifest> ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11472461> .
+

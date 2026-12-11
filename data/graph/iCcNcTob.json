@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iCcNcTob",
+      "label": "Die Kunst der Fuge",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YLBjfZTJ",
+      "label": "fugue",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "label": "music education",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "label": "Johann Sebastian Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jm4QpjVW",
+      "label": "Carl Czerny",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hm7SbQfi",
+      "label": "Die Kunst der Fuge = The art of fugue = L' art de la fugue",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iCcNcTob",
+      "target": "https://nicholascornia89.github.io/faam/entity/YLBjfZTJ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iCcNcTob",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iCcNcTob",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iCcNcTob",
+      "target": "https://nicholascornia89.github.io/faam/entity/jm4QpjVW",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hm7SbQfi",
+      "target": "https://nicholascornia89.github.io/faam/entity/iCcNcTob",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hm7SbQfi",
+      "target": "https://nicholascornia89.github.io/faam/entity/YLBjfZTJ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hm7SbQfi",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hm7SbQfi",
+      "target": "https://nicholascornia89.github.io/faam/entity/jm4QpjVW",
+      "property": "contributor"
+    }
+  ]
+}

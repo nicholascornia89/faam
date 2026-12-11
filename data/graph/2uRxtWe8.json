@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2uRxtWe8",
+      "label": "Kublov",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "label": "Czech Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8JLPxkCB",
+      "label": "Josef Leopold Zvonař",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2uRxtWe8",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8JLPxkCB",
+      "target": "https://nicholascornia89.github.io/faam/entity/2uRxtWe8",
+      "property": "place_of_birth"
+    }
+  ]
+}

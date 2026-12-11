@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mQyL4vmZ a rdfs:Resource ;
+    rdfs:label "Gaetano Greco" ;
+    bf:PublisherNumber "84848397659746" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Gaetano Grieco" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2CQaXKRd,
+        faam:L9zL3pVA ;
+    schema:birthDate "1657-01-01" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1728-01-01" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:ZxQvWKbx .
+

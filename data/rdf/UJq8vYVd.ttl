@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UJq8vYVd a rdfs:Resource ;
+    rdfs:label "Franz Xaver Witt" ;
+    bf:PublisherNumber "15996151",
+        "51404430570767" ;
+    dc:description "German Catholic priest, church musician and composer (1834–1888)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1834-02-09" ;
+    schema:birthPlace faam:HXkgv2HT ;
+    schema:deathDate "1888-12-02" ;
+    schema:deathPlace faam:nN8Xvyro ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:44m57Ax2,
+        faam:5aTYuVxp,
+        faam:eUa7qYMN,
+        faam:kdzVcbUL ;
+    schema:nationality faam:ksU5GpVW .
+

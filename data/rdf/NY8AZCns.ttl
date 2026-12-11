@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NY8AZCns a rdfs:Resource ;
+    rdfs:label "Charles Van den Borren" ;
+    bf:PublisherNumber "16005640",
+        "40130543657710" ;
+    dc:description "Belgian university professor, librarian, musicologist and music historian (1874–1966)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:GDp3g8Qs ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:jq6qS77b ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1874-11-17" ;
+    schema:birthPlace faam:XsjPV59x ;
+    schema:deathDate "1966-01-14" ;
+    schema:deathPlace faam:NWerpCFb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:XWcaJQty,
+        faam:avB62pGy,
+        faam:kKY7zLoa ;
+    schema:nationality faam:KgyiaBt3 .
+

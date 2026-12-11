@@ -1,0 +1,61 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/f3UjbHXn",
+      "label": "Struensée",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DfHHYDni",
+      "label": "Anton Bernhard Fürstenau",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9pjEsA6m",
+      "label": "Giacomo Meyerbeer",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JbE9VQs8",
+      "label": "Les Délices de l'Opéra",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f3UjbHXn",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f3UjbHXn",
+      "target": "https://nicholascornia89.github.io/faam/entity/9pjEsA6m",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f3UjbHXn",
+      "target": "https://nicholascornia89.github.io/faam/entity/DfHHYDni",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JbE9VQs8",
+      "target": "https://nicholascornia89.github.io/faam/entity/f3UjbHXn",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JbE9VQs8",
+      "target": "https://nicholascornia89.github.io/faam/entity/DfHHYDni",
+      "property": "creator"
+    }
+  ]
+}

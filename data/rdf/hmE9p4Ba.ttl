@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hmE9p4Ba-FiokFW47i7sb a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:hmE9p4Ba ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:hmE9p4Ba-fAFTmRV8qDUG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:hmE9p4Ba .
+
+faam:hmE9p4Ba-mRawEKRLQXH6 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:hmE9p4Ba ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:hmE9p4Ba-mfMMWZJVeDoj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:hmE9p4Ba ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:hmE9p4Ba a rdfs:Resource ;
+    rdfs:label "Symphonisch Gedicht : voor Flute en Orchestra" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:Ta5ni5cL,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992564",
+        "77723052188846",
+        "KCG-000745286" ;
+    bf:ShelfMark "A-1041" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:KpDFWMKA ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:EqtAuzbH,
+        faam:kxAqh9HR ;
+    ns1:handwritten_annotation faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:TUdHPWU8,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:2uZm833M,
+        faam:QapAmARZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000745286> .
+

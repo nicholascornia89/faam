@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3jCeVXeu-eE6Z4JtUrXCF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1839" ;
+    rdf:object faam:Qpi4vWw7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:3jCeVXeu ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3jCeVXeu-jiENH6Jvc24x a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Xt8m8K6L ;
+    rdf:predicate <> ;
+    rdf:subject faam:3jCeVXeu .
+
+faam:3jCeVXeu a rdfs:Resource ;
+    rdfs:label "5me. Grand Solo : Pour le Flute avec Acct. de deux violons alto et basse ou Piano : Composé pour Les Concerts du Conservatoire : Op: 79." ;
+    <> faam:Qpi4vWw7,
+        faam:Xt8m8K6L ;
+    bf:PublisherNumber "15992780",
+        "3367453863543",
+        "KCG-000370132" ;
+    bf:ShelfMark "DS4645" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:2zrvDFGK ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:93GDD9ND,
+        faam:E4rhHet3,
+        faam:amkJ6EBs,
+        faam:j3tnVzW5,
+        faam:jLreunkg,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:NdA6Fzv9,
+        faam:QHAoKPG8 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000370132> .
+

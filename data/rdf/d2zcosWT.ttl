@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:d2zcosWT a rdfs:Resource ;
+    rdfs:label "Pate's Grammar School" ;
+    bf:PublisherNumber "16004801",
+        "68455474415488" ;
+    dc:description "school in Gloucestershire, UK" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Cheltenham Grammar School.",
+        "Pate's Grammar School for Girls" ;
+    wdt:P131 faam:WJtgze3w ;
+    wdt:P17 faam:KmPGztnu .
+

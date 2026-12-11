@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3BQ3EUi9-8tDaKM5XuEuX a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:JxQrznrh ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
+
+faam:3BQ3EUi9-Ai7qtrSX9xD2 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:dPpjet3b ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3BQ3EUi9-KwtJ9GeVzouE a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
+
+faam:3BQ3EUi9-Zi6DiYDVwEBE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:myeBxemb ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
+
+faam:3BQ3EUi9-bDSXd9xKp85a a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:exkHE6xt ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
+
+faam:3BQ3EUi9 a rdfs:Resource ;
+    rdfs:label "Faust, Opéra en 5 Actes, de Ch. Gounod" ;
+    <> faam:DDH7fEFM,
+        faam:JxQrznrh,
+        faam:dPpjet3b,
+        faam:exkHE6xt,
+        faam:myeBxemb ;
+    bf:PublisherNumber "16005367",
+        "2276815608766",
+        "ORP-20143703p8" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:EAHu7PDa ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

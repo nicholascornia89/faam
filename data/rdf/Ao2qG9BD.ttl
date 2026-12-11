@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ao2qG9BD a rdfs:Resource ;
+    rdfs:label "Niccolò Jommelli" ;
+    bf:PublisherNumber "15996133",
+        "17183018819765" ;
+    dc:description "Italian composer (1714–1774)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Niccolo Jommelli",
+        "Nicola Jacomelli",
+        "Nicolò Jommelli" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Eudbv49j,
+        faam:YhdECY6i,
+        faam:ZZJDssmU,
+        faam:f6SUUPFd,
+        faam:kMPwaVZk ;
+    schema:birthDate "1714-09-10" ;
+    schema:birthPlace faam:Z2dxktag ;
+    schema:deathDate "1774-08-25" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp ;
+    schema:nationality faam:ZxQvWKbx .
+

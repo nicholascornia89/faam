@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QGLAMynm a rdfs:Resource ;
+    rdfs:label "David Popper" ;
+    bf:PublisherNumber "16002392",
+        "43498813716679" ;
+    dc:description "Bohemian cellist and composer (1843–1913)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:2uQxpj2D,
+        faam:NCABARog ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:NCABARog ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1843-06-16" ;
+    schema:birthPlace faam:iR3nZ9nb ;
+    schema:deathDate "1913-08-07" ;
+    schema:deathPlace faam:7ghwQt8T ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7 ;
+    schema:nationality faam:3U7ywGMJ,
+        faam:WXHANYCp,
+        faam:hzMpSFge .
+

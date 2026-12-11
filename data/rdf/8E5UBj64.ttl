@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8E5UBj64 a rdfs:Resource ;
+    rdfs:label "Issay Barmas" ;
+    bf:PublisherNumber "12143023658519",
+        "16002781" ;
+    dc:description "Russian-German violinist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1872-05-01" ;
+    schema:birthPlace faam:H7nvfFpC ;
+    schema:deathDate "1946-07-03" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:L7DPWnnr ;
+    schema:nationality faam:3iEGZFo6 .
+

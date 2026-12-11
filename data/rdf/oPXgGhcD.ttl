@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oPXgGhcD a rdfs:Resource ;
+    rdfs:label "Anton Schindler" ;
+    bf:PublisherNumber "88708465504967" ;
+    dc:description "Associate, secretary, and early biographer of Ludwig van Beethoven (1795-1864)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Anton Felix Schindler" ;
+    wdt:P108 faam:jvy73i8J ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:LKYUjWFc ;
+    schema:birthDate "1795-06-13" ;
+    schema:birthPlace faam:j9jX3nnv ;
+    schema:deathDate "1864-01-16" ;
+    schema:deathPlace faam:8nk32eRL ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:HiywuUEM,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:YrCfZ8vh,
+        faam:jdtaivHs,
+        faam:kKY7zLoa ;
+    schema:nationality faam:PYaeFADo .
+

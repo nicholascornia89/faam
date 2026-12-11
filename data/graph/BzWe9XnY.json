@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BzWe9XnY",
+      "label": "Kungliga Hovkapellet",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YrXoha7y",
+      "label": "Ignaz Lachner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kjc6KBeH",
+      "label": "Bernhard Crusell",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3Ho9ctKq",
+      "label": "Sweden",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BzWe9XnY",
+      "target": "https://nicholascornia89.github.io/faam/entity/3Ho9ctKq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YrXoha7y",
+      "target": "https://nicholascornia89.github.io/faam/entity/BzWe9XnY",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kjc6KBeH",
+      "target": "https://nicholascornia89.github.io/faam/entity/BzWe9XnY",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kjc6KBeH",
+      "target": "https://nicholascornia89.github.io/faam/entity/3Ho9ctKq",
+      "property": "nationality"
+    }
+  ]
+}

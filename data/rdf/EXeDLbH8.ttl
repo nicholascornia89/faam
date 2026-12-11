@@ -1,0 +1,72 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EXeDLbH8-4NQQGcvYBY74 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:N5Hoh28Y ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXeDLbH8 .
+
+faam:EXeDLbH8-ArdFioBFZq3p a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:mK2saWSr ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXeDLbH8 .
+
+faam:EXeDLbH8-SR293hZ9EZmP a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:BpM59WrA ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXeDLbH8 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:EXeDLbH8-kSA8MDscESFZ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXeDLbH8 ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:EXeDLbH8-njfpmV6vr2wf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXeDLbH8 .
+
+faam:EXeDLbH8 a rdfs:Resource ;
+    rdfs:label "CANTATE N°45 : Es ist dir gesagt, Mensch, was gut ist" ;
+    <> faam:BpM59WrA,
+        faam:GecAsFfL,
+        faam:LQND7DE7,
+        faam:N5Hoh28Y,
+        faam:mK2saWSr ;
+    bf:PublisherNumber "15992687",
+        "24475147360152",
+        "KCG-000331832" ;
+    bf:ShelfMark "DS6000" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:Bp7CiVTB ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:AB4X4hGP,
+        faam:HKyA3Qzz,
+        faam:LtW88Gtx,
+        faam:aAsRZoVk,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QELJUJBf ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:4YzWbco5,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000331832> .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DdSTcXhZ a rdfs:Resource ;
+    rdfs:label "Eduard Mertke" ;
+    bf:PublisherNumber "16005733",
+        "22718958981268" ;
+    dc:description "Baltic German composer (1833-1895)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ed. Merkte",
+        "Eduard Merkte",
+        "Roman Eduard Salzger",
+        "Roman Salzger" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1833-06-17" ;
+    schema:deathDate "1895-09-25" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:DEbEnXwM .
+

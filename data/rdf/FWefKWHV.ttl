@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FWefKWHV-nH9XBndkCRiu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1891-09-03" ;
+    rdf:object faam:SVsbeyj2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:FWefKWHV ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:FWefKWHV a rdfs:Resource ;
+    rdfs:label "Andromeda" ;
+    <> faam:SVsbeyj2 ;
+    bf:PublisherNumber "15992298",
+        "26396022660705",
+        "KCA-030902126678" ;
+    bf:ShelfMark "MM-MS-VANDERM-androme-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7WfWytMV,
+        faam:7qCCArxX,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UMravioT,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Hp9W6GY6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:Q8MBQBw7,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6803135/N> .
+

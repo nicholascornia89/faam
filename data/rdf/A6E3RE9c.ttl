@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:A6E3RE9c a rdfs:Resource ;
+    rdfs:label "Wilhelm Popp" ;
+    bf:PublisherNumber "15783600894085",
+        "16005271" ;
+    dc:description "German composer and flutist." ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Guillaume Popp",
+        "Henry Alberti",
+        "Wilhelm Albrecht Otto Popp" ;
+    wdt:P1303 faam:AdNoqEfD ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1828-04-29" ;
+    schema:birthPlace faam:NMBgXeGD ;
+    schema:deathDate "1903-06-25" ;
+    schema:deathPlace faam:TrVTMFdZ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:RVTQxuie ;
+    schema:nationality faam:EQNMwrL9 .
+

@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TZ6pi5P5 a rdfs:Resource ;
+    rdfs:label "Philip Musard" ;
+    bf:PublisherNumber "15996073",
+        "49938526957485" ;
+    dc:description "French conductor and composer (1792–1859)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Napoléon Musard",
+        "Philippe Musard",
+        "Philippe Napoléon Musard" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1792-11-08" ;
+    schema:birthPlace faam:HMtn69hB ;
+    schema:deathDate "1859-03-30" ;
+    schema:deathPlace faam:MURquAr4 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:TDF2knmi,
+        faam:UiWvdwAG ;
+    schema:nationality faam:BJqUa5Kf .
+

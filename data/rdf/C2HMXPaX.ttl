@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:C2HMXPaX a rdfs:Resource ;
+    rdfs:label "François Benoist" ;
+    bf:PublisherNumber "16005782",
+        "19558206317483" ;
+    dc:description "French musician (1794–1878)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Françoise Benoist" ;
+    wdt:P108 faam:XED8Jehz ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ,
+        faam:nxwcCzVb ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:JpmcYb8F,
+        faam:NAViPikx,
+        faam:RREBMBQz ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1794-09-10" ;
+    schema:birthPlace faam:m8HbBvBb ;
+    schema:deathDate "1878-05-06" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

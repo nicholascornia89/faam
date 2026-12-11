@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4Z7hCist",
+      "label": "Violin Sonata in E minor, Op.2 No.8",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "label": "Ferdinand David",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SXL269YS",
+      "label": "Francesco Maria Veracini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/as8iFPEC",
+      "label": "Concert-Sonate für Violine mit beziffertem Bass",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4Z7hCist",
+      "target": "https://nicholascornia89.github.io/faam/entity/SXL269YS",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4Z7hCist",
+      "target": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/as8iFPEC",
+      "target": "https://nicholascornia89.github.io/faam/entity/4Z7hCist",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/as8iFPEC",
+      "target": "https://nicholascornia89.github.io/faam/entity/SXL269YS",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/as8iFPEC",
+      "target": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "property": "contributor"
+    }
+  ]
+}

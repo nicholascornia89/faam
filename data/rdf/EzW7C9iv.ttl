@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EzW7C9iv a rdfs:Resource ;
+    rdfs:label "Claude Debussy" ;
+    bf:PublisherNumber "15996102",
+        "25396272998866" ;
+    dc:description "French classical composer (1862–1918)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "A. Cl. Debussy",
+        "Achille Claude Debussy",
+        "Achille-Claude",
+        "Achille-Claude Debussy",
+        "C. Debussy",
+        "Claude Achille Debussy",
+        "Claude-Achille Debussy",
+        "Debussy" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:55e2GrNr,
+        faam:S8cQ5LB8 ;
+    schema:birthDate "1862-08-22" ;
+    schema:birthPlace faam:ZC3PyamC ;
+    schema:deathDate "1918-03-25" ;
+    schema:deathPlace faam:LpahSk8R ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:SQ6NrVPz,
+        faam:VgmrzfPM .
+

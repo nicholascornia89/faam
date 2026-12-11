@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QtWStRSk-BBRpodE3wFyG a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:QtWStRSk .
+
+faam:QtWStRSk-GgmRu2s5oLpd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FzuLDZCr ;
+    rdf:predicate <> ;
+    rdf:subject faam:QtWStRSk .
+
+faam:QtWStRSk-Rkd9ybaeihKs a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jtE66RbA ;
+    rdf:predicate <> ;
+    rdf:subject faam:QtWStRSk ;
+    wdt:P131 faam:G8KijfkK .
+
+faam:QtWStRSk-iQzMpBusArF7 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:QtWStRSk ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:QtWStRSk a rdfs:Resource ;
+    rdfs:label "Il Pirato : Ouverture à Grand Orchestre de l' Opéra" ;
+    <> faam:DDH7fEFM,
+        faam:FzuLDZCr,
+        faam:KW3RZcDp,
+        faam:jtE66RbA ;
+    bf:PublisherNumber "15992594",
+        "44739677270103",
+        "KCG-000333898" ;
+    bf:ShelfMark "II 170" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:Tsts8u6R ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:DT4vQExr,
+        faam:E4rhHet3,
+        faam:TK9UAG2p,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:GepDoTXn,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:XKwx4gZW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:FSQxW8Ft,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000333898> .
+

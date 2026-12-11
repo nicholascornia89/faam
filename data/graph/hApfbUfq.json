@@ -1,0 +1,146 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "label": "Australia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/i3TAbiBE",
+      "label": "Victoria",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "label": "Sydney",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "label": "Nellie Melba",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8fRMPni7",
+      "label": "Presbyterian Ladies' College",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "label": "National Library of Australia",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eEBUzcNC",
+      "label": "Richmond",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "label": "Canberra",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NashhWHM",
+      "label": "Melbourne",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "label": "Isaac Nathan",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/i3TAbiBE",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8fRMPni7",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eEBUzcNC",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NashhWHM",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/NashhWHM",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/eEBUzcNC",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/8fRMPni7",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8fRMPni7",
+      "target": "https://nicholascornia89.github.io/faam/entity/i3TAbiBE",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "target": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "property": "place_of_death"
+    }
+  ]
+}

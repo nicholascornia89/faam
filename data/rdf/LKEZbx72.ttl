@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:LKEZbx72 a rdfs:Resource ;
+    rdfs:label "method" ;
+    bf:PublisherNumber "16004360",
+        "35778748308522" ;
+    dc:description "music learning book; kind of textbook for a specified musical instrument or a selected problem of playing a certain instrument" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "instrument method",
+        "musical instrument method",
+        "tutor" .
+

@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JY3gWnbx-BnkooumHxZfX a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:JY3gWnbx .
+
+faam:JY3gWnbx-VFrFaFLYBajp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1919-08-30" ;
+    rdf:object faam:2Cu75SXC ;
+    rdf:predicate <> ;
+    rdf:subject faam:JY3gWnbx ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:JY3gWnbx-dQeg9mie8svc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1922" ;
+    rdf:object faam:TGoAww9C ;
+    rdf:predicate <> ;
+    rdf:subject faam:JY3gWnbx ;
+    wdt:P131 faam:Vg75jk9M .
+
+faam:JY3gWnbx a rdfs:Resource ;
+    rdfs:label "Melancholia" ;
+    <> faam:2Cu75SXC,
+        faam:DDH7fEFM,
+        faam:TGoAww9C ;
+    bf:PublisherNumber "15992409",
+        "32308261458948",
+        "KCA-030904518203" ;
+    bf:ShelfMark "MM-TP-MORTE-melanch-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:k6GNqQ5D,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:Jx8FMpyt,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x,
+        faam:KdGKqPWR,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6724541/N> .
+

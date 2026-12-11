@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dQdznAa8-8K5dCuXvDCov a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1954" ;
+    rdf:object faam:MjskrVov ;
+    rdf:predicate <> ;
+    rdf:subject faam:dQdznAa8 .
+
+faam:dQdznAa8-YUNfFG6tMKkr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:QwGYdnmk ;
+    rdf:predicate <> ;
+    rdf:subject faam:dQdznAa8 .
+
+faam:dQdznAa8-gsufJz5C6JLB a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:JboPBZot ;
+    rdf:predicate <> ;
+    rdf:subject faam:dQdznAa8 .
+
+faam:dQdznAa8 a rdfs:Resource ;
+    rdfs:label "Symphony No. 1, Movement I" ;
+    <> faam:JboPBZot,
+        faam:MjskrVov,
+        faam:QwGYdnmk ;
+    bf:PublisherNumber "16002383",
+        "69197592635598",
+        "WML-768157" ;
+    bf:ShelfMark "uu_mckay_asc" ;
+    bf:heldBy faam:Wdj3hQU8 ;
+    bf:instanceOf faam:8eTWk9sF ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:3TH8dCwg,
+        faam:7qCCArxX,
+        faam:E4rhHet3,
+        faam:Egi8dQkt,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:RkZNQ7Ju,
+        faam:SRaiiKJr,
+        faam:bTYqbr5b,
+        faam:cbi3YyeP,
+        faam:eSzqVmee,
+        faam:hChNthvw,
+        faam:m9rNaSAR,
+        faam:oCWmrh75 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://collections.lib.utah.edu/ark:/87278/s6k38r4r> .
+

@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jg3RV97U-HQSJE2QuA5KT a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:2piRAHqK ;
+    rdf:predicate <> ;
+    rdf:subject faam:Jg3RV97U .
+
+faam:Jg3RV97U-Hznq5g8PhomT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Jg3RV97U .
+
+faam:Jg3RV97U-avejBsAVn9Vh a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:S2cBi8P9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Jg3RV97U ;
+    wdt:P131 faam:C7kdb9pB .
+
+faam:Jg3RV97U a rdfs:Resource ;
+    rdfs:label "12 petits préludes : pour piano à 2 mains = 12 kleine preluden : voor piano met 2 handen" ;
+    <> faam:2piRAHqK,
+        faam:GecAsFfL,
+        faam:S2cBi8P9 ;
+    bf:PublisherNumber "15992665",
+        "32582474389895",
+        "KCA-030903238001" ;
+    bf:ShelfMark "UM-TP-BACH-prelu12-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:VPxtxJ4E ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:bTYqbr5b,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:j3tnVzW5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:NkfcVjHM,
+        faam:T9uNf9Ax ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14088528/N> .
+

@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SvYJwPJH",
+      "label": "pastoral",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eW5udcz6",
+      "label": "Zwölf Stücke : für die Orgel, op. 59",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SMLfD4pe",
+      "label": "Pastorale",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UGdEDHYb",
+      "label": "12 Stücke, Op.59",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CqEFpNwi",
+      "label": "Zwölf Stücke : für die Orgel, op. 59",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XRgokHR3",
+      "label": "Faun und Schäferin: liedercyklus für Gesang und Klavier, op. 2 = Le faune et la bergère: suite pour chant et piano, opus 2",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eW5udcz6",
+      "target": "https://nicholascornia89.github.io/faam/entity/SvYJwPJH",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SMLfD4pe",
+      "target": "https://nicholascornia89.github.io/faam/entity/SvYJwPJH",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UGdEDHYb",
+      "target": "https://nicholascornia89.github.io/faam/entity/SvYJwPJH",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CqEFpNwi",
+      "target": "https://nicholascornia89.github.io/faam/entity/SvYJwPJH",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XRgokHR3",
+      "target": "https://nicholascornia89.github.io/faam/entity/SvYJwPJH",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eW5udcz6",
+      "target": "https://nicholascornia89.github.io/faam/entity/UGdEDHYb",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CqEFpNwi",
+      "target": "https://nicholascornia89.github.io/faam/entity/UGdEDHYb",
+      "property": "musical_work"
+    }
+  ]
+}

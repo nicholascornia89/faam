@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TYH2us6R-4gfCYTJBP29P a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:TYH2us6R .
+
+faam:TYH2us6R-LEHVashiYq3y a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:TYH2us6R .
+
+faam:TYH2us6R-WPgJVcyum38H a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:TYH2us6R ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:TYH2us6R a rdfs:Resource ;
+    rdfs:label "1re Suite" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:VHEan89z ;
+    bf:PublisherNumber "15992353",
+        "49910365732445",
+        "KCA-030902146916" ;
+    bf:ShelfMark "MM-TP-BENOI-conte1-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SLsmnpYr ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:iyfjpyT2 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:AB4X4hGP,
+        faam:HKyA3Qzz,
+        faam:Jx8FMpyt,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:KdGKqPWR,
+        faam:kfpMKnYN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12917288/N> .
+

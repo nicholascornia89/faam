@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JqH5WZiK-5GbB7icpMDW3 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:9z8RdMRP ;
+    rdf:predicate <> ;
+    rdf:subject faam:JqH5WZiK .
+
+faam:JqH5WZiK-8NYmpH8tALaV a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1930" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:JqH5WZiK ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:JqH5WZiK-W24wYjP5TPMB a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GDpGVns7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:JqH5WZiK .
+
+faam:JqH5WZiK a rdfs:Resource ;
+    rdfs:label "Missa La dolce Vista. Quam octo vocibus conscriptam / Monte, de, Philippus. - Brugge , 1930" ;
+    <> faam:9z8RdMRP,
+        faam:CGy68nTi,
+        faam:GDpGVns7 ;
+    bf:PublisherNumber "15992719",
+        "32899355249069",
+        "KCA-KM165637" ;
+    bf:ShelfMark "KM" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:PXATkgoR ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:Jx8FMpyt,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:EHXeMNgG,
+        faam:Gx3B7DJH,
+        faam:WWYhpBVq,
+        faam:YVdQHjKd,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

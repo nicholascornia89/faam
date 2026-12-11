@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ji768gQD-fvbaHxpusS4r a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1863" ;
+    rdf:object faam:T4UPmCxj ;
+    rdf:predicate <> ;
+    rdf:subject faam:ji768gQD ;
+    wdt:P131 faam:WeaEEeU5 .
+
+faam:ji768gQD a rdfs:Resource ;
+    rdfs:label "Mittheilungen über Joh. Seb. Bach's Magnificat" ;
+    <> faam:T4UPmCxj ;
+    bf:PublisherNumber "16004329",
+        "81525707031047",
+        "BSB-991125835949707356" ;
+    bf:ShelfMark "Mus.th. 1155" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:editiorial_annotation faam:2qoBxv5j ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:TKrPz99q,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10598558/manifest> ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10598558> .
+

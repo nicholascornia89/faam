@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:F9E2vpm3 a rdfs:Resource ;
+    rdfs:label "Charles Seeger" ;
+    bf:PublisherNumber "25660972628878" ;
+    dc:description "American musicologist (1886–1979)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles Louis Seeger",
+        "Charles Louis Seeger, Jr." ;
+    wdt:P108 wdt:Q131626,
+        wdt:Q174710,
+        faam:JBXSgTmB,
+        faam:fbNjgZH4 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:gender faam:ku2dT5kg .
+

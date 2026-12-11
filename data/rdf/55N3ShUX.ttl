@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:55N3ShUX a rdfs:Resource ;
+    rdfs:label "Jean Simon Eykens" ;
+    bf:PublisherNumber "16005775",
+        "5979630791321" ;
+    dc:description "Belgian composer (1812-1891)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "I. Eykens" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1812-10-13" ;
+    schema:birthPlace faam:VuwGJdma ;
+    schema:deathDate "1891-10-09" ;
+    schema:deathPlace faam:VuwGJdma ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:KgyiaBt3 .
+

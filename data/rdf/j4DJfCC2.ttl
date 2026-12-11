@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:j4DJfCC2 a rdfs:Resource ;
+    rdfs:label "Mathis Lussy" ;
+    bf:PublisherNumber "16005710",
+        "80226184509255" ;
+    dc:description "Swiss musicologist and organist (1828–1910)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Matthis Lussy" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1828-04-28" ;
+    schema:birthPlace faam:RxyMn8bd ;
+    schema:deathDate "1910-01-21" ;
+    schema:deathPlace faam:RirQVUua ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:oHTSDFRc .
+

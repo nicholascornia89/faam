@@ -1,0 +1,14 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BcJmccvj a rdfs:Resource ;
+    rdfs:label "Prussian Academy of Arts" ;
+    bf:PublisherNumber "18770244036191" ;
+    dc:description "state arts academy first established in Berlin, Brandenburg, in 1694/1696, dissolved 1945" ;
+    dcterms:type "Organization" ;
+    wdt:P17 faam:CTNhzr7a .
+

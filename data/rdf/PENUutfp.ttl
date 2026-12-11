@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PENUutfp-aqNtJ7H3A43s a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bXQ3q5d7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:PENUutfp .
+
+faam:PENUutfp-mnBvFoUPt8xY a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Lf7agAjT ;
+    rdf:predicate <> ;
+    rdf:subject faam:PENUutfp ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:PENUutfp a rdfs:Resource ;
+    rdfs:label "Mon art du chant, trad. par E. Naegely" ;
+    <> faam:Lf7agAjT,
+        faam:bXQ3q5d7 ;
+    bf:PublisherNumber "16004205",
+        "41476722630655",
+        "BNF-b387186265" ;
+    bf:ShelfMark "4-RO-4574" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:kpGZyoEa ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:hasPart "Anatomical charts." ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bd6t5753489v/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb387186265> .
+

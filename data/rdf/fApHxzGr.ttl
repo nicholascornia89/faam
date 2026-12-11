@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fApHxzGr a rdfs:Resource ;
+    rdfs:label "Pedro Fernández de Castilleja" ;
+    bf:PublisherNumber "72633425183982" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1487" ;
+    schema:birthPlace faam:XeLw3PHa ;
+    schema:deathDate "1574" ;
+    schema:deathPlace faam:YaKLJ7tE ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:bX2aWAhB,
+        faam:fKBqCJio ;
+    schema:nationality faam:FLkzgv4J,
+        faam:fUJqdffy .
+

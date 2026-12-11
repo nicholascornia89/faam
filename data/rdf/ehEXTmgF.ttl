@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ehEXTmgF-9P6NuMdYnfjP a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:ehEXTmgF .
+
+faam:ehEXTmgF-AoGZqodYZ5f7 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ehEXTmgF ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:ehEXTmgF-AzS6fvuLwgxv a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1927" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:ehEXTmgF ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:ehEXTmgF-L77toDbkypJK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:HDAdaUKe ;
+    rdf:predicate <> ;
+    rdf:subject faam:ehEXTmgF .
+
+faam:ehEXTmgF a rdfs:Resource ;
+    rdfs:label "Missa in honorem Christi Regis" ;
+    <> faam:73rx6srk,
+        faam:CGy68nTi,
+        faam:HDAdaUKe,
+        faam:X3yMqYb6 ;
+    bf:PublisherNumber "16005656",
+        "71721402398083",
+        "DPF-202502005" ;
+    bf:ShelfMark "ms-1927-03" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:9tkKrhbM,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:QfLRrJ2B,
+        faam:QyAptNqX,
+        faam:ZGsPMhbm,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mMrUGL4h,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

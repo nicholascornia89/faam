@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NPPV2XtG a rdfs:Resource ;
+    rdfs:label "Fromental Halévy" ;
+    bf:PublisherNumber "15995945",
+        "39831095898398" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Fromental Halevy",
+        "Jacques François Elias Halévy" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:8Ei9ktbr,
+        faam:AtBjcym2,
+        faam:EUMKhzpe,
+        faam:MwNG8YD2,
+        faam:jzsis3MS ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1799-05-27" ;
+    schema:birthPlace faam:2B3iaaMF,
+        faam:dtkJhYLf ;
+    schema:deathDate "1862-03-17" ;
+    schema:deathPlace faam:oLLSYQmF ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

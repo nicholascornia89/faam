@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hEdrUvf9 a rdfs:Resource ;
+    rdfs:label "François Couperin" ;
+    bf:PublisherNumber "15996255",
+        "76674130497640" ;
+    dc:description "French Baroque composer, organist and harpsichordist (1668–1733)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Couperin",
+        "Francois Couperin" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:FtoR4wmZ,
+        faam:n62o7ZkK ;
+    schema:birthDate "1668-11-10" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1733-09-11" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:DxGATHZF,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GepDoTXn a rdfs:Resource ;
+    rdfs:label "string number (sul X)" ;
+    bf:PublisherNumber "16002457",
+        "28631039372906" ;
+    ns1:musical_parameter faam:4AMPVsN8 ;
+    dc:description "string or wire that vibrates in a string instrument to produce a musical tone" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "instrument string",
+        "instrument wire",
+        "musical string",
+        "musical wire",
+        "string" ;
+    wdt:P1535 faam:oMERLdSN ;
+    wdt:P279 faam:dcpEysXL ;
+    wdt:P31 faam:fxtj72S3 .
+

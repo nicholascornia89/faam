@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Q9hzqiq3 a rdfs:Resource ;
+    rdfs:label "Daniel François Esprit Auber" ;
+    bf:PublisherNumber "15995965",
+        "43271885943979" ;
+    dc:description "French composer (1782-1871)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Auber",
+        "Daniel-François-Esprit Auber",
+        "François Auber" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:8vWb9eDu,
+        faam:m6fgGvfv ;
+    schema:birthDate "1782-01-29" ;
+    schema:birthPlace faam:aP4sN24C ;
+    schema:deathDate "1871-05-12" ;
+    schema:deathPlace faam:D4xdfGtX ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:bSHypyYG,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/n6WNnSbH",
+      "label": "San Francisco",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VaVtojpJ",
+      "label": "Henry Holmes",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "label": "United States of America",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/n6WNnSbH",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VaVtojpJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/n6WNnSbH",
+      "property": "place_of_death"
+    }
+  ]
+}

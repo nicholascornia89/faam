@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:acPRW9Vf-MnQDCZYYyqpn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:7P9nLMH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:acPRW9Vf .
+
+faam:acPRW9Vf a rdfs:Resource ;
+    rdfs:label "Beatrijs : sinfonisch poema" ;
+    <> faam:7P9nLMH8 ;
+    bf:PublisherNumber "15992284",
+        "63735682519585",
+        "KCA-030903900642" ;
+    bf:ShelfMark "MM-MEUMS-MEULE-beatrij-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:LmtcXZAY ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:8N6k5W5i,
+        faam:DawBtzdU,
+        faam:eSzqVmee,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14539687/N> .
+

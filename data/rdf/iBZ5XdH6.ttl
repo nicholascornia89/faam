@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iBZ5XdH6-K7vq25f2FjD3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UKrz6azF ;
+    rdf:predicate <> ;
+    rdf:subject faam:iBZ5XdH6 .
+
+faam:iBZ5XdH6-WnAyutNcUcr3 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ncU66Vrg ;
+    rdf:predicate <> ;
+    rdf:subject faam:iBZ5XdH6 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:iBZ5XdH6-mgAwUH8JFZx9 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:mNynReve ;
+    rdf:predicate <> ;
+    rdf:subject faam:iBZ5XdH6 .
+
+faam:iBZ5XdH6 a rdfs:Resource ;
+    rdfs:label "Ecole du violon, Méthode complète et progressive à l'usage du Conservatoire" ;
+    <> faam:UKrz6azF,
+        faam:mNynReve,
+        faam:ncU66Vrg ;
+    bf:PublisherNumber "16005027",
+        "78523257359902",
+        "BNF-42810019r" ;
+    bf:ShelfMark "VM8 C-18" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:DT4vQExr,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:TK9UAG2p,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1165754k/manifest.json> ;
+    wdt:P870 faam:G8tgNnWV ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb42810019r> .
+

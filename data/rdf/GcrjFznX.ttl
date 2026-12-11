@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GcrjFznX-24kvZcBCs6gL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2LiJbewP ;
+    rdf:predicate <> ;
+    rdf:subject faam:GcrjFznX .
+
+faam:GcrjFznX-hw5v7FfFzaKq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1873" ;
+    rdf:object faam:dUpngPy6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:GcrjFznX ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:GcrjFznX a rdfs:Resource ;
+    rdfs:label "Suite (Menuett, Gavotte, Siciliano und Gigue) für Violine allein : op. 43" ;
+    <> faam:2LiJbewP,
+        faam:dUpngPy6 ;
+    bf:PublisherNumber "16005034",
+        "28563960717935",
+        "BSL-1677119489" ;
+    bf:ShelfMark "DMS 35695" ;
+    bf:heldBy faam:2DsweKwv ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:EqtAuzbH,
+        faam:GepDoTXn,
+        faam:QGRAMUu8,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:eyeEqhAF,
+        faam:jP8px5zn,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:Gx3B7DJH,
+        faam:QHAoKPG8,
+        faam:Rn2iLGJr,
+        faam:Y5VdxeTi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://content.staatsbibliothek-berlin.de/dc/1677119810/manifest> ;
+    wdt:P870 faam:G8tgNnWV ;
+    schema:url <http://resolver.staatsbibliothek-berlin.de/SBB000299F700000000> .
+

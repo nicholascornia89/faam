@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KhrLe4Zp-9jckvd3PH4zz a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1871" ;
+    rdf:object faam:8CYEAfXV ;
+    rdf:predicate <> ;
+    rdf:subject faam:KhrLe4Zp ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:KhrLe4Zp-DXg4ESZFJVzh a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:T4UPmCxj ;
+    rdf:predicate <> ;
+    rdf:subject faam:KhrLe4Zp .
+
+faam:KhrLe4Zp a rdfs:Resource ;
+    rdfs:label "Offener Brief an Eduard Hanslick : Über Bearbeitungen älterer Tonwerke, namentlich Bach'scher und Händel'scher Vocalmusik. Von Robert Franz" ;
+    <> faam:8CYEAfXV,
+        faam:T4UPmCxj ;
+    bf:PublisherNumber "16004328",
+        "34599896729005",
+        "BSB-991125835919707356" ;
+    bf:ShelfMark "B.Sandb. 269" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:TKrPz99q,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10999244/manifest> ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10999244> .
+

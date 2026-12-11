@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "label": "Concerto for 2 Violins, BWV 1043",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hKmhCVh7",
+      "label": "Gustav Schreck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NipDyksP",
+      "label": "CONCERTO in d : BWV 1043 : voor 2 violen, strijkers en b.c. ; reductie voor 2 violen en piano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "label": "Johann Sebastian Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "label": "concerto",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kX7cCN9V",
+      "label": "CONCERTO in d : BWV 1043 : voor 2 violen, strijkers en b.c. ; reductie voor 2 violen en piano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gUAVo2ie",
+      "label": "Mathieu Crickboom",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "target": "https://nicholascornia89.github.io/faam/entity/gUAVo2ie",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "target": "https://nicholascornia89.github.io/faam/entity/hKmhCVh7",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NipDyksP",
+      "target": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kX7cCN9V",
+      "target": "https://nicholascornia89.github.io/faam/entity/AABMWhHK",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NipDyksP",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NipDyksP",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NipDyksP",
+      "target": "https://nicholascornia89.github.io/faam/entity/hKmhCVh7",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kX7cCN9V",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kX7cCN9V",
+      "target": "https://nicholascornia89.github.io/faam/entity/gUAVo2ie",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kX7cCN9V",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    }
+  ]
+}

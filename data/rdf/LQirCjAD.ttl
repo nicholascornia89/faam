@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LQirCjAD a rdfs:Resource ;
+    rdfs:label "Laval University" ;
+    bf:PublisherNumber "35967253072886" ;
+    dc:description "public research university in Quebec City, Quebec, Canada" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Université Laval",
+        "ulaval.ca" ;
+    wdt:P17 faam:cLTo9Vvg .
+

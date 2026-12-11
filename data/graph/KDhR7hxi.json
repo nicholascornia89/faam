@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "label": "Laudate coeli (Palestrina attr.)",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GzEqiSpE",
+      "label": "Laudate coeli",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "label": "Giovanni Pierluigi da Palestrina",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "label": "motet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DrGjSfwU",
+      "label": "forgery",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HznvzWQP",
+      "label": "Franz Xaver Haberl",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YJViDXyp",
+      "label": "musical hoax",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "target": "https://nicholascornia89.github.io/faam/entity/DrGjSfwU",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "target": "https://nicholascornia89.github.io/faam/entity/YJViDXyp",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "target": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "target": "https://nicholascornia89.github.io/faam/entity/HznvzWQP",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GzEqiSpE",
+      "target": "https://nicholascornia89.github.io/faam/entity/KDhR7hxi",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GzEqiSpE",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GzEqiSpE",
+      "target": "https://nicholascornia89.github.io/faam/entity/YJViDXyp",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GzEqiSpE",
+      "target": "https://nicholascornia89.github.io/faam/entity/DrGjSfwU",
+      "property": "form_of_creative_work"
+    }
+  ]
+}

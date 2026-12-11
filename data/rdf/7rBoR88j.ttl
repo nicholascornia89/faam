@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7rBoR88j-4t6o5zQMNo87 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DreX65dv ;
+    rdf:predicate <> ;
+    rdf:subject faam:7rBoR88j .
+
+faam:7rBoR88j-CMck9wQbNHJN a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1930" ;
+    rdf:object faam:eCcHXAup ;
+    rdf:predicate <> ;
+    rdf:subject faam:7rBoR88j ;
+    wdt:P131 faam:iA5dSjTz .
+
+faam:7rBoR88j a rdfs:Resource ;
+    rdfs:label "Zes Latijnse lofgeVoiceen : 2 en 3 gelijke stemmen" ;
+    <> faam:DreX65dv,
+        faam:eCcHXAup ;
+    bf:PublisherNumber "11426611461791",
+        "15992271",
+        "KCA-030903770292" ;
+    bf:ShelfMark "MM-KM-CLEME-motet6-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:HrLhXnRY ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:5aZz3L82,
+        faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14737800/N> .
+

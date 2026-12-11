@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GUeUbtV5",
+      "label": "Crois-moi!",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WsP5mGvy",
+      "label": "Crois-moi! : romance",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cRkwexHH",
+      "label": "romance",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EorjjYHP",
+      "label": "Émile Barateau",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eDQjLE57",
+      "label": "Francesco Masini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GUeUbtV5",
+      "target": "https://nicholascornia89.github.io/faam/entity/cRkwexHH",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GUeUbtV5",
+      "target": "https://nicholascornia89.github.io/faam/entity/eDQjLE57",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GUeUbtV5",
+      "target": "https://nicholascornia89.github.io/faam/entity/EorjjYHP",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WsP5mGvy",
+      "target": "https://nicholascornia89.github.io/faam/entity/GUeUbtV5",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WsP5mGvy",
+      "target": "https://nicholascornia89.github.io/faam/entity/EorjjYHP",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WsP5mGvy",
+      "target": "https://nicholascornia89.github.io/faam/entity/eDQjLE57",
+      "property": "contributor"
+    }
+  ]
+}

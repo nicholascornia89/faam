@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kPnk2SZm a rdfs:Resource ;
+    rdfs:label "Charles Ots" ;
+    bf:PublisherNumber "16004229",
+        "82852837988671" ;
+    dc:description "Belgian composer and music teacher" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:KW3RZcDp ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:AcFWzeQH ;
+    schema:birthDate "1776-01-01" ;
+    schema:birthPlace faam:4g8XzGFP ;
+    schema:deathDate "1845-01-01" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:KgyiaBt3 .
+

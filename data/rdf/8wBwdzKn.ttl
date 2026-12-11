@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8wBwdzKn a rdfs:Resource ;
+    rdfs:label "Domenico Dall'Oglio" ;
+    bf:PublisherNumber "13553078024633",
+        "15995874" ;
+    dc:description "Italian violinist and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1700-01-01" ;
+    schema:birthPlace faam:fdBRs3SB ;
+    schema:deathDate "1764-01-01" ;
+    schema:deathPlace faam:RKzFWT4F ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

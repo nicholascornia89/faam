@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:G8YiQjSJ-5Tveb59TnXG5 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:csnuFiRq ;
+    rdf:predicate <> ;
+    rdf:subject faam:G8YiQjSJ .
+
+faam:G8YiQjSJ-GgB6p7YkaVZ6 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:G8YiQjSJ .
+
+faam:G8YiQjSJ-LcnNVe67XcJA a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:UKFh22Sf ;
+    rdf:predicate <> ;
+    rdf:subject faam:G8YiQjSJ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:G8YiQjSJ-hsTSqDAXxSdz a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905-03" ;
+    rdf:object faam:YycKSZBw ;
+    rdf:predicate <> ;
+    rdf:subject faam:G8YiQjSJ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:G8YiQjSJ a rdfs:Resource ;
+    rdfs:label "Album Musica N. 30" ;
+    <> faam:DDH7fEFM,
+        faam:UKFh22Sf,
+        faam:YycKSZBw,
+        faam:csnuFiRq ;
+    bf:PublisherNumber "16005369",
+        "27592820798785",
+        "ORP-20143703p10" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:7qCCArxX ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:hasPart """<ul>
+<li>Berceuse - W.Junker</li>
+<li>Daria - Georges Marty</li>
+<li>La Croisade des enfants - Gabriel Pierné</li>
+<li>La Coccinelle - Camille Saint-Saens</li>
+<li>Réponse a Manon - Ernest Gillet</li>
+<li>Petit Patapon - Julien Trill</li>
+<li>La Petite Bohème - Henri Hirchmann</li>
+<li>Valse des Graces - G.-E. Peiffer</li>
+</ul>""" ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

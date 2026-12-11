@@ -1,0 +1,14 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:koAEAXqV a rdfs:Resource ;
+    rdfs:label "Akademické gymnázium Štěpánská" ;
+    bf:PublisherNumber "83653976627250" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:aZfe8VLF,
+        faam:jtSKEEJD ;
+    wdt:P17 faam:3zhLxJ8g .
+

@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:aeRHq6HY a rdfs:Resource ;
+    rdfs:label "voice actor" ;
+    bf:PublisherNumber "63805397858418" ;
+    dc:description "person who provides voice-overs for a character in films, animation, video games, or in other media" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "dubbing actor",
+        "vocal actor",
+        "vocal actress",
+        "vocal artist",
+        "voice actress",
+        "voice artist",
+        "voice-over artist",
+        "voice-over performer",
+        "voiceover artist" .
+

@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HV6r8VMy-HTjJn5vwiT37 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1836" ;
+    rdf:object faam:encB2LWu ;
+    rdf:predicate <> ;
+    rdf:subject faam:HV6r8VMy ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:HV6r8VMy-cc7Ltc4kUDFj a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AtBjcym2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:HV6r8VMy .
+
+faam:HV6r8VMy a rdfs:Resource ;
+    rdfs:label "Ouverture d'Anacréon ou l'Amour Fugitif : A Grand Orchestre" ;
+    <> faam:AtBjcym2,
+        faam:encB2LWu ;
+    bf:PublisherNumber "15992621",
+        "30252381129913",
+        "KCG-000339227" ;
+    bf:ShelfMark "II 1645" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:7JJAVcBM ;
+    ns1:handwritten_annotation faam:2niWvJiL,
+        faam:7qCCArxX,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:nYFUSbbz ;
+    ns1:score_complexity faam:WJHHh56W,
+        faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:XKwx4gZW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000339227> .
+

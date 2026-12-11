@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9A7T4C3U a rdfs:Resource ;
+    rdfs:label "Franz Xaver Gleichauf" ;
+    bf:PublisherNumber "13961926793612",
+        "15996122" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1801-01-01" ;
+    schema:deathDate "1856-01-01" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:GSNsghRd,
+        faam:bX2aWAhB,
+        faam:c5ZKjhf7 .
+

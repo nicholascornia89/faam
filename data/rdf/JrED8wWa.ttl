@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JrED8wWa-FVWP3kFY4WrR a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FGEPRAzo ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrED8wWa .
+
+faam:JrED8wWa-nvSnGskoHvyX a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1841" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrED8wWa ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:JrED8wWa a rdfs:Resource ;
+    rdfs:label "Sextetto : pour le Piano Forte avec accompagnement de 2 violons, alto & violoncelle et contrebasse : Op: 58" ;
+    <> faam:DDH7fEFM,
+        faam:FGEPRAzo ;
+    bf:PublisherNumber "15992599",
+        "32931927064718",
+        "KCG-000351592" ;
+    bf:ShelfMark "II-348" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:VVR9kvUc ;
+    ns1:handwritten_annotation faam:H9peVKU2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:P6oPC63c,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:PyGNLcfw,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000351592> .
+

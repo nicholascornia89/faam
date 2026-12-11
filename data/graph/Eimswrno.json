@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "label": "Offertoire : orgue ou harmonium",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "label": "composer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gaLrAUbu",
+      "label": "deletion",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KxvTqqX5",
+      "label": "Manuscript sketch",
+      "class": "ScoreComplexity",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AedSA8fV",
+      "label": "Émile Wambach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2C9Fy8H6",
+      "label": "Heritage Library Royal Conservatoire Antwerp",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eNyFmkHC",
+      "label": "fingering",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZQLNVHnN",
+      "label": "Polyphonic Parts",
+      "class": "ScoreFormat",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2qoBxv5j",
+      "label": "performance practice",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/H9peVKU2",
+      "label": "Rehearsal letter",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZQLNVHnN",
+      "property": "score_format"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/KxvTqqX5",
+      "property": "score_complexity"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/gaLrAUbu",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/2qoBxv5j",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/eNyFmkHC",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/H9peVKU2",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/2C9Fy8H6",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/AedSA8fV",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Eimswrno",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AedSA8fV",
+      "target": "https://nicholascornia89.github.io/faam/entity/YvQmwaaW",
+      "property": "role"
+    }
+  ]
+}

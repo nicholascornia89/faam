@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GgSG9VB4-5LEi29zYCETq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Q9hzqiq3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:GgSG9VB4 .
+
+faam:GgSG9VB4-XLF764QpdkWw a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Qpi4vWw7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:GgSG9VB4 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:GgSG9VB4-csyNwDV8QzXv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NTvBj8eb ;
+    rdf:predicate <> ;
+    rdf:subject faam:GgSG9VB4 .
+
+faam:GgSG9VB4 a rdfs:Resource ;
+    rdfs:label "Garde à vous : Variations : Pour la Flûte sur un Motif de la fiancée avec accompagnement de deux Violons Alto et Basse ou Piano" ;
+    <> faam:NTvBj8eb,
+        faam:Q9hzqiq3,
+        faam:Qpi4vWw7 ;
+    bf:PublisherNumber "15992738",
+        "28686419678135",
+        "KCG-000331402" ;
+    bf:ShelfMark "DS4645" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:eACjRhXj ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:amkJ6EBs,
+        faam:eSzqVmee,
+        faam:hJoKsjEm,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:PJUnFxn4,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000331402> .
+

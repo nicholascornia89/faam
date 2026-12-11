@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:G8KijfkK a rdfs:Resource ;
+    rdfs:label "Bonn" ;
+    bf:PublisherNumber "27585002308742",
+        "34071" ;
+    dc:description "city in Germany and capital of former West Germany" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Bonn, Germany",
+        "Bonn, West Germany",
+        "Federal City of Bonn" ;
+    wdt:P17 faam:CTNhzr7a .
+

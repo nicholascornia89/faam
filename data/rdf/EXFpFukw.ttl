@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EXFpFukw-34DLouEuqpo2 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:34JEF9cG ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXFpFukw .
+
+faam:EXFpFukw-LScb3oatkWno a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1900" ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:EXFpFukw ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:EXFpFukw a rdfs:Resource ;
+    rdfs:label "Basses et chants donnés aux examens et concours des classes d'harmonie et d'accompagnement (années 1827-1900) / recueillis par Constant Pierre" ;
+    <> faam:34JEF9cG,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "16004111",
+        "24461677036979",
+        "BNF-43204301c" ;
+    bf:ShelfMark "VM8-1483" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:mqjwCoDE ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9741922m/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43204301c> .
+

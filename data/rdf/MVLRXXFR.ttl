@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MVLRXXFR a rdfs:Resource ;
+    rdfs:label "clarinet" ;
+    bf:PublisherNumber "15990800",
+        "38080135157021" ;
+    dc:description "any unspecified or undetermined member of the clarinet family" ;
+    dcterms:type "Concept" ;
+    wdt:P279 faam:Pb3iQSY7,
+        faam:jR8uTqhp ;
+    wdt:P31 faam:BnwWc34X,
+        faam:dSq7JTyF .
+

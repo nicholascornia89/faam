@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZDtcQUmJ a rdfs:Resource ;
+    rdfs:label "Adolf Jensen" ;
+    bf:PublisherNumber "16005229",
+        "61009530876793" ;
+    dc:description "German pianist, composer and music teacher (1837–1879)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1837-01-12" ;
+    schema:birthPlace faam:karjSL3s ;
+    schema:deathDate "1879-01-23" ;
+    schema:deathPlace faam:buq9GpGb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:WN5PAeAx .
+

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z2mUCWjU",
+      "label": "Domine non sum dignus",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "label": "motet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/74hb67jd",
+      "label": "Gregor Aichinger",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "label": "Liber motettorum. 3: Nr. XVII - XXIV",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z2mUCWjU",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z2mUCWjU",
+      "target": "https://nicholascornia89.github.io/faam/entity/74hb67jd",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "target": "https://nicholascornia89.github.io/faam/entity/Z2mUCWjU",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dvhNVzZ2",
+      "target": "https://nicholascornia89.github.io/faam/entity/74hb67jd",
+      "property": "contributor"
+    }
+  ]
+}

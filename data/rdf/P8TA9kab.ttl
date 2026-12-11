@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:P8TA9kab a rdfs:Resource ;
+    rdfs:label "Francesco Azopardi" ;
+    bf:PublisherNumber "41273754224646" ;
+    dc:description "Maltese composer (1748-1809)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Francesco Azzopardi" ;
+    wdt:P108 faam:b9M6ygiA,
+        faam:dLe55yyF ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:E5Gsrug8 ;
+    wdt:P737 faam:85Zxus9X ;
+    schema:birthDate "1748-05-05" ;
+    schema:birthPlace faam:jPbVDsGL ;
+    schema:deathDate "1809-02-06" ;
+    schema:deathPlace faam:jPbVDsGL ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:ZhptKYF3 .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ref2o4JJ a rdfs:Resource ;
+    rdfs:label "Friedrich Hofmeister" ;
+    bf:PublisherNumber "16005749",
+        "46219585391623" ;
+    dc:description "German publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1782-01-24" ;
+    schema:birthPlace faam:LkUUGtoZ ;
+    schema:deathDate "1864-09-30" ;
+    schema:deathPlace faam:AMC5xDJn ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w,
+        faam:me4GX7oo ;
+    schema:nationality faam:CTNhzr7a .
+

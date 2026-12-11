@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mK2saWSr a rdfs:Resource ;
+    rdfs:label "Charles Bordes" ;
+    bf:PublisherNumber "15996126",
+        "84644155073145" ;
+    dc:description "French music teacher and composer (1863-1909)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Anne-Marie Charles Bordes-Bonjean",
+        "Charles Marie Anne Bordes" ;
+    wdt:P108 faam:BpM59WrA ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:55e2GrNr,
+        faam:iY78UHRF ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1863-05-12" ;
+    schema:birthPlace faam:ZV9oKCxi ;
+    schema:deathDate "1909-11-08" ;
+    schema:deathPlace faam:UAsHfa4y ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:R7KKRvQ6,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

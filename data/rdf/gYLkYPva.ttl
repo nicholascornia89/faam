@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gYLkYPva a rdfs:Resource ;
+    rdfs:label "Ernest Guiraud" ;
+    bf:PublisherNumber "75326277594887" ;
+    dc:description "French composer and music teacher (1837-1892)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:55e2GrNr,
+        faam:NPPV2XtG ;
+    schema:birthDate "1837-06-23",
+        "1837-06-26" ;
+    schema:birthPlace faam:6KPGTuk7 ;
+    schema:deathDate "1892-05-06" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:bSHypyYG,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

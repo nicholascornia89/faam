@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4V2kvX5b a rdfs:Resource ;
+    rdfs:label "New York" ;
+    bf:PublisherNumber "4836252138612",
+        "637838" ;
+    dc:description "state of the United States of America" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Empire State",
+        "NY",
+        "NY state",
+        "NYS",
+        "New York (state)",
+        "New York state",
+        "New York, United States",
+        "State of New York",
+        "The Empire State",
+        "US-NY" ;
+    wdt:P17 faam:fiWxEeqn .
+

@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Rs6o2vnP",
+      "label": "Church of Saint Adalbert",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SGB8L355",
+      "label": "Antonín Dvořák",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jtSKEEJD",
+      "label": "Prague 1",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "label": "Czech Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aZfe8VLF",
+      "label": "New Town",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Rs6o2vnP",
+      "target": "https://nicholascornia89.github.io/faam/entity/jtSKEEJD",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Rs6o2vnP",
+      "target": "https://nicholascornia89.github.io/faam/entity/aZfe8VLF",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Rs6o2vnP",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGB8L355",
+      "target": "https://nicholascornia89.github.io/faam/entity/Rs6o2vnP",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGB8L355",
+      "target": "https://nicholascornia89.github.io/faam/entity/aZfe8VLF",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jtSKEEJD",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aZfe8VLF",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    }
+  ]
+}

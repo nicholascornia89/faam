@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6Y4mMmBh a rdfs:Resource ;
+    rdfs:label "Mauro Giuliani" ;
+    bf:PublisherNumber "16004182",
+        "8850144341325" ;
+    dc:description "Italian guitarist, cellist, singer, and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Mauro Giuseppe Sergio Pantaleo Giuliani" ;
+    wdt:P1303 faam:2nFJpnZ8,
+        faam:QE66HesX ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1781-07-27" ;
+    schema:birthPlace faam:8HikEQ8k,
+        faam:JA5ymPqo ;
+    schema:deathDate "1829-05-08" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4rgowLtK,
+        faam:5aTYuVxp ;
+    schema:nationality faam:KWjNoJvm .
+

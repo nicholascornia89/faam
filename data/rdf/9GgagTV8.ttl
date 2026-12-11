@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9GgagTV8 a rdfs:Resource ;
+    rdfs:label "Charles-Amable Battaille" ;
+    bf:PublisherNumber "14187641924139" ;
+    dc:description "French opera singer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles Bataille",
+        "Charles-Amable Bataille" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DAx3f6d2,
+        faam:XED8Jehz,
+        faam:c37RpzUM ;
+    schema:birthDate "1822" ;
+    schema:birthPlace faam:m8HbBvBb ;
+    schema:deathDate "1872" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy ;
+    schema:nationality faam:BJqUa5Kf .
+

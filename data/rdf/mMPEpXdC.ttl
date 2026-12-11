@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mMPEpXdC-LRD5b5Gb8szy a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:JAJecPWc ;
+    rdf:predicate <> ;
+    rdf:subject faam:mMPEpXdC .
+
+faam:mMPEpXdC-NYds25DC4HDi a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:mMPEpXdC .
+
+faam:mMPEpXdC-ZLLQPFs3m6yH a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:FkfGaYub ;
+    rdf:predicate <> ;
+    rdf:subject faam:mMPEpXdC ;
+    wdt:P131 faam:isEdM7zC .
+
+faam:mMPEpXdC a rdfs:Resource ;
+    rdfs:label "Grelots-ripple : mazurka pour piano, op. 26" ;
+    <> faam:DDH7fEFM,
+        faam:FkfGaYub,
+        faam:JAJecPWc ;
+    bf:PublisherNumber "15992375",
+        "84724995525343",
+        "KCA-030904384622" ;
+    bf:ShelfMark "MM-TP-CLOSS-grelots-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:iyfjpyT2,
+        faam:mMrUGL4h ;
+    ns1:handwritten_annotation faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15185449/N> .
+

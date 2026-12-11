@@ -1,0 +1,77 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gex3sqyu-2tFaJ2HhnPDz a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:T4UPmCxj ;
+    rdf:predicate <> ;
+    rdf:subject faam:gex3sqyu .
+
+faam:gex3sqyu-Cce98MQ44FeF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1860" ;
+    rdf:object faam:a6WmY75X ;
+    rdf:predicate <> ;
+    rdf:subject faam:gex3sqyu ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:gex3sqyu-ihYDX6qE9k9Z a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:gex3sqyu .
+
+faam:gex3sqyu a rdfs:Resource ;
+    rdfs:label "9 Tenor-Arien : aus versch. Cantaten ; mit Begl. d. Pianoforte" ;
+    <> faam:GecAsFfL,
+        faam:T4UPmCxj,
+        faam:a6WmY75X ;
+    bf:PublisherNumber "16004330",
+        "75553287999723",
+        "BSB-991076576549707356" ;
+    bf:ShelfMark "4 Mus.pr. 16028" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:285bADZE,
+        faam:4gShDXey,
+        faam:4prauUD7,
+        faam:5ZsKGs6i,
+        faam:LM3zhFco,
+        faam:SucFma9H,
+        faam:VKDKaHxK,
+        faam:kcYzpAVp ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:LtW88Gtx,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:hasPart """<ol>
+<li> Wer Dank opfert, der preiset mich </li>
+<li> Wo soll ich fliehen hin</li>
+<li> Wie schön leuchtet der Morgenstern</li>
+<li> Herr, ween die stolzen Feinde schnauben</li>
+<li> Liebster Gott, wenn werd ich sterben?</li>
+<li> Fallt mit Danken, fallt mit Loben</li>
+<li> Ich hatte viel Bekümmernis</li>
+<li> Schwingt freudig euch empor</li>
+<li> Ach wie flüchtig, ach wie nichtig</li>
+</ol>""" ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QELJUJBf,
+        faam:fsof5n4h,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11145572/manifest> ;
+    wdt:P870 faam:4YzWbco5,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11145572> .
+

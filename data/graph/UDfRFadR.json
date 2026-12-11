@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UDfRFadR",
+      "label": "The Orphan",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "label": "song cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "label": "Modest Petrovich Mussorgsky",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/R3C6t9Qb",
+      "label": "Sirotka",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UDfRFadR",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UDfRFadR",
+      "target": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/R3C6t9Qb",
+      "target": "https://nicholascornia89.github.io/faam/entity/UDfRFadR",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/R3C6t9Qb",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/R3C6t9Qb",
+      "target": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "property": "contributor"
+    }
+  ]
+}

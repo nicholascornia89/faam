@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SdwWMFaU a rdfs:Resource ;
+    rdfs:label "Louise Farrenc" ;
+    bf:PublisherNumber "48150104300150" ;
+    dc:description "French composer, pianist and teacher (1804–1875)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:SgJFWhdM ;
+    schema:birthDate "1804-05-31" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1875-09-15" ;
+    schema:deathPlace faam:D4xdfGtX ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:AKfEoRof,
+        faam:YtnmjeUH,
+        faam:aB6ga3Wq ;
+    schema:nationality faam:BJqUa5Kf .
+

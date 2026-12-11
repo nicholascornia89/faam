@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:A74eQRYv a rdfs:Resource ;
+    rdfs:label "New College Worcester" ;
+    bf:PublisherNumber "15812249732674" ;
+    dc:description "school in Worcestershire, UK" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:8XwWXmEc,
+        faam:DySQefLn ;
+    wdt:P17 faam:KmPGztnu .
+

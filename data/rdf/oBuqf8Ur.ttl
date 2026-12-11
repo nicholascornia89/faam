@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oBuqf8Ur a rdfs:Resource ;
+    rdfs:label "Jan Křtitel Kuchař" ;
+    bf:PublisherNumber "88310244519045" ;
+    dc:description "Czech harpsichordist, composer and organist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jan Krtitel Kuchar",
+        "Johann Baptist Kucharz" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:9tdYnPBe ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:gender faam:ku2dT5kg .
+

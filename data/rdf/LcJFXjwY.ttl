@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LcJFXjwY a rdfs:Resource ;
+    rdfs:label "Alexandre Beon" ;
+    bf:PublisherNumber "15996058",
+        "36364003891722" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alexandre Béon" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1862-01-01" ;
+    schema:deathDate "1912-06-01" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

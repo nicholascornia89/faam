@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:L3JmRWH5 a rdfs:Resource ;
+    rdfs:label "march" ;
+    bf:PublisherNumber "15990616",
+        "35232536656947" ;
+    dc:description "musical genre, piece of music in origin was expressly written for marching" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "classical march",
+        "march music" .
+

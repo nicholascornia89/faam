@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cx7ihbM4 a rdfs:Resource ;
+    rdfs:label "Hugo Kaun" ;
+    bf:PublisherNumber "68321960951162" ;
+    dc:description "German composer and conductor (1863-1932)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 wdt:Q414110,
+        faam:Qi9t5Cvz ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:gender faam:ku2dT5kg .
+

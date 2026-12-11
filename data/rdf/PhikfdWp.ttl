@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PhikfdWp-Yo4H6iq3m35R a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1870" ;
+    rdf:object faam:KRWTW5a4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:PhikfdWp ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:PhikfdWp-gyqVVg5MaooS a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:F3VbzW4A ;
+    rdf:predicate <> ;
+    rdf:subject faam:PhikfdWp .
+
+faam:PhikfdWp-iXoybF4nJXpv a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DVfZGTfW ;
+    rdf:predicate <> ;
+    rdf:subject faam:PhikfdWp .
+
+faam:PhikfdWp a rdfs:Resource ;
+    rdfs:label "6 Sonaten für Violoncell und unbezifferten Baß. 1, No. 1 in A-Dur" ;
+    <> faam:DVfZGTfW,
+        faam:F3VbzW4A,
+        faam:KRWTW5a4 ;
+    bf:PublisherNumber "16005050",
+        "42414926801584",
+        "BSB-991048046999707356" ;
+    bf:ShelfMark "4 Mus.pr. 11480-1" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:L4R8AHPN ;
+    ns1:editiorial_annotation faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:DEL3dtgx,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:amkJ6EBs,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:GqVyixZo,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11145180/manifest> ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11145180> .
+

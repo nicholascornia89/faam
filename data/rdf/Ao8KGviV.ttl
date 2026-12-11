@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:Ao8KGviV a rdfs:Resource ;
+    rdfs:label "music of Venice" ;
+    bf:PublisherNumber "16002529",
+        "17186312440065" ;
+    dc:description "the city's role in the development of the music of Italy" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "Venice music",
+        "music in Venice" .
+

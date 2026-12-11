@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PguNCpQU a rdfs:Resource ;
+    rdfs:label "Henri Quittard" ;
+    bf:PublisherNumber "16004366",
+        "42387011770106" ;
+    dc:description "French composer, musicologist and music critic" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:UxbzQS7F ;
+    wdt:P737 faam:iY78UHRF ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1864-05-16" ;
+    schema:birthPlace faam:d8RUsgtP ;
+    schema:deathDate "1919-07-21" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK ;
+    schema:nationality faam:BJqUa5Kf .
+

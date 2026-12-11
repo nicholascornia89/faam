@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a4zMCgWQ a rdfs:Resource ;
+    rdfs:label "Luigi Abbiate" ;
+    bf:PublisherNumber "16005025",
+        "62659209972895" ;
+    dc:description "French composer (1866–1933)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:VwZmF2Uv ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1866-01-04" ;
+    schema:birthPlace faam:BzgzuT8t ;
+    schema:deathDate "1933-07-23" ;
+    schema:deathPlace faam:b7dYFHUa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:BzgzuT8t .
+

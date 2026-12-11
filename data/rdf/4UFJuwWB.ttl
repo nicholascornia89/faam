@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4UFJuwWB a rdfs:Resource ;
+    rdfs:label "Thomas Haigh" ;
+    bf:PublisherNumber "15996124",
+        "4809503126262" ;
+    dc:description "English musician and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1769-01-01" ;
+    schema:birthPlace faam:GeCcJQ2K ;
+    schema:deathDate "1808-01-01" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:T6nAVeGM ;
+    schema:nationality faam:2dtMESSn .
+

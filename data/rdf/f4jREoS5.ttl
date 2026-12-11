@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:f4jREoS5 a rdfs:Resource ;
+    rdfs:label "University of Pittsburgh" ;
+    bf:PublisherNumber "72424714674891" ;
+    dc:description "state-related research university located in Pittsburgh, Pennsylvania, United States" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Pitt",
+        "Pittsburgh Academy",
+        "Pittsburgh University",
+        "University of Pittsburgh of the Commonwealth System of Higher Education",
+        "University of Pittsburgh- Of the Commonwealth System of Higher Education",
+        "University of Pittsburgh-Of the Commonwealth System of Higher Education",
+        "Western University of Pennsylvania",
+        "pitt.edu" ;
+    wdt:P131 faam:LTcus2sA,
+        faam:burVwPcE ;
+    wdt:P17 faam:fiWxEeqn .
+

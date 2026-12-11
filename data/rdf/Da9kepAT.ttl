@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Da9kepAT-77T3rxGMJPaR a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Da9kepAT .
+
+faam:Da9kepAT-maD2twWEAMqE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1961" ;
+    rdf:object faam:jxEBvJE3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Da9kepAT .
+
+faam:Da9kepAT a rdfs:Resource ;
+    rdfs:label "Etudes: pour piano préparatoires à la polyphonie" ;
+    <> faam:DDH7fEFM,
+        faam:jxEBvJE3 ;
+    bf:PublisherNumber "15992260",
+        "22606020750415",
+        "KCA-030902518254" ;
+    bf:ShelfMark "MM-DUBP-ABSIL-etudes-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:QeqFpJLJ,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:cbi3YyeP,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Fs2ZbaMQ,
+        faam:NkfcVjHM,
+        faam:QHAoKPG8 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12965234/N> .
+

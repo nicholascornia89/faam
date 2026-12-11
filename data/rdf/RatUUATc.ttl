@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RatUUATc a rdfs:Resource ;
+    rdfs:label "Heinrich Ehrlich" ;
+    bf:PublisherNumber "15996167",
+        "46090492556752" ;
+    dc:description "pianist and composer (1822-1899)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alfred Heinrich Ehrlich",
+        "Eric Ehrlich" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5vPvVrHJ,
+        faam:SC9Tasad,
+        faam:fY3iiCZh ;
+    schema:birthDate "1822-10-05" ;
+    schema:birthPlace faam:UvT8FR5N ;
+    schema:deathDate "1899-12-30" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:3Kncf32R,
+        faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:CTNhzr7a .
+

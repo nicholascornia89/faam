@@ -1,0 +1,85 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:W7vQ5NdU-3Q4R2rbQKZ2A a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:UKFh22Sf ;
+    rdf:predicate <> ;
+    rdf:subject faam:W7vQ5NdU .
+
+faam:W7vQ5NdU-QJzGQdxq8yyG a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:csnuFiRq ;
+    rdf:predicate <> ;
+    rdf:subject faam:W7vQ5NdU .
+
+faam:W7vQ5NdU-c829swVa7cMz a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905-04" ;
+    rdf:object faam:YycKSZBw ;
+    rdf:predicate <> ;
+    rdf:subject faam:W7vQ5NdU ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:W7vQ5NdU-j2KtPX4yDgaU a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:W7vQ5NdU .
+
+faam:W7vQ5NdU a rdfs:Resource ;
+    rdfs:label "Album Musica N. 31" ;
+    <> faam:DDH7fEFM,
+        faam:UKFh22Sf,
+        faam:YycKSZBw,
+        faam:csnuFiRq ;
+    bf:Note "Album Musica, Vol .31 April 1905" ;
+    bf:PublisherNumber "16005368",
+        "54940132887215",
+        "ORP-20143703p9" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:UJ57Ew5y,
+        faam:kxAqh9HR ;
+    ns1:handwritten_annotation faam:7qCCArxX ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:hasPart """<ul>
+<li>Feuille d'Album - Jul.v. Beliczay</li>
+<li>Sérénade Coquette - Richard Barthélemy</li>
+<li>Pière d'Amour - Gustave Goublier</li>
+<li>Orintale - Benjamin Godard </li>
+<li>Adrienne Lecouvreur - Francisco Cilea </li>
+<li>Marche des petits rastas - D. Gauwin </li>
+<li>Zaza - R. Leoncavallo </li>
+<li>Caresse - A. Mayneri </li>
+<li>Au matin rose - André Bloch </li>
+</ul>""" ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8eHc2EdM,
+        faam:8rovk6Ag,
+        faam:L3JmRWH5,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:cRkwexHH,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

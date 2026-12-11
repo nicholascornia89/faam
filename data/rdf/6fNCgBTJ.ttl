@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6fNCgBTJ a rdfs:Resource ;
+    rdfs:label "Emile Pessard" ;
+    bf:PublisherNumber "15996090",
+        "9100704990151" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Emile Louis Fortune Pessard",
+        "Émile Louis Fortuné Pessard" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:C2HMXPaX,
+        faam:DCNt8Rng,
+        faam:LjTkQJnC ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1843-05-29" ;
+    schema:birthPlace faam:dtkJhYLf,
+        faam:nnGHhiXS ;
+    schema:deathDate "1917-02-10" ;
+    schema:deathPlace faam:cUF9twPC,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

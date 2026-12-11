@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AjMZtbmy",
+      "label": "Habsburg Netherlands",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kkHrN3TP",
+      "label": "Orlande de Lassus",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YtAudC9S",
+      "label": "Jacob Clemens non Papa",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7ahVeGBq",
+      "label": "Josquin des Prez",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kkHrN3TP",
+      "target": "https://nicholascornia89.github.io/faam/entity/AjMZtbmy",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YtAudC9S",
+      "target": "https://nicholascornia89.github.io/faam/entity/AjMZtbmy",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7ahVeGBq",
+      "target": "https://nicholascornia89.github.io/faam/entity/AjMZtbmy",
+      "property": "nationality"
+    }
+  ]
+}

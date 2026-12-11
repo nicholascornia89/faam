@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XcKft2Rw",
+      "label": "6 Leichte Stücke, Op.32",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "label": "Convoluut Dubar B319",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gGDDnuWi",
+      "label": "Alfred Moffat",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XcKft2Rw",
+      "target": "https://nicholascornia89.github.io/faam/entity/gGDDnuWi",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "target": "https://nicholascornia89.github.io/faam/entity/XcKft2Rw",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "target": "https://nicholascornia89.github.io/faam/entity/gGDDnuWi",
+      "property": "contributor"
+    }
+  ]
+}

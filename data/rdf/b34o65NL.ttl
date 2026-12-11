@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:b34o65NL a rdfs:Resource ;
+    rdfs:label "Janssen Symphony of Los Angeles" ;
+    bf:PublisherNumber "16004178",
+        "64547592878454" ;
+    dc:description "Orchestra founded by Werner Janssen in 1940" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:mMvimh8v ;
+    wdt:P17 faam:fiWxEeqn .
+

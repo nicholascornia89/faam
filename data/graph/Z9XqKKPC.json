@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z9XqKKPC",
+      "label": "The Faun and the Shepherdess, K002",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FTmkdBnA",
+      "label": "Igor Stravinsky",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "label": "song cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XRgokHR3",
+      "label": "Faun und Schäferin: liedercyklus für Gesang und Klavier, op. 2 = Le faune et la bergère: suite pour chant et piano, opus 2",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z9XqKKPC",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z9XqKKPC",
+      "target": "https://nicholascornia89.github.io/faam/entity/FTmkdBnA",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XRgokHR3",
+      "target": "https://nicholascornia89.github.io/faam/entity/Z9XqKKPC",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XRgokHR3",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XRgokHR3",
+      "target": "https://nicholascornia89.github.io/faam/entity/FTmkdBnA",
+      "property": "contributor"
+    }
+  ]
+}

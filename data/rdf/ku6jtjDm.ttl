@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ku6jtjDm a rdfs:Resource ;
+    rdfs:label "Henri Geul" ;
+    bf:PublisherNumber "83857662481603" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "H. Geul",
+        "Heinrich Geul" ;
+    wdt:P1303 faam:2nFJpnZ8,
+        faam:WVAicT8o,
+        faam:hnX8hYwi ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1829-10-17" ;
+    schema:birthPlace faam:5ierSewz ;
+    schema:deathDate "1895-04-28" ;
+    schema:deathPlace faam:NFoQc6qk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:JJEmNCK7,
+        faam:bX2aWAhB .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6F8MxGwj a rdfs:Resource ;
+    rdfs:label "Pietro Filippo Scarlatti" ;
+    bf:PublisherNumber "15995723",
+        "8269264552340" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1679-01-05" ;
+    schema:birthPlace faam:D7zj8y2m ;
+    schema:deathDate "1750-02-22" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 .
+

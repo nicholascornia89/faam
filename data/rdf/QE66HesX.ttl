@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QE66HesX a rdfs:Resource ;
+    rdfs:label "guitar" ;
+    bf:PublisherNumber "15990802",
+        "43421754107147" ;
+    dc:description "fretted string instrument" ;
+    dcterms:type "Concept" ;
+    wdt:P279 faam:DNdvjXZe,
+        faam:YE8FPP89 ;
+    wdt:P31 faam:BnwWc34X .
+

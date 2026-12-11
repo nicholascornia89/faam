@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3Gyxa6gM a rdfs:Resource ;
+    rdfs:label "Jean-Benjamin de La Borde" ;
+    bf:PublisherNumber "15996013",
+        "2468716783225" ;
+    dc:description "French composer, patron, writer and fermier général" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Benjamin de Laborde",
+        "Jean-Benjamin François de la Borde" ;
+    wdt:P108 faam:RFNnzUS7 ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1734-09-05" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1794-07-22" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:BPsUV5WT,
+        faam:kKY7zLoa,
+        faam:kTo2uTWZ,
+        faam:mj3GuaPr ;
+    schema:nationality faam:BJqUa5Kf .
+

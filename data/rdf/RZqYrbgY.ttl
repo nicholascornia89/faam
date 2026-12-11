@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:RZqYrbgY a rdfs:Resource ;
+    rdfs:label "archaeological artefact" ;
+    bf:PublisherNumber "46054437413544" ;
+    dc:description "something made or modified by humans and of archaeological interest" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "archeological artefact",
+        "archeological artifact",
+        "artifact" .
+

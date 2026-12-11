@@ -1,0 +1,76 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6mZbsYMZ-3CWHFVqL9Vx9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:6mZbsYMZ .
+
+faam:6mZbsYMZ-X8bQckx5RT4q a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1871" ;
+    rdf:object faam:8RjeFw2P ;
+    rdf:predicate <> ;
+    rdf:subject faam:6mZbsYMZ ;
+    wdt:P131 faam:77FYikdp .
+
+faam:6mZbsYMZ-jRkKJ6V4hEW6 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:6mZbsYMZ .
+
+faam:6mZbsYMZ-kdBMNnAWuAYL a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:6mZbsYMZ .
+
+faam:6mZbsYMZ a rdfs:Resource ;
+    rdfs:label "Missa Hodie Christus natus est : octo vocibus concinenda" ;
+    <> faam:8RjeFw2P,
+        faam:DDH7fEFM,
+        faam:UJq8vYVd,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992776",
+        "9313347179320",
+        "BSB-991078130809707356" ;
+    bf:ShelfMark "4 Mus.pr. 864" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:TPsiqBM5 ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:8N6k5W5i,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mhohuJYG ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11140372/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11140372> .
+

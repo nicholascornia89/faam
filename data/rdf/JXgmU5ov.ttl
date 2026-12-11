@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JXgmU5ov a rdfs:Resource ;
+    rdfs:label "Fritz Kreisler" ;
+    bf:PublisherNumber "15996109",
+        "32296279894900" ;
+    dc:description "Austrian violinist and composer (1875-1962)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7 ;
+    wdt:P737 faam:m7KgLG5o ;
+    schema:birthDate "1875-02-02" ;
+    schema:birthPlace faam:UvT8FR5N ;
+    schema:deathDate "1962-01-29" ;
+    schema:deathPlace faam:fCE3Fxej,
+        faam:j3uWLALG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:KWjNoJvm,
+        faam:WaVFWWCZ,
+        faam:fiWxEeqn .
+

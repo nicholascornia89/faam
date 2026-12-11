@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Qj6RwzVa a rdfs:Resource ;
+    rdfs:label "Aimée Van de Wiele" ;
+    bf:PublisherNumber "44416558742450" ;
+    dc:description "Belgian composer, musicologist and music educator (1907–1991)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Aimee Van de Wiele",
+        "Aimee Wiele" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:ANygk75M,
+        faam:DDbKfxqu ;
+    schema:birthDate "1904-03-08" ;
+    schema:birthPlace faam:e9E3AbWh ;
+    schema:deathDate "1991-11-02" ;
+    schema:deathPlace faam:NWerpCFb ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:KgyiaBt3 .
+

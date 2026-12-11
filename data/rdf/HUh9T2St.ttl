@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HUh9T2St a rdfs:Resource ;
+    rdfs:label "Princeton University" ;
+    bf:PublisherNumber "15991076",
+        "30238714539842" ;
+    dc:description "private Ivy League research university in Princeton, New Jersey, United States" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "College of New Jersey",
+        "Princeton",
+        "Princeton College",
+        "University of Princeton",
+        "princeton.edu" ;
+    wdt:P131 faam:gu9kSJDg ;
+    wdt:P17 faam:fiWxEeqn .
+

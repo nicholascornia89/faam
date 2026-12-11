@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gEEWrzco a rdfs:Resource ;
+    rdfs:label "Henry IV of France" ;
+    bf:PublisherNumber "16004281",
+        "74705187054225" ;
+    dc:description "King of France and Navarre; first French monarch of the House of Bourbon (1553-1610)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Good King Henry",
+        "Henri de Bourbon",
+        "Henry IV",
+        "Henry the Great",
+        "Le Vert Galant",
+        "the Verdant Gallant" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1553-12-13" ;
+    schema:birthPlace faam:BsmzGsyT ;
+    schema:deathDate "1610-05-14" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:SGUpZ6gd .
+

@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fCE3Fxej a rdfs:Resource ;
+    rdfs:label "NewYork–Presbyterian Hospital" ;
+    bf:PublisherNumber "72681405166364" ;
+    dc:description "hospital in Manhattan, New York City" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Columbia Presbyterian hospital",
+        "NYP",
+        "New York-Presbyterian Hospital" ;
+    wdt:P17 faam:fiWxEeqn .
+

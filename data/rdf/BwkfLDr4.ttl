@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BwkfLDr4-ANMoiavdunrg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:BwkfLDr4 .
+
+faam:BwkfLDr4-EEyUuCyiTdj7 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:8Qa3rC7h ;
+    rdf:predicate <> ;
+    rdf:subject faam:BwkfLDr4 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:BwkfLDr4-ZpHXg2YDGJQ6 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:jieDZf2J ;
+    rdf:predicate <> ;
+    rdf:subject faam:BwkfLDr4 .
+
+faam:BwkfLDr4 a rdfs:Resource ;
+    rdfs:label "Pastorale et Capriccio" ;
+    <> faam:8Qa3rC7h,
+        faam:PXYCpRXf,
+        faam:jieDZf2J ;
+    bf:PublisherNumber "15992669",
+        "19437454153316",
+        "KCA-TP41032" ;
+    bf:ShelfMark "TP41032" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:JHg9MPVu,
+        faam:e7jMwfQy ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:93GDD9ND,
+        faam:UJ57Ew5y,
+        faam:b3QcSGeL,
+        faam:eNyFmkHC,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:PPhziStg,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6735295/N> .
+

@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:edCes47R a rdfs:Resource ;
+    rdfs:label "Ioan Ivanovici" ;
+    bf:PublisherNumber "16005236",
+        "71583091426532" ;
+    dc:description "Romanian military band leader and composer (1845–1902)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ion Ivanovici",
+        "Iosif Ivanovici" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:kgc3ZdF7 ;
+    schema:birthDate "1845-01-01",
+        "1845-01-28" ;
+    schema:birthPlace faam:4cQKphDr ;
+    schema:deathDate "1902-09-28" ;
+    schema:deathPlace faam:Pn73fQ3N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:Pzf95he6,
+        faam:TDF2knmi ;
+    schema:nationality faam:GMbrsKDV .
+

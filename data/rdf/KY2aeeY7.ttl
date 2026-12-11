@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KY2aeeY7 a rdfs:Resource ;
+    rdfs:label "Quintet in E-flat major, Op.16" ;
+    bf:PublisherNumber "16005742",
+        "34262495379410" ;
+    dc:creator faam:TZfafBBe ;
+    dc:description "quintet by Ludwig van Beethoven" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Quintet for Piano and Winds",
+        "Quintet in E-flat Major, Op. 16" ;
+    wdt:P7937 faam:UM7y2NCo .
+

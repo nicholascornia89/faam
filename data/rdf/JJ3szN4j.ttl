@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JJ3szN4j a rdfs:Resource ;
+    rdfs:label "Ferdinando Bertoni" ;
+    bf:PublisherNumber "15996197",
+        "31828232419121" ;
+    dc:description "Italian composer and organist (1725–1813)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ferdinando Gasparo Bertoni" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:3KJ4atqX ;
+    schema:birthDate "1725-08-15" ;
+    schema:birthPlace faam:4HMHNgPa,
+        faam:CgZzMq22 ;
+    schema:deathDate "1813-12-01" ;
+    schema:deathPlace faam:E3fj5wmX ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:eYiHyUu4 .
+

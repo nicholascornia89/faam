@@ -1,0 +1,14 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:F5NrHRaK a rdfs:Resource ;
+    rdfs:label "Méthode de violon, Op. 102" ;
+    bf:PublisherNumber "16004361",
+        "25529100136907" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P7937 faam:4Jjg5FwX,
+        faam:LKEZbx72 .
+

@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4FJLnXUb a rdfs:Resource ;
+    rdfs:label "Auguste Barbereau" ;
+    bf:PublisherNumber "4365474125781" ;
+    dc:description "composer and pedagog (1799–1879)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Mathurin Auguste Balthasar Barbereau" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:SgJFWhdM ;
+    schema:birthDate "1799-11-14" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1879-07-16" ;
+    schema:deathPlace faam:TWqEtYdo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:E57MkHSb,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WWHbpWws a rdfs:Resource ;
+    rdfs:label "Giovanni Carlo Maria Clari" ;
+    bf:PublisherNumber "16002128",
+        "55706812674184" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1677-09-27" ;
+    schema:birthPlace faam:KFgCNqm9 ;
+    schema:deathDate "1754-05-16" ;
+    schema:deathPlace faam:KFgCNqm9 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:ZKpN3zof .
+

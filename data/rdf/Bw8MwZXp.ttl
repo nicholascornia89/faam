@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Bw8MwZXp-HcChyXFhxnFZ a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:Se7MShv3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Bw8MwZXp .
+
+faam:Bw8MwZXp-RrqQrF8yqWDu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1942" ;
+    rdf:object faam:WvqsGBqo ;
+    rdf:predicate <> ;
+    rdf:subject faam:Bw8MwZXp ;
+    wdt:P131 faam:4V2kvX5b .
+
+faam:Bw8MwZXp-g5JUUyWjJxWz a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:Bw8MwZXp .
+
+faam:Bw8MwZXp a rdfs:Resource ;
+    rdfs:label "Classic keyboard music : an album of piano solos by great masters / edited by Emil von Sauer." ;
+    <> faam:PXYCpRXf,
+        faam:Se7MShv3,
+        faam:WvqsGBqo ;
+    bf:PublisherNumber "16005156",
+        "19415609776942",
+        "SML-17794" ;
+    bf:ShelfMark "M21 .S255c" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:JHg9MPVu,
+        faam:VuSjJQzj ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:8Au3ocED,
+        faam:93GDD9ND,
+        faam:ASkufuku,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:NxRMTXgV,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910353973405216> .
+

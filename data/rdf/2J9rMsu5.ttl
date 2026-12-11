@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2J9rMsu5 a rdfs:Resource ;
+    rdfs:label "Alexander Scriabin" ;
+    bf:PublisherNumber "16005334",
+        "553465369209" ;
+    dc:description "Russian composer and pianist (1872–1915)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Aleksandr Nikolaevich Skryabin",
+        "Aleksandr Nikolayevich Skryabin",
+        "Alexander Skryabin",
+        "Scriabin" ;
+    wdt:P108 faam:GjurMHUq ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:GjurMHUq ;
+    wdt:P737 faam:5KHPgpw3,
+        faam:EFwVuC3c,
+        faam:Vfbz9qQ8,
+        faam:Vup4ZmHU ;
+    schema:birthDate "1871-12-25",
+        "1872-01-06" ;
+    schema:birthPlace faam:diUttN86 ;
+    schema:deathDate "1915-04-14",
+        "1915-04-27" ;
+    schema:deathPlace faam:diUttN86 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:XWcaJQty ;
+    schema:nationality faam:DEbEnXwM .
+

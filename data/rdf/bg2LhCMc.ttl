@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bg2LhCMc-f3uQoN2acsYU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2VKAH6R4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:bg2LhCMc .
+
+faam:bg2LhCMc-iZtj826qN9dt a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:bg2LhCMc .
+
+faam:bg2LhCMc a rdfs:Resource ;
+    rdfs:label "l'Arbre de Noël: valse brillante" ;
+    <> faam:2VKAH6R4,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992336",
+        "65815079534983",
+        "KCA-030901847712" ;
+    bf:ShelfMark "MM-SHO-KARRE-arbre-35" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:6wpp746x,
+        faam:PAqAtC7A,
+        faam:QsjMFntL ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7081775/N> .
+

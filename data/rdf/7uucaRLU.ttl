@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7uucaRLU a rdfs:Resource ;
+    rdfs:label "Robert Thurston Dart" ;
+    bf:PublisherNumber "11554657476560",
+        "15996157" ;
+    dc:description "British musicologist (1921–1971)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bob Dart",
+        "Robert Thurston",
+        "Thurston Dart" ;
+    wdt:P108 faam:hmF2HMTe,
+        faam:mg5miPgR ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:L5BeZMkD ;
+    wdt:P737 faam:NY8AZCns ;
+    schema:birthDate "1921-09-03" ;
+    schema:birthPlace faam:fj7a9Smm ;
+    schema:deathDate "1971-03-06" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:bX2aWAhB,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu .
+

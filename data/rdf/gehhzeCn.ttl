@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gehhzeCn-gcFZxhg4YFpr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:HxMjq5go ;
+    rdf:predicate <> ;
+    rdf:subject faam:gehhzeCn .
+
+faam:gehhzeCn a rdfs:Resource ;
+    rdfs:label "Hoogere techniek van den zang: paedagogische leidraad" ;
+    <> faam:HxMjq5go ;
+    bf:PublisherNumber "16004301",
+        "75544665004946",
+        "KCA-030902413456" ;
+    bf:ShelfMark "MM-FO-VANZA-hoogere-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:kpGZyoEa ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12906045/N> .
+

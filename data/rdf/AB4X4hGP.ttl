@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AB4X4hGP a rdfs:Resource ;
+    rdfs:label "translation" ;
+    bf:PublisherNumber "15949357976844",
+        "15992182" ;
+    dc:description "transfer of the meaning of something in one language into another" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "translate",
+        "translating" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:oMERLdSN ;
+    wdt:P279 faam:A2MS3Nwb,
+        faam:e2eHuan7,
+        faam:iugzBLDc ;
+    wdt:P31 faam:WQ7QSP5S,
+        faam:aJEP6hix,
+        faam:enRV5yEh,
+        faam:fM7VXX4x .
+

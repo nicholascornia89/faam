@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3QPJAckD",
+      "label": "Piano Concerto No.1, S.124",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ACbdo5Jg",
+      "label": "Erstes Concert für Pianoforte und Orchester (S. 124)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6iVvX3mY",
+      "label": "Franz Liszt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iHeydB2F",
+      "label": "piano concerto",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3QPJAckD",
+      "target": "https://nicholascornia89.github.io/faam/entity/iHeydB2F",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3QPJAckD",
+      "target": "https://nicholascornia89.github.io/faam/entity/6iVvX3mY",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ACbdo5Jg",
+      "target": "https://nicholascornia89.github.io/faam/entity/3QPJAckD",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ACbdo5Jg",
+      "target": "https://nicholascornia89.github.io/faam/entity/6iVvX3mY",
+      "property": "contributor"
+    }
+  ]
+}

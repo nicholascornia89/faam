@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZsmU3nKQ-RzpYjbSAV7vD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZsmU3nKQ .
+
+faam:ZsmU3nKQ-j6EQfrBRhmiA a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1903-05" ;
+    rdf:object faam:UKFh22Sf ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZsmU3nKQ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:ZsmU3nKQ a rdfs:Resource ;
+    rdfs:label "Polonaise" ;
+    <> faam:TZfafBBe,
+        faam:UKFh22Sf ;
+    bf:PublisherNumber "16005440",
+        "62308495747801",
+        "ORP-20143701p7" ;
+    bf:ShelfMark "KTS1 H.11.map.005" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22187> .
+

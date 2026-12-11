@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:R32ZWczF a rdfs:Resource ;
+    rdfs:label "Safford Cape" ;
+    bf:PublisherNumber "16005635",
+        "44997271325794" ;
+    dc:description "American conductor (1906–1973)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:YEfG9mKy ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1906-06-28" ;
+    schema:birthPlace faam:EDFn3ZJS ;
+    schema:deathDate "1973-03-26" ;
+    schema:deathPlace faam:D8uLnusk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:kKY7zLoa ;
+    schema:nationality faam:KgyiaBt3 .
+

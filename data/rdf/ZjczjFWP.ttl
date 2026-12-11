@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZjczjFWP-nvbkz6v56W7h a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:j4DJfCC2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZjczjFWP .
+
+faam:ZjczjFWP a rdfs:Resource ;
+    rdfs:label "Exercices de piano dans tous les tons majeurs et mineurs, à composer et à écrire par l'élève : précédés de la théorie des gammes, des modulations, du doigté, etc., et de nombreux exercices théoriques / par Mathis Lussy..." ;
+    <> faam:j4DJfCC2 ;
+    bf:PublisherNumber "16005719",
+        "62029032928953",
+        "BNF-30847716k" ;
+    bf:ShelfMark "V-45388" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k11750338/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb30847716k> .
+

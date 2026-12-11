@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fyotmkVC",
+      "label": "Moscow Imperial University, Faculty of Law",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/G5rs66Rg",
+      "label": "Nikolai Rubinstein",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "label": "Russian Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fyotmkVC",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G5rs66Rg",
+      "target": "https://nicholascornia89.github.io/faam/entity/fyotmkVC",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G5rs66Rg",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "nationality"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jzsis3MS a rdfs:Resource ;
+    rdfs:label "Henri Montan Berton" ;
+    bf:PublisherNumber "15995962",
+        "82101312496503" ;
+    dc:description "French composer, teacher, and writer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henri-Montan Berton" ;
+    wdt:P108 faam:XED8Jehz,
+        faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:dpQURcw2,
+        faam:iKVWPQEw ;
+    schema:birthDate "1767-09-17" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1844-04-22" ;
+    schema:deathPlace faam:XYjq49o8 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

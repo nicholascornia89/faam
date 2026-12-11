@@ -1,0 +1,59 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6iVvX3mY a rdfs:Resource ;
+    rdfs:label "Franz Liszt" ;
+    bf:PublisherNumber "15996061",
+        "9208247836650" ;
+    dc:description "Hungarian romantic composer and virtuoso pianist (1811–1886)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Abbé Franz Liszt",
+        "Abbé Liszt",
+        "F. Lists",
+        "F. Liszt",
+        "Ferenc List",
+        "Ferenc Liszt",
+        "Ferencz Liszt",
+        "Francesco Liszt",
+        "Franciscus List",
+        "Franciszek Liszt",
+        "Frant︠s︡ List",
+        "Franz List",
+        "Franz Von Liszt",
+        "Franz von Liszt",
+        "François Liszt",
+        "Liszt Ferencz",
+        "Liszt-Brugnoli" ;
+    wdt:P108 faam:NCABARog ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7 ;
+    wdt:P737 faam:SgJFWhdM,
+        faam:VQ9LnFAH,
+        faam:c45EE2BL,
+        faam:hDZWUwZz,
+        faam:jm4QpjVW ;
+    schema:birthDate "1811-10-22" ;
+    schema:birthPlace faam:KGTpvHk8 ;
+    schema:deathDate "1886-07-31" ;
+    schema:deathPlace faam:FugMPbQk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:NdA6Fzv9,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:YrCfZ8vh,
+        faam:aB6ga3Wq,
+        faam:eUa7qYMN ;
+    schema:nationality faam:J6QhzGCy,
+        faam:PYaeFADo,
+        faam:WaVFWWCZ .
+

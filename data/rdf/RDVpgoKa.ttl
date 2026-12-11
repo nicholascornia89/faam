@@ -1,0 +1,70 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RDVpgoKa-9fFmzFeqLqSM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bksidguC ;
+    rdf:predicate <> ;
+    rdf:subject faam:RDVpgoKa ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:RDVpgoKa-Nt9zyKxNMyFn a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:RDVpgoKa .
+
+faam:RDVpgoKa-TJQc5c82VAhn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:RDVpgoKa .
+
+faam:RDVpgoKa a rdfs:Resource ;
+    rdfs:label "Quatrième fantasia (fantastique), op. 20" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:bksidguC ;
+    bf:PublisherNumber "15992371",
+        "45356641709303",
+        "KCA-030901506086" ;
+    bf:ShelfMark "MM-TP-BENOI-fanta4-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:AK7xN2XN ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eSzqVmee,
+        faam:iyfjpyT2,
+        faam:j3tnVzW5,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:iyfjpyT2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:DQwB3wUJ,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7082748/N> .
+

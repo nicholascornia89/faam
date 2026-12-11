@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:K8BPKbk5 a rdfs:Resource ;
+    rdfs:label "Hans von Koessler" ;
+    bf:PublisherNumber "33444676230204" ;
+    dc:description "German composer (1853–1926)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Hans Koessler",
+        "Kößler" ;
+    wdt:P108 faam:EYwyMZ7c,
+        faam:NCABARog ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:BhzTmsge,
+        faam:SZPVNBar ;
+    schema:birthDate "1853-01-01" ;
+    schema:birthPlace faam:XfHbJD4z ;
+    schema:deathDate "1926-05-23" ;
+    schema:deathPlace faam:XTZEQfZn ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:XWcaJQty ;
+    schema:nationality faam:CTNhzr7a .
+

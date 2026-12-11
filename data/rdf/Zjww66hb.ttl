@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Zjww66hb-ETFQL3KzTFnt a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:S63SGbw2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Zjww66hb ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Zjww66hb-UcVSkYuRsfrF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:C3NTYuH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Zjww66hb .
+
+faam:Zjww66hb a rdfs:Resource ;
+    rdfs:label "Tempête d'Iphigénie en Tauride : Avec les Airs de Ballet De M. le Chevalier Gluck En Quatuor : Arrangée pour le Clavecin, ou le Forte Piano, Avec Accompagnement, de Violon Alto, et Violoncelle, Ad Libitum" ;
+    <> faam:C3NTYuH8,
+        faam:S63SGbw2 ;
+    bf:PublisherNumber "15992755",
+        "62040426529290",
+        "KCG-000345536" ;
+    bf:ShelfMark "DS-1516-(8)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:WqjAiCxw ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:atGzytDR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:QHAoKPG8,
+        faam:WAQsFi5i,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:LoXSg3U3,
+        faam:Q8MBQBw7 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000345536> .
+

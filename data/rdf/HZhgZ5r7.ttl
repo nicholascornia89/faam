@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HZhgZ5r7 a rdfs:Resource ;
+    rdfs:label "Friedrich Berr" ;
+    bf:PublisherNumber "15995937",
+        "30410525134346" ;
+    dc:description "German clarinettist, bassoonist and composer (1794–1838)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Friedrich Beer",
+        "Frédéric Berr" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:MVLRXXFR ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1794-04-17" ;
+    schema:birthPlace faam:nVd92sv3 ;
+    schema:deathDate "1838-09-24" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TFAYYcQp,
+        faam:VbnzDANi ;
+    schema:nationality faam:9rpMs53P .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6Uf4nC8s a rdfs:Resource ;
+    rdfs:label "National Library of Australia" ;
+    bf:PublisherNumber "16004193",
+        "8733589500730" ;
+    dc:description "national reference library in Canberra, Australia" ;
+    dcterms:rightsHolder "© National Library of Australia" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Australia. National Library",
+        "Australian National Library",
+        "NLA",
+        "National Library" ;
+    wdt:P131 faam:PMzjRPbJ ;
+    wdt:P17 faam:hApfbUfq ;
+    wdt:P1813 "NLA" ;
+    wdt:P856 <https://catalogue.nla.gov.au/>,
+        <https://www.nla.gov.au/> .
+

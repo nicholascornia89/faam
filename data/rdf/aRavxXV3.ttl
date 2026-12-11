@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aRavxXV3 a rdfs:Resource ;
+    rdfs:label "Orazio Vecchi" ;
+    bf:PublisherNumber "15996212",
+        "63365351222962" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1550-12-06" ;
+    schema:birthPlace faam:iU2pomC5 ;
+    schema:deathDate "1605-02-19" ;
+    schema:deathPlace faam:iU2pomC5 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

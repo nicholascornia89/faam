@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZD78QBo6 a rdfs:Resource ;
+    rdfs:label "Denis Granado" ;
+    bf:PublisherNumber "16005231",
+        "60982159111069" ;
+    dc:description "Spanish composer and guitarist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Dionisio Granados Vega, Dennis Granado" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:4qkTmvrk ;
+    schema:birthDate "1845" ;
+    schema:deathDate "1915" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:LdnPvsKv ;
+    schema:nationality faam:FLkzgv4J .
+

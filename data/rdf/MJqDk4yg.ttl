@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MJqDk4yg a rdfs:Resource ;
+    rdfs:label "Fortunato Chelleri" ;
+    bf:PublisherNumber "15995844",
+        "37720198957118" ;
+    dc:description "Italian-German Kapellmeister and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1690-01-01" ;
+    schema:birthPlace faam:9TePw2GP ;
+    schema:deathDate "1757-12-11" ;
+    schema:deathPlace faam:322brsk4 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:bXZtPe5G,
+        faam:kd7Eo5ct .
+

@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KzqrgycL a rdfs:Resource ;
+    rdfs:label "Alessandro Scarlatti" ;
+    bf:PublisherNumber "15996219",
+        "35182651862937" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alessandro Scarlati",
+        "Pietro Alessandro Gaspare Scarlatti" ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:AmY4DwdD,
+        faam:LVCVPN7D,
+        faam:aHRriDRP ;
+    schema:birthDate "1660-05-02" ;
+    schema:birthPlace faam:ccLL7z6z ;
+    schema:deathDate "1725-10-22" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:hMYL5Z9b .
+

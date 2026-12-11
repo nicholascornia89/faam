@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4GaPWMoJ-4QKFGzng2ofY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6UrJ5gwo ;
+    rdf:predicate <> ;
+    rdf:subject faam:4GaPWMoJ .
+
+faam:4GaPWMoJ-VuGrhDzqnRUC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1897" ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:4GaPWMoJ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:4GaPWMoJ-nTPckj3KVduV a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:4GaPWMoJ .
+
+faam:4GaPWMoJ a rdfs:Resource ;
+    rdfs:label "Lied van Reinilde: voor soprano" ;
+    <> faam:6UrJ5gwo,
+        faam:DDH7fEFM,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "16002624",
+        "4409426319433",
+        "KCA-030902741211" ;
+    bf:ShelfMark "MM-ZL-BLOCK-herberg-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:mSGe59oN ;
+    ns1:editiorial_annotation faam:2bp95akZ,
+        faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs ;
+    ns1:handwritten_annotation faam:AB4X4hGP,
+        faam:NRsZG792,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8eHc2EdM,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6792416/N> .
+

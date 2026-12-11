@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Uhw5KnqZ-QEibtnpPdZJf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:CSTntU4y ;
+    rdf:predicate <> ;
+    rdf:subject faam:Uhw5KnqZ .
+
+faam:Uhw5KnqZ-UXTz47MsrexN a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Uhw5KnqZ .
+
+faam:Uhw5KnqZ-dH8DH6jRs6Pt a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DE4nnG5T ;
+    rdf:predicate <> ;
+    rdf:subject faam:Uhw5KnqZ .
+
+faam:Uhw5KnqZ a rdfs:Resource ;
+    rdfs:label "Neuvième Soirée : Composée d'un Choix d'Airs de la Dame Blanche : Arrangés pour Violoncelle et Piano" ;
+    <> faam:CSTntU4y,
+        faam:DDH7fEFM,
+        faam:DE4nnG5T ;
+    bf:PublisherNumber "15992662",
+        "52196820906700",
+        "KCG-000350340" ;
+    bf:ShelfMark "II 1156" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:mFwNz8F3 ;
+    ns1:handwritten_annotation faam:2qoBxv5j ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000350340> .
+

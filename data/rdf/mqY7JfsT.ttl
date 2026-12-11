@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mqY7JfsT-dR4nSzBEwQhW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:mqY7JfsT ;
+    wdt:P131 faam:g9oYkZyL .
+
+faam:mqY7JfsT-o68ypjyaPVVd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SgJFWhdM ;
+    rdf:predicate <> ;
+    rdf:subject faam:mqY7JfsT .
+
+faam:mqY7JfsT a rdfs:Resource ;
+    rdfs:label "Quintetto : pour Flûte, Hautbois, Clarinette, Cor & Basson : Oeuvre 88 n° 6 : Nota: A défaut de hautbois, cette Partie peut s'éxécuter par une flûte avec la Patte en Ut." ;
+    <> faam:SgJFWhdM,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992659",
+        "85690631855836",
+        "KCG-000363772" ;
+    bf:ShelfMark "DS-1396" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:9XFqnKhV ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:K4TocMAK,
+        faam:SRaiiKJr,
+        faam:eSzqVmee ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:HcmSE474,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000363772> .
+

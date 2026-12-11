@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8cEGTiq9 a rdfs:Resource ;
+    rdfs:label "Tobias Haslinger" ;
+    bf:PublisherNumber "12902837016793",
+        "16002541" ;
+    dc:description "Austrian music publisher and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1787-03-01" ;
+    schema:birthPlace faam:A2qPbBaD ;
+    schema:deathDate "1842-06-18" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:MwhmFC4w ;
+    schema:nationality faam:KWjNoJvm,
+        faam:PYaeFADo .
+

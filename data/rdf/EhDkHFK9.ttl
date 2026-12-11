@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EhDkHFK9-FtCyPMotTiiL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:EhDkHFK9 .
+
+faam:EhDkHFK9-PQWsHKy5N3AW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1925" ;
+    rdf:object faam:H9Vpi47r ;
+    rdf:predicate <> ;
+    rdf:subject faam:EhDkHFK9 ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:EhDkHFK9 a rdfs:Resource ;
+    rdfs:label "In memoriam : voor piano-forte" ;
+    <> faam:2yHpmJQV,
+        faam:H9Vpi47r ;
+    bf:Note """Dedicated to Ms. Theo du Moulin.
+The title has been changed to "Nocturno\"""" ;
+    bf:PublisherNumber "15992383",
+        "24803396146804",
+        "KCA-030902404810" ;
+    bf:ShelfMark "MM-TP-DEJON-inmemor-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:JwqBvu9Z,
+        faam:LQE77nqs,
+        faam:QyAptNqX,
+        faam:UJ57Ew5y,
+        faam:c8jBELvt,
+        faam:eNyFmkHC,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD,
+        faam:nQn3aXpr ;
+    ns1:handwritten_annotation faam:UMravioT,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x,
+        faam:QapAmARZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12862480/N> .
+

@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HrLhXnRY",
+      "label": "Zes Latijnse Lofgezangen",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "label": "motet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DreX65dv",
+      "label": "Henri Clemens",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5aZz3L82",
+      "label": "hymn",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YVdQHjKd",
+      "label": "choral music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "label": "Zes Latijnse lofgeVoiceen : 2 en 3 gelijke stemmen",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HrLhXnRY",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HrLhXnRY",
+      "target": "https://nicholascornia89.github.io/faam/entity/YVdQHjKd",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HrLhXnRY",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aZz3L82",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HrLhXnRY",
+      "target": "https://nicholascornia89.github.io/faam/entity/DreX65dv",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "target": "https://nicholascornia89.github.io/faam/entity/HrLhXnRY",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "target": "https://nicholascornia89.github.io/faam/entity/5aZz3L82",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "target": "https://nicholascornia89.github.io/faam/entity/YVdQHjKd",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "target": "https://nicholascornia89.github.io/faam/entity/DreX65dv",
+      "property": "contributor"
+    }
+  ]
+}

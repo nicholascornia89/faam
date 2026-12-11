@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7aDqcqbB a rdfs:Resource ;
+    rdfs:label "Ernst Pauer" ;
+    bf:PublisherNumber "10879094973762",
+        "16005024" ;
+    dc:description "Austrian pianist, composer and educator (1826–1905)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:EVBcTsBB,
+        faam:mg5miPgR ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5dnsPezu ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1826-12-21" ;
+    schema:birthPlace faam:UvT8FR5N ;
+    schema:deathDate "1905-05-05",
+        "1905-05-09" ;
+    schema:deathPlace faam:HDz79C6j ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty .
+

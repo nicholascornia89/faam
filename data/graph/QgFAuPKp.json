@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QgFAuPKp",
+      "label": "impression",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6hfQXjrV",
+      "label": "bookplate",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gb6MiJbD",
+      "label": "ink stamp",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6hfQXjrV",
+      "target": "https://nicholascornia89.github.io/faam/entity/QgFAuPKp",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6hfQXjrV",
+      "target": "https://nicholascornia89.github.io/faam/entity/QgFAuPKp",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gb6MiJbD",
+      "target": "https://nicholascornia89.github.io/faam/entity/QgFAuPKp",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gb6MiJbD",
+      "target": "https://nicholascornia89.github.io/faam/entity/QgFAuPKp",
+      "property": "instance_of"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bKfXT9Za-ArnSw4JzV2xp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DAgKhr78 ;
+    rdf:predicate <> ;
+    rdf:subject faam:bKfXT9Za .
+
+faam:bKfXT9Za-bHoCcCJzGbaN a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:bKfXT9Za ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:bKfXT9Za-iX8eKA3fTu8e a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1903-03-28" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:bKfXT9Za ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:bKfXT9Za a rdfs:Resource ;
+    rdfs:label "Muguette" ;
+    <> faam:9JZUardt,
+        faam:DAgKhr78 ;
+    bf:Note "L'Illustration, N. 3135" ;
+    bf:PublisherNumber "16005464",
+        "65117230263107",
+        "ORP-20143700p15" ;
+    bf:ShelfMark "KTS1 H.11.map.006" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22188> .
+

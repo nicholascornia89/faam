@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4grk3KZ5",
+      "label": "Julius Stockhausens Gesangs-Methode",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FYtu6ya8",
+      "label": "Music treatise",
+      "class": "ScoreFormat",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WJHHh56W",
+      "label": "Mechanical print",
+      "class": "ScoreComplexity",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KkB2M6Gx",
+      "label": "Bavarian State Library",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4grk3KZ5",
+      "target": "https://nicholascornia89.github.io/faam/entity/FYtu6ya8",
+      "property": "score_format"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4grk3KZ5",
+      "target": "https://nicholascornia89.github.io/faam/entity/WJHHh56W",
+      "property": "score_complexity"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4grk3KZ5",
+      "target": "https://nicholascornia89.github.io/faam/entity/KkB2M6Gx",
+      "property": "holding_institution"
+    }
+  ]
+}

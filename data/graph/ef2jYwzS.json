@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ef2jYwzS",
+      "label": "Symphony No. 8",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QwGYdnmk",
+      "label": "Gustav Mahler",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3MLYVgTc",
+      "label": "Achte Symphonie (Part I)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Zgsxtx6S",
+      "label": "symphony",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hC3g7gkG",
+      "label": "Achte Symphonie (Part II)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ef2jYwzS",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zgsxtx6S",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ef2jYwzS",
+      "target": "https://nicholascornia89.github.io/faam/entity/QwGYdnmk",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3MLYVgTc",
+      "target": "https://nicholascornia89.github.io/faam/entity/ef2jYwzS",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hC3g7gkG",
+      "target": "https://nicholascornia89.github.io/faam/entity/ef2jYwzS",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3MLYVgTc",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zgsxtx6S",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3MLYVgTc",
+      "target": "https://nicholascornia89.github.io/faam/entity/QwGYdnmk",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hC3g7gkG",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zgsxtx6S",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hC3g7gkG",
+      "target": "https://nicholascornia89.github.io/faam/entity/QwGYdnmk",
+      "property": "contributor"
+    }
+  ]
+}

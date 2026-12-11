@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:e7AYMpZ2 a rdfs:Resource ;
+    rdfs:label "Nicola Vaccai" ;
+    bf:PublisherNumber "15996194",
+        "70552925877567" ;
+    dc:description "Italian composer (1790-1848)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nicola Vaccaj" ;
+    wdt:P108 faam:Bt83smaN ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:ZpFhVj9c ;
+    schema:birthDate "1790-03-15" ;
+    schema:birthPlace faam:GCoALpyd ;
+    schema:deathDate "1848-08-05" ;
+    schema:deathPlace faam:muDEwv5D ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9giCtFiy,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW .
+

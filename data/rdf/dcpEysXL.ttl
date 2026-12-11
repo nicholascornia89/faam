@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dcpEysXL a rdfs:Resource ;
+    rdfs:label "musical instrument part" ;
+    bf:PublisherNumber "16002775",
+        "69615306321342" ;
+    ns1:musical_parameter faam:4AMPVsN8 ;
+    dc:description "component used in the construction of a musical instrument" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "musical instrument component",
+        "part of a musical instrument",
+        "sound device components" ;
+    wdt:P1535 faam:oMERLdSN ;
+    wdt:P279 faam:hcpe9YaN,
+        faam:kwNYysop ;
+    wdt:P31 faam:Bir7HzXZ .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5F6uGb6k a rdfs:Resource ;
+    rdfs:label "Julius Klengel" ;
+    bf:PublisherNumber "16002400",
+        "6313494118284" ;
+    dc:description "German musician (1859-1933)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:dFEMxp4r ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1859-09-24" ;
+    schema:birthPlace faam:4GU7NjmQ ;
+    schema:deathDate "1933-10-27" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:CTNhzr7a .
+

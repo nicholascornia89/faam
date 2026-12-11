@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SZPVNBar a rdfs:Resource ;
+    rdfs:label "Josef Rheinberger" ;
+    bf:PublisherNumber "16004147",
+        "47993653981548" ;
+    dc:description "Liechtensteiner organist and composer (1839-1901)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Josef Gabriel Rheinberger",
+        "Joseph Gabriel Rheinberger",
+        "Joseph Rheinberger" ;
+    wdt:P108 faam:BeHvaLZh ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:BeHvaLZh ;
+    wdt:P737 faam:2UtGp5td,
+        faam:JHuMhXTJ ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1839-03-17" ;
+    schema:birthPlace faam:HTGMNJGB ;
+    schema:deathDate "1901-11-25" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:7QdL4W3z,
+        faam:KWjNoJvm .
+

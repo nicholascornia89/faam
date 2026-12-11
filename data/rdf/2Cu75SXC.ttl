@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2Cu75SXC a rdfs:Resource ;
+    rdfs:label "Lodewijk Mortelmans" ;
+    bf:PublisherNumber "15996168",
+        "373704182620" ;
+    dc:description "Belgian composer (1868-1952)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:SGA8i9nK ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Ta5ni5cL ;
+    schema:birthDate "1868-02-05" ;
+    schema:birthPlace faam:bSzLPudk ;
+    schema:deathDate "1952-06-24" ;
+    schema:deathPlace faam:bSzLPudk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:ZhptKYF3,
+        faam:bX2aWAhB ;
+    schema:nationality faam:KgyiaBt3 .
+

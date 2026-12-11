@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:acsGNc8c a rdfs:Resource ;
+    rdfs:label "Phillips Exeter Academy" ;
+    bf:PublisherNumber "16004740",
+        "63752433498151" ;
+    dc:description "private college preparatory school in Exeter, New Hampshire" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Exeter",
+        "Exeter Academy",
+        "PEA",
+        "Phillips Exeter" ;
+    wdt:P131 faam:dvfz3tmy ;
+    wdt:P17 faam:fiWxEeqn .
+

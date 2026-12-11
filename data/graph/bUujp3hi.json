@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bUujp3hi",
+      "label": "author",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SN5baita",
+      "label": "Enrique Broca",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QDMziZ5r",
+      "label": "Elisabeth Alberdingk Thijm",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MUYzJ4yk",
+      "label": "Henry Purcell",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SN5baita",
+      "target": "https://nicholascornia89.github.io/faam/entity/bUujp3hi",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QDMziZ5r",
+      "target": "https://nicholascornia89.github.io/faam/entity/bUujp3hi",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MUYzJ4yk",
+      "target": "https://nicholascornia89.github.io/faam/entity/bUujp3hi",
+      "property": "occupation"
+    }
+  ]
+}

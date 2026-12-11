@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:L4R8AHPN a rdfs:Resource ;
+    rdfs:label "Cello Sonata in A major, G.13" ;
+    bf:PublisherNumber "16005066",
+        "35270651556785" ;
+    dc:creator faam:F3VbzW4A ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:DVfZGTfW ;
+    wdt:P7937 faam:GqVyixZo,
+        faam:RtkoMT89 .
+

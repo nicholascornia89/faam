@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GnKPfQfS",
+      "label": "theatre manager",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GSqAPxLN",
+      "label": "Antonio Vivaldi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V4Z9quf2",
+      "label": "Charles Laffillé",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/E6CpszMv",
+      "label": "Pietro Mingotti",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NsWtpMWC",
+      "label": "Santo Lapis",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GSqAPxLN",
+      "target": "https://nicholascornia89.github.io/faam/entity/GnKPfQfS",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V4Z9quf2",
+      "target": "https://nicholascornia89.github.io/faam/entity/GnKPfQfS",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/E6CpszMv",
+      "target": "https://nicholascornia89.github.io/faam/entity/GnKPfQfS",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NsWtpMWC",
+      "target": "https://nicholascornia89.github.io/faam/entity/GnKPfQfS",
+      "property": "occupation"
+    }
+  ]
+}

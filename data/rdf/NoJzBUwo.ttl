@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NoJzBUwo a rdfs:Resource ;
+    rdfs:label "Moreau-Sainti" ;
+    bf:PublisherNumber "40651509953310" ;
+    dc:description "French opera singer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "François Théodore Moreau" ;
+    wdt:P108 faam:4x3LYxf9,
+        faam:msg4Ys3v ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1799-02-25" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1860-03-31" ;
+    schema:deathPlace faam:D4xdfGtX ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy ;
+    schema:nationality faam:BJqUa5Kf .
+

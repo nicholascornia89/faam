@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8387qD3M-2apPL7aBtyi2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Zt3RZjvH ;
+    rdf:predicate <> ;
+    rdf:subject faam:8387qD3M .
+
+faam:8387qD3M-eAmLGdr8VvuJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5PuKvYa3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:8387qD3M .
+
+faam:8387qD3M a rdfs:Resource ;
+    rdfs:label "Manon : opéra de J. Massenet: grande mosaïque en 2 parties" ;
+    <> faam:5PuKvYa3,
+        faam:Zt3RZjvH ;
+    bf:PublisherNumber "11767353078640",
+        "15992326",
+        "KCA-030904722326" ;
+    bf:ShelfMark "MM-OO-TAVAN-manon-19" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:CD9EEBCh ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15317375/N> .
+

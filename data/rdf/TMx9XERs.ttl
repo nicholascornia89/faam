@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TMx9XERs a rdfs:Resource ;
+    rdfs:label "Antoine Dechevrens" ;
+    bf:PublisherNumber "16005263",
+        "49556640501586" ;
+    dc:description "Swiss musicologist" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1840-01-01",
+        "1840-11-03" ;
+    schema:birthPlace faam:DSPVf4Sg ;
+    schema:deathDate "1912-01-01",
+        "1912-01-17" ;
+    schema:deathPlace faam:eJe565fW ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:44m57Ax2,
+        faam:49CMncTw,
+        faam:XWcaJQty ;
+    schema:nationality faam:oHTSDFRc .
+

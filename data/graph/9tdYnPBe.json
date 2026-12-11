@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9tdYnPBe",
+      "label": "mandolin",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HtNGgwXZ",
+      "label": "Luigi Denza",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oBuqf8Ur",
+      "label": "Jan Křtitel Kuchař",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EWgeXWFV",
+      "label": "necked bowl lutes sounded by plectrum",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BnwWc34X",
+      "label": "type of musical instrument",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9tdYnPBe",
+      "target": "https://nicholascornia89.github.io/faam/entity/BnwWc34X",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9tdYnPBe",
+      "target": "https://nicholascornia89.github.io/faam/entity/EWgeXWFV",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HtNGgwXZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/9tdYnPBe",
+      "property": "instrument"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/oBuqf8Ur",
+      "target": "https://nicholascornia89.github.io/faam/entity/9tdYnPBe",
+      "property": "instrument"
+    }
+  ]
+}

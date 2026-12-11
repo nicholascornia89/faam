@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VaLifJKc a rdfs:Resource ;
+    rdfs:label "Eugène Talbot" ;
+    bf:PublisherNumber "16005252",
+        "53890978230373" ;
+    dc:description "French classicist and translator (1814–1894)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:kbd9itZ9 ;
+    schema:birthDate "1814-08-17" ;
+    schema:birthPlace faam:mfnsFcRY ;
+    schema:deathDate "1894-09-20" ;
+    schema:deathPlace faam:6WHPpjFs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:3u3udDbY,
+        faam:4oKtB5xy,
+        faam:5aTYuVxp,
+        faam:QBx3kSJW,
+        faam:jQjsdegi,
+        faam:nrDVDBKf ;
+    schema:nationality faam:BJqUa5Kf .
+

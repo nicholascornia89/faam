@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LSMFLPEa-K8xmUMWWqtyi a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:LSMFLPEa .
+
+faam:LSMFLPEa-jbtxyPSFT6wZ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:LSMFLPEa .
+
+faam:LSMFLPEa a rdfs:Resource ;
+    rdfs:label "Charlotte Corday: ouverture" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992320",
+        "36022842390965",
+        "KCA-030904175582" ;
+    bf:ShelfMark "MM-OO-BENOI-charlot-12" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:QnXpBz6u ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:RkZNQ7Ju,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:XKwx4gZW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6785124/N> .
+

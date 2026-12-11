@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:n6WNnSbH a rdfs:Resource ;
+    rdfs:label "San Francisco" ;
+    bf:PublisherNumber "86169742215468" ;
+    dc:description "consolidated city and county in California, United States" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Baghdad by the Bay",
+        "City and County of San Francisco",
+        "Frisco",
+        "Paris of the West",
+        "SF",
+        "SFO",
+        "San Fran",
+        "San Francisco County",
+        "San Francisco County, California",
+        "San Francisco, CA",
+        "San Francisco, Calif.",
+        "San Francisco, California",
+        "The City by the Bay",
+        "The Golden City" ;
+    wdt:P17 faam:fiWxEeqn .
+

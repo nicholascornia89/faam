@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:52tHQZy7 a rdfs:Resource ;
+    rdfs:label "Hannover" ;
+    bf:PublisherNumber "31544",
+        "5894939600549" ;
+    dc:description "capital city of the German federated state of Lower Saxony" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Hannober",
+        "Hannover, Germany",
+        "Hanover",
+        "Hanover, Germany" ;
+    wdt:P17 faam:CTNhzr7a .
+

@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nCmayBbg a rdfs:Resource ;
+    rdfs:label "Nadia Boulanger" ;
+    bf:PublisherNumber "86384674940240" ;
+    dc:description "French musician, conductor, and teacher (1887-1979)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:d7ivsT2f,
+        faam:mNynReve ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:BiMpVQUM,
+        faam:GsCCwH8o,
+        faam:Ucu6hfrE,
+        faam:WUZ8VDyK,
+        faam:WrJhnq2h,
+        faam:YbVtaBnQ ;
+    schema:birthDate "1887-09-16" ;
+    schema:birthPlace faam:D4xdfGtX,
+        faam:dtkJhYLf ;
+    schema:deathDate "1979-10-22" ;
+    schema:deathPlace faam:D4xdfGtX ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:ZhptKYF3,
+        faam:bSHypyYG ;
+    schema:nationality faam:BJqUa5Kf .
+

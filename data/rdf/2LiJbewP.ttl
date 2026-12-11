@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2LiJbewP a rdfs:Resource ;
+    rdfs:label "Ferdinand David" ;
+    bf:PublisherNumber "15995955",
+        "641578860153" ;
+    dc:description "German musician (1810-1873)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aF2g3cRF,
+        faam:aJeJBesD ;
+    wdt:P737 faam:9kMfPxdg,
+        faam:FRvAKw75 ;
+    ns1:role faam:6UPEJgTQ,
+        faam:oMERLdSN ;
+    schema:birthDate "1810-06-19" ;
+    schema:birthPlace faam:TrVTMFdZ ;
+    schema:deathDate "1873-07-18" ;
+    schema:deathPlace faam:Su8RABWY ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:AxAVvEqV,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:aB6ga3Wq ;
+    schema:nationality faam:TrVTMFdZ .
+

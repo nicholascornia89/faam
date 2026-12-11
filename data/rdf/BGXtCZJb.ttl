@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BGXtCZJb-ADsVrc55kmia a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:BGXtCZJb .
+
+faam:BGXtCZJb-ASADcuqe4Cyj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:4HHqPg2E ;
+    rdf:predicate <> ;
+    rdf:subject faam:BGXtCZJb ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:BGXtCZJb-E2JRHPtZ4KEG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SZPVNBar ;
+    rdf:predicate <> ;
+    rdf:subject faam:BGXtCZJb .
+
+faam:BGXtCZJb a rdfs:Resource ;
+    rdfs:label "Sonate : n° IV a moll: für Orgel, op. 98" ;
+    <> faam:4HHqPg2E,
+        faam:DDH7fEFM,
+        faam:SZPVNBar ;
+    bf:PublisherNumber "16004130",
+        "18092206523520",
+        "KCA-030904127948" ;
+    bf:ShelfMark "MM-TO-RHEIN-sonat4-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:ADhSnLtb ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:UJ57Ew5y ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:AXPMg3hj,
+        faam:NRsZG792,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:RtkoMT89,
+        faam:WgWRP5cq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14808155/N> .
+

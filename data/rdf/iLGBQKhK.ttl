@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iLGBQKhK-7d8XdPoK8WxT a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bksidguC ;
+    rdf:predicate <> ;
+    rdf:subject faam:iLGBQKhK ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:iLGBQKhK-8tJQsc3dyXPQ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:iLGBQKhK .
+
+faam:iLGBQKhK-htRVfvsC7h6J a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:iLGBQKhK .
+
+faam:iLGBQKhK a rdfs:Resource ;
+    rdfs:label "Deux Fantasias Op. 9" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:bksidguC ;
+    bf:PublisherNumber "15992552",
+        "78821758602728",
+        "KCA-030902415006" ;
+    bf:ShelfMark "MM-TP-BENOI-fanta1-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SdgSSR3n ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:QGRAMUu8,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:DQwB3wUJ,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6723317/N> .
+

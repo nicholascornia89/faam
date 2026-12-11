@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LHqqQNHE-P8jKpCrUpmHT a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1792" ;
+    rdf:object faam:YwdYGCWW ;
+    rdf:predicate <> ;
+    rdf:subject faam:LHqqQNHE ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LHqqQNHE-Y6k8wcAqXT9r a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:LHqqQNHE .
+
+faam:LHqqQNHE a rdfs:Resource ;
+    rdfs:label "12 Sonates pour clavecin ou forte-piano composées dans le style du célèbre Scarlatti... Op. 27" ;
+    <> faam:PXYCpRXf,
+        faam:YwdYGCWW ;
+    bf:PublisherNumber "16005161",
+        "35731381385028",
+        "BNF-39782625z" ;
+    bf:ShelfMark "AC P-2211" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:2jqojKUv,
+        faam:9Wu9N4Xb,
+        faam:Ex6yAsw4,
+        faam:Quc8drWz,
+        faam:SwDJdsgz,
+        faam:TcrPNFji,
+        faam:Yir7h9mG,
+        faam:fWidpdNg,
+        faam:gKVg4asf,
+        faam:nDc3DFJk ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:7TfyuFpZ,
+        faam:9tkKrhbM,
+        faam:Cbxx8HUs,
+        faam:DEL3dtgx,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:QfLRrJ2B,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:DrGjSfwU,
+        faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR,
+        faam:YJViDXyp ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/btv1b90799783/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb39782625z> .
+

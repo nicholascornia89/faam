@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:HhczfENG a rdfs:Resource ;
+    rdfs:label "Nazi Germany" ;
+    bf:PublisherNumber "30682079398883" ;
+    dc:description "Germany from 1933 to 1945 while under control of the Nazi Party" ;
+    dcterms:type "Place" ;
+    skos:altLabel "German Reich",
+        "Greater German Reich",
+        "Hitler's Third Reich",
+        "Third Reich",
+        "Thousand-Year Reich" .
+

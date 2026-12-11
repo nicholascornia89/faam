@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ecu6SJkK a rdfs:Resource ;
+    rdfs:label "Antonio Cesti" ;
+    bf:PublisherNumber "15995837",
+        "71573121979352" ;
+    dc:description "Italian composer, singer and organist (1623-1669)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "M. A. Chesti",
+        "Marc' Antonio Cesti",
+        "Marcantonio Cesti",
+        "Pietro Antonio Cesti",
+        "Pietro Cesti" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:AmY4DwdD,
+        faam:UnvF8mDQ ;
+    schema:birthDate "1623-08-05" ;
+    schema:birthPlace faam:TSEbzSN8 ;
+    schema:deathDate "1669-10-14" ;
+    schema:deathPlace faam:Wk99hCAF ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:5eUMkMxY,
+        faam:TDF2knmi,
+        faam:ZhptKYF3,
+        faam:oJ9qmRVq .
+

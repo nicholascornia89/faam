@@ -1,0 +1,76 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gW6tSWx3-FYX8Lr5YosW6 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:cFRPbHXZ ;
+    rdf:predicate <> ;
+    rdf:subject faam:gW6tSWx3 .
+
+faam:gW6tSWx3-NGFFWznNwKgL a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:XSsy2sVu ;
+    rdf:predicate <> ;
+    rdf:subject faam:gW6tSWx3 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:gW6tSWx3-PWu5jnURitPN a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:gW6tSWx3 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:gW6tSWx3-ZTG49ZwzVgEL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:9pjEsA6m ;
+    rdf:predicate <> ;
+    rdf:subject faam:gW6tSWx3 .
+
+faam:gW6tSWx3 a rdfs:Resource ;
+    rdfs:label "ROBERT LE DIABLE : Opéra en cinq actes : N° 3. Romance \"Va! va! va, dit-elle\"" ;
+    <> faam:9pjEsA6m,
+        faam:KW3RZcDp,
+        faam:XSsy2sVu,
+        faam:cFRPbHXZ ;
+    bf:PublisherNumber "15992643",
+        "75249344371267",
+        "KCG-000122150" ;
+    bf:ShelfMark "II651" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:ehrsLmbA ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:E4rhHet3,
+        faam:amkJ6EBs,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:j3tnVzW5 ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:DawBtzdU,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:UMravioT,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:gb6MiJbD,
+        faam:ieqEGEHo ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:cRkwexHH,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000122150> .
+

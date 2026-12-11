@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TdyD9ezt-aVpDmGmRF8jF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5zYxp5vL ;
+    rdf:predicate <> ;
+    rdf:subject faam:TdyD9ezt .
+
+faam:TdyD9ezt-gkLieQoZw6RZ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:5zYxp5vL ;
+    rdf:predicate <> ;
+    rdf:subject faam:TdyD9ezt ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:TdyD9ezt a rdfs:Resource ;
+    rdfs:label "Méthode complète de chant ou Théorie pratique de cet art, mise à la portée de tous les professeurs, même instrumentalistes : contenant tous les préceptes et exemples... (2e édition considérablement augmentée et améliorée oeuvre 40) / par Alexis de Garaudé,..." ;
+    <> faam:5zYxp5vL ;
+    bf:PublisherNumber "16005720",
+        "50106023579243",
+        "BNF-430040821" ;
+    bf:ShelfMark "VM8 A-94" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9701274t/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb430040821> .
+

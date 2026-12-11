@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:K67cgy7i-9CzMJQtXMt7g a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:K67cgy7i ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:K67cgy7i-ea8AafNcxK7K a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:jieDZf2J ;
+    rdf:predicate <> ;
+    rdf:subject faam:K67cgy7i .
+
+faam:K67cgy7i-ewmFsg2cphSM a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:K67cgy7i .
+
+faam:K67cgy7i a rdfs:Resource ;
+    rdfs:label "Pastorale und Capriccio" ;
+    <> faam:PXYCpRXf,
+        faam:QE9UrJXo,
+        faam:jieDZf2J ;
+    bf:Note "The sonata has been arrangend in E minor from the original key of D." ;
+    bf:PublisherNumber "15992670",
+        "33373817753950",
+        "KCA-TP44158" ;
+    bf:ShelfMark "TP44158" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:JHg9MPVu ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:jLreunkg,
+        faam:k6GNqQ5D,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:PPhziStg,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6735295/N> .
+

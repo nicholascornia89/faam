@@ -1,0 +1,63 @@
+faam_property,yaml_property,namespace,property_name,property_URI,data_type,wd_pid,category
+id,id,bf,PublisherNumber,http://id.loc.gov/ontologies/bibframe/PublisherNumber,String,,metadata
+uuid_num,uuid_num,bf,PublisherNumber,http://id.loc.gov/ontologies/bibframe/PublisherNumber,String,,metadata
+label,label,rdfs,label,http://www.w3.org/2000/01/rdf-schema#label,String,,metadata
+aliases,aliases,skos,altLabel,http://www.w3.org/2004/02/skos/core#altLabel,String,,metadata
+description,description,dc,description,http://purl.org/dc/elements/1.1/description,String,,metadata
+qid,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef,,statements
+object_type,class,dcterms,type,http://purl.org/dc/terms/type,Class,,metadata
+nodegoat_id,nodegoat_id,bf,PublisherNumber,http://id.loc.gov/ontologies/bibframe/PublisherNumber,String,,metadata
+VIAF ID,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef,P214,statements
+RISM ID,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef,P5504,statements
+IMSLP ID,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef,P839,statements
+CPDL ID,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef,P2000,statements
+date of birth,date_of_birth,schema,birthDate,https://schema.org/birthDate,String,,statements
+date of death,date_of_death,schema,deathDate,https://schema.org/deathDate,String,,statements
+instance of,instance_of,wdt,instance of,http://www.wikidata.org/entity/P31,Entity,P31,statements
+role,role,faam,role,https://nicholascornia89.github.io/faam/property/role,Entity,,statements
+related to,related_to,edm,isRelatedTo,http://www.europeana.eu/schemas/edm/isRelatedTo,Entity,P3342,statements
+occupation,occupation,schema,hasOccupation,https://schema.org/hasOccupation,Entity,P106,statements
+sex or gender,gender,schema,gender,https://schema.org/gender,Entity,P21,statements
+nationality,nationality,schema,nationality,https://schema.org/nationality,Entity,P27,statements
+place of birth,place_of_birth,schema,birthPlace,https://schema.org/birthPlace,Entity,P19,statements
+place of death,place_of_death,schema,deathPlace,https://schema.org/deathPlace,Entity,P20,statements
+instrument,instrument,wdt,instrument,http://www.wikidata.org/entity/P1303,Entity,P1303,statements
+influenced by,influenced_by,wdt,influenced by,http://www.wikidata.org/entity/P737,Entity,P737,statements
+educated at,educated_at,wdt,educated at,http://www.wikidata.org/entity/P69,Entity,P69,statements
+employer,employer,wdt,employer,http://www.wikidata.org/entity/P108,Entity,P108,statements
+image,image,schema,image,https://schema.org/image,URIRef,P18,assets
+FAAM manifestation ID,FAAM_ID,bf,PublisherNumber,http://id.loc.gov/ontologies/bibframe/PublisherNumber,String,,metadata
+permalink,permalink,schema,url,https://schema.org/url,URIRef,,statements
+call number,call_number,bf,ShelfMark,http://id.loc.gov/ontologies/bibframe/ShelfMark,String,P217,statements
+score format,score_format,faam,score_format,http://nicholascornia89.github.io/faam/property/score_format,Entity,,statements
+score complexity,score_complexity,faam,score_complexity,http://nicholascornia89.github.io/faam/property/score_complexity,Entity,,statements
+note,note,bf,note,http://id.loc.gov/ontologies/bibframe/Note,String,,statements
+sections,has_part,dcterms,hasPart,http://purl.org/dc/terms/hasPart,String,P527,statements
+editorial annotation,editorial_annotation,faam,editorial_annotation,http://nicholascornia89.github.io/faam/property/editiorial_annotation,Entity,,statements
+handwritten annotation,handwritten_annotation,faam,handwritten_annotation,http://nicholascornia89.github.io/faam/property/handwritten_annotation,Entity,,statements
+provenance,holding_institution,bf,heldBy,http://id.loc.gov/ontologies/bibframe/heldBy,Entity,P195,statements
+related item,related_to,edm,isRelatedTo,http://www.europeana.eu/schemas/edm/isRelatedTo,Entity,P3342,statements
+keyword,subject,dcterms,subject,http://purl.org/dc/terms/subject,Entity,P921,statements
+instrumentation,instrumentation,wdt,instrumentation,http://www.wikidata.org/entity/P870,Entity,P870,statements
+musical work,musical_work,bf,instanceOf,http://id.loc.gov/ontologies/bibframe/instanceOf,Entity,,statements
+agent,contributor,,,,Statement,,statements
+agent/value,contributor/value,dcterms,contributor,http://purl.org/dc/terms/contributor,Entity,P767,statements
+agent/role,contributor/role,bf,Role,http://id.loc.gov/ontologies/bibframe/Role,Entity,,statements
+agent/place,contributor/location,wdt,located in the administrative territorial entity,http://www.wikidata.org/entity/P131,Entity,P131,statements
+agent/date,contributor/date,dcterms,date,http://purl.org/dc/terms/date,String,P585,statements
+GeoNames ID,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef,P1566,statements
+country,country,wdt,country,http://www.wikidata.org/entity/P17,Entity,P17,statements
+form of creative work,form_of_creative_work,wdt,form of creative work,http://www.wikidata.org/entity/P7937,Entity,P7937,statements
+creator,creator,dcterms,creator,http://purl.org/dc/elements/1.1/creator,Entity,,statements
+adapted by,adapted_by,wdt,adapted by,http://www.wikidata.org/entity/P5202,Entity,P5202,statements
+based on,based_on,wdt,based on,http://www.wikidata.org/entity/P144,Entity,P144,statements
+subclass of,subclass_of,wdt,subclass of,http://www.wikidata.org/entity/P279,Entity,P279,statements
+musical parameter,musical_parameter,faam,musical_parameter,http://nicholascornia89.github.io/faam/property/musical_parameter,Entity,,statements
+used by,used_by,wdt,used by,http://www.wikidata.org/entity/P1535,Entity,P1535,statements
+abbreviation,abbreviation,wdt,used by,http://www.wikidata.org/entity/P1813,String,P1813,metadata
+website,website,wdt,official website,http://www.wikidata.org/entity/P856,URIRef,P856,statements
+copyright,copyright,dcterms,rightsHolder,http://purl.org/dc/terms/rightsHolder,String,P3931,metadata
+place,place,wdt,located in the administrative territorial entity,http://www.wikidata.org/entity/P131,Entity,P131,statements
+,IIIF_manifest,wdt,IIIF manifest URL,http://www.wikidata.org/entity/P6108,URIRef,P6108,statements
+,local_asset_path,,,,String,,assets
+,thumbnail,edm,preview,http://www.europeana.eu/schemas/edm/preview,String,,assets

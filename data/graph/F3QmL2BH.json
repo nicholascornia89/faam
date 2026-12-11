@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/F3QmL2BH",
+      "label": "Wikimedia disambiguation page",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DDH7fEFM",
+      "label": "Anonymous",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3c3YqBEQ",
+      "label": "John Garth",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DDH7fEFM",
+      "target": "https://nicholascornia89.github.io/faam/entity/F3QmL2BH",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3c3YqBEQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/F3QmL2BH",
+      "property": "instance_of"
+    }
+  ]
+}

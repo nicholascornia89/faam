@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZnCCVfkb a rdfs:Resource ;
+    rdfs:label "mordent" ;
+    bf:PublisherNumber "15992165",
+        "62116993571370" ;
+    ns1:musical_parameter faam:2kxvrpzm,
+        faam:R9hADWGS ;
+    dc:description "musical ornament, consisting of a single alternation with the note above or below" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:YvQmwaaW,
+        faam:oMERLdSN ;
+    wdt:P279 faam:48ukXYmB,
+        faam:93GDD9ND ;
+    wdt:P31 faam:6m3ZbnrF,
+        faam:fxtj72S3 .
+

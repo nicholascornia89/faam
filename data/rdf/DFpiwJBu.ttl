@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DFpiwJBu a rdfs:Resource ;
+    rdfs:label "Johann Strauss I" ;
+    bf:PublisherNumber "15996173",
+        "21977836181799" ;
+    dc:description "Austrian Romantic composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Baptist Strauss",
+        "Johann Baptist Strauss I",
+        "Johann Baptist Strauß",
+        "Johann Strauss",
+        "Johann Strauss Sr.",
+        "Johann Strauss, Sr.",
+        "Johann Strauss, the Elder",
+        "Johann Strauss, the Father" ;
+    wdt:P1303 faam:K9mQeF4d ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:hvVZbhaY,
+        faam:oX8hC5bT ;
+    schema:birthDate "1804-03-14" ;
+    schema:birthPlace faam:LPeogYSR,
+        faam:UvT8FR5N ;
+    schema:deathDate "1849-09-25" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:PYaeFADo .
+

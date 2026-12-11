@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8sYLWB2A a rdfs:Resource ;
+    rdfs:label "Georg Joseph Vogler" ;
+    bf:PublisherNumber "13428156858740" ;
+    dc:description "German composer, organist, teacher and music theorist (1747–1814)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Abbé Vogler" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:3KJ4atqX,
+        faam:SSADVDXG ;
+    schema:birthDate "1749-06-15" ;
+    schema:birthPlace faam:K8vRTnmT ;
+    schema:deathDate "1814-05-06" ;
+    schema:deathPlace faam:aiHspLU2 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD ;
+    schema:nationality faam:CTNhzr7a .
+

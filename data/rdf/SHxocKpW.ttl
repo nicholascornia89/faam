@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SHxocKpW a rdfs:Resource ;
+    rdfs:label "Marie Bigot" ;
+    bf:PublisherNumber "47464959290935" ;
+    dc:description "French piano teacher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Anne Marie Cathérine Bigot de Morogues",
+        "Marie Kiéné Bigot de Morogues" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1786-03-03" ;
+    schema:birthPlace faam:SYbNmHo9 ;
+    schema:deathDate "1820-09-16" ;
+    schema:deathPlace faam:XYjq49o8,
+        faam:dtkJhYLf ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jHKpj3cK a rdfs:Resource ;
+    rdfs:label "Spandau" ;
+    bf:PublisherNumber "80675965868780" ;
+    dc:description "locality of the borough Spandau of Berlin, Germany" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Berlin-Spandau" ;
+    wdt:P17 faam:CTNhzr7a .
+

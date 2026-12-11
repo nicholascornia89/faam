@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kkHrN3TP a rdfs:Resource ;
+    rdfs:label "Orlande de Lassus" ;
+    bf:PublisherNumber "15996201",
+        "83555681276022" ;
+    dc:description "Franco-Flemish composer (1532–1594)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Orlande de Lattre",
+        "Orlando di Lasso",
+        "Orlandus Lassus",
+        "Roland de Lassus",
+        "Roland de Lattre" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:ccZ9WqmM ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1532" ;
+    schema:birthPlace faam:8cDaepGu ;
+    schema:deathDate "1594-06-14" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:AjMZtbmy .
+

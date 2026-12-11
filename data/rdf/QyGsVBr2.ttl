@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QyGsVBr2 a rdfs:Resource ;
+    rdfs:label "Arcangelo Corelli" ;
+    bf:PublisherNumber "15995999",
+        "44902995413976" ;
+    dc:description "Italian violinist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Corelli" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2FgECPXa,
+        faam:FFjwjDgW,
+        faam:bTS8wpNY ;
+    schema:birthDate "1653-02-17" ;
+    schema:birthPlace faam:8WiNAXLX ;
+    schema:deathDate "1713-01-08" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:nuEgp7qK ;
+    schema:nationality faam:Bk3pdD3B .
+

@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kXtogUTm-4nczQXQuBiPi a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1730" ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:kXtogUTm .
+
+faam:kXtogUTm-LiWDpZYqgLD7 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:kXtogUTm ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:kXtogUTm-Qa97gg4hD2a5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:kXtogUTm .
+
+faam:kXtogUTm a rdfs:Resource ;
+    rdfs:label "Sonate N. 38 (Gigue)" ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "15992672",
+        "83130858430498",
+        "KCA-TP69444" ;
+    bf:ShelfMark "TP69444" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:fr2hnQEu ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw .
+

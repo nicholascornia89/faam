@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bB93wRkn a rdfs:Resource ;
+    rdfs:label "Gennaro Manna" ;
+    bf:PublisherNumber "64824517593404" ;
+    dc:description "Italian composer (1715-1779)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:E5Gsrug8 ;
+    wdt:P737 faam:YhdECY6i,
+        faam:f6SUUPFd ;
+    schema:birthDate "1715-12-12" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1779-12-28" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:bSHypyYG ;
+    schema:nationality faam:ZxQvWKbx .
+

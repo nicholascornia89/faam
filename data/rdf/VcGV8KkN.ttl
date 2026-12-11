@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VcGV8KkN a rdfs:Resource ;
+    rdfs:label "Missa O quam gloriosum est regnum" ;
+    bf:PublisherNumber "16002765",
+        "53957021392307" ;
+    dc:creator faam:ZpAqTJvQ ;
+    dcterms:type "MusicComposition" ;
+    wdt:P144 faam:f9orjwr9 ;
+    wdt:P5202 faam:Y37RQzq9,
+        faam:mK2saWSr ;
+    wdt:P7937 faam:BdJHjaCE,
+        faam:WWYhpBVq,
+        faam:kNneakGU .
+

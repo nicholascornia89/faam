@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:amkJ6EBs a rdfs:Resource ;
+    rdfs:label "cadenza" ;
+    bf:PublisherNumber "15992176",
+        "64056907756615" ;
+    ns1:musical_parameter faam:2kxvrpzm,
+        faam:R9hADWGS ;
+    dc:description "improvised or written-out ornamental passage played or sung by a soloist or soloists" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:oMERLdSN ;
+    wdt:P279 faam:93GDD9ND ;
+    wdt:P31 faam:ZcuAcbpG,
+        faam:fxtj72S3 .
+

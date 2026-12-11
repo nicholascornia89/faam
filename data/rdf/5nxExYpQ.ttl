@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5nxExYpQ-AxoUVHfqGzpo a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:5nxExYpQ .
+
+faam:5nxExYpQ-C8xnKkG6eRb8 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:nytyiRSb ;
+    rdf:predicate <> ;
+    rdf:subject faam:5nxExYpQ ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:5nxExYpQ-CzoHK46GH4BK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2Cu75SXC ;
+    rdf:predicate <> ;
+    rdf:subject faam:5nxExYpQ .
+
+faam:5nxExYpQ a rdfs:Resource ;
+    rdfs:label "Miniaturen : voor klavier" ;
+    <> faam:2Cu75SXC,
+        faam:DDH7fEFM,
+        faam:nytyiRSb ;
+    bf:PublisherNumber "15992411",
+        "7406364302161",
+        "KCA-030904517924" ;
+    bf:ShelfMark "MM-TP-MORTE-miniatu-1/2/3" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:c8jBELvt,
+        faam:iyfjpyT2,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """Deel / Cahier I
+<ol>
+<li> Landelijke Dans / Danse rustique</li>
+<li> Moeders Slaapliedeken / Berceuse de ma mère</li>
+<li> Lyrisch Oneblik / Moment lyrique</li>
+<li> Vreugde / Joie</li>
+<li> Eenvoud / Simplicité</li>
+<li> Melodisch Interludium / Interlude mélodique</li>
+<li> De Liereman / Le Vieilleur</li>
+<li> Ernstige Overweging / Méditation sérieuse</li>
+<li> Plechtige Stemming / Sentiment solennel</li>
+<li> Weemoedig Slaapliedeken voor Bobby / Berceuse mélancolique pour Bobby</li>
+</ol>""" ;
+    dcterms:subject faam:6wpp746x,
+        faam:KdGKqPWR,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13203572/N> .
+

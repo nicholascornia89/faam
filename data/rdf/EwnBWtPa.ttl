@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EwnBWtPa a rdfs:Resource ;
+    rdfs:label "Jean-Baptiste Weckerlin" ;
+    bf:PublisherNumber "16004278",
+        "25303056426113" ;
+    dc:description "French composer and music publisher (1821–1910)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "J. B. Wekerlin",
+        "Jean Baptiste Wekerlin",
+        "Jean-Baptiste Théodore Weckerlin" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:NPPV2XtG,
+        faam:VVNY89Aj,
+        faam:jHLdEc4N ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1821-11-09" ;
+    schema:birthPlace faam:hUsdvcFr ;
+    schema:deathDate "1910-05-20" ;
+    schema:deathPlace faam:hUsdvcFr ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

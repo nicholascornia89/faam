@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YjKUh4GE-ag5EfjLLTTMd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5vPvVrHJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:YjKUh4GE .
+
+faam:YjKUh4GE-jqqKCc3LsRgp a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:HyU2Z63V ;
+    rdf:predicate <> ;
+    rdf:subject faam:YjKUh4GE ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:YjKUh4GE a rdfs:Resource ;
+    rdfs:label "La Romanesca : fameux Air de Danse du XVI.e siècle : transcrit pour Piano d'après la Partition originale" ;
+    <> faam:5vPvVrHJ,
+        faam:HyU2Z63V ;
+    bf:PublisherNumber "15992656",
+        "60063589583829",
+        "KCG-000369479" ;
+    bf:ShelfMark "DS3217" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:9tkKrhbM,
+        faam:LBfWd2va,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:k6GNqQ5D,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Qw4zjHnS,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000369479> .
+

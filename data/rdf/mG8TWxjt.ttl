@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mG8TWxjt a rdfs:Resource ;
+    rdfs:label "Frank Damrosch" ;
+    bf:PublisherNumber "16002693",
+        "84544621884389" ;
+    dc:description "German American conductor and music educator (1859–1937)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Frank Heino Damrosch" ;
+    wdt:P108 faam:fbNjgZH4 ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1859-06-22" ;
+    schema:birthPlace faam:ghRTkNHk ;
+    schema:deathDate "1937-10-22" ;
+    schema:deathPlace faam:mgcA9gDg ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:Xz53gcgf ;
+    schema:nationality faam:CTNhzr7a,
+        faam:fiWxEeqn .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bZcGr8iX a rdfs:Resource ;
+    rdfs:label "Giacomo Tritto" ;
+    bf:PublisherNumber "65595421365107" ;
+    dc:description "Italian composer (1733-1824)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giacomo Domenico Mario Antonio Pasquale Giuseppe Tritto" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:fG38Ux7e ;
+    wdt:P737 faam:9C5ZHtsW,
+        faam:AvGkZeC4,
+        faam:Eudbv49j ;
+    schema:birthDate "1733-04-02" ;
+    schema:birthPlace faam:VUaK3uKe ;
+    schema:deathDate "1824-09-16" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr .
+

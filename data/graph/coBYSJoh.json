@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/coBYSJoh",
+      "label": "Province of Granada",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "label": "Spain",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/deJ56hKz",
+      "label": "Real Conservatorio Superior de Música de Granada",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/coBYSJoh",
+      "target": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/deJ56hKz",
+      "target": "https://nicholascornia89.github.io/faam/entity/coBYSJoh",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/deJ56hKz",
+      "target": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "property": "country"
+    }
+  ]
+}

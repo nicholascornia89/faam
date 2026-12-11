@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:CCZUVnPJ a rdfs:Resource ;
+    rdfs:label "West Germany" ;
+    bf:PublisherNumber "16004410",
+        "19910871458593" ;
+    dc:description "Federal Republic of Germany in the period between its formation on 23 May 1949 and German reunification on 3 October 1990" ;
+    dcterms:type "Place" ;
+    skos:altLabel "BR Dtld.",
+        "BRD",
+        "FRG",
+        "Federal Republic of Germany (1949–1990)",
+        "West-Deutschland",
+        "Westdeutschland",
+        "history of West Germany from 1949 to 1990" .
+

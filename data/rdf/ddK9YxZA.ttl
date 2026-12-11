@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ddK9YxZA a rdfs:Resource ;
+    rdfs:label "Sapienza University of Rome" ;
+    bf:PublisherNumber "15991061",
+        "69632096305457" ;
+    dc:description "Italian university founded in Rome in 1303" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "La Sapienza",
+        "Sapienza",
+        "UNIROMA1",
+        "Universita La Sapienza di Roma",
+        "University La Sapienza Rome",
+        "University La Sapienza of Rome",
+        "University of Roma La Sapienza",
+        "University of Rome",
+        "University of Rome \"La Sapienza\"",
+        "Università La Sapienza di Roma",
+        "Università degli Studi di Roma \"Sapienza\"",
+        "Università degli studi di Roma \"La Sapienza\"" ;
+    wdt:P131 faam:D7zj8y2m ;
+    wdt:P17 faam:fj46nffV .
+

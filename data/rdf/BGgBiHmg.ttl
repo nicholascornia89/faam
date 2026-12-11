@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BGgBiHmg a rdfs:Resource ;
+    rdfs:label "Giovanni Briccio" ;
+    bf:PublisherNumber "15996248",
+        "18097194461342" ;
+    dc:description "Italian painter, playwright and musician (1579-1645)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giovanni Bricci" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1579-03-25" ;
+    schema:birthPlace faam:D7zj8y2m ;
+    schema:deathDate "1645-06-08" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:CaE8K7ZF,
+        faam:YrCfZ8vh,
+        faam:bX2aWAhB,
+        faam:mGWMWMfo ;
+    schema:nationality faam:Bk3pdD3B .
+

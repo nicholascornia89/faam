@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fNgrAref a rdfs:Resource ;
+    rdfs:label "Ludza County" ;
+    bf:PublisherNumber "73040508818920" ;
+    dc:description "former subdivision of Latvia, Poland–Lithuania and the Russian Empire" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Ljutsinskij County",
+        "Lucyn County",
+        "Ludzas apriņķis",
+        "Lyutsinskiy uyezd",
+        "Trakt lucyński" ;
+    wdt:P17 faam:DEbEnXwM .
+

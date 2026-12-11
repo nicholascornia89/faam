@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:c4bta3mz a rdfs:Resource ;
+    rdfs:label "Giovanni Tadolini" ;
+    bf:PublisherNumber "15996089",
+        "66555497232923" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7aSYFGEc ;
+    schema:birthDate "1789-10-18" ;
+    schema:birthPlace faam:MxnLw4ay ;
+    schema:deathDate "1872-11-29" ;
+    schema:deathPlace faam:MxnLw4ay ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:HrJb4zkG,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:TDF2knmi ;
+    schema:nationality faam:Fkfrx6rD .
+

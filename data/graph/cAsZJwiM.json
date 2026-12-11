@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cAsZJwiM",
+      "label": "Principality of Reuss-Gera",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hKmhCVh7",
+      "label": "Gustav Schreck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HtKwZwuW",
+      "label": "August Neithardt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hKmhCVh7",
+      "target": "https://nicholascornia89.github.io/faam/entity/cAsZJwiM",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HtKwZwuW",
+      "target": "https://nicholascornia89.github.io/faam/entity/cAsZJwiM",
+      "property": "nationality"
+    }
+  ]
+}

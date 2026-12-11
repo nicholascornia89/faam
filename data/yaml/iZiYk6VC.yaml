@@ -1,0 +1,35 @@
+metadata:
+  id: iZiYk6VC
+  uuid_num: 79283481747400
+  class: Annotation
+  label: organ stop
+  aliases:
+    - register
+    - stop
+  description: part of a pipe organ
+  nodegoat_id: 16002595
+statements:
+  subclass_of:
+    - value: https://nicholascornia89.github.io/faam/entity/4AMPVsN8
+      label: timbre
+    - value: https://nicholascornia89.github.io/faam/entity/dcpEysXL
+      label: musical instrument part
+  instance_of:
+    - value: https://nicholascornia89.github.io/faam/entity/fxtj72S3
+      label: musical notation
+  musical_parameter:
+    - value: https://nicholascornia89.github.io/faam/entity/4AMPVsN8
+      label: timbre
+    - value: https://nicholascornia89.github.io/faam/entity/2kxvrpzm
+      label: pitch
+    - value: https://nicholascornia89.github.io/faam/entity/4asnL3fC
+      label: loudness
+  used_by:
+    - value: https://nicholascornia89.github.io/faam/entity/oMERLdSN
+      label: performer
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png
+  graph: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/graph/iZiYk6VC.json
+content: {}

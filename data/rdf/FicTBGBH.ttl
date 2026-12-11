@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:FicTBGBH a rdfs:Resource ;
+    rdfs:label "music director" ;
+    bf:PublisherNumber "15990880",
+        "26806248444183" ;
+    dc:description "director of music, for an orchestra, film, radio station, etc." ;
+    dcterms:type "Concept" ;
+    skos:altLabel "MD",
+        "band leader",
+        "bandleader",
+        "director of music",
+        "musical director",
+        "orchestra director" .
+

@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DE4nnG5T a rdfs:Resource ;
+    rdfs:label "François Adrien Boieldieu" ;
+    bf:PublisherNumber "15995952",
+        "21917105834443" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adrien François Boieldieu",
+        "François-Adrien Boieldieu" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:HgJnPxQ7 ;
+    schema:birthDate "1775-12-15" ;
+    schema:birthPlace faam:AEoz6eRL,
+        faam:Pqaewj9f ;
+    schema:deathDate "1834-10-08" ;
+    schema:deathPlace faam:gpjvtEgw ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:Gmyihe9r,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

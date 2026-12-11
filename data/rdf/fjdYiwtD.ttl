@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fjdYiwtD a rdfs:Resource ;
+    rdfs:label "Antonio Pacini" ;
+    bf:PublisherNumber "15996198",
+        "73758745070153" ;
+    dc:description "Italian composer (1778-1866)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Antonio Francesco Gaetano Saverio Pacini" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1778-07-07" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1866-03-10" ;
+    schema:deathPlace faam:NZ6iszyj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:MwhmFC4w,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:ZxQvWKbx .
+

@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TLbNgxFk a rdfs:Resource ;
+    rdfs:label "Théophile-Adolphe Manoury" ;
+    bf:PublisherNumber "16004363",
+        "49509847551771" ;
+    dc:description "French baritone" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adolphe Théophile Manoury",
+        "Théophile Manoury" ;
+    wdt:P108 faam:V4FJ3BBH,
+        faam:mNynReve ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:UgfCRphN,
+        faam:cnMJLvT7 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1846-12-16" ;
+    schema:birthPlace faam:2YnHSTKN ;
+    schema:deathDate "1909-06-16" ;
+    schema:deathPlace faam:FzyWhUYQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:QBx3kSJW,
+        faam:gPszdmNe ;
+    schema:nationality faam:BJqUa5Kf .
+

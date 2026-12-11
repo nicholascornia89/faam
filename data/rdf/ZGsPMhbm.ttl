@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZGsPMhbm a rdfs:Resource ;
+    rdfs:label "plainchant transcription" ;
+    bf:PublisherNumber "16002716",
+        "61111680784585" ;
+    ns1:musical_parameter faam:2kxvrpzm,
+        faam:R9hADWGS ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:9QaFAsRL ;
+    wdt:P279 faam:Vjk8Ra9n ;
+    wdt:P31 faam:3eoZBogt,
+        faam:fxtj72S3 .
+

@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:6Cxuh5fi-U2xe4W9CN42D a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1894" ;
+    rdf:object faam:2vdPrW4J ;
+    rdf:predicate <> ;
+    rdf:subject faam:6Cxuh5fi .
+
+faam:6Cxuh5fi-d7pcqmxGiJpL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:6Cxuh5fi .
+
+faam:6Cxuh5fi-nCbfwT8CkkHq a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:6Cxuh5fi .
+
+faam:6Cxuh5fi a rdfs:Resource ;
+    rdfs:label "Das wohltemperierte Klavier" ;
+    <> faam:2vdPrW4J,
+        faam:2yHpmJQV,
+        faam:GecAsFfL ;
+    bf:PublisherNumber "15992691",
+        "8195591406814",
+        "KCA-030901767043" ;
+    bf:ShelfMark "MM-TP-BACH-wohltem-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:atGzytDR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6780353/N> .
+

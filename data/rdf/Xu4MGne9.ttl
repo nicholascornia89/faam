@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Xu4MGne9-EW5pXYjsSs3y a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Vi9AJ5vB ;
+    rdf:predicate <> ;
+    rdf:subject faam:Xu4MGne9 .
+
+faam:Xu4MGne9-MgteacQEz2mR a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1872" ;
+    rdf:object faam:cxiva6NZ ;
+    rdf:predicate <> ;
+    rdf:subject faam:Xu4MGne9 ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:Xu4MGne9-Y2vuGuvJZtpo a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:b86ecGY4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Xu4MGne9 .
+
+faam:Xu4MGne9 a rdfs:Resource ;
+    rdfs:label "6 gedichten" ;
+    <> faam:Vi9AJ5vB,
+        faam:b86ecGY4,
+        faam:cxiva6NZ ;
+    bf:PublisherNumber "16002822",
+        "58442552798146",
+        "KCA-030902653382" ;
+    bf:ShelfMark "MM-LEPP-WAELP-gedicht-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:nhyHiCdi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12907201/N> .
+

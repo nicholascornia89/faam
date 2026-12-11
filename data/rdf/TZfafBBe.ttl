@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TZfafBBe a rdfs:Resource ;
+    rdfs:label "Ludwig van Beethoven" ;
+    bf:PublisherNumber "15995925",
+        "49958234474616" ;
+    dc:description "German composer (1770–1827)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "L. Bethovenas",
+        "L. v. Beethoven",
+        "L. van Beethoven",
+        "L. van Betkhoven",
+        "Louis van Beethoven",
+        "Ludvig van Beethoven",
+        "Ludwig von Beethoven",
+        "Ludwik van Beethoven" ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:992QX3HW,
+        faam:Jxyv5Spg,
+        faam:KrRRRsTZ,
+        faam:VQ9LnFAH,
+        faam:YwdYGCWW,
+        faam:fsb4VmMa,
+        faam:jihjgQpH ;
+    schema:birthDate "1770-12-16" ;
+    schema:birthPlace faam:G8KijfkK ;
+    schema:deathDate "1827-03-26" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:D2afoct2,
+        faam:L7DPWnnr,
+        faam:NdA6Fzv9,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:YrCfZ8vh,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:G7dz74rm,
+        faam:PYaeFADo .
+

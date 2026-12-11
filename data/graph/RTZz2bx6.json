@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RTZz2bx6",
+      "label": "Iphigenia in Tauris",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WqjAiCxw",
+      "label": "Iphigénie en Tauride",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/h78pJhGf",
+      "label": "play",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RTZz2bx6",
+      "target": "https://nicholascornia89.github.io/faam/entity/h78pJhGf",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WqjAiCxw",
+      "target": "https://nicholascornia89.github.io/faam/entity/RTZz2bx6",
+      "property": "based_on"
+    }
+  ]
+}

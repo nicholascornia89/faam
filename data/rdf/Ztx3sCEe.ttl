@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ztx3sCEe-UpJkjrN8AzAp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ztx3sCEe .
+
+faam:Ztx3sCEe-VFQaSBH2zwLB a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ztx3sCEe .
+
+faam:Ztx3sCEe-eUADAPyPBdVf a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ztx3sCEe .
+
+faam:Ztx3sCEe a rdfs:Resource ;
+    rdfs:label "Sonate N° 29 Allemande. Révision par Vincent d' Indy. 1er Livre des sonates pour clavecin 1721" ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "16004008",
+        "62349155686179",
+        "BNF-432579682" ;
+    bf:ShelfMark "G-5177" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:cFTRAQqf ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:8N6k5W5i,
+        faam:PprjdkHE,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3288663/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb432579682> .
+

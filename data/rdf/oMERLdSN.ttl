@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:oMERLdSN a rdfs:Resource ;
+    rdfs:label "performer" ;
+    bf:PublisherNumber "15990792",
+        "88629486232700" ;
+    dc:description "artist who participates in performing arts in front of an audience: actors, comedians, dancers, magicians, circus artists, musicians, singers" ;
+    dcterms:type "Role" ;
+    skos:altLabel "artist",
+        "music hall performer",
+        "performers",
+        "performing artist",
+        "scenic artist" .
+

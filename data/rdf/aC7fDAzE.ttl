@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aC7fDAzE a rdfs:Resource ;
+    rdfs:label "voice leading" ;
+    bf:PublisherNumber "16002130",
+        "62903085353307" ;
+    ns1:musical_parameter faam:2kxvrpzm ;
+    dc:description "decision-making consideration when arranging voices in musical composition" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "Contrapuntal motion" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:9QaFAsRL ;
+    wdt:P31 faam:Mk25KX72,
+        faam:XQ7Dcasr .
+

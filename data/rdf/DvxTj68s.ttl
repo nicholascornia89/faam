@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DvxTj68s-S8QrDywiwLd4 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:DvxTj68s .
+
+faam:DvxTj68s-djujGKjS7Uso a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:DvxTj68s .
+
+faam:DvxTj68s-kD7n2CbmmyvE a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1934" ;
+    rdf:object faam:H9Vpi47r ;
+    rdf:predicate <> ;
+    rdf:subject faam:DvxTj68s ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:DvxTj68s a rdfs:Resource ;
+    rdfs:label "Het lied der heidebloem" ;
+    <> faam:DDH7fEFM,
+        faam:H9Vpi47r,
+        faam:Ta5ni5cL ;
+    bf:Note "Handwritten annotation: \"4e. p\"" ;
+    bf:PublisherNumber "15992439",
+        "23320050559474",
+        "KCA-030901426814" ;
+    bf:ShelfMark "MM-ZL-BENOI-liedder-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:HKyA3Qzz,
+        faam:QGRAMUu8 ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:6wpp746x,
+        faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6778316/N> .
+

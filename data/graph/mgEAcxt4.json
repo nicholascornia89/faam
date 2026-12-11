@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mgEAcxt4",
+      "label": "concert flutist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6RuEaDAJ",
+      "label": "Louis Dorus",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Xt8m8K6L",
+      "label": "Jean-Louis Tulou",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6RuEaDAJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/mgEAcxt4",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xt8m8K6L",
+      "target": "https://nicholascornia89.github.io/faam/entity/mgEAcxt4",
+      "property": "occupation"
+    }
+  ]
+}

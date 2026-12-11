@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9sgtLnWS a rdfs:Resource ;
+    rdfs:label "Louis-François Dauprat" ;
+    bf:PublisherNumber "15388203943818",
+        "16005740" ;
+    dc:description "French composer and horn-player" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louis François Dauprat" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:SRXTUjuW,
+        faam:cLNoEZce ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:JpmcYb8F ;
+    schema:birthDate "1781-05-24" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1868-07-16" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oDTHpMV,
+        faam:5aTYuVxp,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

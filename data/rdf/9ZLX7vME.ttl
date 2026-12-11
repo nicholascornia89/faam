@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9ZLX7vME a rdfs:Resource ;
+    rdfs:label "Romeo and Juliet" ;
+    bf:PublisherNumber "14758609994133",
+        "16002540" ;
+    dc:creator faam:Ryp9cbUE ;
+    dc:description "tragedy by William Shakespeare" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "An Excellent conceited Tragedie of Romeo and Iuliet",
+        "The Most Excellent and Lamentable Tragedy of Romeo and Juliet",
+        "The Tragedy of Romeo and Juliet" ;
+    wdt:P144 faam:eSNNRKyY ;
+    wdt:P7937 faam:h78pJhGf .
+

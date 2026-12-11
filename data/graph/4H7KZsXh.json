@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4H7KZsXh",
+      "label": "Koninklijke Militaire Academie",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EAkJXBx9",
+      "label": "Emile von Brucken Fock",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "label": "Netherlands",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gkJaA3Fp",
+      "label": "Breda",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4H7KZsXh",
+      "target": "https://nicholascornia89.github.io/faam/entity/gkJaA3Fp",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4H7KZsXh",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EAkJXBx9",
+      "target": "https://nicholascornia89.github.io/faam/entity/4H7KZsXh",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gkJaA3Fp",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    }
+  ]
+}

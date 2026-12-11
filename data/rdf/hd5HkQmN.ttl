@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hd5HkQmN-FVGMKrV5q4hv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1937-09-05" ;
+    rdf:object faam:kviYEkoM ;
+    rdf:predicate <> ;
+    rdf:subject faam:hd5HkQmN ;
+    wdt:P131 faam:bMgaNNnb .
+
+faam:hd5HkQmN-eHuDZj8kd2R7 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:hd5HkQmN ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:hd5HkQmN-ePoCt9cDW7TL a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:hd5HkQmN .
+
+faam:hd5HkQmN a rdfs:Resource ;
+    rdfs:label "Le clavecin bien tempéré de Jean-Sébastien Bach (1685-1750): guide pour les pianistes" ;
+    <> faam:CGy68nTi,
+        faam:DDH7fEFM,
+        faam:kviYEkoM ;
+    bf:PublisherNumber "16005005",
+        "77443349156483",
+        "KCA-030902819462" ;
+    bf:ShelfMark "MM-BG-RYELA-claveci-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:2qoBxv5j ;
+    ns1:handwritten_annotation faam:Jx8FMpyt,
+        faam:QeqFpJLJ,
+        faam:bTYqbr5b ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:NkfcVjHM,
+        faam:TKrPz99q ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6807587/N> .
+

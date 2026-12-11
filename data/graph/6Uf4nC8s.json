@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "label": "National Library of Australia",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "label": "Australia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V9WRQNdU",
+      "label": "Melba method / by Dame Nellie Melba",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "label": "Canberra",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "target": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V9WRQNdU",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    }
+  ]
+}

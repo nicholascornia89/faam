@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kviYEkoM a rdfs:Resource ;
+    rdfs:label "Joseph Ryelandt" ;
+    bf:PublisherNumber "16004372",
+        "83913496694722" ;
+    dc:description "Belgian composer, music educator and conservatory director (1870-1965)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Joseph Reyelandt",
+        "Joseph Victor Marie Ryelandt",
+        "Jozef Ryelandt",
+        "Ryelandt" ;
+    wdt:P108 faam:VABBf6Y6 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:QDMziZ5r,
+        faam:gu6PFUDE ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1870-04-07" ;
+    schema:birthPlace faam:QRuTEdwa ;
+    schema:deathDate "1965-06-29" ;
+    schema:deathPlace faam:QRuTEdwa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:YbuaHFmZ ;
+    schema:nationality faam:KgyiaBt3 .
+

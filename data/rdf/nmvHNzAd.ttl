@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nmvHNzAd a rdfs:Resource ;
+    rdfs:label "Carl Friedrich Zelter" ;
+    bf:PublisherNumber "87521687145473" ;
+    dc:description "German composer (1758-1832)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:YqhiCoLK ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:WB4nMQZ8 ;
+    schema:birthDate "1758-12-11" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1832-05-15" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi ;
+    schema:nationality faam:WN5PAeAx .
+

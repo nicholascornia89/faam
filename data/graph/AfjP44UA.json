@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AfjP44UA",
+      "label": "San Miniato lyceum-gymnasium",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Fkfrx6rD",
+      "label": "Kingdom of Italy",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NJhqUmN2",
+      "label": "Giosuè Carducci",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AfjP44UA",
+      "target": "https://nicholascornia89.github.io/faam/entity/Fkfrx6rD",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NJhqUmN2",
+      "target": "https://nicholascornia89.github.io/faam/entity/AfjP44UA",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NJhqUmN2",
+      "target": "https://nicholascornia89.github.io/faam/entity/Fkfrx6rD",
+      "property": "nationality"
+    }
+  ]
+}

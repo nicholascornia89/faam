@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eJvA3GyF a rdfs:Resource ;
+    rdfs:label "colla parte" ;
+    bf:PublisherNumber "15992188",
+        "70956425579731" ;
+    ns1:musical_parameter faam:2kxvrpzm ;
+    dc:description "Musical indication to play another, written-out part, or to an accompanist to look to the main part for guidance on tempo" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:oMERLdSN ;
+    wdt:P279 faam:6m3ZbnrF ;
+    wdt:P31 faam:6m3ZbnrF,
+        faam:fxtj72S3 .
+

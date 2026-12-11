@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WhX6dcQv-ACBL9qkJfsVL a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:nTmL95bR ;
+    rdf:predicate <> ;
+    rdf:subject faam:WhX6dcQv .
+
+faam:WhX6dcQv-Fwm5CsxZe5Fq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ebhZpZbu ;
+    rdf:predicate <> ;
+    rdf:subject faam:WhX6dcQv .
+
+faam:WhX6dcQv-Kbi7s4v3LvLf a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1688" ;
+    rdf:object faam:ebhZpZbu ;
+    rdf:predicate <> ;
+    rdf:subject faam:WhX6dcQv ;
+    wdt:P131 faam:96rVh94r .
+
+faam:WhX6dcQv a rdfs:Resource ;
+    rdfs:label "Harmonia Sacra or Divine Hymns and Dialogues : with a Thorow Bass for the Theorbo-Lute, Bass Viol, Harpsichord, or Organ. vols. 1-2" ;
+    <> faam:ebhZpZbu,
+        faam:nTmL95bR ;
+    bf:Note "Some pages are missing." ;
+    bf:PublisherNumber "16004140",
+        "56092189139299",
+        "ORP-20134135" ;
+    bf:ShelfMark "KTS1 C1.33 07E42" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:Uf655iQV ;
+    ns1:editiorial_annotation faam:ePSpfWmF ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:PprjdkHE,
+        faam:TUdHPWU8,
+        faam:UMravioT,
+        faam:ePSpfWmF ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:hasPart "2 Volumes." ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QELJUJBf,
+        faam:awRfkzzU,
+        faam:nhyHiCdi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:k59fQ7su ;
+    schema:url <https://koha.orpheusinstituut.be/cgi-bin/koha/catalogue/detail.pl?biblionumber=1637> .
+

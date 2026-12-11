@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JeP64hYU a rdfs:Resource ;
+    rdfs:label "Richard Hofmann" ;
+    bf:PublisherNumber "15996040",
+        "32525710248086" ;
+    dc:description "German footballer (1906-1983)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1906-02-08" ;
+    schema:birthPlace faam:jQMy8efT ;
+    schema:deathDate "1983-05-05" ;
+    schema:deathPlace faam:nJs6iCY3 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:GjCUPX6j ;
+    schema:nationality faam:CTNhzr7a .
+

@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cq9RrJ9Y-8UJYBvyyUmor a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:KqBibisZ ;
+    rdf:predicate <> ;
+    rdf:subject faam:cq9RrJ9Y .
+
+faam:cq9RrJ9Y-NdSd4shnb6hY a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:Z6CjfM5F ;
+    rdf:predicate <> ;
+    rdf:subject faam:cq9RrJ9Y .
+
+faam:cq9RrJ9Y-kz75zuN7GrCD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1908" ;
+    rdf:object faam:fp9MQVQ5 ;
+    rdf:predicate <> ;
+    rdf:subject faam:cq9RrJ9Y ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:cq9RrJ9Y-nqkC7wdttqhw a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:PguNCpQU ;
+    rdf:predicate <> ;
+    rdf:subject faam:cq9RrJ9Y .
+
+faam:cq9RrJ9Y a rdfs:Resource ;
+    rdfs:label "3 fantaisies pour dessus de viole (viole d'amour, ou violon ou flûte) avec clavecin ou piano" ;
+    <> faam:KqBibisZ,
+        faam:PguNCpQU,
+        faam:Z6CjfM5F,
+        faam:fp9MQVQ5 ;
+    bf:PublisherNumber "16004377",
+        "68082911363364",
+        "KCA-030904920086" ;
+    bf:ShelfMark "MM-SV-COUPE-fanta3-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:LtW88Gtx,
+        faam:QGRAMUu8,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:ePSpfWmF,
+        faam:eSzqVmee,
+        faam:k6GNqQ5D,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:DQwB3wUJ,
+        faam:Gx3B7DJH,
+        faam:awRfkzzU,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:L9szjsBt,
+        faam:PyGNLcfw,
+        faam:Q8MBQBw7,
+        faam:SLzwbqqw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6754457/N> .
+

@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:d8YLsB6n-jsWB8tqyCDXA a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1950" ;
+    rdf:object faam:VAncHNTJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:d8YLsB6n .
+
+faam:d8YLsB6n-kzYNLkir9YtW a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1950" ;
+    rdf:object faam:VAncHNTJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:d8YLsB6n .
+
+faam:d8YLsB6n a rdfs:Resource ;
+    rdfs:label "Troisième symphonie" ;
+    <> faam:VAncHNTJ ;
+    bf:PublisherNumber "15992264",
+        "68645440818947",
+        "KCA-030901511763" ;
+    bf:ShelfMark "MM-DUBP-CHEVR-symf3-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:S8SxfonU,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12886359/N> .
+

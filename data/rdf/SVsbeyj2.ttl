@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SVsbeyj2 a rdfs:Resource ;
+    rdfs:label "Jozef Van der Meulen" ;
+    bf:PublisherNumber "16002606",
+        "47873382019161" ;
+    dc:description "Belgian conductor and musicologist (1869-1931)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1869-03-24" ;
+    schema:deathDate "1931-09-26" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:KgyiaBt3 .
+

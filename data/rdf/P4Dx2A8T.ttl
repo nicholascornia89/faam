@@ -1,0 +1,125 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:P4Dx2A8T-2TgDSkSYTbnN a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:P4Dx2A8T .
+
+faam:P4Dx2A8T-AMiqDx9Ji6Tf a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:P4Dx2A8T ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:P4Dx2A8T-DddJWNSci8Uq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:P4Dx2A8T .
+
+faam:P4Dx2A8T-QLU4ZfwNWNTw a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bksidguC ;
+    rdf:predicate <> ;
+    rdf:subject faam:P4Dx2A8T ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:P4Dx2A8T-ZmCx4T5a86Hy a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:P4Dx2A8T ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:P4Dx2A8T a rdfs:Resource ;
+    rdfs:label "Convoluut : werken voor piano." ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:VHEan89z,
+        faam:bksidguC,
+        faam:cy2NFhfp ;
+    bf:Note """There are many signatures of pupuls playing different pieces, most of them illegible.
+<ol>
+<li> "L.Lambrecht" in Caprice, Op. 19 </li>
+<li> "Clemens" in Trois Caprices, Op.7 </li>
+<ol>""" ;
+    bf:PublisherNumber "15992372",
+        "41128628914591",
+        "KCA-030902146890" ;
+    bf:ShelfMark "MM-TP-BENOI-inquiet-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:3WHBf2zi,
+        faam:88HFuX7z,
+        faam:AK7xN2XN,
+        faam:F2UfAjjG,
+        faam:SLsmnpYr,
+        faam:SdgSSR3n,
+        faam:ZibxQ5pt,
+        faam:gSQX2CT4 ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:EgkVbUEo,
+        faam:HKyA3Qzz,
+        faam:QGRAMUu8,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:AB4X4hGP,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:Jx8FMpyt,
+        faam:LQE77nqs,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:RkZNQ7Ju,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<ol>
+<li> L'Inquiétude, Op.6 </li>
+<li> Caprice, Op.19 </li>
+<li> Trois Caprices, Op.7 </li>
+<li> 2 Mazurkas, Op.4 </li>
+<li> 2 Fantaisies, Op. 9 </li>
+<li> Fantaisie No.3, Op.18 </li>
+<li> Fantaisie No.4, Op.20 </li>
+<li> Contes et Ballades, Op.34 1er Cahier N.1 </li>
+<li> Contes et Ballades, Op.34 1er Cahier N.2 </li>
+<li> Contes et Ballades, Op.34 1er Cahier N.3 </li>
+<li> Contes et Ballades, Op.34 2me Cahier N.1 </li>
+<li> Contes et Ballades, Op.34 2me Cahier N.2 </li>
+<li> Contes et Ballades, Op.34 2me Cahier N.3 </li>
+<li> Contes et Ballades, Op.34 3me Cahier N.1 </li>
+<li> Contes et Ballades, Op.34 3me Cahier N.2 </li>
+<li> Contes et Ballades, Op.34 3me Cahier N.3 </li>
+<li> Contes et Ballades, Op.34 4me Cahier N.1 </li>
+<li> Contes et Ballades, Op.34 4me Cahier N.2 </li>
+<li> Contes et Ballades, Op.34 4me Cahier N.3 </li>
+</ol>""" ;
+    dcterms:subject faam:6wpp746x,
+        faam:DQwB3wUJ,
+        faam:PPhziStg,
+        faam:Qw4zjHnS,
+        faam:ZoPM2cvq,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6786501/N> .
+

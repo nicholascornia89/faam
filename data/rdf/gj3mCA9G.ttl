@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gj3mCA9G-giF5XDfVWLPQ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1885" ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:gj3mCA9G .
+
+faam:gj3mCA9G a rdfs:Resource ;
+    rdfs:label "Kinder cantate" ;
+    <> faam:AedSA8fV ;
+    bf:PublisherNumber "15992311",
+        "75693316556978",
+        "KCA-030902605721" ;
+    bf:ShelfMark "MM-MS-WAMBA-kinder-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:E4rhHet3,
+        faam:UMravioT,
+        faam:hJoKsjEm ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:Hp9W6GY6,
+        faam:YVdQHjKd ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13221835/N> .
+

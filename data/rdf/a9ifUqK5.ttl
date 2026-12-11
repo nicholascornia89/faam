@@ -1,0 +1,107 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a9ifUqK5-BE9pjS6f3s3K a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1851" ;
+    rdf:object faam:QsyS369D ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 ;
+    wdt:P131 faam:G8KijfkK .
+
+faam:a9ifUqK5-EjVamheirCtS a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Mvde8e4F ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 .
+
+faam:a9ifUqK5-EnJDqhdLV9kE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:aRavxXV3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 .
+
+faam:a9ifUqK5-YXEGhjV3bk36 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kkHrN3TP ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 .
+
+faam:a9ifUqK5-ceSdjnzrx2Ff a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:3MHhcrj2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 .
+
+faam:a9ifUqK5-g3yep8AyMZ8w a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:PiHf7TsH ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 .
+
+faam:a9ifUqK5-gdLmqkouWEAd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Mp2i2a2Q ;
+    rdf:predicate <> ;
+    rdf:subject faam:a9ifUqK5 .
+
+faam:a9ifUqK5 a rdfs:Resource ;
+    rdfs:label "Messe \"Or-sus a coup\": für vier Singstimmen" ;
+    <> faam:3MHhcrj2,
+        faam:Mp2i2a2Q,
+        faam:Mvde8e4F,
+        faam:PiHf7TsH,
+        faam:QsyS369D,
+        faam:aRavxXV3,
+        faam:kkHrN3TP ;
+    bf:PublisherNumber "15992773",
+        "62821258135929",
+        "BSB-991077737379707356" ;
+    bf:ShelfMark "4 Mus.pr. 390" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:CcFvxjnm,
+        faam:CuScS2df,
+        faam:D2EZXSbe,
+        faam:h2b47P3M ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:9tkKrhbM,
+        faam:E4rhHet3,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:JwqBvu9Z,
+        faam:LBfWd2va,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:atGzytDR,
+        faam:eSzqVmee,
+        faam:eyeEqhAF,
+        faam:j3tnVzW5,
+        faam:jLreunkg,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:DrGjSfwU,
+        faam:Gx3B7DJH,
+        faam:WWYhpBVq,
+        faam:YJViDXyp,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11139756/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11139756> .
+

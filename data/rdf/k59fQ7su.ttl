@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:k59fQ7su a rdfs:Resource ;
+    rdfs:label "continuo group" ;
+    bf:PublisherNumber "15990854",
+        "82213190565624" ;
+    dc:description "one or more instruments that improvise an accompaniment from a written bass line, typical in baroque music" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "Generalbass",
+        "basso continuo",
+        "continuo",
+        "continuo performer",
+        "thoroughbass" ;
+    wdt:P279 faam:kiYCQnL4 ;
+    wdt:P31 faam:EXxiFmBU .
+

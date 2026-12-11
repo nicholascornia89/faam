@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "label": "Guitar Concerto No.1, Op.30",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "label": "Mauro Giuliani",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aqZsHrbA",
+      "label": "Ennio Porrino",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "label": "Concerto per chitarra, archi e timpani, op. 30",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gdZjhzFU",
+      "label": "guitar music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "label": "concerto",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "target": "https://nicholascornia89.github.io/faam/entity/gdZjhzFU",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "target": "https://nicholascornia89.github.io/faam/entity/aqZsHrbA",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/dyThGejm",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/gdZjhzFU",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/6Y4mMmBh",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a64gD2W5",
+      "target": "https://nicholascornia89.github.io/faam/entity/aqZsHrbA",
+      "property": "contributor"
+    }
+  ]
+}

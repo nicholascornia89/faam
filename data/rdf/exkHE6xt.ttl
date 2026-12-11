@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:exkHE6xt a rdfs:Resource ;
+    rdfs:label "Auguste Durand" ;
+    bf:PublisherNumber "16005224",
+        "72253749551243" ;
+    dc:description "French organist and music publisher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Auguste Massacrié-Durand",
+        "Marie-Auguste Massacrié-Durand" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1830-07-19" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1909-05-31" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:MwhmFC4w,
+        faam:ZhptKYF3,
+        faam:me4GX7oo ;
+    schema:nationality faam:BJqUa5Kf .
+

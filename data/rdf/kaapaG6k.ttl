@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kaapaG6k a rdfs:Resource ;
+    rdfs:label "Karl Heinrich Barth" ;
+    bf:PublisherNumber "15996018",
+        "83222926719876" ;
+    dc:description "German musician (1847–1922)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:e8u6MvuW ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2aB3HEbr,
+        faam:AaF6WQEA,
+        faam:jieDZf2J ;
+    schema:birthDate "1847-07-12" ;
+    schema:birthPlace faam:emGQiTDV ;
+    schema:deathDate "1922-12-23" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:CTNhzr7a .
+

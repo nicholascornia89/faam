@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9FJ7fneq a rdfs:Resource ;
+    rdfs:label "Dix Enfantines" ;
+    bf:PublisherNumber "14139823116701",
+        "16004103" ;
+    dc:creator faam:UnrnLejN ;
+    dcterms:type "MusicComposition" ;
+    wdt:P7937 faam:6A3RvFCV,
+        faam:KdGKqPWR,
+        faam:NkfcVjHM .
+

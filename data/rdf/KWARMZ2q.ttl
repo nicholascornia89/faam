@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KWARMZ2q a rdfs:Resource ;
+    rdfs:label "Emanuel Aloys Förster" ;
+    bf:PublisherNumber "34198617851165" ;
+    dc:description "Austrian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1747-01-26",
+        "1748-01-26" ;
+    schema:birthPlace faam:QbwreZ3W ;
+    schema:deathDate "1823-11-12" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW ;
+    schema:nationality faam:PYaeFADo .
+

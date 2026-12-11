@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kf3nZG2b",
+      "label": "Malaya Morskaya Street, 13",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "label": "Soviet Union",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JanKyaSj",
+      "label": "Pyotr Ilyich Tchaikovsky",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kf3nZG2b",
+      "target": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JanKyaSj",
+      "target": "https://nicholascornia89.github.io/faam/entity/kf3nZG2b",
+      "property": "place_of_death"
+    }
+  ]
+}

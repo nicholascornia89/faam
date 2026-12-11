@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZBYUC5fa a rdfs:Resource ;
+    rdfs:label "August Wilhelmj" ;
+    bf:PublisherNumber "16004113",
+        "60928817395778" ;
+    dc:description "German violinist (1845–1908)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "August Emil Daniel Ferdinand Wilhelmj",
+        "August Wilhelmy" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2LiJbewP,
+        faam:FRvAKw75,
+        faam:YaMUxDWu,
+        faam:fvcLuf3k ;
+    ns1:role faam:6UPEJgTQ,
+        faam:YvQmwaaW ;
+    schema:birthDate "1845-09-21" ;
+    schema:birthPlace faam:oYhf9DwP ;
+    schema:deathDate "1908-01-22" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9CVVGZdo,
+        faam:GSNsghRd ;
+    schema:nationality faam:CTNhzr7a,
+        faam:WN5PAeAx .
+

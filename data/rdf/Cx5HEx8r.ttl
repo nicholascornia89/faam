@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Cx5HEx8r a rdfs:Resource ;
+    rdfs:label "Antoine Banès" ;
+    bf:PublisherNumber "16005350",
+        "21402948897714" ;
+    dc:description "French choreographer and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1856-06-08" ;
+    schema:birthPlace faam:NgC5aAC5 ;
+    schema:deathDate "1924-01-09" ;
+    schema:deathPlace faam:FzyWhUYQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

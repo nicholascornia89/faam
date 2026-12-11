@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ktU2xaGm a rdfs:Resource ;
+    rdfs:label "recorder" ;
+    bf:PublisherNumber "15990817",
+        "83836171175269" ;
+    dc:description "woodwind musical instrument" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "Blockflöte",
+        "English flute",
+        "basset recorder",
+        "beak flute",
+        "block flute",
+        "common flute",
+        "flauto dolce",
+        "flutaphone",
+        "subcontrabass recorder" ;
+    wdt:P279 faam:JNeZcW8F,
+        faam:kZcB8GoA ;
+    wdt:P31 faam:BnwWc34X .
+

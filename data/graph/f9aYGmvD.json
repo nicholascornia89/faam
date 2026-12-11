@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/f9aYGmvD",
+      "label": "3 Études Caractéristiques pour violon, Op.37",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "label": "Charles Auguste de Bériot",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bSxwuKKy",
+      "label": "3 études caractéristiques pour violon avec accpt. de piano, op. 37",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Fs2ZbaMQ",
+      "label": "étude",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f9aYGmvD",
+      "target": "https://nicholascornia89.github.io/faam/entity/Fs2ZbaMQ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f9aYGmvD",
+      "target": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bSxwuKKy",
+      "target": "https://nicholascornia89.github.io/faam/entity/f9aYGmvD",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bSxwuKKy",
+      "target": "https://nicholascornia89.github.io/faam/entity/Fs2ZbaMQ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bSxwuKKy",
+      "target": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "property": "contributor"
+    }
+  ]
+}

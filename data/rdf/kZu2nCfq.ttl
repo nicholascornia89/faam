@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kZu2nCfq a rdfs:Resource ;
+    rdfs:label "Luigi Dallapiccola" ;
+    bf:PublisherNumber "83199579056870" ;
+    dc:description "Italian composer (1904–1975)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:F4JzR8jx ;
+    wdt:P737 faam:DmTe7mXT,
+        faam:MmHuDmjj ;
+    schema:birthDate "1904-02-03" ;
+    schema:birthPlace faam:YUPtpN8H ;
+    schema:deathDate "1975-02-19" ;
+    schema:deathPlace faam:Wk99hCAF ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

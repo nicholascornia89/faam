@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Lg8XqP4c a rdfs:Resource ;
+    rdfs:label "Antonio Bazzini" ;
+    bf:PublisherNumber "36495344921755" ;
+    dc:description "Italian violinist, composer and teacher (1818-1897)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:Bt83smaN ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:JhV8iJnq ;
+    schema:birthDate "1818",
+        "1818-03-11",
+        "1818-11-24" ;
+    schema:birthPlace faam:iomhbiHx ;
+    schema:deathDate "1897",
+        "1897-02-10" ;
+    schema:deathPlace faam:CBAqGowo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:QBx3kSJW ;
+    schema:nationality faam:Fkfrx6rD .
+

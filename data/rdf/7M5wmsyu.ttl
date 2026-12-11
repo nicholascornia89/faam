@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7M5wmsyu a rdfs:Resource ;
+    rdfs:label "August Verbesselt" ;
+    bf:PublisherNumber "10428492633606",
+        "15996261" ;
+    dc:description "Belgian composer and flute player, 1919–2012" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:SGA8i9nK,
+        faam:adScJJTL ;
+    wdt:P1303 faam:E2dDDzdk,
+        faam:LMnKWZg2,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:SGA8i9nK ;
+    wdt:P737 faam:9JxDrbSP,
+        faam:9dCiGXXo,
+        faam:CSRR6e6p,
+        faam:NSpsStC4,
+        faam:U2NEfkwu,
+        faam:im53S5Ag ;
+    schema:birthDate "1919-01-01" ;
+    schema:birthPlace faam:LkrSG9qd ;
+    schema:deathDate "2012-01-01" ;
+    schema:deathPlace faam:RnTdUMFY ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:RVTQxuie ;
+    schema:nationality faam:KgyiaBt3 .
+

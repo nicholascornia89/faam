@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ni7UNMie-6UUWkj7WndUP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ni7UNMie .
+
+faam:Ni7UNMie-7S8Fg5pekePH a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ni7UNMie .
+
+faam:Ni7UNMie-RqzLohREYP3c a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ni7UNMie .
+
+faam:Ni7UNMie a rdfs:Resource ;
+    rdfs:label "Sonate n° 38 [i.e. 96] : gigue / Domenico Scarlatti..." ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "16004014",
+        "40473094438038",
+        "BNF-43257934r" ;
+    bf:ShelfMark "FOL-VM-1 (13)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:fr2hnQEu ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3288184/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43257934r> .
+

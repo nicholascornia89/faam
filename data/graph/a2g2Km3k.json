@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/a2g2Km3k",
+      "label": "Drie Liederen",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "label": "song cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kagA9fDb",
+      "label": "Drie Songs",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NbnM2CvN",
+      "label": "Drie Songs",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nPY6863Z",
+      "label": "Flor Peeters",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a2g2Km3k",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a2g2Km3k",
+      "target": "https://nicholascornia89.github.io/faam/entity/nPY6863Z",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kagA9fDb",
+      "target": "https://nicholascornia89.github.io/faam/entity/a2g2Km3k",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NbnM2CvN",
+      "target": "https://nicholascornia89.github.io/faam/entity/a2g2Km3k",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kagA9fDb",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kagA9fDb",
+      "target": "https://nicholascornia89.github.io/faam/entity/nPY6863Z",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NbnM2CvN",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NbnM2CvN",
+      "target": "https://nicholascornia89.github.io/faam/entity/nPY6863Z",
+      "property": "contributor"
+    }
+  ]
+}

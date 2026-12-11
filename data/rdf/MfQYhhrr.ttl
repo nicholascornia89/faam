@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MfQYhhrr a rdfs:Resource ;
+    rdfs:label "Giuseppe Ottavio Pitoni" ;
+    bf:PublisherNumber "15996242",
+        "38425582176186" ;
+    dc:description "Italian organist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "G. O. Pitoni",
+        "Giuseppe Pitoni" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:EE6RjZNR,
+        faam:MQ5sS4Kd ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1657-03-18" ;
+    schema:birthPlace faam:mcsLysQR ;
+    schema:deathDate "1743-02-01" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:fj46nffV .
+

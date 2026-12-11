@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Zp5JddRF",
+      "label": "4 Klavierstücke, Op.119",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Xdoc9XJj",
+      "label": "Clavierstücke",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Q4Gp8mbf",
+      "label": "intermezzo",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/B7BWZfyU",
+      "label": "Johannes Brahms",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KdGKqPWR",
+      "label": "piano cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DsBHiL3K",
+      "label": "rhapsody",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Zp5JddRF",
+      "target": "https://nicholascornia89.github.io/faam/entity/KdGKqPWR",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Zp5JddRF",
+      "target": "https://nicholascornia89.github.io/faam/entity/Q4Gp8mbf",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Zp5JddRF",
+      "target": "https://nicholascornia89.github.io/faam/entity/DsBHiL3K",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Zp5JddRF",
+      "target": "https://nicholascornia89.github.io/faam/entity/B7BWZfyU",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xdoc9XJj",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zp5JddRF",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xdoc9XJj",
+      "target": "https://nicholascornia89.github.io/faam/entity/DsBHiL3K",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xdoc9XJj",
+      "target": "https://nicholascornia89.github.io/faam/entity/Q4Gp8mbf",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xdoc9XJj",
+      "target": "https://nicholascornia89.github.io/faam/entity/KdGKqPWR",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xdoc9XJj",
+      "target": "https://nicholascornia89.github.io/faam/entity/B7BWZfyU",
+      "property": "contributor"
+    }
+  ]
+}

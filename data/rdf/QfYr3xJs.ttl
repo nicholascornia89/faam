@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QfYr3xJs-S9rVbm4DtaK4 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:QfYr3xJs .
+
+faam:QfYr3xJs-fVxqVBfLPKqY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1833" ;
+    rdf:object faam:A43szu5o ;
+    rdf:predicate <> ;
+    rdf:subject faam:QfYr3xJs .
+
+faam:QfYr3xJs a rdfs:Resource ;
+    rdfs:label "2e Grand Sextuor : pour Piano-Forte, 2 Violons, Alto, Violoncelle et Contre Basse : Op. 85" ;
+    <> faam:A43szu5o,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992590",
+        "44295271209817",
+        "KCG-000334850" ;
+    bf:ShelfMark "II-A-57" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:R8qudHL4 ;
+    ns1:handwritten_annotation faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:P6oPC63c,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:PyGNLcfw,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334850> .
+

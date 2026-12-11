@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Y6ahXfi9-MQyT7JgGME8v a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1806" ;
+    rdf:object faam:gMpSya7p ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y6ahXfi9 .
+
+faam:Y6ahXfi9-jZnKrjwqHTe7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y6ahXfi9 .
+
+faam:Y6ahXfi9 a rdfs:Resource ;
+    rdfs:label "Stabat mater: motetto a otto voci reali, da capella ; scuola romana, 1555" ;
+    <> faam:gMpSya7p,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992763",
+        "58803781907746",
+        "BSB-991100556509707356" ;
+    bf:ShelfMark "4 Mus.pr. 64372" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:4cGZC6bC ;
+    ns1:editiorial_annotation faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:JXYgRRuc,
+        faam:UJ57Ew5y ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:J9FXU5XV,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11153605/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11153605> .
+

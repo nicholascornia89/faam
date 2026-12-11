@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Qet9bpVH-3aCYtekNfxqz a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Qet9bpVH .
+
+faam:Qet9bpVH-Jaffqn3mH5W9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:Qet9bpVH .
+
+faam:Qet9bpVH-YYZdVtkSZm6X a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:Qet9bpVH .
+
+faam:Qet9bpVH a rdfs:Resource ;
+    rdfs:label "Sonate n° 47 [i.e. 533] : allemande / Domenico Scarlatti..." ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "16004010",
+        "44272581708444",
+        "BNF-43257907v" ;
+    bf:ShelfMark "FOL-VM-1 (6)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:Z56GR4x7 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k328868v/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43257907v> .
+

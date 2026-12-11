@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YzjPcQbA a rdfs:Resource ;
+    rdfs:label "Johann Stamitz" ;
+    bf:PublisherNumber "60592423262021" ;
+    dc:description "Czech composer and violinist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Wenzel Anton Stamitz",
+        "Johann Wenzel Stamitz" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Rs5eQCdV ;
+    schema:birthDate "1717-06-19" ;
+    schema:birthPlace faam:NxMpArQ7 ;
+    schema:deathDate "1757-03-27",
+        "1757-03-30" ;
+    schema:deathPlace faam:nVd92sv3 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:6pfzESag,
+        faam:9CVVGZdo,
+        faam:TDF2knmi ;
+    schema:nationality faam:9WShvTNc,
+        faam:RM9imfPD .
+

@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JGzpr2Ro-53eGvDWhwN5z a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1856-11" ;
+    rdf:object faam:Asu9TycB ;
+    rdf:predicate <> ;
+    rdf:subject faam:JGzpr2Ro ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:JGzpr2Ro-QAD4wkzvqfkp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZ6pi5P5 ;
+    rdf:predicate <> ;
+    rdf:subject faam:JGzpr2Ro .
+
+faam:JGzpr2Ro a rdfs:Resource ;
+    rdfs:label "L'Ouragan" ;
+    <> faam:Asu9TycB,
+        faam:TZ6pi5P5 ;
+    bf:PublisherNumber "16005421",
+        "31792699374432",
+        "ORP-20143702p39" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fygECL6d ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

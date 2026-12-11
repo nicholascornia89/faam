@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:N4jyjUc8-bFubsFnjS5zN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:N4jyjUc8 .
+
+faam:N4jyjUc8-iXLDP9346xfS a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:DYkLZpTt ;
+    rdf:predicate <> ;
+    rdf:subject faam:N4jyjUc8 .
+
+faam:N4jyjUc8 a rdfs:Resource ;
+    rdfs:label "Hafiz" ;
+    <> faam:2yHpmJQV,
+        faam:DYkLZpTt ;
+    bf:PublisherNumber "15992784",
+        "39191800392081",
+        "KCA-030903430186" ;
+    bf:ShelfMark "MM-CEBED-DEJON-hafiz-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:EXzrp8XT,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:8N6k5W5i ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8rovk6Ag,
+        faam:RNuYdNGa,
+        faam:heM2NKfu ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14456382/N> .
+

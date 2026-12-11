@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "label": "University of Wrocław",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "label": "Poland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "label": "Wrocław",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AeLkbfSd",
+      "label": "Willibald Alexis",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AeLkbfSd",
+      "target": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AeLkbfSd",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    }
+  ]
+}

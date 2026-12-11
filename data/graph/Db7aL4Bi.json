@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Db7aL4Bi",
+      "label": "canon",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SGtJYpLe",
+      "label": "Robin Mallapert",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/i6yQPw7F",
+      "label": "Pieter Benoit",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SGtJYpLe",
+      "target": "https://nicholascornia89.github.io/faam/entity/Db7aL4Bi",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/i6yQPw7F",
+      "target": "https://nicholascornia89.github.io/faam/entity/Db7aL4Bi",
+      "property": "occupation"
+    }
+  ]
+}

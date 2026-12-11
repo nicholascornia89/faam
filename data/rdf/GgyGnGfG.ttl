@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GgyGnGfG a rdfs:Resource ;
+    rdfs:label "Hélène Dinsart" ;
+    bf:PublisherNumber "16002472",
+        "28705078943414" ;
+    dc:description "Belgian pianist and music educator" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    schema:birthDate "1882" ;
+    schema:birthPlace faam:8cDaepGu ;
+    schema:deathDate "1968" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:KgyiaBt3 .
+

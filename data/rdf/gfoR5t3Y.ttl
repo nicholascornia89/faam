@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gfoR5t3Y-SHGCqefuykGq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1816-06-18" ;
+    rdf:object faam:QwSKSFky ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfoR5t3Y ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:gfoR5t3Y-X6a8GxWjqiL4 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1816-06-18" ;
+    rdf:object faam:DE4nnG5T ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfoR5t3Y ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:gfoR5t3Y-bNhbgMpLECiV a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jtE66RbA ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfoR5t3Y ;
+    wdt:P131 faam:G8KijfkK .
+
+faam:gfoR5t3Y-hKxXxaT82AXp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kCr22AfX ;
+    rdf:predicate <> ;
+    rdf:subject faam:gfoR5t3Y .
+
+faam:gfoR5t3Y a rdfs:Resource ;
+    rdfs:label "Fantaisie : pour Piano & Flûte obligée : Sur la Romance de Charles de France dite Les Chevaliers de la Fidélité : Op: 78" ;
+    <> faam:DE4nnG5T,
+        faam:QwSKSFky,
+        faam:jtE66RbA,
+        faam:kCr22AfX ;
+    bf:PublisherNumber "15992747",
+        "75582392938251",
+        "KCG-000334248" ;
+    bf:ShelfMark "DS4645" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:kKwqeSnh ;
+    ns1:editiorial_annotation faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:hJoKsjEm,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334248> .
+

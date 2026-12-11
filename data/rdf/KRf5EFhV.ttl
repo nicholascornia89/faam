@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KRf5EFhV-4CFeKrPSigxv a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:KRf5EFhV .
+
+faam:KRf5EFhV-7P6hhAtom8b9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1991" ;
+    rdf:object faam:BVmnZjBu ;
+    rdf:predicate <> ;
+    rdf:subject faam:KRf5EFhV .
+
+faam:KRf5EFhV-NhL8nZRFtthu a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:Rz4AdCV3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:KRf5EFhV .
+
+faam:KRf5EFhV-SodyaNJC5JQk a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:KRf5EFhV .
+
+faam:KRf5EFhV a rdfs:Resource ;
+    rdfs:label "Groeninghe : (de leeuwen dansen): voor massaVoice enOrchestra" ;
+    <> faam:BVmnZjBu,
+        faam:DDH7fEFM,
+        faam:Rz4AdCV3 ;
+    bf:PublisherNumber "15992259",
+        "34044372211923",
+        "KCA-030904186639" ;
+    bf:ShelfMark "MM-CEBED-VANHO-groenin-56" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:jP8px5zn,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:YVdQHjKd ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14789292/N> .
+

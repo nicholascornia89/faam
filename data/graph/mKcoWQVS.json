@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mKcoWQVS",
+      "label": "Moscow State University",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "label": "Russia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "label": "Russian Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "label": "Soviet Union",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7JHzNARd",
+      "label": "Alexander Ossovsky",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5KHPgpw3",
+      "label": "Nikolai Zverev",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mKcoWQVS",
+      "target": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mKcoWQVS",
+      "target": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mKcoWQVS",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7JHzNARd",
+      "target": "https://nicholascornia89.github.io/faam/entity/mKcoWQVS",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5KHPgpw3",
+      "target": "https://nicholascornia89.github.io/faam/entity/mKcoWQVS",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7JHzNARd",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7JHzNARd",
+      "target": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5KHPgpw3",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "nationality"
+    }
+  ]
+}

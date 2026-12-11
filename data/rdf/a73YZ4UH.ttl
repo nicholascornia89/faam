@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a73YZ4UH-3uMaXRpAi4wP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:a73YZ4UH .
+
+faam:a73YZ4UH a rdfs:Resource ;
+    rdfs:label "Improvisata" ;
+    <> faam:AedSA8fV ;
+    bf:PublisherNumber "15992305",
+        "62729126139486",
+        "KCA-030902584090" ;
+    bf:ShelfMark "MM-MS-WAMBA-improvi-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:JwqBvu9Z,
+        faam:QeqFpJLJ,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:WgWRP5cq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13125737/N> .
+

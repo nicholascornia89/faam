@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NETLpz9B a rdfs:Resource ;
+    rdfs:label "Adolphe Wouters" ;
+    bf:PublisherNumber "16004374",
+        "39524748241521" ;
+    dc:description "Belgian composer (1849–1924)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1841-05-28",
+        "1849-05-28" ;
+    schema:birthPlace faam:D8uLnusk ;
+    schema:deathDate "1924-04-16" ;
+    schema:deathPlace faam:XsjPV59x ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:QJhBdvTq,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:KgyiaBt3 .
+

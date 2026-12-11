@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CBdTRbZr a rdfs:Resource ;
+    rdfs:label "25 Études faciles et progressives, Op.100" ;
+    bf:PublisherNumber "16002620",
+        "19878970447662" ;
+    dc:creator faam:hpHV6YiB ;
+    dc:description "collection of piano studies composed by Friedrich Burgmüller" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "25 Études faciles et progressives" ;
+    wdt:P7937 faam:Fs2ZbaMQ,
+        faam:NkfcVjHM .
+

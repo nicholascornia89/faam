@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TF3dVVaX",
+      "label": "Kaliště",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QwGYdnmk",
+      "label": "Gustav Mahler",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "label": "Czech Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TF3dVVaX",
+      "target": "https://nicholascornia89.github.io/faam/entity/3zhLxJ8g",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QwGYdnmk",
+      "target": "https://nicholascornia89.github.io/faam/entity/TF3dVVaX",
+      "property": "place_of_birth"
+    }
+  ]
+}

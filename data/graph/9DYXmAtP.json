@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9DYXmAtP",
+      "label": "Double Bass Concertino No.1",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/L7UbY6cm",
+      "label": "Charles Labro",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KA5SjCqP",
+      "label": "1er Concertino : pour la contre basse",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9DYXmAtP",
+      "target": "https://nicholascornia89.github.io/faam/entity/L7UbY6cm",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KA5SjCqP",
+      "target": "https://nicholascornia89.github.io/faam/entity/9DYXmAtP",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KA5SjCqP",
+      "target": "https://nicholascornia89.github.io/faam/entity/L7UbY6cm",
+      "property": "contributor"
+    }
+  ]
+}

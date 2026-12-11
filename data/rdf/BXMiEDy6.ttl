@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BXMiEDy6-hyftyTkSkUVb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:M6KEUnk9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:BXMiEDy6 .
+
+faam:BXMiEDy6 a rdfs:Resource ;
+    rdfs:label "Etudes. Cah. II." ;
+    <> faam:M6KEUnk9 ;
+    bf:Note "Resource available on IMSLP: https://imslp.org/wiki/60_Selected_Studies_(Cramer,_Johann_Baptist)" ;
+    bf:PublisherNumber "16005446",
+        "18600531059275",
+        "ORP-20143701p13" ;
+    bf:ShelfMark "KTS1 H.11.map.005" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22187> .
+

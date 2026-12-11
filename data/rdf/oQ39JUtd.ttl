@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oQ39JUtd a rdfs:Resource ;
+    rdfs:label "Jean-Paul-Égide Martini" ;
+    bf:PublisherNumber "15995986",
+        "88725587667674" ;
+    dc:description "German composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean-Paul-Egide Martini",
+        "Johann Paul Aegidius Martin",
+        "Johann Paul Aegidius Schwarzendorf",
+        "Martini Il Tedesco" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1741-08-31" ;
+    schema:birthPlace faam:b3RMkmKn ;
+    schema:deathDate "1816-02-14" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:ksU5GpVW .
+

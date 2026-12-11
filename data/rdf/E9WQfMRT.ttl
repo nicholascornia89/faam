@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:E9WQfMRT a rdfs:Resource ;
+    rdfs:label "Wilhelm Taubert" ;
+    bf:PublisherNumber "23715931573885" ;
+    dc:description "German pianist, composer and conductor (1811-1891)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carl Gottfried Wilhelm Taubert" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:BYQnQdSz,
+        faam:R3bzCURm ;
+    schema:birthDate "1811",
+        "1811-03-23" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1891",
+        "1891-01-07" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:WN5PAeAx .
+

@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EE6RjZNR a rdfs:Resource ;
+    rdfs:label "Pompeo Natali" ;
+    bf:PublisherNumber "23872984536350" ;
+    dc:description "Italian priest and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Pompeo Natale" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1608-01-05" ;
+    schema:deathDate "1681" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:QBx3kSJW,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:Bk3pdD3B .
+

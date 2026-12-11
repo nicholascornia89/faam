@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jy8ns9kr a rdfs:Resource ;
+    rdfs:label "Ton Koopman" ;
+    bf:PublisherNumber "15995799",
+        "33168748205811" ;
+    dc:description "Dutch conductor, organist and harpsichordist, born 2 October 1944" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "A.G.M. Koopman",
+        "Antonius G. J. Koopman",
+        "Antonius Gerhardus Michael Koopman" ;
+    wdt:P108 faam:7m3W3JXh,
+        faam:H5vuG5rM ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:AdtLRLuK ;
+    wdt:P737 faam:7LbS5df2 ;
+    schema:birthDate "1944-10-02" ;
+    schema:birthPlace faam:heF7MvHs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:R7KKRvQ6,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:YznTcR3V,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:UjV2U7Sh .
+

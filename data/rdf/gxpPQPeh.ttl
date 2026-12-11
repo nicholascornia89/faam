@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gxpPQPeh-GYRUHkyqi5A3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jWznwcYU ;
+    rdf:predicate <> ;
+    rdf:subject faam:gxpPQPeh .
+
+faam:gxpPQPeh a rdfs:Resource ;
+    rdfs:label "Concertante : pour Hautbois, Cor et Basson avec Orchestre (Deux Violons, Alto, Violoncelle et Contrebasse; une Flûte et deux Clarinettes)" ;
+    <> faam:jWznwcYU ;
+    bf:PublisherNumber "15992607",
+        "76166016547989",
+        "KCG-000357124" ;
+    bf:ShelfMark "II 11897" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:X8NxipyB,
+        faam:f7RFYPbC ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:HcmSE474,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000357124> .
+

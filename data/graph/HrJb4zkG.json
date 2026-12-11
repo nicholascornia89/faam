@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HrJb4zkG",
+      "label": "maestro",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bcZAc7AZ",
+      "label": "Felice Blangini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/c4bta3mz",
+      "label": "Giovanni Tadolini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/F8KZBxxj",
+      "label": "Girolamo Crescentini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bcZAc7AZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/HrJb4zkG",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/c4bta3mz",
+      "target": "https://nicholascornia89.github.io/faam/entity/HrJb4zkG",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/F8KZBxxj",
+      "target": "https://nicholascornia89.github.io/faam/entity/HrJb4zkG",
+      "property": "occupation"
+    }
+  ]
+}

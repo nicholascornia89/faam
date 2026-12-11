@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5djTxyK6-CuE7pCtR53kN a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:5djTxyK6 .
+
+faam:5djTxyK6-K9tsVG8scojJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PbUfaERk ;
+    rdf:predicate <> ;
+    rdf:subject faam:5djTxyK6 .
+
+faam:5djTxyK6-b3nyL6994UsU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:YrgDTAnk ;
+    rdf:predicate <> ;
+    rdf:subject faam:5djTxyK6 ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:5djTxyK6 a rdfs:Resource ;
+    rdfs:label "Fée d'amour : mazurka: extraite du ballet divertissement en un acte" ;
+    <> faam:DDH7fEFM,
+        faam:PbUfaERk,
+        faam:YrgDTAnk ;
+    bf:PublisherNumber "16002618",
+        "7090011587746",
+        "KCA-030904328777" ;
+    bf:ShelfMark "MM-TP-WEYTS-feedamo-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x,
+        faam:PNUCXvjA,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15072444/N> .
+

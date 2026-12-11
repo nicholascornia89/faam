@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WnZM3HzT",
+      "label": "Ein' feste Burg ist unser Gott",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8eHc2EdM",
+      "label": "song",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QvKjp2ZU",
+      "label": "Ein feste Burg ist unser Gott, BWV 80",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WnZM3HzT",
+      "target": "https://nicholascornia89.github.io/faam/entity/8eHc2EdM",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QvKjp2ZU",
+      "target": "https://nicholascornia89.github.io/faam/entity/WnZM3HzT",
+      "property": "based_on"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/F5NrHRaK",
+      "label": "Méthode de violon, Op. 102",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "label": "string music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7P5LYwUf",
+      "label": "Méthode de violon divisée en 3 parties, op. 102",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LKEZbx72",
+      "label": "method",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/F5NrHRaK",
+      "target": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/F5NrHRaK",
+      "target": "https://nicholascornia89.github.io/faam/entity/LKEZbx72",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7P5LYwUf",
+      "target": "https://nicholascornia89.github.io/faam/entity/F5NrHRaK",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7P5LYwUf",
+      "target": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7P5LYwUf",
+      "target": "https://nicholascornia89.github.io/faam/entity/LKEZbx72",
+      "property": "subject"
+    }
+  ]
+}

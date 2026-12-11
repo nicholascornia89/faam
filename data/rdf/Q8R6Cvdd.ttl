@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Q8R6Cvdd a rdfs:Resource ;
+    rdfs:label "Scuola Normale Superiore. Classe di Lettere e Filosofia" ;
+    bf:PublisherNumber "43227406697963" ;
+    dc:description "academic department" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Classe di Lettere",
+        "Classe di Lettere e Filosofia",
+        "Classe di Lettere, Storia e Filosofia",
+        "Scuola Normale Superiore. Classe di Lettere",
+        "Scuola Normale Superiore. Classe di Lettere, Storia e Filosofia" ;
+    wdt:P17 faam:fj46nffV .
+

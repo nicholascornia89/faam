@@ -1,0 +1,14 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:V5qN6BuG a rdfs:Resource ;
+    rdfs:label "Innere Stadt" ;
+    bf:PublisherNumber "52913613077591" ;
+    dc:description "first district of Vienna" ;
+    dcterms:type "Location" ;
+    wdt:P17 faam:KWjNoJvm .
+

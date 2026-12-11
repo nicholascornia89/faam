@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "label": "Weihnachtsoratorium, BWV 248",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/T4UPmCxj",
+      "label": "Robert Franz",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QsjMFntL",
+      "label": "Christmas music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gex3sqyu",
+      "label": "9 Tenor-Arien : aus versch. Cantaten ; mit Begl. d. Pianoforte",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "label": "Johann Sebastian Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "label": "oratorio",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "target": "https://nicholascornia89.github.io/faam/entity/QsjMFntL",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "target": "https://nicholascornia89.github.io/faam/entity/T4UPmCxj",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gex3sqyu",
+      "target": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gex3sqyu",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gex3sqyu",
+      "target": "https://nicholascornia89.github.io/faam/entity/T4UPmCxj",
+      "property": "contributor"
+    }
+  ]
+}

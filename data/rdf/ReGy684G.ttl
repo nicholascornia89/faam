@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ReGy684G-KWRFVWYHQmsJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:fStBz5Sq ;
+    rdf:predicate <> ;
+    rdf:subject faam:ReGy684G .
+
+faam:ReGy684G-M3yzxhLqL32v a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:ReGy684G .
+
+faam:ReGy684G-dYayziZFosQD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1947" ;
+    rdf:object faam:XNjifgDV ;
+    rdf:predicate <> ;
+    rdf:subject faam:ReGy684G ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:ReGy684G a rdfs:Resource ;
+    rdfs:label "Introduction à J.-S. Bach: essai d'esthétique musicale" ;
+    <> faam:GecAsFfL,
+        faam:XNjifgDV,
+        faam:fStBz5Sq ;
+    bf:PublisherNumber "16002814",
+        "46206319473650",
+        "KCA-030903204235" ;
+    bf:ShelfMark "MM-ES-SCHLO-introdu-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:TKrPz99q ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12886416/N> .
+

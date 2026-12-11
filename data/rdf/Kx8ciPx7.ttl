@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Kx8ciPx7 a rdfs:Resource ;
+    rdfs:label "Nicola Porpora" ;
+    bf:PublisherNumber "35089242071135" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:mQyL4vmZ ;
+    schema:birthDate "1686-08-17" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1768-03-03" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:ZxQvWKbx .
+

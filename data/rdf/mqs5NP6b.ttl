@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mqs5NP6b a rdfs:Resource ;
+    rdfs:label "Thessaloniki" ;
+    bf:PublisherNumber "85702043579148" ;
+    dc:description "city in Macedonia, Greece" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Salonica",
+        "Saloniki",
+        "Thessalonica" ;
+    wdt:P17 wdt:Q41 .
+

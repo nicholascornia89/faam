@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cFRPbHXZ a rdfs:Resource ;
+    rdfs:label "Julie Dorus-Gras" ;
+    bf:PublisherNumber "16005735",
+        "66926435337919" ;
+    dc:description "singer (1805–1896)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Julie Dorus- Gras",
+        "Julie-Aymée-Josephe Dorus-Gras",
+        "Julie-Aymée-Joséphine Dorus-Gras",
+        "M.me Dorus" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    ns1:role faam:oMERLdSN ;
+    schema:birthDate "1805-09-07" ;
+    schema:birthPlace faam:a7fE358b ;
+    schema:deathDate "1896-02-06" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:9giCtFiy ;
+    schema:nationality faam:BJqUa5Kf .
+

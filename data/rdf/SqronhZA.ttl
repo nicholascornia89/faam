@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SqronhZA-GAcosfW9y2Jy a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:SqronhZA .
+
+faam:SqronhZA-ctFLzHV2ZJ3h a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ThMz2zA8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:SqronhZA .
+
+faam:SqronhZA a rdfs:Resource ;
+    rdfs:label "Kerstverhaal : voor piano . De afgod met de narrenglimlach : voor piano = Conte de Noël : pour piano . L'idole au sourire narquois : pour piano" ;
+    <> faam:DDH7fEFM,
+        faam:ThMz2zA8 ;
+    bf:PublisherNumber "15992389",
+        "48558837373094",
+        "KCA-030904337273" ;
+    bf:ShelfMark "MM-TP-DURLE-kerstve-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:4bLsvwPs,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:iyfjpyT2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:QsjMFntL ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6810614/N> .
+

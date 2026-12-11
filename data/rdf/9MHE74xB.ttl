@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9MHE74xB a rdfs:Resource ;
+    rdfs:label "Musikverein für Steiermark" ;
+    bf:PublisherNumber "14345067938499" ;
+    dc:description "Austrian Music Society in Graz (1815-)" ;
+    dcterms:type "Organization" ;
+    wdt:P17 faam:KWjNoJvm,
+        faam:PYaeFADo,
+        faam:WXHANYCp .
+

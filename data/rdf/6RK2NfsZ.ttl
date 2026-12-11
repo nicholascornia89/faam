@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6RK2NfsZ-VfVBjr6mVNxP a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1908" ;
+    rdf:object faam:SGA8i9nK ;
+    rdf:predicate <> ;
+    rdf:subject faam:6RK2NfsZ ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:6RK2NfsZ a rdfs:Resource ;
+    rdfs:label "Koninklijk Vlaamsch Conservatorium te Antwerpen. Leerlingen-Voordracht (1908-1912)" ;
+    <> faam:SGA8i9nK ;
+    bf:Note "Concert booklets of conservatoire examinations and public concerts." ;
+    bf:PublisherNumber "16005786",
+        "8618640851365",
+        "KCA-conpr_19081912" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:jSGDbTZp ;
+    dcterms:type "NotatedMusic" .
+

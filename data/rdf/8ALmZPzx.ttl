@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8ALmZPzx a rdfs:Resource ;
+    rdfs:label "Béla Bartók" ;
+    bf:PublisherNumber "12015046714677",
+        "15996025" ;
+    dc:description "Hungarian composer and pianist (1881–1945)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bartok",
+        "Bartók",
+        "Bela Bartok",
+        "Bela Viktor Janos Bartok",
+        "Béla Viktor János Bartók" ;
+    wdt:P108 faam:NCABARog,
+        faam:REWXMG6Q ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:NCABARog ;
+    wdt:P737 faam:5mXYqyLd,
+        faam:K8BPKbk5,
+        faam:jEedCePC ;
+    schema:birthDate "1881-03-25" ;
+    schema:birthPlace faam:DpNySsgB ;
+    schema:deathDate "1945-09-26" ;
+    schema:deathPlace faam:j3uWLALG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:7gohDEi3,
+        faam:AKfEoRof,
+        faam:FhqPpUk3,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:UFZTaLmy,
+        faam:XWcaJQty,
+        faam:bX2aWAhB,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:3U7ywGMJ,
+        faam:fiWxEeqn .
+

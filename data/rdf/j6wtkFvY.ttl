@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:j6wtkFvY a rdfs:Resource ;
+    rdfs:label "Lord Byron" ;
+    bf:PublisherNumber "16002598",
+        "80320408312317" ;
+    dc:description "English Romantic poet and lyricist (1788–1824)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "George Gordon Byron",
+        "George Gordon Byron Lord",
+        "George Gordon Byron, 6th Baron Byron",
+        "George Gordon Byron, 6th Lord Byron",
+        "Noel Byron" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PRdn5fC3,
+        faam:XGH3sNKk,
+        faam:jqYs4mTc,
+        faam:mg5miPgR ;
+    wdt:P737 faam:FHPqfVDg ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1788-01-22" ;
+    schema:birthPlace faam:bTpHpqc3 ;
+    schema:deathDate "1824-04-19" ;
+    schema:deathPlace faam:HXcrezvc ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:fKBqCJio ;
+    schema:nationality faam:2dtMESSn,
+        faam:6zGBQwwr,
+        faam:KmPGztnu .
+

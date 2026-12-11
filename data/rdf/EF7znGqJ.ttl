@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EF7znGqJ a rdfs:Resource ;
+    rdfs:label "Frederick Bridge" ;
+    bf:PublisherNumber "23908231525567" ;
+    dc:description "English organist, composer, teacher and writer (1844–1924)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "John Frederick Bridge" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:HfKkjY8p,
+        faam:WvpGhfZT ;
+    schema:birthDate "1844-12-05" ;
+    schema:birthPlace faam:YKgYCVVd ;
+    schema:deathDate "1924-03-18" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:ZhptKYF3,
+        faam:hnyh7RvW ;
+    schema:nationality faam:6zGBQwwr .
+

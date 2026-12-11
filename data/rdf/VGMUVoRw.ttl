@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VGMUVoRw-486WA8yNfyVf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5KdUXuXV ;
+    rdf:predicate <> ;
+    rdf:subject faam:VGMUVoRw .
+
+faam:VGMUVoRw-jZDE36XWdGQp a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:n2KyzS34 ;
+    rdf:predicate <> ;
+    rdf:subject faam:VGMUVoRw .
+
+faam:VGMUVoRw a rdfs:Resource ;
+    rdfs:label "Sei Sonate da Cimbalo | Del Sig:re Alessandro Felici | di Firenze" ;
+    <> faam:5KdUXuXV,
+        faam:n2KyzS34 ;
+    bf:PublisherNumber "15992730",
+        "53274094330586",
+        "CBM-TORRMsB27" ;
+    bf:ShelfMark "TORR. Ms.B.27" ;
+    bf:heldBy faam:FqJJaJb7 ;
+    ns1:editiorial_annotation faam:XTCWoPBm ;
+    ns1:handwritten_annotation faam:HHYqWvTC ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QHAoKPG8,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:Q8MBQBw7 ;
+    schema:url <https://polovea.sebina.it/SebinaOpac/resource/sei-sonate-da-cimbalo-del-sigre-alessandro-felici-di-firenze/VEA01142079> .
+

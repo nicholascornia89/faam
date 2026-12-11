@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9mSCxUzi-S5mSGHPjDdkK a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:9mSCxUzi .
+
+faam:9mSCxUzi-WpKphDadfdtY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:eyXmKw3H ;
+    rdf:predicate <> ;
+    rdf:subject faam:9mSCxUzi .
+
+faam:9mSCxUzi a rdfs:Resource ;
+    rdfs:label "Le songe de l'avenir: valse" ;
+    <> faam:DDH7fEFM,
+        faam:eyXmKw3H ;
+    bf:PublisherNumber "15173585941564",
+        "15992268",
+        "KCA-03090250578" ;
+    bf:ShelfMark "MM-DUBP-ZWICK-songe-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:mMrUGL4h ;
+    ns1:handwritten_annotation faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12959980/N> .
+

@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D49H3wd5 a rdfs:Resource ;
+    rdfs:label "Carl Faust" ;
+    bf:PublisherNumber "16005215",
+        "21576835863423" ;
+    dc:description "German composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1825-02-18" ;
+    schema:birthPlace faam:jvupt6CE ;
+    schema:deathDate "1892-09-12" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:CTNhzr7a .
+

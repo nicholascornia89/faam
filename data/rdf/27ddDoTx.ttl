@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:27ddDoTx a rdfs:Resource ;
+    rdfs:label "Nicola Matteis" ;
+    bf:PublisherNumber "15995861",
+        "192913103082" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:QE66HesX ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1650" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1713-01-01" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:2dtMESSn,
+        faam:ZxQvWKbx .
+

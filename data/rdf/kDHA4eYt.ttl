@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kDHA4eYt-Qap7wjDZhMSd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:gWqSeD3z ;
+    rdf:predicate <> ;
+    rdf:subject faam:kDHA4eYt .
+
+faam:kDHA4eYt-SuFcEjyjKmoe a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1859-06-13" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:kDHA4eYt ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:kDHA4eYt a rdfs:Resource ;
+    rdfs:label "Concerto N° 1 in C : voor piano enOrchestra : Opus 11." ;
+    <> faam:DDH7fEFM,
+        faam:gWqSeD3z ;
+    bf:PublisherNumber "15992650",
+        "82492065951818",
+        "KCG-000372455" ;
+    bf:ShelfMark "DS6201; II 2028; II-2028-(2)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:FKFezSyT ;
+    ns1:handwritten_annotation faam:H9peVKU2,
+        faam:Jx8FMpyt,
+        faam:TUdHPWU8 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000372455> .
+

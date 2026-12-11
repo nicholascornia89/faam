@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Hyve2CJo-KPkBFbmsvci3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:C3NTYuH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Hyve2CJo .
+
+faam:Hyve2CJo-LJkC6KPk9A4a a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:oRcy7jj8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Hyve2CJo .
+
+faam:Hyve2CJo-ZKhg7mwkzwGV a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Hyve2CJo .
+
+faam:Hyve2CJo-jsv8F8BH7DZs a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:WDGAMwvd ;
+    rdf:predicate <> ;
+    rdf:subject faam:Hyve2CJo ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Hyve2CJo a rdfs:Resource ;
+    rdfs:label "Ouverture d'Iphigenie [en Aulide] : Arrangée pour clavecin ou forte-piano" ;
+    <> faam:C3NTYuH8,
+        faam:DDH7fEFM,
+        faam:WDGAMwvd,
+        faam:oRcy7jj8 ;
+    bf:PublisherNumber "15992754",
+        "31241435033037",
+        "ORP-26137450b" ;
+    bf:ShelfMark "KTS1 C1.40 26E22b" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:WqjAiCxw ;
+    ns1:editiorial_annotation faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:QasJKrSg,
+        faam:XTCWoPBm ;
+    ns1:handwritten_annotation faam:TUdHPWU8 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:QHAoKPG8,
+        faam:WiBZjkbR,
+        faam:XKwx4gZW,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:LoXSg3U3,
+        faam:Q8MBQBw7 ;
+    schema:url <https://koha.orpheusinstituut.be/cgi-bin/koha/catalogue/detail.pl?biblionumber=4163&searchid=scs_1698052310107> .
+

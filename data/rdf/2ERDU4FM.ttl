@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2ERDU4FM a rdfs:Resource ;
+    rdfs:label "Farinelli" ;
+    bf:PublisherNumber "15995863",
+        "425517222586" ;
+    dc:description "Italian singer (1705-1782)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carlo Broschi",
+        "Carlo Broschi Farinelli",
+        "Farinello Broschi" ;
+    wdt:P1303 faam:NFAxdnVA,
+        faam:SLzwbqqw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Kx8ciPx7 ;
+    schema:birthDate "1705-01-24" ;
+    schema:birthPlace faam:5ePgm7TT ;
+    schema:deathDate "1782-07-15" ;
+    schema:deathPlace faam:MxnLw4ay ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:E57MkHSb,
+        faam:F6jyWvcL,
+        faam:Z3zCJvmg,
+        faam:fJEZmAGU ;
+    schema:nationality faam:Bk3pdD3B,
+        faam:ZxQvWKbx .
+

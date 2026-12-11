@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:N5Hoh28Y a rdfs:Resource ;
+    rdfs:label "Alexandre Guilmant" ;
+    bf:PublisherNumber "15995774",
+        "39210346829406" ;
+    dc:description "French composer (1837–1911)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alex Guilmant",
+        "Felix Alexandre Guilmant",
+        "Félix-Alexandre Guilmant" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:6gSjvNTk ;
+    schema:birthDate "1837-03-12" ;
+    schema:birthPlace faam:Cmnnao2v ;
+    schema:deathDate "1911-03-29" ;
+    schema:deathPlace faam:VgWRoahk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:XWcaJQty,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

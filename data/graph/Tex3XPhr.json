@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "label": "Sydney",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "label": "Australia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V9WRQNdU",
+      "label": "Melba method / by Dame Nellie Melba",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "label": "Nellie Melba",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/57qyMhSN",
+      "label": "Nicolas-Charles Bochsa",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "label": "Isaac Nathan",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V9WRQNdU",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/57qyMhSN",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "target": "https://nicholascornia89.github.io/faam/entity/Tex3XPhr",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V9WRQNdU",
+      "target": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aWgnWnGb",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NhSRnx7u",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "nationality"
+    }
+  ]
+}

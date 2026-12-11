@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7caZ55Y9 a rdfs:Resource ;
+    rdfs:label "William Byrd" ;
+    bf:PublisherNumber "10960148621329",
+        "16005052" ;
+    dc:description "English composer (ca. 1540-1623)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "William Bird" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:UBQ27YAg,
+        faam:ewzbdtrz ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1538",
+        "1543" ;
+    schema:birthPlace faam:96rVh94r,
+        faam:DdDPTcrP ;
+    schema:deathDate "1623",
+        "1623-07-04" ;
+    schema:deathPlace faam:96rVh94r,
+        faam:cSBUDXaw ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:KmPGztnu,
+        faam:cR66R5HF .
+

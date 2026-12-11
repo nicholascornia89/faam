@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RksoFb7n-7tMEjAgj2fsN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jzsis3MS ;
+    rdf:predicate <> ;
+    rdf:subject faam:RksoFb7n .
+
+faam:RksoFb7n a rdfs:Resource ;
+    rdfs:label "Ouverture de Montano et Stephanie : arrangée pour piano forte prix 3e Cor" ;
+    <> faam:jzsis3MS ;
+    bf:PublisherNumber "15992606",
+        "46433053573790",
+        "KCG-000334887" ;
+    bf:ShelfMark "II 14870" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:dKim2PcC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:XKwx4gZW,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334887> .
+

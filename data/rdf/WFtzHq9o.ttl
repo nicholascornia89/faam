@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WFtzHq9o a rdfs:Resource ;
+    rdfs:label "Joannes Brans" ;
+    bf:PublisherNumber "55213662293589" ;
+    dc:description "Dutch teacher and Belgian school director and inspector" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1796-12-27" ;
+    schema:birthPlace faam:d5Z68PVs ;
+    schema:deathDate "1862-11-13" ;
+    schema:deathPlace faam:QRuTEdwa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:BRwtWtpf,
+        faam:YbuaHFmZ ;
+    schema:nationality faam:UjV2U7Sh .
+

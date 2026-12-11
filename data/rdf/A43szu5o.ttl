@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:A43szu5o a rdfs:Resource ;
+    rdfs:label "Henri Bertini" ;
+    bf:PublisherNumber "15708902312871",
+        "15995933" ;
+    dc:description "French composer (1798-1876)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henri Jérôme Bertini" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1798-10-28" ;
+    schema:birthPlace faam:96rVh94r ;
+    schema:deathDate "1876-09-30" ;
+    schema:deathPlace faam:K2mb7XnM ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

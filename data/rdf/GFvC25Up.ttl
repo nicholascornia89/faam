@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GFvC25Up a rdfs:Resource ;
+    rdfs:label "Sigismund von Neukomm" ;
+    bf:PublisherNumber "15995899",
+        "27845812277188" ;
+    dc:description "Austrian composer and pianist (1778–1858)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Sigismond Neukomm",
+        "Sigismund Ritter von Neukomm" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:H44dVBEk ;
+    wdt:P737 faam:WFTMnokN,
+        faam:jihjgQpH ;
+    schema:birthDate "1778-07-10" ;
+    schema:birthPlace faam:JCkvuhys ;
+    schema:deathDate "1858-04-03" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:KWjNoJvm .
+

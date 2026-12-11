@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:84AJWoU6-FWF3NaDFTPTq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Se8gcLKm ;
+    rdf:predicate <> ;
+    rdf:subject faam:84AJWoU6 .
+
+faam:84AJWoU6 a rdfs:Resource ;
+    rdfs:label "Entracte-Pizzicato - Op. 39" ;
+    <> faam:Se8gcLKm ;
+    bf:Note "Resounce available on IMSLP: https://imslp.org/wiki/Pizzicato,_Op.39_(Thom%C3%A9,_Francis)" ;
+    bf:PublisherNumber "11802965619223",
+        "16005381",
+        "ORP-20143703p22" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

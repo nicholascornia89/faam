@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SxguNxFh-4DHCgTCaS4cw a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:SxguNxFh .
+
+faam:SxguNxFh-dRxkKzLoLPSu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:SxguNxFh ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:SxguNxFh-fz6E4CWjpcCG a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:SxguNxFh .
+
+faam:SxguNxFh a rdfs:Resource ;
+    rdfs:label "Alma redemptoris" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992269",
+        "48792954522381",
+        "KCA-030901824620" ;
+    bf:ShelfMark "MM-KM-BENOI-almared-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:58TCtiCL ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:PprjdkHE ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:5aZz3L82,
+        faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7040005/N> .
+

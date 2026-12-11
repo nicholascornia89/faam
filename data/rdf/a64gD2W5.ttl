@@ -1,0 +1,59 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a64gD2W5-4gDuDnHwny98 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:a64gD2W5 .
+
+faam:a64gD2W5-4gZQcsvNNbrZ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6Y4mMmBh ;
+    rdf:predicate <> ;
+    rdf:subject faam:a64gD2W5 .
+
+faam:a64gD2W5-h8ASkMsYceCQ a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:aqZsHrbA ;
+    rdf:predicate <> ;
+    rdf:subject faam:a64gD2W5 .
+
+faam:a64gD2W5 a rdfs:Resource ;
+    rdfs:label "Concerto per chitarra, archi e timpani, op. 30" ;
+    <> faam:6Y4mMmBh,
+        faam:DDH7fEFM,
+        faam:aqZsHrbA ;
+    bf:PublisherNumber "15992525",
+        "62695512122046",
+        "KCA-030904183586" ;
+    bf:ShelfMark "UM-TGI-GIULI-conc30-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:dyThGejm ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:K4TocMAK,
+        faam:NRsZG792,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:WiBZjkbR,
+        faam:X8NxipyB,
+        faam:gdZjhzFU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:7RKddazD,
+        faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6761767/N> .
+

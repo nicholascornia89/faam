@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:S53TRsNR a rdfs:Resource ;
+    rdfs:label "Edmond Filipucci" ;
+    bf:PublisherNumber "16005358",
+        "47021299190264" ;
+    dc:description "French composer (1869-1948)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Edmond Filippucci" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1869",
+        "1869-08-09" ;
+    schema:birthPlace faam:nLUFQGFf ;
+    schema:deathDate "1948-12-03" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

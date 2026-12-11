@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Pxfujc36-MkTaR4YwpsMJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pxfujc36 .
+
+faam:Pxfujc36-WiaijQTPFUJi a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:kPnk2SZm ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pxfujc36 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Pxfujc36-i2TU2BKVjD7M a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pxfujc36 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Pxfujc36 a rdfs:Resource ;
+    rdfs:label "Ouverture : pour deux Violons, Alto, Violoncelle, Basse, deux Flûtes, deux haubois, deux Clarinettes, deux Cors, deux Trompettes, deux Bassons et Timballe : OEuvre 43." ;
+    <> faam:KW3RZcDp,
+        faam:TZfafBBe,
+        faam:kPnk2SZm ;
+    bf:PublisherNumber "15992595",
+        "42927664174099",
+        "KCG-000333241" ;
+    bf:ShelfMark "II 1696" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:X3NQ7YkX ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:HKyA3Qzz,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:6wpp746x,
+        faam:G8QwYiwg,
+        faam:Th5WvPTu,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:HcmSE474,
+        faam:JgHhttf9,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:WVAicT8o,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000333241> .
+

@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LoUFQ6jY-Cv4CiroLVnMG a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:66pdprvL ;
+    rdf:predicate <> ;
+    rdf:subject faam:LoUFQ6jY ;
+    wdt:P131 faam:AkFJMLpt .
+
+faam:LoUFQ6jY-EgfyqZCz6fDp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DfHHYDni ;
+    rdf:predicate <> ;
+    rdf:subject faam:LoUFQ6jY .
+
+faam:LoUFQ6jY-hFbt5uJqhdWf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FzuLDZCr ;
+    rdf:predicate <> ;
+    rdf:subject faam:LoUFQ6jY .
+
+faam:LoUFQ6jY a rdfs:Resource ;
+    rdfs:label "Les délices de l'opéra : rondos, fantaisies, mosaïque et variations sur des thêmes favorits des opéras modernes: pour la flûte avec accompagnement de pianoforte" ;
+    <> faam:66pdprvL,
+        faam:DfHHYDni,
+        faam:FzuLDZCr ;
+    bf:PublisherNumber "15992745",
+        "36747280314783",
+        "KCG-000345131" ;
+    bf:ShelfMark "A1461 (1-4)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:JbE9VQs8 ;
+    ns1:editiorial_annotation faam:7TfyuFpZ,
+        faam:7XBG3iZJ,
+        faam:Cbxx8HUs,
+        faam:E4rhHet3,
+        faam:amkJ6EBs,
+        faam:mMrUGL4h ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:NkfcVjHM,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000345131> .
+

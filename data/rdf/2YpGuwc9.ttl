@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2YpGuwc9-EuHZxQsDBFpv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:55e2GrNr ;
+    rdf:predicate <> ;
+    rdf:subject faam:2YpGuwc9 .
+
+faam:2YpGuwc9-avofw2kKrCZM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:2YpGuwc9 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:2YpGuwc9 a rdfs:Resource ;
+    rdfs:label "Art moderne du piano, 50 Etudes de salon moyenne force et progressives... par Marmontel, op. 108" ;
+    <> faam:55e2GrNr,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "1056728655091",
+        "16005723",
+        "BNF-43135625w" ;
+    bf:ShelfMark "VM8 S-518" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:QMkarpd5,
+        faam:fCPKhUxw,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k97499364/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43135625w> .
+

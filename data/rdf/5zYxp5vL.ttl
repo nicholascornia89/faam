@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5zYxp5vL a rdfs:Resource ;
+    rdfs:label "Alexis de Garaudé" ;
+    bf:PublisherNumber "16005712",
+        "7803922842894" ;
+    dc:description "French composer (1821-1854)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Albert de Garaudé" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1821-10-27" ;
+    schema:birthPlace faam:GTZJ5BVA ;
+    schema:deathDate "1854-08-06" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ejk4CMhW ;
+    schema:nationality faam:BJqUa5Kf .
+

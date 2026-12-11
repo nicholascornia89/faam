@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GnkzLFgd a rdfs:Resource ;
+    rdfs:label "Biblioteca Nacional de España" ;
+    bf:PublisherNumber "16004031",
+        "28903474164020" ;
+    dc:description "library in Spain" ;
+    dcterms:rightsHolder "© Biblioteca Nacional de España" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "BNE",
+        "Biblioteca Nacional",
+        "Biblioteca Pública de Palacio",
+        "National Library of Spain",
+        "Palace Public Library",
+        "Spanish National Library" ;
+    wdt:P131 faam:kaDD9e3a ;
+    wdt:P17 faam:FLkzgv4J ;
+    wdt:P1813 "BNE" ;
+    wdt:P856 <https://bdh.bne.es/>,
+        <https://bdh.bne.es/bnesearch/Inicio.do> .
+

@@ -1,0 +1,85 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CY69q29C-Md6R67QxrWEg a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:CY69q29C .
+
+faam:CY69q29C-UkTwdGFZv2sM a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1942-02-03" ;
+    rdf:object faam:BacG3qJw ;
+    rdf:predicate <> ;
+    rdf:subject faam:CY69q29C ;
+    wdt:P131 faam:mMvimh8v .
+
+faam:CY69q29C-XbnxTBnuMDLn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FTmkdBnA ;
+    rdf:predicate <> ;
+    rdf:subject faam:CY69q29C .
+
+faam:CY69q29C-f5rPNtut4SAM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1942" ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:CY69q29C ;
+    wdt:P131 faam:g9oYkZyL .
+
+faam:CY69q29C-oRKQGvWoRtSV a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1942-02-03" ;
+    rdf:object faam:FTmkdBnA ;
+    rdf:predicate <> ;
+    rdf:subject faam:CY69q29C ;
+    wdt:P131 faam:mMvimh8v .
+
+faam:CY69q29C a rdfs:Resource ;
+    rdfs:label "Danses concertantes : for chamber orchestra = Danses concertantes : für Kammerorchester" ;
+    <> faam:BacG3qJw,
+        faam:DDH7fEFM,
+        faam:FTmkdBnA,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992521",
+        "20580357714115",
+        "KCA-030904721377" ;
+    bf:ShelfMark "UM-OO-STRAV-dans-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:gEMV6Kme ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:DT4vQExr,
+        faam:EqtAuzbH,
+        faam:TK9UAG2p ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:DEL3dtgx,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:RkZNQ7Ju,
+        faam:TLaaNgbw,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:bTYqbr5b,
+        faam:crUkNjhF,
+        faam:ePSpfWmF,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:G8QwYiwg,
+        faam:fTDkNCW3 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14080076/N> .
+

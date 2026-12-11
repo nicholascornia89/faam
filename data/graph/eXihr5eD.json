@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eXihr5eD",
+      "label": "Gesellschaft der Musikfreunde",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UvT8FR5N",
+      "label": "Vienna",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "label": "Austria",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/B7BWZfyU",
+      "label": "Johannes Brahms",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eXihr5eD",
+      "target": "https://nicholascornia89.github.io/faam/entity/UvT8FR5N",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eXihr5eD",
+      "target": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/B7BWZfyU",
+      "target": "https://nicholascornia89.github.io/faam/entity/eXihr5eD",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UvT8FR5N",
+      "target": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/B7BWZfyU",
+      "target": "https://nicholascornia89.github.io/faam/entity/UvT8FR5N",
+      "property": "place_of_death"
+    }
+  ]
+}

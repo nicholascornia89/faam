@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YaMUxDWu a rdfs:Resource ;
+    rdfs:label "Joachim Raff" ;
+    bf:PublisherNumber "59756127750675" ;
+    dc:description "Swiss composer (1822-1882)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Arnold Börner",
+        "Joseph Joachim Raff" ;
+    wdt:P108 faam:8o65FHVv,
+        faam:oUawCngd ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1822-01-01",
+        "1822-05-27" ;
+    schema:birthPlace faam:bqfXFjXm ;
+    schema:deathDate "1882",
+        "1882-06-24",
+        "1882-06-25" ;
+    schema:deathPlace faam:RiB7qUPm ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:oHTSDFRc .
+

@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KChV7zcZ a rdfs:Resource ;
+    rdfs:label "Jean Gabriel Marie" ;
+    bf:PublisherNumber "16002362",
+        "33599973968899" ;
+    dc:description "French composer and conductor (1852-1928)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Gabriel Marie",
+        "Gabriel-Marie",
+        "Jean Gabriel Prosper Marie",
+        "Jean Gabriel-Marie" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1852-01-08" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1928-08-29" ;
+    schema:deathPlace faam:Hy6Yxd2K ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

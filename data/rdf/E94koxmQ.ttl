@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:E94koxmQ-Jt88McCN6EDF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jtE66RbA ;
+    rdf:predicate <> ;
+    rdf:subject faam:E94koxmQ ;
+    wdt:P131 faam:PNeLQZnK .
+
+faam:E94koxmQ-aTYjFfqocWDy a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:MBNmXtVc ;
+    rdf:predicate <> ;
+    rdf:subject faam:E94koxmQ .
+
+faam:E94koxmQ-eniS3uuiTitT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:8E5UBj64 ;
+    rdf:predicate <> ;
+    rdf:subject faam:E94koxmQ .
+
+faam:E94koxmQ a rdfs:Resource ;
+    rdfs:label "Sérénade andalouse: pour violon et piano, op. 28" ;
+    <> faam:8E5UBj64,
+        faam:MBNmXtVc,
+        faam:jtE66RbA ;
+    bf:PublisherNumber "15992338",
+        "23700500296819",
+        "KCA-030901292380" ;
+    bf:ShelfMark "MM-SV-DESAR-seren-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:emZktnEj ;
+    ns1:editiorial_annotation faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:hcZB9haW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6849733/N> .
+

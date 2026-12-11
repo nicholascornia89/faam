@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KcmpZp6N",
+      "label": "Le billet de Marguerite",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3SXZtwXb",
+      "label": "comic opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "label": "François-Auguste Gevaert",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FGTMQ9ZB",
+      "label": "Le billet de Marguerite",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KcmpZp6N",
+      "target": "https://nicholascornia89.github.io/faam/entity/3SXZtwXb",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KcmpZp6N",
+      "target": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FGTMQ9ZB",
+      "target": "https://nicholascornia89.github.io/faam/entity/KcmpZp6N",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FGTMQ9ZB",
+      "target": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "property": "contributor"
+    }
+  ]
+}

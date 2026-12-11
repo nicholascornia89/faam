@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QbqbKMcW",
+      "label": "Boston Symphony Orchestra",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Ri4Kf4iy",
+      "label": "Henri Rabaud",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZsURQGSW",
+      "label": "Boston",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "label": "United States of America",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QbqbKMcW",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZsURQGSW",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QbqbKMcW",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Ri4Kf4iy",
+      "target": "https://nicholascornia89.github.io/faam/entity/QbqbKMcW",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZsURQGSW",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    }
+  ]
+}

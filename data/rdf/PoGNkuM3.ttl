@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PoGNkuM3-64uwXjpWHmZX a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1837" ;
+    rdf:object faam:h7iqGs87 ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoGNkuM3 .
+
+faam:PoGNkuM3-J7jDfgoVRE3x a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1858" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoGNkuM3 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:PoGNkuM3-N9E54o9by7zB a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1858" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoGNkuM3 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:PoGNkuM3 a rdfs:Resource ;
+    rdfs:label "Concerto (en RE mineur) : pour Piano avec Accompagnement d'Orchestre ou de Quatuor : Op: 40" ;
+    <> faam:DDH7fEFM,
+        faam:h7iqGs87 ;
+    bf:PublisherNumber "15992642",
+        "42604830236965",
+        "KCG-000356805" ;
+    bf:ShelfMark "II535 (1); II 22895" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:g9q7Pf6S ;
+    ns1:handwritten_annotation faam:2mb4qe86,
+        faam:6fQyHcwz,
+        faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:HohjWQAt,
+        faam:JwqBvu9Z,
+        faam:LBfWd2va,
+        faam:gaLrAUbu,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD,
+        faam:nYFUSbbz ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000356805> .
+

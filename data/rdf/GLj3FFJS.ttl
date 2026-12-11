@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GLj3FFJS-85FrAwFiYpuu a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DYgYnSpY ;
+    rdf:predicate <> ;
+    rdf:subject faam:GLj3FFJS .
+
+faam:GLj3FFJS-Gh4Ffj4ajAHQ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1880" ;
+    rdf:object faam:ETWsDdog ;
+    rdf:predicate <> ;
+    rdf:subject faam:GLj3FFJS .
+
+faam:GLj3FFJS-WtCpzDnnBEEX a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:GLj3FFJS .
+
+faam:GLj3FFJS a rdfs:Resource ;
+    rdfs:label "Stabat mater: Motette für zwei Chöre a capella" ;
+    <> faam:DYgYnSpY,
+        faam:ETWsDdog,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992790",
+        "28010583336204",
+        "BSB-991078132959707356" ;
+    bf:ShelfMark "2 Mus.pr. 3252" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:4cGZC6bC ;
+    ns1:editiorial_annotation faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7UGJWsQF,
+        faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:J9FXU5XV,
+        faam:WiBZjkbR,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00071701/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb00071701> .
+

@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7on5FraR-Hxi5ePYVhfLp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Xqd8kuF3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:7on5FraR .
+
+faam:7on5FraR-LNUsbKYXwUhk a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1926" ;
+    rdf:object faam:WvqsGBqo ;
+    rdf:predicate <> ;
+    rdf:subject faam:7on5FraR ;
+    wdt:P131 faam:4V2kvX5b .
+
+faam:7on5FraR-PpTrXKo2ADv2 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:7on5FraR .
+
+faam:7on5FraR a rdfs:Resource ;
+    rdfs:label "Der Golem: Musikdrama in drei Akten" ;
+    <> faam:DDH7fEFM,
+        faam:WvqsGBqo,
+        faam:Xqd8kuF3 ;
+    bf:PublisherNumber "11344336275989",
+        "15992542",
+        "KCA-030901706215" ;
+    bf:ShelfMark "UM-ZP-DALBE-golem-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:k43s3aUM ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:H9peVKU2,
+        faam:HohjWQAt,
+        faam:eNyFmkHC,
+        faam:iyfjpyT2 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:Jx8FMpyt,
+        faam:UdAgYAUZ,
+        faam:bTYqbr5b,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7039551/N> .
+

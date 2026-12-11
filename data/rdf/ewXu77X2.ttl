@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ewXu77X2-5HJUa33gx4P3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:QcnHx5uP ;
+    rdf:predicate <> ;
+    rdf:subject faam:ewXu77X2 .
+
+faam:ewXu77X2-CamUG26pdaMU a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1837" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:ewXu77X2 .
+
+faam:ewXu77X2-a7tp8z8M8FHo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:QwSKSFky ;
+    rdf:predicate <> ;
+    rdf:subject faam:ewXu77X2 .
+
+faam:ewXu77X2-h5LP5HjnKDNW a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:ewXu77X2 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:ewXu77X2 a rdfs:Resource ;
+    rdfs:label "Variations : sur le trio favori Du Pré aux Clercs : voor piano enOrchestra : Opus 76." ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:QcnHx5uP,
+        faam:QwSKSFky ;
+    bf:PublisherNumber "15992586",
+        "72212009828712",
+        "KCG-000349274" ;
+    bf:ShelfMark "II9782" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:fS46DLmj ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:E4rhHet3,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:PJUnFxn4,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000349274> .
+

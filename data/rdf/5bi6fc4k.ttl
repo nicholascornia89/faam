@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5bi6fc4k-XjtVFZ4tXiNq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Qpi4vWw7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:5bi6fc4k ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:5bi6fc4k-Yk3K4ZWby2kw a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SfdhwsSz ;
+    rdf:predicate <> ;
+    rdf:subject faam:5bi6fc4k .
+
+faam:5bi6fc4k a rdfs:Resource ;
+    rdfs:label "Six études brillantes pour le violon avec accompagnement de piano ad libitum, op. 17" ;
+    <> faam:Qpi4vWw7,
+        faam:SfdhwsSz ;
+    bf:PublisherNumber "16004319",
+        "7020592107843",
+        "BNF-42846644p" ;
+    bf:ShelfMark "VM8 C-29" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:YNiRD9tH ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:TWwN9yoM,
+        faam:eNyFmkHC,
+        faam:ieqEGEHo,
+        faam:iyfjpyT2,
+        faam:jP8px5zn,
+        faam:k6GNqQ5D ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:Fs2ZbaMQ,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1165770p/manifest.json> ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb42846644p> .
+

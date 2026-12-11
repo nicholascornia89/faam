@@ -1,0 +1,15 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:aB6ga3Wq a rdfs:Resource ;
+    rdfs:label "classical composer" ;
+    bf:PublisherNumber "15990875",
+        "62868201634751" ;
+    dc:description "person who composes classical music" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "classical music composer" .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vj5qaqme a rdfs:Resource ;
+    rdfs:label "Gaston Feremans" ;
+    bf:PublisherNumber "16005645",
+        "54190693943004" ;
+    dc:description "Belgian composer (1907-1964)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1907-05-20" ;
+    schema:deathDate "1964-02-11" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:7gohDEi3,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:KgyiaBt3 .
+

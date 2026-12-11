@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:J2JS4FwU a rdfs:Resource ;
+    rdfs:label "Claudio Monteverdi" ;
+    bf:PublisherNumber "15996130",
+        "31288240723694" ;
+    dc:description "Italian composer, string player, choirmaster, and priest (1567–1643)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Claudio Giovanni Antonio Monteverdi",
+        "Claudio Monteverde",
+        "Monteverdi" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:FtcQuVXN,
+        faam:c7yEmxAf ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:DMSLG6R2 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1567-05-15" ;
+    schema:birthPlace faam:mqgo3ELz ;
+    schema:deathDate "1643-11-29" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:DxGATHZF,
+        faam:Gmyihe9r,
+        faam:HkbL2euD,
+        faam:aB6ga3Wq,
+        faam:eUa7qYMN,
+        faam:kTo2uTWZ,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:eYiHyUu4 .
+

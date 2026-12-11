@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SGB8L355 a rdfs:Resource ;
+    rdfs:label "Antonín Dvořák" ;
+    bf:PublisherNumber "16004369",
+        "47403171999534" ;
+    dc:description "Czech composer (1841–1904)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Antonin Dvorák",
+        "Antonín Dvorák",
+        "Antonín Leopold Dvořák",
+        "Dvořák" ;
+    wdt:P108 faam:DDcZ9LJC,
+        faam:Rs6o2vnP,
+        faam:V4FJ3BBH,
+        faam:WjfrtPxg ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:iAgWDvZu ;
+    wdt:P737 faam:8JLPxkCB,
+        faam:gKnXRfpa ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1841-01-01",
+        "1841-09-08" ;
+    schema:birthPlace faam:BuvdohKL ;
+    schema:deathDate "1904-05-01" ;
+    schema:deathPlace faam:aZfe8VLF,
+        faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:NdA6Fzv9,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:ZhptKYF3,
+        faam:aB6ga3Wq,
+        faam:gPszdmNe,
+        faam:nuEgp7qK ;
+    schema:nationality faam:RM9imfPD,
+        faam:WXHANYCp .
+

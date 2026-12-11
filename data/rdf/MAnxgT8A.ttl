@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MAnxgT8A a rdfs:Resource ;
+    rdfs:label "Giacomo Puccini" ;
+    bf:PublisherNumber "16005297",
+        "37444475542130" ;
+    dc:description "Italian opera composer (1858–1924)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giaccomo Puccini",
+        "Giacomo Antonio Domenico Michele Secondo Maria Puccini",
+        "Giacomo Puccini (1858 - 1924)",
+        "Giacomo Puccini (1858-1924)",
+        "Giacomo Puccini‎",
+        "Puccini" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Bt83smaN ;
+    wdt:P737 faam:BXMYmonQ,
+        faam:Lg8XqP4c ;
+    schema:birthDate "1858-12-22" ;
+    schema:birthPlace faam:MPekeT4d ;
+    schema:deathDate "1924-11-29" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:7gohDEi3,
+        faam:Gmyihe9r,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:ZKpN3zof .
+

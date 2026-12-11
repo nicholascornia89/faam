@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4A7CXbtq-2C9UqfpDkmYJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:7P9nLMH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4A7CXbtq .
+
+faam:4A7CXbtq-MfKvcRhMvSmK a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:4A7CXbtq .
+
+faam:4A7CXbtq-VDcg2PpDnnkt a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:4A7CXbtq ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:4A7CXbtq-krxEj7FZdbtD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4A7CXbtq ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:4A7CXbtq a rdfs:Resource ;
+    rdfs:label "Diffusa est gratia. Motet en 'honneur de la T.S. Vierge. à 3 voix égales et orgue." ;
+    <> faam:73rx6srk,
+        faam:7P9nLMH8,
+        faam:CGy68nTi,
+        faam:X3yMqYb6 ;
+    bf:Note "Supplément à la Musica Sacra 1909-1910 No. 5." ;
+    bf:PublisherNumber "16005704",
+        "4187286065384",
+        "DPF-202502053" ;
+    bf:ShelfMark "ms-1909-05" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:EHXeMNgG,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

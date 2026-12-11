@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DWR6Jfpw-AE9vEGnhuKy8 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:4HHqPg2E ;
+    rdf:predicate <> ;
+    rdf:subject faam:DWR6Jfpw ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:DWR6Jfpw-EoeJWiHjEUJE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:LLpPqfa8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:DWR6Jfpw .
+
+faam:DWR6Jfpw-WPUbnPWumu2f a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:DWR6Jfpw .
+
+faam:DWR6Jfpw-boDbzWPuFUSu a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:GBEySAxU ;
+    rdf:predicate <> ;
+    rdf:subject faam:DWR6Jfpw .
+
+faam:DWR6Jfpw a rdfs:Resource ;
+    rdfs:label "Concerte für Waldhorn: mit Begleitung d. Orchesters. 2: No. 2, Op. 105: Es-Dur" ;
+    <> faam:4HHqPg2E,
+        faam:DDH7fEFM,
+        faam:GBEySAxU,
+        faam:LLpPqfa8 ;
+    bf:PublisherNumber "16005038",
+        "22478057175386",
+        "BSB-991072273939707356" ;
+    bf:ShelfMark "4 Mus.pr. 2017.485" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:3HZTjert ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:E4rhHet3,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:SRaiiKJr,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:Mr4ByBuL,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11511365/manifest> ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11511365> .
+

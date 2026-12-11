@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:E9MUDjwc-UjVtoYKKRURR a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:E9MUDjwc .
+
+faam:E9MUDjwc-kwB3suaYe77K a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:CBhw6hUN ;
+    rdf:predicate <> ;
+    rdf:subject faam:E9MUDjwc .
+
+faam:E9MUDjwc a rdfs:Resource ;
+    rdfs:label "Concertstuk: harmonie-fanfare" ;
+    <> faam:CBhw6hUN,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992314",
+        "23710553827555",
+        "KCA-030901410586" ;
+    bf:ShelfMark "MM-OH-HAEYE-concert-4" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:E4rhHet3,
+        faam:EXzrp8XT,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:f7RFYPbC ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:GsYHbd4y,
+        faam:HcmSE474,
+        faam:MVLRXXFR,
+        faam:WfkJpufF,
+        faam:fpwubqWj,
+        faam:hnX8hYwi ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7014841/N> .
+

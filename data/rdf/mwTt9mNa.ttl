@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mwTt9mNa a rdfs:Resource ;
+    rdfs:label "Sophie Gay" ;
+    bf:PublisherNumber "16005736",
+        "85893875450201" ;
+    dc:description "French writer (1776–1852)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Madame Gay",
+        "Marie Francoise Sophie Gay",
+        "Marie Françoise Sophie Gay",
+        "Marie Gay",
+        "Marie Sophie Gay",
+        "Sophie Gay (author)",
+        "Sophie Gay (writer)" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1776",
+        "1776-07-01" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1852",
+        "1852-03-05" ;
+    schema:deathPlace faam:XYjq49o8 ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:BPsUV5WT,
+        faam:CaE8K7ZF,
+        faam:Lsxvvwm9,
+        faam:YrCfZ8vh,
+        faam:Z82mUmvc ;
+    schema:nationality faam:BJqUa5Kf .
+

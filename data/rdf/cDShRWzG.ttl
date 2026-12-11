@@ -1,0 +1,95 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cDShRWzG-2D5bM4Tx2yt3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:WWHbpWws ;
+    rdf:predicate <> ;
+    rdf:subject faam:cDShRWzG .
+
+faam:cDShRWzG-BQcHEpbzFMDc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1843" ;
+    rdf:object faam:jZ5Za9W2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:cDShRWzG .
+
+faam:cDShRWzG-HY7EcczQ74A7 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1843" ;
+    rdf:object faam:jZ5Za9W2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:cDShRWzG .
+
+faam:cDShRWzG-Jc58gHBWR7HC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BHzSccaL ;
+    rdf:predicate <> ;
+    rdf:subject faam:cDShRWzG .
+
+faam:cDShRWzG-QaSGs2Gs7rxQ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SnTwYr4w ;
+    rdf:predicate <> ;
+    rdf:subject faam:cDShRWzG .
+
+faam:cDShRWzG-fkUTxsX9N9Lt a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bvmiR9Y3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:cDShRWzG .
+
+faam:cDShRWzG a rdfs:Resource ;
+    rdfs:label "Recueil des morceaux de musique ancienne exécutés aux concerts de la Société de musique vocale religieuse et classique, fondée à Paris en 1843..., sous la direction de Mr. le Prince de la Moskowa. Vol. 3 (nos 21-32)" ;
+    <> faam:BHzSccaL,
+        faam:SnTwYr4w,
+        faam:WWHbpWws,
+        faam:bvmiR9Y3,
+        faam:jZ5Za9W2 ;
+    bf:PublisherNumber "15992791",
+        "66858632335325",
+        "BNF-430904883" ;
+    bf:ShelfMark "VM7-3084 (3)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:3JmWTaYG,
+        faam:53YC4RFc,
+        faam:5qXveGav,
+        faam:5xqtFbkb,
+        faam:ADpDT68H,
+        faam:BWiuPYcf,
+        faam:UhjRPHt4,
+        faam:VViS3rRf,
+        faam:W2fdMdZi,
+        faam:ZoStsccS,
+        faam:gAnAG4pk,
+        faam:iv7gLUFk ;
+    ns1:editiorial_annotation faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:atGzytDR,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:Hp9W6GY6,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3202559/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb430904883> .
+

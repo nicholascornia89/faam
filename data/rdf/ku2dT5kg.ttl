@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:ku2dT5kg a rdfs:Resource ;
+    rdfs:label "male" ;
+    bf:PublisherNumber "15992244",
+        "83855187625844" ;
+    dc:description "to be used in \"sex or gender\" (P21) to indicate that the human subject is a male or \"semantic gender\" (P10339) to indicate that a word refers to a male person" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "boy",
+        "guy",
+        "m",
+        "male character",
+        "male gender",
+        "male human",
+        "male person",
+        "man",
+        "masc",
+        "sterner sex" .
+

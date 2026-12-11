@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:Bk3pdD3B a rdfs:Resource ;
+    rdfs:label "Papal States" ;
+    bf:PublisherNumber "16004404",
+        "19035622008858" ;
+    dc:description "territories mostly in the Appenine Peninsula under the sovereign direct rule of the pope between 756–1870" ;
+    dcterms:type "Place" ;
+    skos:altLabel "Church State",
+        "Church States",
+        "Ecclesiastical States",
+        "Papal State",
+        "State of the Church",
+        "States of the Church",
+        "Stato della Chiesa",
+        "Status Ecclesiae" .
+

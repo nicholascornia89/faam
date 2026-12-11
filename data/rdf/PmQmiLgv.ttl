@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PmQmiLgv a rdfs:Resource ;
+    rdfs:label "Karl Drexler" ;
+    bf:PublisherNumber "42541293190477" ;
+    dc:description "German cellist and music educator (1800-1873)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Karl Drechsler" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:69mWufpb ;
+    schema:birthDate "1800-06-27" ;
+    schema:birthPlace faam:iLfYcA3R ;
+    schema:deathDate "1873-12-01" ;
+    schema:deathPlace faam:mRsCycJu ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:JJEmNCK7,
+        faam:L7DPWnnr ;
+    schema:nationality faam:CTNhzr7a .
+

@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VR377s7d-bTumEyZcTJcP a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:n2KyzS34 ;
+    rdf:predicate <> ;
+    rdf:subject faam:VR377s7d ;
+    wdt:P131 faam:CgZzMq22 .
+
+faam:VR377s7d-h572XpNJnAep a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GSqAPxLN ;
+    rdf:predicate <> ;
+    rdf:subject faam:VR377s7d .
+
+faam:VR377s7d a rdfs:Resource ;
+    rdfs:label "13. | Concerto. | del | Antonio Vivaldi. | Viol. conc., Viol +11, Viola, e Basso." ;
+    <> faam:GSqAPxLN,
+        faam:n2KyzS34 ;
+    bf:PublisherNumber "15992720",
+        "53571706160486",
+        "CBM-TORRMsA9" ;
+    bf:ShelfMark "TORR. Ms.A.9" ;
+    bf:heldBy faam:FqJJaJb7 ;
+    bf:instanceOf faam:eZq8Yy9r ;
+    ns1:handwritten_annotation faam:LtW88Gtx,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:TRs5bffo,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:k59fQ7su .
+

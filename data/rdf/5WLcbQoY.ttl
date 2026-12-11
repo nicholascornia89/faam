@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5WLcbQoY a rdfs:Resource ;
+    rdfs:label "Carlo Gesualdo" ;
+    bf:PublisherNumber "16004065",
+        "6836188549053" ;
+    dc:description "Italian prince, composer and murderer (1566–1613)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carlo Gesualdo da Venosa",
+        "Gesualdo",
+        "Gesualdo da Venosa" ;
+    wdt:P1303 faam:dNidfqfQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:FpfYVAFn,
+        faam:MzU3fdit ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1566-03-08" ;
+    schema:birthPlace faam:CgZzMq22,
+        faam:ZHyKzyWb,
+        faam:mSVELu4H ;
+    schema:deathDate "1613-09-08" ;
+    schema:deathPlace faam:SpQviVdj,
+        faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:ZxQvWKbx,
+        faam:fj46nffV .
+

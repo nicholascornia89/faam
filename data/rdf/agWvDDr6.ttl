@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:agWvDDr6 a rdfs:Resource ;
+    rdfs:label "Vincent d'Indy" ;
+    bf:PublisherNumber "15996023",
+        "63877383142888" ;
+    dc:description "French composer and teacher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Paul Marie Théodore Vincent d'Indy",
+        "Vincent d' Indy" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:S8cQ5LB8,
+        faam:iY78UHRF ;
+    schema:birthDate "1851-03-27" ;
+    schema:birthPlace faam:NgC5aAC5,
+        faam:dtkJhYLf ;
+    schema:deathDate "1931" ;
+    schema:deathPlace faam:4oBhHZid,
+        faam:4vRY7nEc,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:6KMog4yD,
+        faam:ELKwPhtK,
+        faam:HkbL2euD,
+        faam:JJEmNCK7,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

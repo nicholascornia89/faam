@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nYekuDLk a rdfs:Resource ;
+    rdfs:label "Charles Steggall" ;
+    bf:PublisherNumber "87066496865706" ;
+    dc:description "British hymn writer and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles H. Steggall" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:XGH3sNKk ;
+    schema:birthDate "1826-06-03" ;
+    schema:deathDate "1905-06-07" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:UoHeFcA2 ;
+    schema:nationality faam:6zGBQwwr .
+

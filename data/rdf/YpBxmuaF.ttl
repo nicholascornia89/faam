@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YpBxmuaF-5ssLC5ze58nr a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpBxmuaF .
+
+faam:YpBxmuaF-PUbaodvTywaa a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpBxmuaF .
+
+faam:YpBxmuaF a rdfs:Resource ;
+    rdfs:label "Karel van Gelderland: rol van den hertog" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992287",
+        "60230554752646",
+        "KCA-030901779048" ;
+    bf:ShelfMark "MM-MS-BENOI-karel-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:c3Lv7Pp5 ;
+    ns1:handwritten_annotation faam:EXzrp8XT,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:UMravioT,
+        faam:bTYqbr5b,
+        faam:gaLrAUbu,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:9yzt9yRS,
+        faam:eZ6Y2bh8 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7056340/N> .
+

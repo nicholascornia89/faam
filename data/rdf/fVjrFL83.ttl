@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fVjrFL83 a rdfs:Resource ;
+    rdfs:label "L'Organiste, journal d'orgue expressif, mélodium ou harmonium" ;
+    bf:PublisherNumber "16004273",
+        "73282389852583",
+        "BNF-42878882w" ;
+    bf:ShelfMark "VM7-2332" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:WgWRP5cq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3108022/manifest.json> ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb42878882w> .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EBrPia5v a rdfs:Resource ;
+    rdfs:label "Leo De Barse" ;
+    bf:PublisherNumber "16002511",
+        "23796548350225" ;
+    dc:description "Belgian horn player and music teacher" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:SGA8i9nK ;
+    wdt:P1303 faam:SRXTUjuW ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:oMERLdSN ;
+    schema:birthDate "1911-09-27" ;
+    schema:birthPlace faam:Yv6KLPcH ;
+    schema:deathDate "1989-03-01" ;
+    schema:deathPlace faam:Yv6KLPcH ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oDTHpMV,
+        faam:L7DPWnnr ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hXVVRcWL a rdfs:Resource ;
+    rdfs:label "Léa Fauquel" ;
+    bf:PublisherNumber "16002359",
+        "77252134273833" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:oMERLdSN ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:JJEmNCK7 ;
+    schema:nationality faam:KgyiaBt3 .
+

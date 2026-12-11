@@ -1,0 +1,108 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "label": "15 Inventions, BWV 772-786",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "label": "music education",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JeP64hYU",
+      "label": "Richard Hofmann",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bwTDuKBF",
+      "label": "invention",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "label": "15 dreistimmige Inventionen : für Violine, Viola (oder Violine II) und Violoncell mit Stricharten und Fingersatz versehen und als Unterrichtsmaterial für das Zusammenspiel",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "label": "Johann Sebastian Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6wzuWKkF",
+      "label": "Inventionen: Inventios 2 et 3 voix = Inventions in 2 & 3 parts",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "target": "https://nicholascornia89.github.io/faam/entity/bwTDuKBF",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "target": "https://nicholascornia89.github.io/faam/entity/JeP64hYU",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6wzuWKkF",
+      "target": "https://nicholascornia89.github.io/faam/entity/nPUFzXPm",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/bwTDuKBF",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/NkfcVjHM",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9wSCPxvz",
+      "target": "https://nicholascornia89.github.io/faam/entity/JeP64hYU",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6wzuWKkF",
+      "target": "https://nicholascornia89.github.io/faam/entity/bwTDuKBF",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6wzuWKkF",
+      "target": "https://nicholascornia89.github.io/faam/entity/GecAsFfL",
+      "property": "contributor"
+    }
+  ]
+}

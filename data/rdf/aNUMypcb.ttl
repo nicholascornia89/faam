@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aNUMypcb a rdfs:Resource ;
+    rdfs:label "Old Town" ;
+    bf:PublisherNumber "63258503621697" ;
+    dc:description "neighborhood of Prague, Czech Republic" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Old Town of Prague",
+        "Old Town, Prague",
+        "Staré Město" ;
+    wdt:P17 faam:3zhLxJ8g .
+

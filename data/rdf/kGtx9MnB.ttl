@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kGtx9MnB a rdfs:Resource ;
+    rdfs:label "Antonio Lotti" ;
+    bf:PublisherNumber "15995846",
+        "82616500963095" ;
+    dc:description "Italian Baroque composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:MzcdPdoK,
+        faam:SdgngXEs ;
+    schema:birthDate "1667-01-05" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1740-01-05" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:eYiHyUu4 .
+

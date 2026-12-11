@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HqrR2CSY a rdfs:Resource ;
+    rdfs:label "Jean-Baptiste-Aimé Joseph Janson" ;
+    bf:PublisherNumber "30964519459245" ;
+    dc:description "French composer, cellist and music educator (1742-1803)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean-Baptiste Janson",
+        "Jean-Baptiste-Aime Joseph Janson" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:fFRKQJ9n ;
+    schema:birthDate "1742-03-09" ;
+    schema:birthPlace faam:a7fE358b ;
+    schema:deathDate "1803-09-02" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf .
+

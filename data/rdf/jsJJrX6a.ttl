@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jsJJrX6a-hrBd8SECMGaT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1876" ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:jsJJrX6a .
+
+faam:jsJJrX6a a rdfs:Resource ;
+    rdfs:label "Alva's intocht" ;
+    <> faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992288",
+        "81841128088787",
+        "KCA-030902126769" ;
+    bf:ShelfMark "MM-MS-BENOI-pacific-50" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:8QmYsv4x ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:HohjWQAt,
+        faam:gaLrAUbu,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:eZ6Y2bh8,
+        faam:jvLF4xd6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7093130/N> .
+

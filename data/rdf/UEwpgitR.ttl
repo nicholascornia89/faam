@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UEwpgitR-PDJWRXfYuJHd a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:UEwpgitR .
+
+faam:UEwpgitR-TAP5gR9JhPRN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:UEwpgitR .
+
+faam:UEwpgitR a rdfs:Resource ;
+    rdfs:label "Capricio" ;
+    <> faam:AedSA8fV,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992302",
+        "51271274615240",
+        "KCA-030902419677" ;
+    bf:ShelfMark "MM-MS-WAMBA-humor2-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:H8Pb4inH ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:aAsRZoVk,
+        faam:b3QcSGeL,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:jLreunkg,
+        faam:jP8px5zn,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:PPhziStg ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:E2dDDzdk,
+        faam:G8tgNnWV,
+        faam:HcmSE474,
+        faam:JgHhttf9,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:WVAicT8o,
+        faam:WfkJpufF,
+        faam:fTDkNCW3,
+        faam:i6ZUL4z4 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12910268/N> .
+

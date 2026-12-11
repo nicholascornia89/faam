@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mwVnivR7 a rdfs:Resource ;
+    rdfs:label "Giovanni Battista Sammartini" ;
+    bf:PublisherNumber "85895021639063" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "G. B. Sammartini",
+        "Giovanni Sammartini" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1700-01-01" ;
+    schema:birthPlace faam:CBAqGowo ;
+    schema:deathDate "1775-01-15" ;
+    schema:deathPlace faam:CBAqGowo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:QJhBdvTq,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:mSRjqdyx .
+

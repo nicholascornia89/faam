@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QChw63qm a rdfs:Resource ;
+    rdfs:label "Alfredo Soffredini" ;
+    bf:PublisherNumber "43374735527755" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5yjTbLzv,
+        faam:gupBubEX ;
+    schema:birthDate "1854-01-01",
+        "1854-09-07" ;
+    schema:birthPlace faam:kW5V4cox ;
+    schema:deathDate "1923-01-01",
+        "1923-03-12" ;
+    schema:deathPlace faam:CBAqGowo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:GdmSRzGv,
+        faam:L7DPWnnr,
+        faam:Tiv96JGs ;
+    schema:nationality faam:Fkfrx6rD .
+

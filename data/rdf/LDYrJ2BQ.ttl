@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LDYrJ2BQ a rdfs:Resource ;
+    rdfs:label "Bad Cannstatt" ;
+    bf:PublisherNumber "35583976210594" ;
+    dc:description "quarter of Stuttgart, Germany" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Cannstatt",
+        "Stuttgart-Bad Cannstatt",
+        "Stuttgart-Cannstatt",
+        "Stuttgart-Cannstattde" ;
+    wdt:P17 faam:CTNhzr7a .
+

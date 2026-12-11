@@ -1,0 +1,74 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oAwFJ9Nx-EgGPPcsairPF a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:oAwFJ9Nx .
+
+faam:oAwFJ9Nx-GUHEWKmHo3fS a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:eb7u4xWh ;
+    rdf:predicate <> ;
+    rdf:subject faam:oAwFJ9Nx .
+
+faam:oAwFJ9Nx-acJTAAzsWutd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:oAwFJ9Nx ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:oAwFJ9Nx-mVjX7nqfCAtt a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1932" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:oAwFJ9Nx ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:oAwFJ9Nx a rdfs:Resource ;
+    rdfs:label "Tria Cantica Sacra. Comitante organo" ;
+    <> faam:73rx6srk,
+        faam:CGy68nTi,
+        faam:X3yMqYb6,
+        faam:eb7u4xWh ;
+    bf:Note "Supplementum ad periodicum MUSICA SACRA Decembris 1932 (No. 4)." ;
+    bf:PublisherNumber "16005679",
+        "88276788665736",
+        "DPF-202502028" ;
+    bf:ShelfMark "ms-1932-04" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:MR3kLpuM,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:jLreunkg,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

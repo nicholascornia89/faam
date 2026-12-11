@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ntV7fDJb-JEBAcxp8dc2T a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:ntV7fDJb .
+
+faam:ntV7fDJb-PH9dV42DjgbE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UnrnLejN ;
+    rdf:predicate <> ;
+    rdf:subject faam:ntV7fDJb .
+
+faam:ntV7fDJb-RLQycECxpadU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:ntV7fDJb ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:ntV7fDJb a rdfs:Resource ;
+    rdfs:label "Kinderdeuntjes" ;
+    <> faam:DDH7fEFM,
+        faam:UnrnLejN,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992379",
+        "87746617417311",
+        "KCA-030901805900" ;
+    bf:ShelfMark "MM-TP-DEBOE-kinderd-1/2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:ipBDjUYH ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<ol>
+<li> Mazurka </li>
+<li> Herderslied - Pastorale </li>
+<li> Sprookje - Fabliau </li>
+<li> Processie - Procession </li>
+<li> Treurzang - Élégie </li>
+<li> Gavotte </li>
+</ol>""" ;
+    dcterms:subject faam:6A3RvFCV ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6722456/N> .
+

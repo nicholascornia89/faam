@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Pr2TY6Go-43EScuMd2spu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pr2TY6Go .
+
+faam:Pr2TY6Go a rdfs:Resource ;
+    rdfs:label "Sequentia : Stabat mater ; 4 vocibus inaequalibus concinenda comitante organo ; op. 7" ;
+    <> faam:UJq8vYVd ;
+    bf:PublisherNumber "16005030",
+        "42699346294659",
+        "BSB-991078961739707356" ;
+    bf:ShelfMark "4 Mus.pr. 43347" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:EHXeMNgG,
+        faam:Gx3B7DJH,
+        faam:Rn2iLGJr,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11148730/manifest> ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11148730> .
+

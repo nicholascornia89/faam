@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YbuaHFmZ",
+      "label": "head teacher",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WFtzHq9o",
+      "label": "Joannes Brans",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9UrXcvts",
+      "label": "Bernardus Nachtergaele",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kviYEkoM",
+      "label": "Joseph Ryelandt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WFtzHq9o",
+      "target": "https://nicholascornia89.github.io/faam/entity/YbuaHFmZ",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9UrXcvts",
+      "target": "https://nicholascornia89.github.io/faam/entity/YbuaHFmZ",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kviYEkoM",
+      "target": "https://nicholascornia89.github.io/faam/entity/YbuaHFmZ",
+      "property": "occupation"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dwdaRArz a rdfs:Resource ;
+    rdfs:label "The Well-Tempered Clavier" ;
+    bf:PublisherNumber "16002118",
+        "70260525268202" ;
+    dc:creator faam:GecAsFfL ;
+    dc:description "collection of solo keyboard music by J.S. Bach" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "BWV 846-893",
+        "BWV 846–893",
+        "Das Wohltemperierte Klavier",
+        "Das Wohltemperirte Clavier",
+        "The Well-Tempered Klavier",
+        "Well-Tempered Clavier" ;
+    wdt:P5202 faam:2vdPrW4J,
+        faam:4ad55yoD,
+        faam:4bJXjG2F,
+        faam:8ALmZPzx,
+        faam:Ne3VPM3y,
+        faam:jm4QpjVW ;
+    wdt:P7937 faam:T9uNf9Ax,
+        faam:YLBjfZTJ .
+

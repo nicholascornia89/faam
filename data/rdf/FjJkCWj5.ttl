@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FjJkCWj5 a rdfs:Resource ;
+    rdfs:label "Gustav Jensen" ;
+    bf:PublisherNumber "26829894118914" ;
+    dc:description "German composer, violinist and music pedagogue (1843-1895)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1843-12-25" ;
+    schema:birthPlace faam:karjSL3s ;
+    schema:deathDate "1895",
+        "1895-11-26" ;
+    schema:deathPlace faam:cFR6nVXh ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:RLM4EQQP .
+

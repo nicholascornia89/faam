@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LTcus2sA",
+      "label": "Oakland",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/f4jREoS5",
+      "label": "University of Pittsburgh",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "label": "United States of America",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LTcus2sA",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f4jREoS5",
+      "target": "https://nicholascornia89.github.io/faam/entity/LTcus2sA",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/f4jREoS5",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    }
+  ]
+}

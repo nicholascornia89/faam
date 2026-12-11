@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NRXRZ9kB-3dLtamrFNjpQ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:NRXRZ9kB ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:NRXRZ9kB-PnRFCmF4PLFv a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:W8EfwtH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:NRXRZ9kB ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:NRXRZ9kB-TmcUfdEppJkd a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:nXRqon53 ;
+    rdf:predicate <> ;
+    rdf:subject faam:NRXRZ9kB .
+
+faam:NRXRZ9kB-kbArjTcSeqsN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:NRXRZ9kB .
+
+faam:NRXRZ9kB a rdfs:Resource ;
+    rdfs:label "Klavier-Konzert F dur : mit Begleitung eines zweiten Klaviers" ;
+    <> faam:2yHpmJQV,
+        faam:GecAsFfL,
+        faam:W8EfwtH8,
+        faam:nXRqon53 ;
+    bf:PublisherNumber "15992692",
+        "39904465774392",
+        "KCA-030902808283" ;
+    bf:ShelfMark "MM-TPT-BACH-klavier-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:CL6scX3X ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:HKyA3Qzz,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:TLaaNgbw,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:X8NxipyB,
+        faam:me6W6HAh ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15321609/N> .
+

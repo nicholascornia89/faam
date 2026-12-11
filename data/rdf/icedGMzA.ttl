@@ -1,0 +1,83 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:icedGMzA-8dpWAseh5V9M a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1905-10-30" ;
+    rdf:object faam:LoNNNoeu ;
+    rdf:predicate <> ;
+    rdf:subject faam:icedGMzA .
+
+faam:icedGMzA-TTQUbRnoKGSF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:icedGMzA .
+
+faam:icedGMzA-kpCCZF9GsJMR a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1916" ;
+    rdf:object faam:ZaG64Piz ;
+    rdf:predicate <> ;
+    rdf:subject faam:icedGMzA ;
+    wdt:P131 faam:ZsURQGSW .
+
+faam:icedGMzA a rdfs:Resource ;
+    rdfs:label "Early Italian piano music : a collection of pieces written for the harpsichord and clavichord / edited by M. Esposito." ;
+    <> faam:LoNNNoeu,
+        faam:PXYCpRXf,
+        faam:ZaG64Piz ;
+    bf:PublisherNumber "16005154",
+        "79384011965906",
+        "SML-22563" ;
+    bf:ShelfMark "M21 .E77e" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:3r4BmVYC,
+        faam:4ANJyJ6E,
+        faam:6mDZExMz,
+        faam:8VhdZmvQ,
+        faam:Ap6aFBd2,
+        faam:BhtLighL,
+        faam:DvJ3bpUT,
+        faam:EKYkshGz,
+        faam:Em6zN9bY,
+        faam:FpHM2oK7,
+        faam:JHg9MPVu,
+        faam:QrZt6tiH,
+        faam:VbBbPsB3,
+        faam:Z56GR4x7,
+        faam:cFTRAQqf,
+        faam:dZrCKNXM,
+        faam:dqTwfFzk,
+        faam:hwgDMQXJ ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:EgkVbUEo,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mMrUGL4h,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910338463405216> .
+

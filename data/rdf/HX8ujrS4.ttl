@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HX8ujrS4 a rdfs:Resource ;
+    rdfs:label "Leonid Nikolayev" ;
+    bf:PublisherNumber "30322215626744" ;
+    dc:description "Russian musician (1878–1942)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Leonid Vladimirovich Nikolayev" ;
+    wdt:P108 faam:VwZmF2Uv ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:GjurMHUq ;
+    wdt:P737 faam:5BaW98TL,
+        faam:EFwVuC3c,
+        faam:V3VhtSwp,
+        faam:hUzCSsxA ;
+    schema:birthDate "1878-08-01",
+        "1878-08-13" ;
+    schema:birthPlace faam:NbE6d3Kx ;
+    schema:deathDate "1942-10-11" ;
+    schema:deathPlace faam:MxdHxGnG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:bSHypyYG ;
+    schema:nationality faam:DEbEnXwM,
+        faam:WGfsorKE,
+        faam:c4DdDGWx .
+

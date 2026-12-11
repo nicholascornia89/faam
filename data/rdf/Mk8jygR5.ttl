@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Mk8jygR5 a rdfs:Resource ;
+    rdfs:label "Alexandre Georges" ;
+    bf:PublisherNumber "16005338",
+        "38587556413899" ;
+    dc:description "French organist and composer (1850–1938)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1850-02-25" ;
+    schema:birthPlace faam:bTa6kXe8 ;
+    schema:deathDate "1938-01-18" ;
+    schema:deathPlace faam:Me3crQkt ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

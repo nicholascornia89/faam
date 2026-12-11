@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CwfQNWVm",
+      "label": "Orchestre de l'Opéra national de Paris",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KEsfoE9o",
+      "label": "Louis-François Chaft",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RRZ5NMaw",
+      "label": "Marie-Pierre Chénié",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KEsfoE9o",
+      "target": "https://nicholascornia89.github.io/faam/entity/CwfQNWVm",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RRZ5NMaw",
+      "target": "https://nicholascornia89.github.io/faam/entity/CwfQNWVm",
+      "property": "employer"
+    }
+  ]
+}

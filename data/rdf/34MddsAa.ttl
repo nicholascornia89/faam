@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:34MddsAa a rdfs:Resource ;
+    rdfs:label "event producer" ;
+    bf:PublisherNumber "2035298638253" ;
+    dc:description "person specializing in planning and execution of parties, events, exhibitions, meetings, conventions, weddings and other things" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "convention organizer",
+        "event organizer",
+        "event planner",
+        "event promoter",
+        "exhibition organizer",
+        "meeting organizer",
+        "organiser",
+        "organizer",
+        "party planner",
+        "planner" .
+

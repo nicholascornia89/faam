@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LydbuX6b-UtrTnu8Cpy6c a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:LydbuX6b .
+
+faam:LydbuX6b-foKkgd6ZAJ5T a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1730" ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:LydbuX6b .
+
+faam:LydbuX6b-nWFDEjZyWSVn a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:LydbuX6b ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LydbuX6b a rdfs:Resource ;
+    rdfs:label "Sonate N. 34 (Burlesca)" ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "15992674",
+        "37095876585522",
+        "KCA-TP69516" ;
+    bf:ShelfMark "TP69516" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:6mDZExMz ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw .
+

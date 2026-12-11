@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LKW4UtTu-6tUgk9tukKQW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:LKW4UtTu .
+
+faam:LKW4UtTu-YuFhJQw2aAXk a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:KzqrgycL ;
+    rdf:predicate <> ;
+    rdf:subject faam:LKW4UtTu .
+
+faam:LKW4UtTu-iBzKqDGAYneT a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:kFR6f2UY ;
+    rdf:predicate <> ;
+    rdf:subject faam:LKW4UtTu .
+
+faam:LKW4UtTu a rdfs:Resource ;
+    rdfs:label "Musica antica italiana; sei celebri pezzi per cembalo, trascritti per pianoforte." ;
+    <> faam:KzqrgycL,
+        faam:LQND7DE7,
+        faam:kFR6f2UY ;
+    bf:PublisherNumber "16005157",
+        "35788067949249",
+        "SML-12107" ;
+    bf:ShelfMark "M38 .C42i" ;
+    bf:heldBy faam:SzVumnmW ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910649983405216> .
+

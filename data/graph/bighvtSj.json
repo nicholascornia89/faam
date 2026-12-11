@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "label": "18 Ausgewählte Klavierstücke in Form von Suiten",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZoPM2cvq",
+      "label": "collection volume",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AaF6WQEA",
+      "label": "Hans von Bülow",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PXYCpRXf",
+      "label": "Domenico Scarlatti",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/J4gd8QWV",
+      "label": "18 ausgewählte Klavierstücke",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Y5VdxeTi",
+      "label": "suite",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "target": "https://nicholascornia89.github.io/faam/entity/Y5VdxeTi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZoPM2cvq",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "target": "https://nicholascornia89.github.io/faam/entity/PXYCpRXf",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "target": "https://nicholascornia89.github.io/faam/entity/AaF6WQEA",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/J4gd8QWV",
+      "target": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/J4gd8QWV",
+      "target": "https://nicholascornia89.github.io/faam/entity/Y5VdxeTi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/J4gd8QWV",
+      "target": "https://nicholascornia89.github.io/faam/entity/AaF6WQEA",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/J4gd8QWV",
+      "target": "https://nicholascornia89.github.io/faam/entity/PXYCpRXf",
+      "property": "contributor"
+    }
+  ]
+}

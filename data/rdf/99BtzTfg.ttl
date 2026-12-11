@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:99BtzTfg a rdfs:Resource ;
+    rdfs:label "Hermann A. Korff" ;
+    bf:PublisherNumber "13930311065837" ;
+    dc:description "German literary historian (1882–1963)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:8hu8F7Zd,
+        faam:9KNMApSR,
+        faam:eRfp9gon ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:WA5RLxHp ;
+    schema:birthDate "1882-04-03" ;
+    schema:birthPlace faam:HbLDHjBx ;
+    schema:deathDate "1963-07-11" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:XWcaJQty,
+        faam:YCGymSDw ;
+    schema:nationality faam:juaA5CtZ .
+

@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:diiKf2Tw-3dWfWgYRYWGU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NPPV2XtG ;
+    rdf:predicate <> ;
+    rdf:subject faam:diiKf2Tw .
+
+faam:diiKf2Tw-Lc2i8kXPmkbJ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:9bug7VfA ;
+    rdf:predicate <> ;
+    rdf:subject faam:diiKf2Tw ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:diiKf2Tw-h66xq3XZp494 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YWvFQ75E ;
+    rdf:predicate <> ;
+    rdf:subject faam:diiKf2Tw .
+
+faam:diiKf2Tw a rdfs:Resource ;
+    rdfs:label "Convoluut : Valentine Degive-Ledelier" ;
+    <> faam:9bug7VfA,
+        faam:NPPV2XtG,
+        faam:YWvFQ75E ;
+    bf:PublisherNumber "16004153",
+        "69817524139631",
+        "KCA-03090443184" ;
+    bf:ShelfMark "MM-ZLV-BEETH-sixvals-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:D6RjeTWv,
+        faam:EXzrp8XT,
+        faam:QasJKrSg ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:PprjdkHE,
+        faam:QasJKrSg,
+        faam:TUdHPWU8,
+        faam:UMravioT,
+        faam:amkJ6EBs,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:fsof5n4h,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15225908/N> .
+

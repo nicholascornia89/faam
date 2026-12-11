@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eVrh9xUE-LSkYy6TGPpPL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UnrnLejN ;
+    rdf:predicate <> ;
+    rdf:subject faam:eVrh9xUE .
+
+faam:eVrh9xUE-XfpJDrgnUJtV a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:eVrh9xUE .
+
+faam:eVrh9xUE-YghQ6ebSUdFQ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Naw52sHU ;
+    rdf:predicate <> ;
+    rdf:subject faam:eVrh9xUE .
+
+faam:eVrh9xUE a rdfs:Resource ;
+    rdfs:label "O Beata Mater. pour Solo et 4 voix mixtes ou 4 voix égales." ;
+    <> faam:73rx6srk,
+        faam:Naw52sHU,
+        faam:UnrnLejN ;
+    bf:PublisherNumber "16005693",
+        "71331608206737",
+        "DPF-202502042" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:HKyA3Qzz,
+        faam:HohjWQAt,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:m9rNaSAR,
+        faam:mMrUGL4h,
+        faam:nYFUSbbz ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7UGJWsQF,
+        faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

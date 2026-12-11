@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:B3B8jgZK-9VXiwKYXBtBF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DH4kujZW ;
+    rdf:predicate <> ;
+    rdf:subject faam:B3B8jgZK .
+
+faam:B3B8jgZK-URWdzkujU3zg a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1963" ;
+    rdf:object faam:2zBtFXJZ ;
+    rdf:predicate <> ;
+    rdf:subject faam:B3B8jgZK .
+
+faam:B3B8jgZK-cvQKyKL9QPxF a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:B3B8jgZK .
+
+faam:B3B8jgZK a rdfs:Resource ;
+    rdfs:label "Grande Sonate brillante : für Gitarre und Klavier, op. 102" ;
+    <> faam:2zBtFXJZ,
+        faam:DDH7fEFM,
+        faam:DH4kujZW ;
+    bf:PublisherNumber "15992524",
+        "17633860168664",
+        "KCA-030901582434" ;
+    bf:ShelfMark "UM-TGI-DIABE-sona102-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:5UKWAJR3 ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:NRsZG792,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:RtkoMT89,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:QE66HesX ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6754661/N> .
+

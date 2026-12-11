@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bvmiR9Y3 a rdfs:Resource ;
+    rdfs:label "Alessandro Stradella" ;
+    bf:PublisherNumber "15996251",
+        "66321331814701" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Antonio Alessandro Boncompagno Stradella" ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:JLVXcpTY ;
+    schema:birthDate "1643-07-03" ;
+    schema:birthPlace faam:MxnLw4ay,
+        faam:dPLh8CNQ ;
+    schema:deathDate "1682-02-25" ;
+    schema:deathPlace faam:3DmPuAyo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:Bk3pdD3B .
+

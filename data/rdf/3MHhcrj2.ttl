@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3MHhcrj2 a rdfs:Resource ;
+    rdfs:label "Pierre-Louis Dietsch" ;
+    bf:PublisherNumber "15996215",
+        "2615973510669" ;
+    dc:description "French composer and conductor (1808–1865)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Pierre-Louis-Philippe Dietsch" ;
+    wdt:P1303 faam:i6ZUL4z4 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:RRZ5NMaw,
+        faam:SgJFWhdM,
+        faam:gMpSya7p ;
+    schema:birthDate "1808-03-17" ;
+    schema:birthPlace faam:7xsg3NGS ;
+    schema:deathDate "1865-02-20" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

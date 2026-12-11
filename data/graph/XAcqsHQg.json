@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XAcqsHQg",
+      "label": "Jesu, meine Freude",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Xrs5Z39q",
+      "label": "Jesu, meine Freude, BWV 227",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8eHc2EdM",
+      "label": "song",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XAcqsHQg",
+      "target": "https://nicholascornia89.github.io/faam/entity/8eHc2EdM",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Xrs5Z39q",
+      "target": "https://nicholascornia89.github.io/faam/entity/XAcqsHQg",
+      "property": "based_on"
+    }
+  ]
+}

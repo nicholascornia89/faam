@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KXKKn8zV-45VepQnGbj4a a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1850" ;
+    rdf:object faam:YMXCcMXZ ;
+    rdf:predicate <> ;
+    rdf:subject faam:KXKKn8zV .
+
+faam:KXKKn8zV-hQ3ndQbQ8Vm2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1807" ;
+    rdf:object faam:MwNG8YD2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:KXKKn8zV .
+
+faam:KXKKn8zV a rdfs:Resource ;
+    rdfs:label "Air pour la Voix de Tenore (ou haute-Contre) : Tiré de l'opéra de Joseph en Egypte (Vainement Pharaon)" ;
+    <> faam:MwNG8YD2,
+        faam:YMXCcMXZ ;
+    bf:PublisherNumber "15992565",
+        "34238270742693",
+        "KCG-000356691" ;
+    bf:ShelfMark "II-44" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:Wd786FRW ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7qCCArxX,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8rovk6Ag,
+        faam:fsof5n4h ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:4YzWbco5,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000356691> .
+

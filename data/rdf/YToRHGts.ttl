@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YToRHGts-3XFFFtoHFtzc a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1960-01" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:YToRHGts .
+
+faam:YToRHGts-PncrjXfYMn7V a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:YToRHGts .
+
+faam:YToRHGts a rdfs:Resource ;
+    rdfs:label "In nomine Jesu: baryton" ;
+    <> faam:AedSA8fV,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992307",
+        "59531657733883",
+        "KCA-030902606158" ;
+    bf:ShelfMark "MM-MS-WAMBA-innomin-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:7qCCArxX,
+        faam:gb6MiJbD,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:LqkpKZa7 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13044763/N> .
+

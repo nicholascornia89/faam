@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FBtGk4Pp-2fGQoZizmr3y a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bDTxxMMK ;
+    rdf:predicate <> ;
+    rdf:subject faam:FBtGk4Pp .
+
+faam:FBtGk4Pp a rdfs:Resource ;
+    rdfs:label "Le capitaine Henriot Duetto" ;
+    <> faam:bDTxxMMK ;
+    bf:PublisherNumber "15992448",
+        "25752575609461",
+        "KCA-030901603966" ;
+    bf:ShelfMark "MM-ZL-GEVAE-capitai-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:gZT3Zyza ;
+    ns1:handwritten_annotation faam:UMravioT,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:YjEwcJzP ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7013061/N> .
+

@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AEKR8AeC a rdfs:Resource ;
+    rdfs:label "bass saxophone" ;
+    bf:PublisherNumber "15990844",
+        "16061210004736" ;
+    dc:description "large low-pitched wind instrument" ;
+    dcterms:type "Concept" ;
+    wdt:P279 faam:GsYHbd4y ;
+    wdt:P31 faam:BnwWc34X,
+        faam:E2Sb746q,
+        faam:gZ5cZei7,
+        faam:hBUT5Cbq .
+

@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VEv8z5pc a rdfs:Resource ;
+    rdfs:label "London Borough of Lambeth" ;
+    bf:PublisherNumber "53225151389380" ;
+    dc:description "borough in the London Region in England" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Lambeth",
+        "Lambeth (unparished area)" ;
+    wdt:P17 faam:KmPGztnu .
+

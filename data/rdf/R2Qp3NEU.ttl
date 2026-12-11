@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:R2Qp3NEU a rdfs:Resource ;
+    rdfs:label "Gustave Samazeuilh" ;
+    bf:PublisherNumber "16005356",
+        "44976365395622" ;
+    dc:description "French composer (1877-1967)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1877-06-02" ;
+    schema:birthPlace faam:8id9Fcsj ;
+    schema:deathDate "1967-08-04" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

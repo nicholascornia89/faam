@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TAsu3Dk9 a rdfs:Resource ;
+    rdfs:label "Gaston Paulin" ;
+    bf:PublisherNumber "16005298",
+        "49176830397994" ;
+    dc:description "French composer (1861-1921)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Gaston Antonin Eugène Paulin" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1861-09-19" ;
+    schema:birthPlace faam:ZuXucF3N ;
+    schema:deathDate "1921-02-05" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

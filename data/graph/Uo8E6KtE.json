@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Uo8E6KtE",
+      "label": "add measure",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Dy8pmS8i",
+      "label": "musical concept",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "label": "performer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "label": "duration",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hJoKsjEm",
+      "label": "variation",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "label": "conductor",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Uo8E6KtE",
+      "target": "https://nicholascornia89.github.io/faam/entity/hJoKsjEm",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Uo8E6KtE",
+      "target": "https://nicholascornia89.github.io/faam/entity/Dy8pmS8i",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Uo8E6KtE",
+      "target": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Uo8E6KtE",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Uo8E6KtE",
+      "target": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hJoKsjEm",
+      "target": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hJoKsjEm",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hJoKsjEm",
+      "target": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "property": "used_by"
+    }
+  ]
+}

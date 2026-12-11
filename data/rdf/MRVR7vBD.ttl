@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MRVR7vBD a rdfs:Resource ;
+    rdfs:label "Giovanni Battista Viotti" ;
+    bf:PublisherNumber "15995942",
+        "37948360226393" ;
+    dc:description "Italian violinist and composer of the classical period (1755-1824)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "G. B. Viotti",
+        "Gian Battista Viotti",
+        "Giovan Battista Viotti" ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:Z4ESuwuf ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:7Y2Qaopo ;
+    schema:birthDate "1755-05-12" ;
+    schema:birthPlace faam:Jht2wLwd ;
+    schema:deathDate "1824-03-03" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:JqhpETqh,
+        faam:c5ZKjhf7 ;
+    schema:nationality faam:ZxqHwDys .
+

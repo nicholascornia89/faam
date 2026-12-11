@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QZgTTyck-KD2KHFnqtJCC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1839" ;
+    rdf:object faam:DH4kujZW ;
+    rdf:predicate <> ;
+    rdf:subject faam:QZgTTyck ;
+    wdt:P131 faam:UvT8FR5N .
+
+faam:QZgTTyck-LKFgDYKKShkd a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:Jy8ns9kr ;
+    rdf:predicate <> ;
+    rdf:subject faam:QZgTTyck .
+
+faam:QZgTTyck-cqm22oEixqhK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jm4QpjVW ;
+    rdf:predicate <> ;
+    rdf:subject faam:QZgTTyck .
+
+faam:QZgTTyck a rdfs:Resource ;
+    rdfs:label "Vollständige theoretisch-practische Pianoforte-Schule op. 500. Von dem ersten Anfange bis zur höchsten Ausbildung fortschreitend" ;
+    <> faam:DH4kujZW,
+        faam:Jy8ns9kr,
+        faam:jm4QpjVW ;
+    bf:Note "Only volume 3 and 4 have been digitized." ;
+    bf:PublisherNumber "16005626",
+        "44094067723656",
+        "ORP-20137318" ;
+    bf:ShelfMark "KTS1 C1.32 07A14" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:3mWYRrkr ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:LKEZbx72,
+        faam:NkfcVjHM,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:fTDkNCW3 ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=1414> .
+

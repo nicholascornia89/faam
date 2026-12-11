@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Rnb5nj5c a rdfs:Resource ;
+    rdfs:label "Peter Winter" ;
+    bf:PublisherNumber "15996196",
+        "46491581810185" ;
+    dc:description "German opera composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Peter Von Winter",
+        "Peter von Winter" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:VQ9LnFAH ;
+    schema:birthDate "1754-08-28" ;
+    schema:birthPlace faam:nVd92sv3 ;
+    schema:deathDate "1825-10-17" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:ksU5GpVW .
+

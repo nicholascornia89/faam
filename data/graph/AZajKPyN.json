@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AZajKPyN",
+      "label": "Klokke Roeland, Op.17",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3xiD67KR",
+      "label": "Marsch, op. 17",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gu6PFUDE",
+      "label": "Edgard Tinel",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Hp9W6GY6",
+      "label": "cantata",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AZajKPyN",
+      "target": "https://nicholascornia89.github.io/faam/entity/Hp9W6GY6",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AZajKPyN",
+      "target": "https://nicholascornia89.github.io/faam/entity/gu6PFUDE",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3xiD67KR",
+      "target": "https://nicholascornia89.github.io/faam/entity/AZajKPyN",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3xiD67KR",
+      "target": "https://nicholascornia89.github.io/faam/entity/gu6PFUDE",
+      "property": "contributor"
+    }
+  ]
+}

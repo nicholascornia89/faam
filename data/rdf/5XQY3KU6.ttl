@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5XQY3KU6 a rdfs:Resource ;
+    rdfs:label "Alessandro Marcello" ;
+    bf:PublisherNumber "6872843596996" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alessandro Ignazio Marcello" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:6CsHj57Q ;
+    schema:birthDate "1673-08-24",
+        "1684-01-01" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1747-06-19",
+        "1750-01-01" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:6pfzESag,
+        faam:8dXsYNvZ,
+        faam:MSqmiCXh,
+        faam:fKBqCJio ;
+    schema:nationality faam:eYiHyUu4 .
+

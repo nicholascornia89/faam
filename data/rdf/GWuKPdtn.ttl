@@ -1,0 +1,70 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GWuKPdtn-9Szka2orJaLh a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6iVvX3mY ;
+    rdf:predicate <> ;
+    rdf:subject faam:GWuKPdtn .
+
+faam:GWuKPdtn-FndoFPwXsVgC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1906" ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:GWuKPdtn ;
+    wdt:P131 faam:g9oYkZyL .
+
+faam:GWuKPdtn-KhHCopWJrgQG a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:GWuKPdtn .
+
+faam:GWuKPdtn-LDSiJawQnjrN a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:Xqd8kuF3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:GWuKPdtn .
+
+faam:GWuKPdtn a rdfs:Resource ;
+    rdfs:label "Ungarische Rhapsodie no. 2 : cadenza" ;
+    <> faam:2yHpmJQV,
+        faam:6iVvX3mY,
+        faam:X8CowJzi,
+        faam:Xqd8kuF3 ;
+    bf:Note "Own written-out cadenza by Marinus de Jong." ;
+    bf:PublisherNumber "15992546",
+        "28359735180260",
+        "KCA-030904702856" ;
+    bf:ShelfMark "MM-TP-LISZT-rapso2-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:Tx4nCjy7 ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:Gp5SCNZR,
+        faam:TLaaNgbw,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:DsBHiL3K,
+        faam:NdA6Fzv9 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15321614/N> .
+

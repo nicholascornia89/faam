@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7ahVeGBq a rdfs:Resource ;
+    rdfs:label "Josquin des Prez" ;
+    bf:PublisherNumber "10895731493177",
+        "15995989" ;
+    dc:description "composer of the Renaissance (c. 1450–1521)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Des Pres, Josquin",
+        "Des Préz, Josquin",
+        "Iodocus a Prato",
+        "Iosquinus Pratensis",
+        "Josquin",
+        "Josquin Despres",
+        "Josquin Desprez",
+        "Josquin Lebloitte" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5viEvD6v ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1455" ;
+    schema:birthPlace faam:FaAPk9NS,
+        faam:Ha7SvtCj ;
+    schema:deathDate "1521-08-27" ;
+    schema:deathPlace faam:64PNyV5U ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:AjMZtbmy,
+        faam:BJqUa5Kf .
+

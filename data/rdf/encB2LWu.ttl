@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:encB2LWu a rdfs:Resource ;
+    rdfs:label "Edouard de Somere" ;
+    bf:PublisherNumber "16002485",
+        "71905906027980" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    schema:hasOccupation faam:TDF2knmi ;
+    schema:nationality faam:KgyiaBt3 .
+

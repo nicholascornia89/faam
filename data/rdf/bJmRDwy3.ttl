@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bJmRDwy3 a rdfs:Resource ;
+    rdfs:label "Études d'exécution transcendante, S.139" ;
+    bf:PublisherNumber "16004308",
+        "65086478190283" ;
+    dc:creator faam:6iVvX3mY ;
+    dc:description "composition for piano by Franz Liszt" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Transcendental Étude No. 12",
+        "Études d’exécution transcendante, S. 139: Étude No. 12,\"Chasse neige\"" ;
+    wdt:P5202 faam:2vdPrW4J,
+        faam:Se7MShv3,
+        faam:Xqd8kuF3 ;
+    wdt:P7937 faam:Fs2ZbaMQ,
+        faam:KdGKqPWR .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:b4BzWFzE a rdfs:Resource ;
+    rdfs:label "George Aitken" ;
+    bf:PublisherNumber "16005316",
+        "64586221765281" ;
+    dc:description "English composer and pianist (b.1882)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "George Benjamin Johnston Aitken" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:EVBcTsBB ;
+    wdt:P737 faam:Vk44zu9x,
+        faam:mxQFtBVF,
+        faam:nYekuDLk ;
+    schema:birthDate "1882-01-01" ;
+    schema:birthPlace faam:96rVh94r ;
+    schema:deathDate "1901-01-01" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM .
+

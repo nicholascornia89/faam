@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GU5zzTXD a rdfs:Resource ;
+    rdfs:label "Michael Vetter" ;
+    bf:PublisherNumber "15996162",
+        "28262679199100" ;
+    dc:description "German composer (1943-2013)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA,
+        faam:ktU2xaGm ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1943-09-18" ;
+    schema:birthPlace faam:fx8rXiX8 ;
+    schema:deathDate "2013-12-07" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9giCtFiy,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:CTNhzr7a .
+

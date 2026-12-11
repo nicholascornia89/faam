@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BcJ4QAYS a rdfs:Resource ;
+    rdfs:label "Harriet Cohen" ;
+    bf:PublisherNumber "15996116",
+        "18769808932089" ;
+    dc:description "British musician (1895-1967)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Harriet Goodwin Cohen",
+        "Harriet Pearl Alice Cohen" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:EVBcTsBB ;
+    wdt:P737 faam:mxQFtBVF ;
+    schema:birthDate "1895-12-02" ;
+    schema:birthPlace faam:96rVh94r ;
+    schema:deathDate "1967-11-13" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:KmPGztnu .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hMx8SYBZ a rdfs:Resource ;
+    rdfs:label "Bruno Mugellini" ;
+    bf:PublisherNumber "15996007",
+        "76925193981988" ;
+    dc:description "Italian pianist, composer and teacher (1871-1912)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bruno Mongellini" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1871-12-24" ;
+    schema:birthPlace faam:4H33SXc5,
+        faam:fnLS4Qjg ;
+    schema:deathDate "1912-01-15" ;
+    schema:deathPlace faam:MxnLw4ay ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:Fkfrx6rD .
+

@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mPUAVYf2 a rdfs:Resource ;
+    rdfs:label "Louis-Barthélémy Pradher" ;
+    bf:PublisherNumber "15996125",
+        "84796551140808" ;
+    dc:description "French composer, pianist and music educator" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louis Bartholome Pradher",
+        "Louis-Barthelemy Pradher" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:XED8Jehz ;
+    wdt:P737 faam:2nYB3eUt,
+        faam:MwNG8YD2,
+        faam:jzsis3MS ;
+    schema:birthDate "1782-12-16" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1843-10-19" ;
+    schema:deathPlace faam:UBCxhFqd ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

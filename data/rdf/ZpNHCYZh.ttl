@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZpNHCYZh-ZrtspfeLfWyj a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:WmRXBH5x ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZpNHCYZh .
+
+faam:ZpNHCYZh-hf3SSX4pC8LR a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1845" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZpNHCYZh ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:ZpNHCYZh a rdfs:Resource ;
+    rdfs:label "Quatrieème Concerto : pour Piano Forte Avec Accompagnement d'Orchestre : OEuvre 64" ;
+    <> faam:DDH7fEFM,
+        faam:WmRXBH5x ;
+    bf:PublisherNumber "15992609",
+        "62191652994798",
+        "KCG-000359471" ;
+    bf:ShelfMark "II745" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:SSZnEvHy ;
+    ns1:handwritten_annotation faam:H9peVKU2,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu,
+        faam:hJoKsjEm,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:X8NxipyB,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000359471> .
+

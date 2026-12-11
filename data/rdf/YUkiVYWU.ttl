@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YUkiVYWU a rdfs:Resource ;
+    rdfs:label "Eugène Sauzay" ;
+    bf:PublisherNumber "59564330830001" ;
+    dc:description "French classical violinist and composer (1809-1901)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles Eugene Sauzay",
+        "Charles Eugène Sauzay",
+        "Eugene Sauzay" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:SgJFWhdM,
+        faam:iV4jFpzQ ;
+    schema:birthDate "1809-07-14" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1901-01-24" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:BJqUa5Kf .
+

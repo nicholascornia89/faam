@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iyfjpyT2 a rdfs:Resource ;
+    rdfs:label "octave sign" ;
+    bf:PublisherNumber "15992174",
+        "80104908427563" ;
+    ns1:musical_parameter faam:2kxvrpzm ;
+    dc:description "Music symbol referring to a phrase or a section of music to be played one octave higher" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "8va" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:YvQmwaaW,
+        faam:oMERLdSN ;
+    wdt:P31 faam:fxtj72S3 .
+

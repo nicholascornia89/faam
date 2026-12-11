@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nduQSaHV-33rqLvbvQ7xV a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1675" ;
+    rdf:object faam:EzfSNmgD ;
+    rdf:predicate <> ;
+    rdf:subject faam:nduQSaHV .
+
+faam:nduQSaHV-Rrr64MEDyqK2 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:UfxMztgE ;
+    rdf:predicate <> ;
+    rdf:subject faam:nduQSaHV .
+
+faam:nduQSaHV-TmLiHuBXmtGx a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:8tdvhwo3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:nduQSaHV .
+
+faam:nduQSaHV-kU5sVdSd6Pwj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:nduQSaHV ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:nduQSaHV a rdfs:Resource ;
+    rdfs:label "Chacone grave" ;
+    <> faam:8tdvhwo3,
+        faam:EzfSNmgD,
+        faam:MpcFo7ct,
+        faam:UfxMztgE ;
+    bf:PublisherNumber "15992340",
+        "87246788430618",
+        "KCA-030902707238" ;
+    bf:ShelfMark "MM-TC-LEBEG-chacone-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:93GDD9ND,
+        faam:gb6MiJbD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:H9peVKU2,
+        faam:hJoKsjEm,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:Q8MBQBw7 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13122713/N> .
+

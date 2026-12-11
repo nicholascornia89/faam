@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oX8hC5bT a rdfs:Resource ;
+    rdfs:label "Ignaz von Seyfried" ;
+    bf:PublisherNumber "88969007863870" ;
+    dc:description "Austrian musician (1776–1841)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ignaz Joseph Ritter von Seyfried" ;
+    wdt:P108 faam:7sfYLVwp ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:LLpPqfa8,
+        faam:Rnb5nj5c,
+        faam:U2xF8CHm,
+        faam:fsb4VmMa ;
+    schema:birthDate "1776-08-15" ;
+    schema:birthPlace faam:UvT8FR5N ;
+    schema:deathDate "1841-08-26",
+        "1841-08-27" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:HiywuUEM,
+        faam:TDF2knmi ;
+    schema:nationality faam:PYaeFADo .
+

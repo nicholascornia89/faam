@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZwB3hem7-GYFzeyGMpCWb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:A43szu5o ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZwB3hem7 .
+
+faam:ZwB3hem7-gsLWW5TSwU9D a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZwB3hem7 .
+
+faam:ZwB3hem7 a rdfs:Resource ;
+    rdfs:label "5e. Sextuor : pour Piano, Violon, 2 Altos, Violoncelle et Contrebasse : Op: 124." ;
+    <> faam:A43szu5o,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992593",
+        "62424967119641",
+        "KCG-000334854" ;
+    bf:ShelfMark "II8548" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:2vVsPaes ;
+    ns1:handwritten_annotation faam:7qCCArxX ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:P6oPC63c,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:PyGNLcfw,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334854> .
+

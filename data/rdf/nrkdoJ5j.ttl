@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nrkdoJ5j-M5bVsy2NCKnS a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:Wm9HGynC ;
+    rdf:predicate <> ;
+    rdf:subject faam:nrkdoJ5j .
+
+faam:nrkdoJ5j-h6zr3K8Ybc4Z a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:J2JS4FwU ;
+    rdf:predicate <> ;
+    rdf:subject faam:nrkdoJ5j .
+
+faam:nrkdoJ5j-hNVULHx7Kj62 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1927" ;
+    rdf:object faam:WvqsGBqo ;
+    rdf:predicate <> ;
+    rdf:subject faam:nrkdoJ5j ;
+    wdt:P131 faam:MxnLw4ay .
+
+faam:nrkdoJ5j a rdfs:Resource ;
+    rdfs:label "Il quarto libro dei madrigali" ;
+    <> faam:J2JS4FwU,
+        faam:Wm9HGynC,
+        faam:WvqsGBqo ;
+    bf:PublisherNumber "16002808",
+        "87687368080754",
+        "KCA-030902628988" ;
+    bf:ShelfMark "LM-VU-MONTE-tutte-4" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:KoszR7PU ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:EHXeMNgG,
+        faam:Gx3B7DJH,
+        faam:Jz7WgRXa ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12952037/N> .
+

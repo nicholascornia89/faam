@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TW9BVMNB",
+      "label": "Berceuse, Op. 16",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "label": "Convoluut Dubar B319",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/L3Geqij6",
+      "label": "berceuse",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TW9BVMNB",
+      "target": "https://nicholascornia89.github.io/faam/entity/L3Geqij6",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "target": "https://nicholascornia89.github.io/faam/entity/TW9BVMNB",
+      "property": "musical_work"
+    }
+  ]
+}

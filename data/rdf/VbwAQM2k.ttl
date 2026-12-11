@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VbwAQM2k-Y9ota5uzYK9v a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1947" ;
+    rdf:object faam:mUgkXxXH ;
+    rdf:predicate <> ;
+    rdf:subject faam:VbwAQM2k .
+
+faam:VbwAQM2k a rdfs:Resource ;
+    rdfs:label "Danse mauresque = Moorse dans" ;
+    <> faam:mUgkXxXH ;
+    bf:PublisherNumber "15996310",
+        "53945993338476",
+        "KCA-TP173450" ;
+    bf:ShelfMark "TP" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:8rovk6Ag,
+        faam:QHAoKPG8,
+        faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6795208/N> .
+

@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EfhvbVmR-B8Z23py5cfhK a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:APcZWn33 ;
+    rdf:predicate <> ;
+    rdf:subject faam:EfhvbVmR .
+
+faam:EfhvbVmR-VtqG3TDK97Vc a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:EfhvbVmR .
+
+faam:EfhvbVmR-ZktrVrFo4vhJ a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:kYgchVZr ;
+    rdf:predicate <> ;
+    rdf:subject faam:EfhvbVmR .
+
+faam:EfhvbVmR a rdfs:Resource ;
+    rdfs:label "Compositions pour piano / de Dom. Scarlatti ; revues et doigtées par Louis Köhler." ;
+    <> faam:APcZWn33,
+        faam:PXYCpRXf,
+        faam:kYgchVZr ;
+    bf:PublisherNumber "16005151",
+        "24751759570370",
+        "SML-29805" ;
+    bf:ShelfMark "M23.S286 B928 1890z" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:35sDRhgb,
+        faam:3DThkTfx,
+        faam:3r4BmVYC,
+        faam:4ANJyJ6E,
+        faam:Ap6aFBd2,
+        faam:EYSHFdgR,
+        faam:P6KNC7Pm,
+        faam:QrZt6tiH,
+        faam:We6mVnZC,
+        faam:YLuLv5SF,
+        faam:YV5uQqno,
+        faam:bxvFoyt2,
+        faam:c6PJKqJM,
+        faam:f2dE7bHv,
+        faam:hwgDMQXJ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9954944863405216> .
+

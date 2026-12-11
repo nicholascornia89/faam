@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:89XvKVox a rdfs:Resource ;
+    rdfs:label "Pierre Gaviniès" ;
+    bf:PublisherNumber "11987461310229" ;
+    dc:description "French violin maker, violinist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Pierre Gavinies" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1728-05-11" ;
+    schema:birthPlace faam:8id9Fcsj ;
+    schema:deathDate "1800-09-08" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

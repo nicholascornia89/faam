@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WGfsorKE",
+      "label": "Russian Soviet Federative Socialist Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dnmx8o3j",
+      "label": "Nikolay Sokolov",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HX8ujrS4",
+      "label": "Leonid Nikolayev",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dnmx8o3j",
+      "target": "https://nicholascornia89.github.io/faam/entity/WGfsorKE",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HX8ujrS4",
+      "target": "https://nicholascornia89.github.io/faam/entity/WGfsorKE",
+      "property": "nationality"
+    }
+  ]
+}

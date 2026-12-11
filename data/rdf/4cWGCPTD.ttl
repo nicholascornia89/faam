@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4cWGCPTD a rdfs:Resource ;
+    rdfs:label "Giovanni Battista Vivaldi" ;
+    bf:PublisherNumber "5092871276057" ;
+    dc:description "Italian violinist" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:arQhyDEL ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1655" ;
+    schema:birthPlace faam:iomhbiHx ;
+    schema:deathDate "1736-05-14" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:hp8XQe9g,
+        faam:jMe4BaLJ ;
+    schema:nationality faam:eYiHyUu4 .
+

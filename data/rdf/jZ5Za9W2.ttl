@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jZ5Za9W2 a rdfs:Resource ;
+    rdfs:label "Napoléon Joseph Ney" ;
+    bf:PublisherNumber "15995756",
+        "81216125348349" ;
+    dc:description "French noble and politician (1803–1857)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Napoleon Joseph Ney" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1803-05-08" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1857-07-26" ;
+    schema:deathPlace faam:ZC3PyamC ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:7gohDEi3,
+        faam:Pzf95he6 ;
+    schema:nationality faam:BJqUa5Kf .
+

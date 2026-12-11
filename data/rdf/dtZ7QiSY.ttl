@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dtZ7QiSY a rdfs:Resource ;
+    rdfs:label "Alphonse Mailly" ;
+    bf:PublisherNumber "16005216",
+        "70154944063581" ;
+    dc:description "Belgian composer (1833–1918)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alphonse Jean Ernest Mailly" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    schema:birthDate "1833-11-27" ;
+    schema:birthPlace faam:D8uLnusk ;
+    schema:deathDate "1918-01-15" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:XWcaJQty ;
+    schema:nationality faam:KgyiaBt3 .
+

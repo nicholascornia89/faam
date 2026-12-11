@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LL5spm52 a rdfs:Resource ;
+    rdfs:label "Accademia Nazionale di Santa Cecilia" ;
+    bf:PublisherNumber "15991057",
+        "35807821906932" ;
+    dc:description "musical institution in Rome, Italy" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Accademia di Santa Cecilia",
+        "Accademia nazionale di Santa Cecilia, Roma (RM)",
+        "National Academy of St Cecilia",
+        "Santa Cecilia Academy" ;
+    wdt:P131 faam:D7zj8y2m ;
+    wdt:P17 faam:fj46nffV .
+

@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SVY24WfX-4GtkeKMNrEcA a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5MMa69Kf ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVY24WfX .
+
+faam:SVY24WfX-4iGovnK6SxMS a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVY24WfX .
+
+faam:SVY24WfX-Q5nx25tmAwCE a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DdSTcXhZ ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVY24WfX .
+
+faam:SVY24WfX-TgZdFxGtiffs a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1841-11-28" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVY24WfX ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:SVY24WfX-d2tjrqcdFU9N a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVY24WfX ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:SVY24WfX-oPEpKVMzipBM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:kHoYwJ3n ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVY24WfX ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:SVY24WfX a rdfs:Resource ;
+    rdfs:label "Concerto in a : voor piano enOrchestra : Opus 85" ;
+    <> faam:5MMa69Kf,
+        faam:DDH7fEFM,
+        faam:DdSTcXhZ,
+        faam:KW3RZcDp,
+        faam:kHoYwJ3n ;
+    bf:PublisherNumber "15992635",
+        "47861595137561",
+        "KCG-000350242" ;
+    bf:ShelfMark "II9368" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:RGtc8wVZ ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:QeqFpJLJ,
+        faam:k6GNqQ5D ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:WiBZjkbR,
+        faam:X8NxipyB,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000350242> .
+

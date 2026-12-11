@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WnttmCCm a rdfs:Resource ;
+    rdfs:label "Leopold Mozart" ;
+    bf:PublisherNumber "56276793887662" ;
+    dc:description "German composer (1719–1787)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Georg Leopold Mozart" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:H44dVBEk ;
+    schema:birthDate "1719-11-14" ;
+    schema:birthPlace faam:Y9TFq2VL ;
+    schema:deathDate "1787-05-28" ;
+    schema:deathPlace faam:JCkvuhys ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:bSHypyYG,
+        faam:bX2aWAhB ;
+    schema:nationality faam:bXZtPe5G .
+

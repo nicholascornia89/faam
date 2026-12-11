@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gUYSE2M4 a rdfs:Resource ;
+    rdfs:label "Vilnius" ;
+    bf:PublisherNumber "75196118698943" ;
+    dc:description "capital and largest city of Lithuania" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Vilna",
+        "Vilnia",
+        "Vilno",
+        "Vilnyus",
+        "Vilnė",
+        "Viĺnia",
+        "Viļņa",
+        "Wilna",
+        "Wilno" ;
+    wdt:P17 wdt:Q37 .
+

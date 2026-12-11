@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8NDN6xzh-5TEC2VMUbYuK a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:2gUssDxo ;
+    rdf:predicate <> ;
+    rdf:subject faam:8NDN6xzh .
+
+faam:8NDN6xzh-naoSaxr94Y2u a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1898" ;
+    rdf:object faam:GK7UXWTC ;
+    rdf:predicate <> ;
+    rdf:subject faam:8NDN6xzh ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:8NDN6xzh a rdfs:Resource ;
+    rdfs:label "Koninklijke Maatschappij van Dierkunde van Antwerpen. Symphonisch Concerten (1898)" ;
+    <> faam:2gUssDxo,
+        faam:GK7UXWTC ;
+    bf:PublisherNumber "12422144556234",
+        "16005791",
+        "KCA-030901108859_1898" ;
+    bf:ShelfMark "MM-PROG-DIER-antwerp-26" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:4tQBaATq,
+        faam:jSGDbTZp ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6835400> .
+

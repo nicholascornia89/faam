@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ri4Kf4iy a rdfs:Resource ;
+    rdfs:label "Henri Rabaud" ;
+    bf:PublisherNumber "16005314",
+        "46335889930504" ;
+    dc:description "French composer (1873-1949)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henri Benjamin Rabaud" ;
+    wdt:P108 faam:JbcbZert,
+        faam:QbqbKMcW,
+        faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Ry7LeXZn,
+        faam:mNynReve ;
+    wdt:P737 faam:5PuKvYa3,
+        faam:WUZ8VDyK,
+        faam:cAKTcfFf ;
+    schema:birthDate "1873-11-10" ;
+    schema:birthPlace faam:Me3crQkt,
+        faam:dtkJhYLf ;
+    schema:deathDate "1949-09-11" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

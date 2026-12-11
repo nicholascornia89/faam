@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2wKWtDR4 a rdfs:Resource ;
+    rdfs:label "Johann Simon Mayr" ;
+    bf:PublisherNumber "1828245333896" ;
+    dc:description "German composer (1763–1845)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giovanni Simone Mayr" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:G4nW25gS ;
+    schema:birthDate "1763-06-14" ;
+    schema:birthPlace faam:V2CsbQLf ;
+    schema:deathDate "1845-12-02" ;
+    schema:deathPlace faam:gjVYGcEQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:ksU5GpVW .
+

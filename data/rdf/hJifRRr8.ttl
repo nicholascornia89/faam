@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hJifRRr8-EMAe7Yyefcjh a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:hJifRRr8 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:hJifRRr8-Rc9ULbjo6JuD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1908-06-27" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:hJifRRr8 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:hJifRRr8-ecJG6YWY4r9V a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:eqc4UJfy ;
+    rdf:predicate <> ;
+    rdf:subject faam:hJifRRr8 .
+
+faam:hJifRRr8 a rdfs:Resource ;
+    rdfs:label "Boris Godounow. Les Cloches de Moscou" ;
+    <> faam:9JZUardt,
+        faam:eqc4UJfy ;
+    bf:Note "L'Illustration, N." ;
+    bf:PublisherNumber "16005592",
+        "76814207981736",
+        "ORP-20143988p89" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8rovk6Ag ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

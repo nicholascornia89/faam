@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fNgrAref",
+      "label": "Ludza County",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "label": "Russian Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2jg6ozJX",
+      "label": "Nikolai Zaremba",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fNgrAref",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2jg6ozJX",
+      "target": "https://nicholascornia89.github.io/faam/entity/fNgrAref",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2jg6ozJX",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "nationality"
+    }
+  ]
+}

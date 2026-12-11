@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JHKHS92V-8ZbuCTE8E7tC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:WvqsGBqo ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHKHS92V .
+
+faam:JHKHS92V-C7Kvit3GKoUc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHKHS92V ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:JHKHS92V-aSNZKuX4beDX a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:MVSxrEBT ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHKHS92V .
+
+faam:JHKHS92V-d8gPgQpM2BGV a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:i2Y2ZK7H ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHKHS92V .
+
+faam:JHKHS92V a rdfs:Resource ;
+    rdfs:label "Die verkaufte Braut : komische Oper in drei Akten" ;
+    <> faam:LQND7DE7,
+        faam:MVSxrEBT,
+        faam:WvqsGBqo,
+        faam:i2Y2ZK7H ;
+    bf:PublisherNumber "15992545",
+        "31803198172209",
+        "KCA-030901708260" ;
+    bf:ShelfMark "UM-ZP-SMETA-prodana-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:9H8zbxcd ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:AB4X4hGP,
+        faam:JwqBvu9Z,
+        faam:S8SxfonU,
+        faam:UMravioT,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:3eoZBogt,
+        faam:7AXGCpck,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14233329/N> .
+

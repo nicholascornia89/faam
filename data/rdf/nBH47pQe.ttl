@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nBH47pQe a rdfs:Resource ;
+    rdfs:label "Ignaz Amadeus Tedesco" ;
+    bf:PublisherNumber "86333205295299" ;
+    dc:description "Czech pianist (1817-1882)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "I. Tedesco",
+        "Ign. Tedesco",
+        "Ignac Tedesco",
+        "Ignace Tedesco",
+        "Ignatius Tedesco",
+        "Ignatz Amadeus Tedesco",
+        "Ignaz A. Tedesco",
+        "Ignaz Tedesco",
+        "Ignazio Amadeo Tedesco",
+        "Ignác Tedesco",
+        "J. Tedesco" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1815-02-03",
+        "1817-01-01" ;
+    schema:birthPlace faam:iR3nZ9nb ;
+    schema:deathDate "1882-11-13" ;
+    schema:deathPlace faam:H7nvfFpC ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM .
+

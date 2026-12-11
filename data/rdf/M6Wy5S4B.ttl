@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:M6Wy5S4B-33ywiS6vLVHo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:M6Wy5S4B .
+
+faam:M6Wy5S4B-UjoXwjKUNYna a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1862" ;
+    rdf:object faam:8CYEAfXV ;
+    rdf:predicate <> ;
+    rdf:subject faam:M6Wy5S4B ;
+    wdt:P131 faam:ghRTkNHk .
+
+faam:M6Wy5S4B-jKdxkv7RU2aU a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:T4UPmCxj ;
+    rdf:predicate <> ;
+    rdf:subject faam:M6Wy5S4B .
+
+faam:M6Wy5S4B a rdfs:Resource ;
+    rdfs:label "Gott fähret auf mit Jauchzen" ;
+    <> faam:8CYEAfXV,
+        faam:GecAsFfL,
+        faam:T4UPmCxj ;
+    bf:PublisherNumber "16004333",
+        "37297666750992",
+        "BSB-991106266939707356" ;
+    bf:ShelfMark "4 Mus.pr. 65048" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:FoEd7fXK ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:LtW88Gtx,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:LmDaVvmF,
+        faam:QELJUJBf,
+        faam:fsof5n4h,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11154025/manifest> ;
+    wdt:P870 faam:4YzWbco5,
+        faam:K94zCrpZ,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw,
+        faam:TicDHwYM,
+        faam:gVFJ3YRC,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11154025> .
+

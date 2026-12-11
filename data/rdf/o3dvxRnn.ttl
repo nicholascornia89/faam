@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:o3dvxRnn a rdfs:Resource ;
+    rdfs:label "Matthew Locke" ;
+    bf:PublisherNumber "88026301852682" ;
+    dc:description "English Baroque composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K3dy6GQE ;
+    schema:birthDate "1621-01-01",
+        "1629",
+        "1630",
+        "1632" ;
+    schema:birthPlace faam:QUrXmfSR ;
+    schema:deathDate "1677",
+        "1677-08-01" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD ;
+    schema:nationality faam:cR66R5HF .
+

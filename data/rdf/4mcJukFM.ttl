@@ -1,0 +1,72 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4mcJukFM-8aZmHqRECgYj a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:RmPLFSc4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mcJukFM .
+
+faam:4mcJukFM-EToZ5aNx5Md9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:hEdrUvf9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mcJukFM .
+
+faam:4mcJukFM-QFuZftZ4V3cw a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mcJukFM .
+
+faam:4mcJukFM-ci4SfEDiKVHo a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1914" ;
+    rdf:object faam:AV8ufSdP ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mcJukFM ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:4mcJukFM a rdfs:Resource ;
+    rdfs:label "Les chérubins : pour violon et piano" ;
+    <> faam:AV8ufSdP,
+        faam:DDH7fEFM,
+        faam:RmPLFSc4,
+        faam:hEdrUvf9 ;
+    bf:PublisherNumber "16004380",
+        "5405178226108",
+        "KCA-030904920177" ;
+    bf:ShelfMark "MM-SV-COUPE-lescher-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:JwqBvu9Z,
+        faam:LtW88Gtx,
+        faam:QyAptNqX,
+        faam:eSzqVmee,
+        faam:kxAqh9HR ;
+    ns1:handwritten_annotation faam:GepDoTXn,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6772302/N> .
+

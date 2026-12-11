@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3AQABnvw a rdfs:Resource ;
+    rdfs:label "Théodore Dubois" ;
+    bf:PublisherNumber "15996045",
+        "2242592557157" ;
+    dc:description "French composer and Organist (1837-1924)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Clément-François Théodore Dubois",
+        "Theodore Dubois" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:2FcSBEuK,
+        faam:55e2GrNr,
+        faam:C2HMXPaX,
+        faam:DCNt8Rng ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1837-08-24" ;
+    schema:birthPlace faam:Nxicezvi,
+        faam:mWrrDisP ;
+    schema:deathDate "1924-06-11" ;
+    schema:deathPlace faam:jqVkzedo,
+        faam:mWrrDisP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:N94oFmJD-BdJQ95tdvojq a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1806" ;
+    rdf:object faam:gMpSya7p ;
+    rdf:predicate <> ;
+    rdf:subject faam:N94oFmJD .
+
+faam:N94oFmJD-VTp7BKGV3vWn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:N94oFmJD .
+
+faam:N94oFmJD a rdfs:Resource ;
+    rdfs:label "Missa ad fugam in perpetuo canone, in G, a quattro voci, da capella, di Giovanni Pietro Aloisio da Palestrina.... Pubblicato... de Aless. Steff Choron,..." ;
+    <> faam:gMpSya7p,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992762",
+        "39339705946901",
+        "BNF-431877350" ;
+    bf:ShelfMark "L-12066" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:BTSYA3hL ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/btv1b10864225x/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb431877350> .
+

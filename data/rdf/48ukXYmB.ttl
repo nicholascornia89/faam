@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:48ukXYmB a rdfs:Resource ;
+    rdfs:label "articulation" ;
+    bf:PublisherNumber "15992143",
+        "4146708787356" ;
+    ns1:musical_parameter faam:4AMPVsN8,
+        faam:R9hADWGS ;
+    dc:description "musical performance technique that affects the transition or continuity on notes" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "musical articulation" ;
+    wdt:P1535 faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P279 faam:g6U2d6qZ ;
+    wdt:P31 faam:Dy8pmS8i,
+        faam:fxtj72S3 .
+

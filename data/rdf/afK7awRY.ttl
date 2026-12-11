@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:afK7awRY-MQ9BmpvzMAhq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:afK7awRY ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:afK7awRY-TrABZjwpL2wf a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:afK7awRY ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:afK7awRY-kHDY9EbnEaFG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:iV4jFpzQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:afK7awRY .
+
+faam:afK7awRY a rdfs:Resource ;
+    rdfs:label "Vive Henri 4! : Air varié pour le Violon avec Accompagnement de Premier et Second Violons, Alto, Basse, Flûte, Hautbois, Clarinettes, Cors, Bassons, Trombone et Timballes : Oeuv. 27" ;
+    <> faam:LQND7DE7,
+        faam:X8CowJzi,
+        faam:iV4jFpzQ ;
+    bf:PublisherNumber "15992739",
+        "63835975975077",
+        "KCG-000332412" ;
+    bf:ShelfMark "DS6143" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:d9pWFThX ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:DEL3dtgx,
+        faam:E4rhHet3,
+        faam:EqtAuzbH,
+        faam:hJoKsjEm,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:PJUnFxn4,
+        faam:gzDRGmYE ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000332412> .
+

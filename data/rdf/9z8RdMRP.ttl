@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9z8RdMRP a rdfs:Resource ;
+    rdfs:label "Jules Van Nuffel" ;
+    bf:PublisherNumber "15608742983478",
+        "15996314" ;
+    dc:description "Belgian musicologist, composer, and expert on religious music (1883–1953)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Julius Van Nuffel" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DiNi3Zdu ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1883-03-21" ;
+    schema:birthPlace faam:QJDipFiF ;
+    schema:deathDate "1953-06-29" ;
+    schema:deathPlace faam:EALEFbtT ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:eUa7qYMN,
+        faam:me4GX7oo ;
+    schema:nationality faam:KgyiaBt3 .
+

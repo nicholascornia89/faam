@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NNhNaQpF a rdfs:Resource ;
+    rdfs:label "Charles-Henri Plantade" ;
+    bf:PublisherNumber "16005258",
+        "39807561919372" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles Plantade" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1764-01-01",
+        "1764-10-19" ;
+    schema:birthPlace faam:iUj6z92U ;
+    schema:deathDate "1839-01-01",
+        "1839-12-18" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf .
+

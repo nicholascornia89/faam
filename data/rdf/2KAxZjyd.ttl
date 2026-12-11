@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2KAxZjyd a rdfs:Resource ;
+    rdfs:label "Paul Joseph Guillaume Hillemacher" ;
+    bf:PublisherNumber "16005321",
+        "588429041105" ;
+    dc:description "French composer and pianist (1852–1933)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Paul Hillemacher" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:DCNt8Rng ;
+    schema:birthDate "1852-11-25",
+        "1852-11-29" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1833-08-13",
+        "1933-08-13" ;
+    schema:deathPlace faam:Wd8DrrAo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

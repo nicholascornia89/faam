@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6EsgsPFB-MimASvpY4L72 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:6EsgsPFB .
+
+faam:6EsgsPFB-SxaRLzKXSboW a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1916-04-15" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:6EsgsPFB ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:6EsgsPFB-iYEQrEkCZQMV a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:fczsbKzK ;
+    rdf:predicate <> ;
+    rdf:subject faam:6EsgsPFB .
+
+faam:6EsgsPFB a rdfs:Resource ;
+    rdfs:label "Humoresca" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:fczsbKzK ;
+    bf:PublisherNumber "15992553",
+        "8261040522027",
+        "KCA-030900921021" ;
+    bf:ShelfMark "MM-OO-BENO-humores-30" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:dtcoGTMe ;
+    ns1:handwritten_annotation faam:2mb4qe86,
+        faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:QapAmARZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6690624/N> .
+

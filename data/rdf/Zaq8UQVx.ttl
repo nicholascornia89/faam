@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Zaq8UQVx-FriCZXSWFhjh a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:NETLpz9B ;
+    rdf:predicate <> ;
+    rdf:subject faam:Zaq8UQVx .
+
+faam:Zaq8UQVx-ZeFcxQusA4ij a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Zaq8UQVx .
+
+faam:Zaq8UQVx-o7jqN4fuSabb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1899" ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:Zaq8UQVx ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:Zaq8UQVx a rdfs:Resource ;
+    rdfs:label "Le clavecin bien tempéré = Das wohltemperirte Clavier = The welltempered clavichord" ;
+    <> faam:GecAsFfL,
+        faam:NETLpz9B,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "16004386",
+        "61727656351725",
+        "KCA-03090507942" ;
+    bf:ShelfMark "MM-TP-BACH-claveci-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:7XBG3iZJ,
+        faam:EXzrp8XT,
+        faam:EgkVbUEo,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:QyAptNqX,
+        faam:TUdHPWU8,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart "Volume I" ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:NkfcVjHM,
+        faam:T9uNf9Ax,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7084782/N> .
+

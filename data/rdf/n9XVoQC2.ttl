@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:n9XVoQC2 a rdfs:Resource ;
+    rdfs:label "Francesco Piermarini" ;
+    bf:PublisherNumber "16004121",
+        "86273307318648" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "François Piermarini" ;
+    wdt:P108 faam:4qkTmvrk ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthPlace faam:MxnLw4ay ;
+    schema:deathDate "1853-01-01" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:FLkzgv4J,
+        faam:fj46nffV .
+

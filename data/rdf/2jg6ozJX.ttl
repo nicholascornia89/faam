@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2jg6ozJX a rdfs:Resource ;
+    rdfs:label "Nikolai Zaremba" ;
+    bf:PublisherNumber "1429069375949" ;
+    dc:description "Russian composer (1821-1879)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:VwZmF2Uv ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7rEtykNP ;
+    wdt:P737 faam:axvBLicr ;
+    schema:birthDate "1821-06-12" ;
+    schema:birthPlace faam:fNgrAref ;
+    schema:deathDate "1879-04-08" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr ;
+    schema:nationality faam:DEbEnXwM .
+

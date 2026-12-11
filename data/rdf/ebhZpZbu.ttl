@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ebhZpZbu a rdfs:Resource ;
+    rdfs:label "Henry Playford" ;
+    bf:PublisherNumber "16004137",
+        "71531894361948" ;
+    dc:description "English music publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre,
+        faam:YvQmwaaW ;
+    schema:birthDate "1657-01-01" ;
+    schema:deathDate "1709-01-01" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:MwhmFC4w ;
+    schema:nationality faam:KmPGztnu .
+

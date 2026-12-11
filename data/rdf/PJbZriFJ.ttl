@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PJbZriFJ-ARH8CA4oc9QT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:CWKiEvvh ;
+    rdf:predicate <> ;
+    rdf:subject faam:PJbZriFJ .
+
+faam:PJbZriFJ-a9DXMNCeiRCX a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:PJbZriFJ .
+
+faam:PJbZriFJ-ktz8uXMuW4MZ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:PJbZriFJ .
+
+faam:PJbZriFJ a rdfs:Resource ;
+    rdfs:label "Moment musical : pour piano" ;
+    <> faam:CWKiEvvh,
+        faam:DDH7fEFM,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992418",
+        "41621782606930",
+        "KCA-030904482400" ;
+    bf:ShelfMark "MM-TP-SCHUB-momentm-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:R4kbx2j4 ;
+    ns1:editiorial_annotation faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:DawBtzdU,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:KdGKqPWR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15224690/N> .
+

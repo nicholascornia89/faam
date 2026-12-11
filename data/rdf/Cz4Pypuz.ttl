@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Cz4Pypuz a rdfs:Resource ;
+    rdfs:label "Théodore Ritter" ;
+    bf:PublisherNumber "21471011376041" ;
+    dc:description "French composer (1840-1886)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Theodor Ritter",
+        "Theodore Ritter" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:6iVvX3mY,
+        faam:Kfr836HB ;
+    schema:birthDate "1840-04-05" ;
+    schema:birthPlace faam:m8HbBvBb ;
+    schema:deathDate "1886-04-06" ;
+    schema:deathPlace faam:3QzNPUNY ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

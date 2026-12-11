@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MiP8Tgm9",
+      "label": "Baylor University Libraries",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/P3aLfgtb",
+      "label": "Bassini's art of singing : an analytical, physiological and practical system for the cultivation of the voice",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PRypTrE3",
+      "label": "Waco",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "label": "United States of America",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MiP8Tgm9",
+      "target": "https://nicholascornia89.github.io/faam/entity/PRypTrE3",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MiP8Tgm9",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/P3aLfgtb",
+      "target": "https://nicholascornia89.github.io/faam/entity/MiP8Tgm9",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PRypTrE3",
+      "target": "https://nicholascornia89.github.io/faam/entity/fiWxEeqn",
+      "property": "country"
+    }
+  ]
+}

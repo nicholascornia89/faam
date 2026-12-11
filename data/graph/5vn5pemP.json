@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "label": "oratorio",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V6dv6W8x",
+      "label": "Air de La Création",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fAttk68M",
+      "label": "Air d'église : du célèbre chanteur Stradella : avec accompt. de piano",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "label": "Weihnachtsoratorium, BWV 248",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LGixSzgF",
+      "label": "Passionsmusik : nach dem Evangelisten Matthäus",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LKJwd8KR",
+      "label": "Die Schöpfung, Hob.XXI:2",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3JmWTaYG",
+      "label": "Messiah",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6dv6W8x",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fAttk68M",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LM3zhFco",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LGixSzgF",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LKJwd8KR",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3JmWTaYG",
+      "target": "https://nicholascornia89.github.io/faam/entity/5vn5pemP",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6dv6W8x",
+      "target": "https://nicholascornia89.github.io/faam/entity/LKJwd8KR",
+      "property": "musical_work"
+    }
+  ]
+}

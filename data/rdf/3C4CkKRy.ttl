@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3C4CkKRy-Vk2WTv34e9z8 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:3C4CkKRy .
+
+faam:3C4CkKRy-YEy4udyqNdxu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:3C4CkKRy ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3C4CkKRy-gyaP6EsNdwUd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1903-01-24" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:3C4CkKRy ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3C4CkKRy a rdfs:Resource ;
+    rdfs:label "L'Étranger" ;
+    <> faam:9JZUardt,
+        faam:agWvDDr6 ;
+    bf:Note "L'Illustration, N. 3126" ;
+    bf:PublisherNumber "16005455",
+        "2299178744512",
+        "ORP-20143700p6" ;
+    bf:ShelfMark "KTS1 H.11.map.006" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22188> .
+

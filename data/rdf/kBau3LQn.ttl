@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kBau3LQn-TyY4HJ2q726p a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SVsbeyj2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:kBau3LQn .
+
+faam:kBau3LQn a rdfs:Resource ;
+    rdfs:label "Keizer Tiberius: openingstuk: overgeschreven voor harmonie en fanfare" ;
+    <> faam:SVsbeyj2 ;
+    bf:PublisherNumber "15992299",
+        "82434155486195",
+        "KCA-030901829637" ;
+    bf:ShelfMark "MM-MS-VANDERM-keizer-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:TUdHPWU8,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:mkCY9LDD,
+        faam:nYFUSbbz ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:WiBZjkbR,
+        faam:XKwx4gZW,
+        faam:f7RFYPbC ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6803166/N> .
+

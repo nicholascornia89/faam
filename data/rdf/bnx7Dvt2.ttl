@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bnx7Dvt2-47CW4s48GJtB a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DVfZGTfW ;
+    rdf:predicate <> ;
+    rdf:subject faam:bnx7Dvt2 .
+
+faam:bnx7Dvt2-8FQzQ3b7Kmi5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:bnx7Dvt2 .
+
+faam:bnx7Dvt2-XCVRitd4GroC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1865" ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:bnx7Dvt2 ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:bnx7Dvt2 a rdfs:Resource ;
+    rdfs:label "Trois Sonates pour piano et viola da gamba ou violoncelle, composées par J. Seb. Bach. Edition nouvelle, revue, doigtée et enrichie de notes sur l'exécution par Fr. Grützmacher" ;
+    <> faam:DVfZGTfW,
+        faam:GecAsFfL,
+        faam:QE9UrJXo ;
+    bf:PublisherNumber "16005046",
+        "66053207314329",
+        "BNF-42826443c" ;
+    bf:ShelfMark "VMG-6571" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:43Adxzby ;
+    ns1:editiorial_annotation faam:2niWvJiL,
+        faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:EXzrp8XT,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:K4TocMAK,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1509011z/manifest.json> ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb42826443c> .
+

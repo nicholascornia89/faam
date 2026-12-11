@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FZuFAync a rdfs:Resource ;
+    rdfs:label "12 Violin Sonatas, Op.5" ;
+    bf:PublisherNumber "16005784",
+        "26507682461929" ;
+    dc:creator faam:QyGsVBr2 ;
+    dc:description "set of violin sonatas composed by Arcangelo Corelli" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "12 Sonatas for violin op. 5",
+        "Twelve Violin Sonatas, Op.5" ;
+    wdt:P5202 faam:LCf5gW7Z ;
+    wdt:P7937 faam:Tf6tmSRP .
+

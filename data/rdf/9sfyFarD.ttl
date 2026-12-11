@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9sfyFarD-Me5SMeRzJg24 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:n3iBdnNB ;
+    rdf:predicate <> ;
+    rdf:subject faam:9sfyFarD .
+
+faam:9sfyFarD a rdfs:Resource ;
+    rdfs:label "Chanson Persane" ;
+    <> faam:n3iBdnNB ;
+    bf:PublisherNumber "15387654067940",
+        "15996308",
+        "KCA-030903591359" ;
+    bf:ShelfMark "NN-ZL-GILSO-chanson-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:AB4X4hGP,
+        faam:TLaaNgbw,
+        faam:UMravioT,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM,
+        faam:8rovk6Ag ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:4YzWbco5,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw,
+        faam:TicDHwYM ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14404458/N> .
+

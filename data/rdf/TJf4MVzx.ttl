@@ -1,0 +1,79 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TJf4MVzx-Hav58UTPfVHr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:TJf4MVzx .
+
+faam:TJf4MVzx-LDjo5xbKFGat a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1895" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:TJf4MVzx .
+
+faam:TJf4MVzx-WP9M9ex5Fp9d a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:TJf4MVzx .
+
+faam:TJf4MVzx-m3tjWzqfBXAE a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:VF38KfkE ;
+    rdf:predicate <> ;
+    rdf:subject faam:TJf4MVzx .
+
+faam:TJf4MVzx a rdfs:Resource ;
+    rdfs:label "Missa Tu es Petrus : für 6stg. gemischten Chor" ;
+    <> faam:DDH7fEFM,
+        faam:LQND7DE7,
+        faam:VF38KfkE,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992789",
+        "49443467813556",
+        "BSB-991062854279707356" ;
+    bf:ShelfMark "4 Mus.pr. 2013.5258" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:2bLETYjG ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:TLaaNgbw,
+        faam:atGzytDR,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:NRsZG792,
+        faam:SRaiiKJr,
+        faam:atGzytDR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:Jz7WgRXa,
+        faam:WWYhpBVq,
+        faam:WiBZjkbR,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11510370/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11510370> .
+

@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TiHP2Aim",
+      "label": "Shrewsbury",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/52Wbu2Fo",
+      "label": "Charles Burney",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HjnRRmop",
+      "label": "Shrewsbury School",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2dtMESSn",
+      "label": "Kingdom of Great Britain",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TiHP2Aim",
+      "target": "https://nicholascornia89.github.io/faam/entity/2dtMESSn",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/52Wbu2Fo",
+      "target": "https://nicholascornia89.github.io/faam/entity/TiHP2Aim",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HjnRRmop",
+      "target": "https://nicholascornia89.github.io/faam/entity/TiHP2Aim",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/52Wbu2Fo",
+      "target": "https://nicholascornia89.github.io/faam/entity/HjnRRmop",
+      "property": "educated_at"
+    }
+  ]
+}

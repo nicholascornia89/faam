@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CxSjPRJx",
+      "label": "Toledo",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "label": "Spain",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/koZRWEgi",
+      "label": "Bernardino de Ribera",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CxSjPRJx",
+      "target": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/koZRWEgi",
+      "target": "https://nicholascornia89.github.io/faam/entity/CxSjPRJx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/koZRWEgi",
+      "target": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "property": "nationality"
+    }
+  ]
+}

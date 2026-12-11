@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QTnYsXCt a rdfs:Resource ;
+    rdfs:label "Ave Maria, IGP 116" ;
+    bf:PublisherNumber "16002734",
+        "43891956331307" ;
+    dc:creator faam:nHfR4BAi ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:ivLCrpn3,
+        faam:mK2saWSr ;
+    wdt:P7937 faam:7UGJWsQF,
+        faam:ik3NwdWW .
+

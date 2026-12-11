@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HoH6TbZs-83rx6mvKLp6g a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:HoH6TbZs .
+
+faam:HoH6TbZs-JZahizwZHiEC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:XC8Yynik ;
+    rdf:predicate <> ;
+    rdf:subject faam:HoH6TbZs .
+
+faam:HoH6TbZs-UUiCwDwSDjiz a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bNbLTVDn ;
+    rdf:predicate <> ;
+    rdf:subject faam:HoH6TbZs ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:HoH6TbZs a rdfs:Resource ;
+    rdfs:label "La Mascotte : opéra-comique en 3 actes" ;
+    <> faam:DDH7fEFM,
+        faam:XC8Yynik,
+        faam:bNbLTVDn ;
+    bf:PublisherNumber "15992541",
+        "30875874867817",
+        "KCA-030903711494" ;
+    bf:ShelfMark "UM-ZP-AUDRA-mascott-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:cvNtPTvq ;
+    ns1:handwritten_annotation faam:AB4X4hGP,
+        faam:UMravioT,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:3SXZtwXb ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14238797/N> .
+

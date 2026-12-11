@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7Em5kT8R-2Vu7gLcczUdU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1900" ;
+    rdf:object faam:GK7UXWTC ;
+    rdf:predicate <> ;
+    rdf:subject faam:7Em5kT8R ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:7Em5kT8R-DdRs9qogYwAe a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:2gUssDxo ;
+    rdf:predicate <> ;
+    rdf:subject faam:7Em5kT8R .
+
+faam:7Em5kT8R a rdfs:Resource ;
+    rdfs:label "Koninklijke Maatschappij van Dierkunde van Antwerpen. Symphonisch Concerten (1900)" ;
+    <> faam:2gUssDxo,
+        faam:GK7UXWTC ;
+    bf:PublisherNumber "10211957119103",
+        "16005793",
+        "KCA-030901108859_1900" ;
+    bf:ShelfMark "MM-PROG-DIER-antwerp-26" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:4tQBaATq,
+        faam:jSGDbTZp ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6835400> .
+

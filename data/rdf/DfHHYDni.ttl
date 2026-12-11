@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DfHHYDni a rdfs:Resource ;
+    rdfs:label "Anton Bernhard Fürstenau" ;
+    bf:PublisherNumber "15996071",
+        "22782030288283" ;
+    dc:description "German flautist and composer (1792-1852)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:AdNoqEfD ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1792-10-20" ;
+    schema:birthPlace faam:iS4kQz4H ;
+    schema:deathDate "1852-11-18" ;
+    schema:deathPlace faam:mRsCycJu ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:WN5PAeAx .
+

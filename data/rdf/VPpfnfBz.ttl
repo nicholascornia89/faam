@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VPpfnfBz a rdfs:Resource ;
+    rdfs:label "Nocturne No. 11 in G minor, Op. 37, No. 1" ;
+    bf:PublisherNumber "16004114",
+        "53530534384373" ;
+    dc:creator faam:8EpC6dQ6 ;
+    dc:description "composition by Chopin" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Nocturne no. 11 in G minor, op. 37 no. 1: Andante sostenuto",
+        "Nocturne, en sol mineur, pour piano",
+        "Nocturnes, piano, no. 11, op. 37, no. 1, G minor",
+        "Nocturnes, piano, op. 37. No. 1" ;
+    wdt:P5202 faam:ZBYUC5fa ;
+    wdt:P7937 faam:YsZjAKhZ .
+

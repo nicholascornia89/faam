@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dVN3Fd8Q-AGqhM56ey2jx a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:dVN3Fd8Q ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:dVN3Fd8Q-Qt9SojiEBceH a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:dVN3Fd8Q .
+
+faam:dVN3Fd8Q-aG4McdTuNaJp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NF3AmABy ;
+    rdf:predicate <> ;
+    rdf:subject faam:dVN3Fd8Q .
+
+faam:dVN3Fd8Q a rdfs:Resource ;
+    rdfs:label "Le Départ de la Fauvette" ;
+    <> faam:DDH7fEFM,
+        faam:NF3AmABy,
+        faam:VHEan89z ;
+    bf:PublisherNumber "16005360",
+        "69359463256207",
+        "ORP-20143703p1" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:handwritten_annotation faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

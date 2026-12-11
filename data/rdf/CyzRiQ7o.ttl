@@ -1,0 +1,72 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CyzRiQ7o-CSFpXhg53bah a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1842-02-27" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:CyzRiQ7o ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:CyzRiQ7o-FGX8o5pDHEGF a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:CyzRiQ7o ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:CyzRiQ7o-SHQdTtm7PNTh a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ZH9Tn89c ;
+    rdf:predicate <> ;
+    rdf:subject faam:CyzRiQ7o ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:CyzRiQ7o-TAKmmrNsHyAS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:CyzRiQ7o ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:CyzRiQ7o-aZHdoeSztzt5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:CyzRiQ7o .
+
+faam:CyzRiQ7o a rdfs:Resource ;
+    rdfs:label "Première Symphonie en Ut majeur : à Grand Orchestre : Oeuv: 21" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:TZfafBBe,
+        faam:X8CowJzi,
+        faam:ZH9Tn89c ;
+    bf:PublisherNumber "15992597",
+        "21469224553368",
+        "KCG-000333574" ;
+    bf:ShelfMark "II-78" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:he8wWDKh ;
+    ns1:editiorial_annotation faam:DT4vQExr,
+        faam:E4rhHet3,
+        faam:TK9UAG2p ;
+    ns1:handwritten_annotation faam:DT4vQExr,
+        faam:H9peVKU2,
+        faam:QGRAMUu8,
+        faam:TK9UAG2p,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000333574> .
+

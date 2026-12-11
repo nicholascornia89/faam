@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dxmNfHRR a rdfs:Resource ;
+    rdfs:label "Charles Delioux" ;
+    bf:PublisherNumber "16005250",
+        "70299511193882" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1825",
+        "1825-04-17" ;
+    schema:birthPlace faam:N7D2KQes ;
+    schema:deathDate "1915",
+        "1915-11-12" ;
+    schema:deathPlace faam:4vRY7nEc,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

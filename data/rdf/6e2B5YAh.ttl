@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6e2B5YAh a rdfs:Resource ;
+    rdfs:label "Alfred Cortot" ;
+    bf:PublisherNumber "16005616",
+        "9054357731289" ;
+    dc:description "Franco-Swiss pianist and conductor" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alfred Denis Cortot" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:XF6TrxfY,
+        faam:nCumdXnU ;
+    ns1:role faam:6UPEJgTQ,
+        faam:YvQmwaaW ;
+    schema:birthDate "1877-09-26" ;
+    schema:birthPlace faam:FXfyoxgj ;
+    schema:deathDate "1962-06-15" ;
+    schema:deathPlace faam:GSD2sZS2 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

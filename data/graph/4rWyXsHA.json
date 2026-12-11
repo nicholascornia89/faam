@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4rWyXsHA",
+      "label": "spiritual director",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HDAdaUKe",
+      "label": "Franciscus Verhelst",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9UrXcvts",
+      "label": "Bernardus Nachtergaele",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HDAdaUKe",
+      "target": "https://nicholascornia89.github.io/faam/entity/4rWyXsHA",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9UrXcvts",
+      "target": "https://nicholascornia89.github.io/faam/entity/4rWyXsHA",
+      "property": "occupation"
+    }
+  ]
+}

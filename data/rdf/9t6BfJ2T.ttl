@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9t6BfJ2T a rdfs:Resource ;
+    rdfs:label "bassoon" ;
+    bf:PublisherNumber "15401613491188",
+        "15990824" ;
+    dc:description "woodwind instrument" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "fagot" ;
+    wdt:P279 faam:YiTagG2p,
+        faam:hBUT5Cbq,
+        faam:kXMFGbS8 ;
+    wdt:P31 faam:BnwWc34X .
+

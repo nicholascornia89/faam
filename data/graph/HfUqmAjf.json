@@ -1,0 +1,110 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "label": "vibrato",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TMrEQMjJ",
+      "label": "Récit et arioso: chanté par madame Huyghe-Bosman et intercalé dans l'opéra Quentin Durward",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "label": "performer",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hxytZTf6",
+      "label": "Sinfonietta, op. 48",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4AMPVsN8",
+      "label": "timbre",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "label": "musical notation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2kxvrpzm",
+      "label": "pitch",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6m3ZbnrF",
+      "label": "musical technique",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/U7Xvn7RZ",
+      "label": "Ecole chantante, 25 vocalises mélodiques élémentaires pour la medium de la voix d'après des fragments célèbres de Beethoven, Bellini, Dalayrac, Donizetti, Grétry, Haas, Haydn, Hummel, Méhul, Mozart, Reissiger, Rossini, Spohr, Weber, Zumsteg",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "target": "https://nicholascornia89.github.io/faam/entity/6m3ZbnrF",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "target": "https://nicholascornia89.github.io/faam/entity/6m3ZbnrF",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "target": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "target": "https://nicholascornia89.github.io/faam/entity/4AMPVsN8",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "target": "https://nicholascornia89.github.io/faam/entity/2kxvrpzm",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TMrEQMjJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "property": "editorial_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hxytZTf6",
+      "target": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/U7Xvn7RZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/HfUqmAjf",
+      "property": "editorial_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hxytZTf6",
+      "target": "https://nicholascornia89.github.io/faam/entity/oMERLdSN",
+      "property": "contributor"
+    }
+  ]
+}

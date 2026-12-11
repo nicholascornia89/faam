@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Lvp6G9Z3 a rdfs:Resource ;
+    rdfs:label "Joseph Hollman" ;
+    bf:PublisherNumber "16002409",
+        "36999292810261" ;
+    dc:description "French-Dutch composer and cellist (1852–1926)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Joseph Corneille Hubert Hollman" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei,
+        faam:mNynReve ;
+    wdt:P737 faam:2yWyDYJy ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1852-10-26" ;
+    schema:birthPlace faam:hoMFZs5A ;
+    schema:deathDate "1926-12-31" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7 ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:UjV2U7Sh .
+

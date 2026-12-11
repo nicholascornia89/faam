@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BQe6uNXU",
+      "label": "jazz musician",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JaKU2RAe",
+      "label": "Darius Milhaud",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/D6jgxFyi",
+      "label": "Dmitri Shostakovich",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JaKU2RAe",
+      "target": "https://nicholascornia89.github.io/faam/entity/BQe6uNXU",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D6jgxFyi",
+      "target": "https://nicholascornia89.github.io/faam/entity/BQe6uNXU",
+      "property": "occupation"
+    }
+  ]
+}

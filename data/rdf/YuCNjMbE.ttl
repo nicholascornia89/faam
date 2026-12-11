@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YuCNjMbE a rdfs:Resource ;
+    rdfs:label "Georges Marty" ;
+    bf:PublisherNumber "16005325",
+        "60402279302616" ;
+    dc:description "French composer and conductor (1860–1908)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1860-05-16" ;
+    schema:birthPlace faam:NgC5aAC5 ;
+    schema:deathDate "1908-10-11" ;
+    schema:deathPlace faam:D4xdfGtX ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:FicTBGBH,
+        faam:TDF2knmi,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

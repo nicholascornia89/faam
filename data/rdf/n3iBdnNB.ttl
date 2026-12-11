@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:n3iBdnNB a rdfs:Resource ;
+    rdfs:label "Paul Gilson" ;
+    bf:PublisherNumber "15996276",
+        "86073955459890" ;
+    dc:description "Belgian composer (1865–1942)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei,
+        faam:SGA8i9nK ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    schema:birthDate "1865-06-15" ;
+    schema:birthPlace faam:4g8XzGFP ;
+    schema:deathDate "1942-04-03" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:bX2aWAhB ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LQmZ58bx-PQc2wPPf7hBu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:j4DJfCC2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:LQmZ58bx .
+
+faam:LQmZ58bx-Sq29NJ4AAzFV a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:LQmZ58bx ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LQmZ58bx a rdfs:Resource ;
+    rdfs:label "Traité de l'expression musicale : accents, nuances et mouvements dans la musique vocale et instrumentale / par Mathis Lussy..." ;
+    <> faam:cy2NFhfp,
+        faam:j4DJfCC2 ;
+    bf:PublisherNumber "16005717",
+        "35968877288442",
+        "BNF-308477215" ;
+    bf:ShelfMark "V-15940" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:RnvRZsHk ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k64292288/manifest.json> ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb308477215> .
+

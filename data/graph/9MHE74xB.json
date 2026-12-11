@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9MHE74xB",
+      "label": "Musikverein für Steiermark",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AQUfsFjr",
+      "label": "Wilhelm Mayer",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PYaeFADo",
+      "label": "Austrian Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "label": "Austria",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WXHANYCp",
+      "label": "Cisleithania",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9MHE74xB",
+      "target": "https://nicholascornia89.github.io/faam/entity/PYaeFADo",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9MHE74xB",
+      "target": "https://nicholascornia89.github.io/faam/entity/WXHANYCp",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9MHE74xB",
+      "target": "https://nicholascornia89.github.io/faam/entity/KWjNoJvm",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AQUfsFjr",
+      "target": "https://nicholascornia89.github.io/faam/entity/9MHE74xB",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AQUfsFjr",
+      "target": "https://nicholascornia89.github.io/faam/entity/PYaeFADo",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AQUfsFjr",
+      "target": "https://nicholascornia89.github.io/faam/entity/WXHANYCp",
+      "property": "nationality"
+    }
+  ]
+}

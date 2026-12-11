@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gMpSya7p a rdfs:Resource ;
+    rdfs:label "Alexandre-Étienne Choron" ;
+    bf:PublisherNumber "15996127",
+        "74965678707625" ;
+    dc:description "French musician (1771-1834)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alexandre-Etienne Choron" ;
+    wdt:P108 faam:ds7atesc,
+        faam:gR7Q7sDz ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8kyke5SK ;
+    schema:birthDate "1771-10-21" ;
+    schema:birthPlace faam:aP4sN24C ;
+    schema:deathDate "1834-06-29" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:bSHypyYG ;
+    schema:nationality faam:BJqUa5Kf .
+

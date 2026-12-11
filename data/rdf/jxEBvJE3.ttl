@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jxEBvJE3 a rdfs:Resource ;
+    rdfs:label "Jean Absil" ;
+    bf:PublisherNumber "15996290",
+        "82010130363757" ;
+    dc:description "Belgian composer, organist, and professor (1893-1974)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1893-10-23" ;
+    schema:birthPlace faam:E2LkCZm2 ;
+    schema:deathDate "1974-02-02" ;
+    schema:deathPlace faam:NWerpCFb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:KgyiaBt3 .
+

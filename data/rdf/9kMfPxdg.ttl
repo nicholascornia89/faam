@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9kMfPxdg a rdfs:Resource ;
+    rdfs:label "Louis Spohr" ;
+    bf:PublisherNumber "15136560024461",
+        "15995959" ;
+    dc:description "German composer, violinist and conductor" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ludwig Spohr" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:HJeQijVf,
+        faam:dEs5J8i5 ;
+    schema:birthDate "1784-04-05" ;
+    schema:birthPlace faam:KBtiJzBc ;
+    schema:deathDate "1859-10-22" ;
+    schema:deathPlace faam:322brsk4 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:bX2aWAhB ;
+    schema:nationality faam:Cvc2GLdL .
+

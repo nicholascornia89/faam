@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BzbQFiqV-YYH8rBZqpKp9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2LiJbewP ;
+    rdf:predicate <> ;
+    rdf:subject faam:BzbQFiqV .
+
+faam:BzbQFiqV-oKxiwfFaSfRJ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1852" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:BzbQFiqV ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:BzbQFiqV a rdfs:Resource ;
+    rdfs:label "Sieben Stücke für Violoncell und Pianoforte" ;
+    <> faam:2LiJbewP,
+        faam:LQND7DE7 ;
+    bf:PublisherNumber "16004320",
+        "19534769094759",
+        "BSB-991061416389707356" ;
+    bf:ShelfMark "4 Mus.pr. 2014.739" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:c27D9G2f ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:QGRAMUu8,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:GqVyixZo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11179697/manifest> ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11179697> .
+

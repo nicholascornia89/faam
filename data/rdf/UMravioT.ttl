@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UMravioT a rdfs:Resource ;
+    rdfs:label "alternative lyrics" ;
+    bf:PublisherNumber "15992179",
+        "51508196094103" ;
+    ns1:musical_parameter faam:4AMPVsN8 ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:eBGrzZAP,
+        faam:oMERLdSN ;
+    wdt:P279 faam:hJoKsjEm .
+

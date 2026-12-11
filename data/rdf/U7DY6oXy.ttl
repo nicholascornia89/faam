@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:U7DY6oXy a rdfs:Resource ;
+    rdfs:label "Orpheus Institute" ;
+    bf:PublisherNumber "15992247",
+        "51005753240605" ;
+    dc:description "centre for artistic research in music located in Ghent, Belgium" ;
+    dcterms:rightsHolder "© Orpheus Institute" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "ORCiM",
+        "Orpheus Instituut",
+        "Orpheus Research Centre in Music" ;
+    wdt:P131 faam:AYShtw7v ;
+    wdt:P17 faam:KgyiaBt3 ;
+    wdt:P1813 "ORP" ;
+    wdt:P856 <https://orpheusinstituut.be/>,
+        <https://www.cageweb.be/pages/nl/ORPH> .
+

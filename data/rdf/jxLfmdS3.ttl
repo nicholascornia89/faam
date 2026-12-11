@@ -1,0 +1,68 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jxLfmdS3-Bk9zq9sGExbP a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:jxLfmdS3 ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:jxLfmdS3-EK6Sr5Z4BpQG a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1913" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:jxLfmdS3 ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:jxLfmdS3-ay5nqyFCZdvH a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:jxLfmdS3 .
+
+faam:jxLfmdS3-eGzmKwxMWrAG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1913" ;
+    rdf:object faam:7P9nLMH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:jxLfmdS3 .
+
+faam:jxLfmdS3 a rdfs:Resource ;
+    rdfs:label "Acht responsoria van de Getijden ter eere van het Heilig Sacrament. Huit répons de l'office due T.S. Sacrement." ;
+    <> faam:73rx6srk,
+        faam:7P9nLMH8,
+        faam:CGy68nTi,
+        faam:X3yMqYb6 ;
+    bf:Note "Supplément à la Musica Sacra 1913-1914 No. 8b." ;
+    bf:PublisherNumber "16005701",
+        "82014034479805",
+        "DPF-202502050" ;
+    bf:ShelfMark "ms-1913-08" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BRFWyvXx,
+        faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

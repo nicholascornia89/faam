@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4uwwdzVR-9G6ZE5jdod6F a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:mqMVaHkf ;
+    rdf:predicate <> ;
+    rdf:subject faam:4uwwdzVR .
+
+faam:4uwwdzVR-MjumHVpRTTKU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1873" ;
+    rdf:object faam:UeTdWiXH ;
+    rdf:predicate <> ;
+    rdf:subject faam:4uwwdzVR ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:4uwwdzVR-Z9XkFaezcYvh a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:4uwwdzVR .
+
+faam:4uwwdzVR a rdfs:Resource ;
+    rdfs:label "Drei Psalmlieder: für gem. 4stg. Chor zu Tonstücken von Johann Sebastian Bach gedichtet u. d. Chorgesang dargeboten" ;
+    <> faam:GecAsFfL,
+        faam:UeTdWiXH,
+        faam:mqMVaHkf ;
+    bf:Note "Choral compositions inspired by J.S. Bach's keyboard music." ;
+    bf:PublisherNumber "16005729",
+        "5691369608420",
+        "BSB-991076922529707356" ;
+    bf:ShelfMark "4 Mus.pr. 2464#Beibd.1" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:editiorial_annotation faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Rn2iLGJr,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11144414/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11144414> .
+

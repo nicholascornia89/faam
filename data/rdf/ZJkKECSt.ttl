@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZJkKECSt a rdfs:Resource ;
+    rdfs:label "Ernst Pepping" ;
+    bf:PublisherNumber "15996121",
+        "61176018219602" ;
+    dc:description "German composer (1901–1981)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:KCuuJYaL ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:KCuuJYaL ;
+    schema:birthDate "1901-09-12" ;
+    schema:birthPlace faam:cveTsJSK ;
+    schema:deathDate "1981-02-01" ;
+    schema:deathPlace faam:jHKpj3cK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:XWcaJQty ;
+    schema:nationality faam:CTNhzr7a .
+

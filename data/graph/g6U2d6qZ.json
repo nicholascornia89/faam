@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/g6U2d6qZ",
+      "label": "musical parameter",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/48ukXYmB",
+      "label": "articulation",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HKyA3Qzz",
+      "label": "dynamic",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/48ukXYmB",
+      "target": "https://nicholascornia89.github.io/faam/entity/g6U2d6qZ",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HKyA3Qzz",
+      "target": "https://nicholascornia89.github.io/faam/entity/g6U2d6qZ",
+      "property": "subclass_of"
+    }
+  ]
+}

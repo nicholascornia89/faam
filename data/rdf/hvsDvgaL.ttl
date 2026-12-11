@@ -1,0 +1,72 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hvsDvgaL-6BFqU5HPD8Wy a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:W8EfwtH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:hvsDvgaL ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:hvsDvgaL-QiheqrvBTk6R a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:mGE5sZ7a ;
+    rdf:predicate <> ;
+    rdf:subject faam:hvsDvgaL .
+
+faam:hvsDvgaL-cc423GLCNJNA a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1884-06" ;
+    rdf:object faam:QEgbnuJC ;
+    rdf:predicate <> ;
+    rdf:subject faam:hvsDvgaL ;
+    wdt:P131 faam:PNeLQZnK .
+
+faam:hvsDvgaL-khZHCnuiFEV5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:hvsDvgaL .
+
+faam:hvsDvgaL a rdfs:Resource ;
+    rdfs:label "Joh. Seb. Bach's Clavierwerke. Sechster Band, Das wohltemperirte Klavier : zweiter Teil (1744)" ;
+    <> faam:GecAsFfL,
+        faam:QEgbnuJC,
+        faam:W8EfwtH8,
+        faam:mGE5sZ7a ;
+    bf:PublisherNumber "16004263",
+        "78054026273619",
+        "BSB-991075149939707356" ;
+    bf:ShelfMark "4 Mus.pr. 2017.7882" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:EqtAuzbH,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11511719/manifest> ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11511719> .
+

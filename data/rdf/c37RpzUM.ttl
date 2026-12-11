@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:c37RpzUM a rdfs:Resource ;
+    rdfs:label "Paris Medical Faculty" ;
+    bf:PublisherNumber "66504071166442" ;
+    dc:description "French medical school (1808–1970)" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Faculty of Medicine at Paris",
+        "Faculty of Medicine at the University of Paris",
+        "Faculty of Medicine in Paris",
+        "Faculty of Medicine of Paris",
+        "Paris Faculty of Medicine",
+        "University of Paris Faculty of Medicine" ;
+    wdt:P17 faam:BJqUa5Kf .
+

@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VF38KfkE a rdfs:Resource ;
+    rdfs:label "Jakob Quadflieg" ;
+    bf:PublisherNumber "15996249",
+        "53228754429411" ;
+    dc:description "German composer and musicologist" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1854-08-27" ;
+    schema:birthPlace faam:UM2PMNQA ;
+    schema:deathDate "1915-02-23" ;
+    schema:deathPlace faam:Hxo3K2XM ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp .
+

@@ -1,0 +1,72 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hm7SbQfi-2jsNRcEVJL2w a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:hm7SbQfi .
+
+faam:hm7SbQfi-CW3eTZCBFLGr a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:hm7SbQfi ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:hm7SbQfi-Q4pBqRsUTGjj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:hm7SbQfi ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:hm7SbQfi-ZzpWyCjDJy4w a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:jm4QpjVW ;
+    rdf:predicate <> ;
+    rdf:subject faam:hm7SbQfi .
+
+faam:hm7SbQfi a rdfs:Resource ;
+    rdfs:label "Die Kunst der Fuge = The art of fugue = L' art de la fugue" ;
+    <> faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:QE9UrJXo,
+        faam:jm4QpjVW ;
+    bf:Note "Extract of pages with handwritten annotations." ;
+    bf:PublisherNumber "15992666",
+        "77719017455539",
+        "KCA-030901352994" ;
+    bf:ShelfMark "UM-TP-BACH-kunstde-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:iCcNcTob ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:4Vi2FEPi,
+        faam:GpNEm7nw,
+        faam:Jx8FMpyt,
+        faam:LQE77nqs,
+        faam:NRsZG792,
+        faam:aAsRZoVk,
+        faam:cbi3YyeP,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7076219/N> .
+

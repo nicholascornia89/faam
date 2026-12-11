@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SucFma9H a rdfs:Resource ;
+    rdfs:label "Wie schön leuchtet der Morgenstern, BWV 1" ;
+    bf:PublisherNumber "16004342",
+        "48687261471963" ;
+    dc:creator faam:GecAsFfL ;
+    dc:description "church cantata by Johann Sebastian Bach" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "BWV 1" ;
+    wdt:P144 faam:SBQkym6x ;
+    wdt:P5202 faam:T4UPmCxj ;
+    wdt:P7937 faam:QELJUJBf .
+

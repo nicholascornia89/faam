@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2DP7oN7d a rdfs:Resource ;
+    rdfs:label "James Turle" ;
+    bf:PublisherNumber "15995804",
+        "389957631926" ;
+    dc:description "English organist and composer (1802-1882)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jacopo Turle" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:etpm3cmE ;
+    schema:birthDate "1802-03-05" ;
+    schema:birthPlace faam:3LmRDTEb ;
+    schema:deathDate "1882-06-28" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:6zGBQwwr .
+

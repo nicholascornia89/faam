@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3K9Z8zbC-Fca8fom7EyYA a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:3K9Z8zbC .
+
+faam:3K9Z8zbC-YSq4JzVubAPg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Gj3w6SyS ;
+    rdf:predicate <> ;
+    rdf:subject faam:3K9Z8zbC .
+
+faam:3K9Z8zbC-eNR3sWXwbqwH a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905" ;
+    rdf:object faam:8Qa3rC7h ;
+    rdf:predicate <> ;
+    rdf:subject faam:3K9Z8zbC ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3K9Z8zbC a rdfs:Resource ;
+    rdfs:label "Sonatine : pour le piano" ;
+    <> faam:2yHpmJQV,
+        faam:8Qa3rC7h,
+        faam:Gj3w6SyS ;
+    bf:PublisherNumber "15992712",
+        "2542477471849",
+        "KCA-030902737540" ;
+    bf:ShelfMark "MM-TP-RAVEL-sona-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:gfgoqvNa ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:handwritten_annotation faam:EqtAuzbH,
+        faam:K4TocMAK,
+        faam:TLaaNgbw,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12966661/N> .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mgfnr38k a rdfs:Resource ;
+    rdfs:label "Pietro Locatelli" ;
+    bf:PublisherNumber "15995843",
+        "85386593165811" ;
+    dc:description "Italian Baroque composer and violinist (1695-1764)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Pietro Antonio Locatelli" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:QyGsVBr2 ;
+    schema:birthDate "1695-09-03" ;
+    schema:birthPlace faam:gjVYGcEQ ;
+    schema:deathDate "1764-03-30" ;
+    schema:deathPlace faam:d5Z68PVs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:eYiHyUu4,
+        faam:foBZk7ps .
+

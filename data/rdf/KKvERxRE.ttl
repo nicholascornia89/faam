@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KKvERxRE a rdfs:Resource ;
+    rdfs:label "François Bernier" ;
+    bf:PublisherNumber "15996001",
+        "33847716082698" ;
+    dc:description "French physician and traveller" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bernier" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:C9KemtRC,
+        faam:ScTqqnFr,
+        faam:mu52kCuH ;
+    wdt:P737 faam:7PzeiwdV ;
+    schema:birthDate "1620-09-25" ;
+    schema:birthPlace faam:CpkRues3 ;
+    schema:deathDate "1688-09-22" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:6pfzESag,
+        faam:N2xR7adJ,
+        faam:TBYigQyt,
+        faam:YrCfZ8vh,
+        faam:oNLtVNzY ;
+    schema:nationality faam:SGUpZ6gd .
+

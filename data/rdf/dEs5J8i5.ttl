@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dEs5J8i5 a rdfs:Resource ;
+    rdfs:label "Charles Louis Maucourt" ;
+    bf:PublisherNumber "68862487192404" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles-Louis Maucourt" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:nJLefSrw ;
+    schema:birthDate "1760" ;
+    schema:birthPlace faam:KBtiJzBc ;
+    schema:deathDate "1825" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:QJhBdvTq .
+

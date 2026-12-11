@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a6WmY75X a rdfs:Resource ;
+    rdfs:label "Friedrich Whistling" ;
+    bf:PublisherNumber "16004339",
+        "62711212429046" ;
+    dc:description "German music publisher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Friedrich Wilhelm Whistling" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1809-09-28" ;
+    schema:birthPlace faam:WeaEEeU5 ;
+    schema:deathDate "1861-11-03" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w .
+

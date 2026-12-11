@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5KHPgpw3 a rdfs:Resource ;
+    rdfs:label "Nikolai Zverev" ;
+    bf:PublisherNumber "6456986329498" ;
+    dc:description "Russian classical pianist (1833–1893)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nikolai Sergeyevich Zverev",
+        "Nikolai Sverev",
+        "Nikolai Zveref",
+        "Николай Серге́евич Зверев" ;
+    wdt:P108 faam:GjurMHUq ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:HH9kTkMi,
+        faam:mKcoWQVS ;
+    wdt:P737 faam:Vovo9g7W,
+        faam:fY3iiCZh ;
+    schema:birthDate "1833-03-13" ;
+    schema:birthPlace faam:3A39Uk3S ;
+    schema:deathDate "1893-10-12" ;
+    schema:deathPlace faam:diUttN86 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:838aaUAe,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:bX2aWAhB ;
+    schema:nationality faam:DEbEnXwM .
+

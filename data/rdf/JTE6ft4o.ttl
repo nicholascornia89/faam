@@ -1,0 +1,14 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JTE6ft4o a rdfs:Resource ;
+    rdfs:label "Kent" ;
+    bf:PublisherNumber "32143040615751" ;
+    dc:description "non-metropolitan county in South East England, UK (doesn't include Medway)" ;
+    dcterms:type "Location" ;
+    wdt:P17 faam:KmPGztnu .
+

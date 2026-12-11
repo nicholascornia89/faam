@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dnmx8o3j a rdfs:Resource ;
+    rdfs:label "Nikolay Sokolov" ;
+    bf:PublisherNumber "69956899980677" ;
+    dc:description "Russian composer (1859–1922)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nikolay Alexandrovich Sokolov" ;
+    wdt:P108 faam:VwZmF2Uv ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1859-03-14" ;
+    schema:birthPlace faam:ZpwbPoZj ;
+    schema:deathDate "1922-03-27" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:XWcaJQty ;
+    schema:nationality faam:DEbEnXwM,
+        faam:WGfsorKE .
+

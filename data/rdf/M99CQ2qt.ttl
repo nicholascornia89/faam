@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:M99CQ2qt a rdfs:Resource ;
+    rdfs:label "Heinrich Dorn" ;
+    bf:PublisherNumber "37387448982794" ;
+    dc:description "German composer and conductor (1804–1892)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Heinrich Ludwig Egmont Dorn" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:BYQnQdSz ;
+    schema:birthDate "1804",
+        "1804-11-14" ;
+    schema:birthPlace faam:karjSL3s ;
+    schema:deathDate "1892",
+        "1892-01-10" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:3Kncf32R,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:TDF2knmi ;
+    schema:nationality faam:WN5PAeAx .
+

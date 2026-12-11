@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vi4x7qtG-9FDku6gemxGN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Kwixsiao ;
+    rdf:predicate <> ;
+    rdf:subject faam:Vi4x7qtG .
+
+faam:Vi4x7qtG a rdfs:Resource ;
+    rdfs:label "Dominus conserveteum : à 4 voix" ;
+    <> faam:Kwixsiao ;
+    bf:PublisherNumber "15992297",
+        "54155864695871",
+        "KCA-030904383624" ;
+    bf:ShelfMark "MM-MS-VANDENA-dominus-9" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:UMravioT,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15167741/N> .
+

@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iYUT7hh5-YeNVLdWeHB72 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:XqwGf95J ;
+    rdf:predicate <> ;
+    rdf:subject faam:iYUT7hh5 .
+
+faam:iYUT7hh5 a rdfs:Resource ;
+    rdfs:label "Le Concert dans le fauillage Bluette - Op. 33" ;
+    <> faam:XqwGf95J ;
+    bf:PublisherNumber "16005378",
+        "79240702093599",
+        "ORP-20143703p19" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:6wpp746x ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

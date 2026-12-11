@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PHbbmGmn a rdfs:Resource ;
+    rdfs:label "Giacobbe Cervetto" ;
+    bf:PublisherNumber "15995810",
+        "41587506262982" ;
+    dc:description "Italian composer active in England" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giacobbe, detto Cervetto Basevi" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1682-01-01" ;
+    schema:birthPlace faam:fj46nffV ;
+    schema:deathDate "1783-01-14" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

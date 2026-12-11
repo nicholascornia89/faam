@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RXvJWGT4 a rdfs:Resource ;
+    rdfs:label "Récréations musicales, Op.65" ;
+    bf:PublisherNumber "16004002",
+        "45988701428957" ;
+    dc:creator faam:Xt8m8K6L ;
+    dcterms:type "MusicComposition" ;
+    wdt:P7937 faam:PJUnFxn4,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB .
+

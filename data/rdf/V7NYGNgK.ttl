@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:V7NYGNgK-JoEhWAqKejoF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:V7NYGNgK ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:V7NYGNgK-emscec6jdxvG a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1908-09-05" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:V7NYGNgK ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:V7NYGNgK-hMXLYMkPYFJr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NvwK4Zvy ;
+    rdf:predicate <> ;
+    rdf:subject faam:V7NYGNgK .
+
+faam:V7NYGNgK a rdfs:Resource ;
+    rdfs:label "Pavane des Fées" ;
+    <> faam:9JZUardt,
+        faam:NvwK4Zvy ;
+    bf:Note "L'Illustration, N." ;
+    bf:PublisherNumber "16005593",
+        "52966067733491",
+        "ORP-20143988p90" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:PNUCXvjA,
+        faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

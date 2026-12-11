@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ffw6asHK-PFEih23tYjen a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:PNsdjaKx ;
+    rdf:predicate <> ;
+    rdf:subject faam:ffw6asHK ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:ffw6asHK-gc5b6CjmeDZX a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Xt8m8K6L ;
+    rdf:predicate <> ;
+    rdf:subject faam:ffw6asHK .
+
+faam:ffw6asHK a rdfs:Resource ;
+    rdfs:label "Récréations musicales : collection d'airs variés et fantaisies pour la flûte sur des thêmes choisis parmi les plus beaux airs nationaux et les motifs favoris des compositeurs célèbres" ;
+    <> faam:PNsdjaKx,
+        faam:Xt8m8K6L ;
+    bf:PublisherNumber "16004003",
+        "73632113785628",
+        "KCG-000370144" ;
+    bf:ShelfMark "A1461 (bis2), A1461 (12)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:RXvJWGT4 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:LBfWd2va,
+        faam:QfLRrJ2B,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:hJoKsjEm,
+        faam:j3tnVzW5,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:PJUnFxn4,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000370144> .
+

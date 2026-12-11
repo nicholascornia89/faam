@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NmguLNJU a rdfs:Resource ;
+    rdfs:label "Hans Georg Nägeli" ;
+    bf:PublisherNumber "15996141",
+        "40596103149176" ;
+    dc:description "Swiss composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Hans Georg Naegeli" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1773-05-26" ;
+    schema:birthPlace faam:iQ2xoFYP ;
+    schema:deathDate "1836-12-26" ;
+    schema:deathPlace faam:MJgZj7MG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp ;
+    schema:nationality faam:oHTSDFRc .
+

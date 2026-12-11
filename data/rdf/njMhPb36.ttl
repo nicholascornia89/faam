@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:njMhPb36 a rdfs:Resource ;
+    rdfs:label "Violin Concerto in E-flat major, RV 252" ;
+    bf:PublisherNumber "16005764",
+        "87433491867154" ;
+    dc:creator faam:GSqAPxLN ;
+    dc:description "violin concerto composed by Antonio Vivaldi" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Violin concerto in E-flat major (RV 252)",
+        "Violin concerto in E♭ major (RV 252)" ;
+    wdt:P5202 faam:n2KyzS34 ;
+    wdt:P7937 faam:TRs5bffo .
+

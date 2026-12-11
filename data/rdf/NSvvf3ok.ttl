@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NSvvf3ok-AbbqDCCUAo55 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:NSvvf3ok .
+
+faam:NSvvf3ok-DEvFZriqWL9M a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:RatUUATc ;
+    rdf:predicate <> ;
+    rdf:subject faam:NSvvf3ok .
+
+faam:NSvvf3ok-WwnxsARqja24 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:NSvvf3ok .
+
+faam:NSvvf3ok-ZBn3Nm39cSca a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:W8EfwtH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:NSvvf3ok ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:NSvvf3ok a rdfs:Resource ;
+    rdfs:label "The ornamentations in Joh. Seb. Bach's pianoforte-works : studies and elucidations" ;
+    <> faam:2yHpmJQV,
+        faam:GecAsFfL,
+        faam:RatUUATc,
+        faam:W8EfwtH8 ;
+    bf:PublisherNumber "15992702",
+        "39952908354849",
+        "KCA-030902664280" ;
+    bf:ShelfMark "MM-ES-EHRLI-ornamen-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Kh6vL8eh,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13164807/N> .
+

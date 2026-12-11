@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "label": "Faculty of Physics and Mathematics of Moscow Imperial University",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "label": "Russian Socialist Federative Soviet Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "label": "Russian Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "label": "Soviet Union",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7FTvdvo6",
+      "label": "Karl Davydov",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gtpMWPv9",
+      "label": "Russian Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "target": "https://nicholascornia89.github.io/faam/entity/gtpMWPv9",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "target": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "target": "https://nicholascornia89.github.io/faam/entity/c4DdDGWx",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7FTvdvo6",
+      "target": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7FTvdvo6",
+      "target": "https://nicholascornia89.github.io/faam/entity/DEbEnXwM",
+      "property": "nationality"
+    }
+  ]
+}

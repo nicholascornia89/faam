@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:M7uHYazb-3zmXhNxh5uhd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bkF58EUQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:M7uHYazb .
+
+faam:M7uHYazb-GSKZKPAPuo8J a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:n2KyzS34 ;
+    rdf:predicate <> ;
+    rdf:subject faam:M7uHYazb .
+
+faam:M7uHYazb-GfbhPqJaLuWL a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:n2KyzS34 ;
+    rdf:predicate <> ;
+    rdf:subject faam:M7uHYazb .
+
+faam:M7uHYazb a rdfs:Resource ;
+    rdfs:label "Galuppi-Tempo di Minuetto | N.o 26 (N.o19 del ms Catalogo)" ;
+    <> faam:bkF58EUQ,
+        faam:n2KyzS34 ;
+    bf:PublisherNumber "15992728",
+        "37345384904817",
+        "CBM-TORRMsA100" ;
+    bf:ShelfMark "TORR. Ms.A.100" ;
+    bf:heldBy faam:FqJJaJb7 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:MYAXux6m,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:hJoKsjEm,
+        faam:j3tnVzW5 ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://polovea.sebina.it/SebinaOpac/resource/galuppitempo-di-minuetto-no-26-no19-del-ms-catalogo/VEA01143337?locale=eng> .
+

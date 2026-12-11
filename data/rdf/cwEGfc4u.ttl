@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cwEGfc4u-CeRa8cvKdr7u a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:n9XVoQC2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:cwEGfc4u .
+
+faam:cwEGfc4u-JniMTfZbyPUQ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1843" ;
+    rdf:object faam:biAt5GhS ;
+    rdf:predicate <> ;
+    rdf:subject faam:cwEGfc4u ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:cwEGfc4u a rdfs:Resource ;
+    rdfs:label "Cours de chant ou méthode progressive et complète divisée en 2 parties, 1ère partie" ;
+    <> faam:biAt5GhS,
+        faam:n9XVoQC2 ;
+    bf:PublisherNumber "16004107",
+        "68291601524229",
+        "BNF-43203582h" ;
+    bf:ShelfMark "VM8 A-183" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:DawBtzdU,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UMravioT,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9745575m/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43203582h> .
+

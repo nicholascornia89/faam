@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mfkD2Sjv-55SbywRLYkct a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:MjskrVov ;
+    rdf:predicate <> ;
+    rdf:subject faam:mfkD2Sjv .
+
+faam:mfkD2Sjv-cuVyxZKH6y58 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:QwGYdnmk ;
+    rdf:predicate <> ;
+    rdf:subject faam:mfkD2Sjv .
+
+faam:mfkD2Sjv a rdfs:Resource ;
+    rdfs:label "Symphony No. 5, IV: Adagietto" ;
+    <> faam:MjskrVov,
+        faam:QwGYdnmk ;
+    bf:PublisherNumber "16003971",
+        "85354948018282",
+        "WML-768565" ;
+    bf:ShelfMark "uu_mckay_asc" ;
+    bf:heldBy faam:Wdj3hQU8 ;
+    bf:instanceOf faam:fctvbD6Q ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://collections.lib.utah.edu/ark:/87278/s6cc3x4t> .
+

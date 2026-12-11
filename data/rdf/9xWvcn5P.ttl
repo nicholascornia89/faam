@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9xWvcn5P a rdfs:Resource ;
+    rdfs:label "Mary Stuart, Queen of Scots" ;
+    bf:PublisherNumber "15553693333155",
+        "16004279" ;
+    dc:description "Queen of Scotland from 1542 to 1567 (1542–1587)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alys Stuart",
+        "Mary",
+        "Mary Stewart",
+        "Mary Stewart, Queen of Scots",
+        "Mary Stuart",
+        "Mary, Queen of Scotland",
+        "Mary, Queen of Scots",
+        "Queen Mary",
+        "Queen of Scots Mary" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:fnwvXE54 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1542-12-08" ;
+    schema:birthPlace faam:NgZwrdXu ;
+    schema:deathDate "1587-02-08" ;
+    schema:deathPlace faam:7dEVzDRc,
+        faam:TVjiPeUB ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:7gohDEi3,
+        faam:J7Jn2tJp,
+        faam:Lk3r3s4L,
+        faam:QpFirYM2,
+        faam:VXdETnhb ;
+    schema:nationality faam:GWi2pxMk,
+        faam:KmPGztnu .
+

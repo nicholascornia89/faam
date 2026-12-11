@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:i6yQPw7F a rdfs:Resource ;
+    rdfs:label "Pieter Benoit" ;
+    bf:PublisherNumber "78366414873421" ;
+    dc:description "Belgian priest and teacher (1820-1892)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:aPSw7Qx2,
+        faam:norpC5Ht ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:9U8LuxuX,
+        faam:neFktRRX ;
+    schema:birthDate "1820-11-02" ;
+    schema:birthPlace faam:6RbAjWFC ;
+    schema:deathDate "1892-09-05" ;
+    schema:deathPlace faam:frVKueVr ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4J5zywfh,
+        faam:Db7aL4Bi,
+        faam:RgNFJ8gc,
+        faam:Tiv96JGs,
+        faam:TpKbLAmY,
+        faam:XGtUx9Ce,
+        faam:bhHSJjYc,
+        faam:eUa7qYMN ;
+    schema:nationality faam:KgyiaBt3 .
+

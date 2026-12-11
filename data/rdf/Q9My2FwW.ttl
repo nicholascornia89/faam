@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Q9My2FwW-5VXbR7MKK95z a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:EzW7C9iv ;
+    rdf:predicate <> ;
+    rdf:subject faam:Q9My2FwW .
+
+faam:Q9My2FwW-nYjuLUBoLy4J a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:3VXUQ7ER ;
+    rdf:predicate <> ;
+    rdf:subject faam:Q9My2FwW .
+
+faam:Q9My2FwW-o7X7gFSh7UZm a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:i2w6M7XJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:Q9My2FwW .
+
+faam:Q9My2FwW a rdfs:Resource ;
+    rdfs:label "Le martyre de Saint Sébastien : mystère en cinq actes" ;
+    <> faam:3VXUQ7ER,
+        faam:EzW7C9iv,
+        faam:i2w6M7XJ ;
+    bf:PublisherNumber "15992274",
+        "43259832755413",
+        "KCA-030902681235" ;
+    bf:ShelfMark "MM-LEPP-DEBUS-martyre-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:5aNkY9Wj ;
+    ns1:handwritten_annotation faam:AB4X4hGP,
+        faam:UMravioT,
+        faam:aAsRZoVk ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13130720/N> .
+

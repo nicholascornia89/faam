@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jq6qS77b a rdfs:Resource ;
+    rdfs:label "Arnold Dolmetsch" ;
+    bf:PublisherNumber "15995778",
+        "81765637603086" ;
+    dc:description "French musician and instrument maker in England (1858-1940)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Eugene Arnold Dolmetsch",
+        "Eugène Arnold Dolmetsch" ;
+    wdt:P1303 faam:9tZzpwmB,
+        faam:FtcQuVXN,
+        faam:G8tgNnWV,
+        faam:dNidfqfQ,
+        faam:ktU2xaGm ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei,
+        faam:L5BeZMkD ;
+    wdt:P737 faam:EF7znGqJ,
+        faam:VaVtojpJ,
+        faam:dQpy5hbT ;
+    schema:birthDate "1858-02-24" ;
+    schema:birthPlace faam:dC3fbRyD ;
+    schema:deathDate "1940-02-28" ;
+    schema:deathPlace faam:MUopfDHD ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:9CVVGZdo,
+        faam:HkbL2euD,
+        faam:V7qxTCqC,
+        faam:VQYpXFhd,
+        faam:bX2aWAhB,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:KmPGztnu,
+        faam:oHTSDFRc .
+

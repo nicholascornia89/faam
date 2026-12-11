@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D78c6VTN a rdfs:Resource ;
+    rdfs:label "Queens' College" ;
+    bf:PublisherNumber "21679324547684" ;
+    dc:description "college of the University of Cambridge" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Queen's College",
+        "Queens College",
+        "Queens' College, Cambridge" ;
+    wdt:P17 faam:KmPGztnu .
+

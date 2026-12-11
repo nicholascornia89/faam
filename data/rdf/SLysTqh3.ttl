@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SLysTqh3-7gKPACtb2KRh a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ez5MUfiE ;
+    rdf:predicate <> ;
+    rdf:subject faam:SLysTqh3 .
+
+faam:SLysTqh3 a rdfs:Resource ;
+    rdfs:label "Tarantelle. Op. 12" ;
+    <> faam:ez5MUfiE ;
+    bf:Note "Resource available on IMSLP: https://imslp.org/wiki/Tarantella_in_G_minor%2C_Op.12_(Cui%2C_C%C3%A9sar)" ;
+    bf:PublisherNumber "16005451",
+        "47568490979050",
+        "ORP-20143700p2" ;
+    bf:ShelfMark "KTS1 H.11.map.006" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22188> .
+

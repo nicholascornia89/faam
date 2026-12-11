@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VbD2jN2A-6C89ioj7W7Vk a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6F8MxGwj ;
+    rdf:predicate <> ;
+    rdf:subject faam:VbD2jN2A .
+
+faam:VbD2jN2A-Ls4aaFTT5zug a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:fGNpaX2r ;
+    rdf:predicate <> ;
+    rdf:subject faam:VbD2jN2A .
+
+faam:VbD2jN2A-XA2LSbeCRbqu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:bJbJz9Uk ;
+    rdf:predicate <> ;
+    rdf:subject faam:VbD2jN2A ;
+    wdt:P131 faam:CBAqGowo .
+
+faam:VbD2jN2A a rdfs:Resource ;
+    rdfs:label "7 Toccate per Pianoforte di Pietro Scarlatti" ;
+    <> faam:6F8MxGwj,
+        faam:bJbJz9Uk,
+        faam:fGNpaX2r ;
+    bf:PublisherNumber "15992675",
+        "53920641345956",
+        "KCA-TP9125" ;
+    bf:ShelfMark "TP9125" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:GpNEm7nw,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:Jx8FMpyt,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:k6GNqQ5D,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:TnbLqDio,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw .
+

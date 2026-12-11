@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YrgDTAnk a rdfs:Resource ;
+    rdfs:label "Jean-Baptiste Moens" ;
+    bf:PublisherNumber "16002617",
+        "60316139336286" ;
+    dc:description "Belgian stamp dealer and philatelist (1833-1908)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "J. B. M.",
+        "J. B. Moens",
+        "J.-B. Moens",
+        "Jean-Baptiste Philippe Constant Moens",
+        "Joannes Baptista Moens" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1833-05-27" ;
+    schema:birthPlace faam:DXnNuyxL ;
+    schema:deathDate "1908-04-28" ;
+    schema:deathPlace faam:XsjPV59x ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jx8FMpyt a rdfs:Resource ;
+    rdfs:label "brackets" ;
+    bf:PublisherNumber "15992115",
+        "33134119094195" ;
+    dc:description "tall punctuation mark typically used in matched pairs within text, to set apart or interject other text; opening and closing, or left and right symbols" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "bracket" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:oMERLdSN ;
+    wdt:P279 faam:8DTbXPrY,
+        faam:QnbKU2fz ;
+    wdt:P31 faam:DidEqfmX .
+

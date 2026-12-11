@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kw6H3UiR-SSYMaT2d3DkM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1927" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:kw6H3UiR ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:kw6H3UiR-Tw5QvDmTeEfM a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:2Cu75SXC ;
+    rdf:predicate <> ;
+    rdf:subject faam:kw6H3UiR .
+
+faam:kw6H3UiR-aMaPemPhSa2o a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GDpGVns7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:kw6H3UiR .
+
+faam:kw6H3UiR-asq5PDbNZj3U a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:9z8RdMRP ;
+    rdf:predicate <> ;
+    rdf:subject faam:kw6H3UiR .
+
+faam:kw6H3UiR a rdfs:Resource ;
+    rdfs:label "Missa sine nomine (in F) quam quatuor vocibus" ;
+    <> faam:2Cu75SXC,
+        faam:9z8RdMRP,
+        faam:CGy68nTi,
+        faam:GDpGVns7 ;
+    bf:PublisherNumber "15992710",
+        "83925971798516",
+        "KCA-KM66159" ;
+    bf:ShelfMark "KM-66159" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:7j74WaGk ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eJhxFoas,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:7qCCArxX ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6750930/N> .
+

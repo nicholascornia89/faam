@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:YJViDXyp a rdfs:Resource ;
+    rdfs:label "musical hoax" ;
+    bf:PublisherNumber "15998762",
+        "59212338011878" ;
+    dc:description "piece of music composed by an individual that is intentionally misattributed to someone else" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "musical forgery",
+        "musical mystification" .
+

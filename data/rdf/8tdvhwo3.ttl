@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8tdvhwo3 a rdfs:Resource ;
+    rdfs:label "Paul Brunold" ;
+    bf:PublisherNumber "13465822852945",
+        "16002783" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1875-10-14" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1948-09-14" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf .
+

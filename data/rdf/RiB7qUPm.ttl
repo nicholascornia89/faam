@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RiB7qUPm a rdfs:Resource ;
+    rdfs:label "Frankfurt" ;
+    bf:PublisherNumber "417370",
+        "46339977031702" ;
+    dc:description "city in Hesse, Germany" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Francfort",
+        "Frankfort-on-the-Main",
+        "Frankfurt (Main)",
+        "Frankfurt am Main",
+        "Frankfurt am Main, Germany",
+        "Frankfurt, Germany",
+        "Frankfurt/Main",
+        "Kreisfreie Stadt Frankfurt am Main" ;
+    wdt:P17 faam:CTNhzr7a .
+

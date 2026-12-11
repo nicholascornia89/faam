@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CE5D3kgY-9CUxVDxy9Dce a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:CE5D3kgY .
+
+faam:CE5D3kgY-dWEPyfNWAvUW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:im53S5Ag ;
+    rdf:predicate <> ;
+    rdf:subject faam:CE5D3kgY .
+
+faam:CE5D3kgY a rdfs:Resource ;
+    rdfs:label "Cours pratique et théorique d'harmonie" ;
+    <> faam:DDH7fEFM,
+        faam:im53S5Ag ;
+    bf:PublisherNumber "15992342",
+        "19962453814947",
+        "KCA-030902508966" ;
+    bf:ShelfMark "MM-TH-SARLY-courspr-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:4Vi2FEPi,
+        faam:9FjoYgjm,
+        faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:TUdHPWU8,
+        faam:ePSpfWmF,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:NFAxdnVA ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12958873/N> .
+

@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HHYqWvTC a rdfs:Resource ;
+    rdfs:label "comparative study" ;
+    bf:PublisherNumber "15992140",
+        "29856461356174" ;
+    dc:description "publication type, comparison of outcomes, results, responses, etc for different techniques, therapeutic approaches or other inputs, as a component of a publication" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:9QaFAsRL ;
+    wdt:P279 faam:79HoWTaM,
+        faam:BreUYMhq,
+        faam:kxUWNwiu ;
+    wdt:P31 faam:Mk25KX72 .
+

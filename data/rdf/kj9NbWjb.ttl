@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kj9NbWjb a rdfs:Resource ;
+    rdfs:label "Jacques Champion de Chambonnières" ;
+    bf:PublisherNumber "83516278220445" ;
+    dc:description "French composer and harpsichordist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jacques Champion Chambonnières",
+        "Jacques Champion de Chambonnieres" ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:F5zRjNe2 ;
+    schema:birthDate "1602-01-01" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1672-05" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf .
+

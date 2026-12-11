@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KA5SjCqP-4CTh6vQbu4Mb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:L7UbY6cm ;
+    rdf:predicate <> ;
+    rdf:subject faam:KA5SjCqP .
+
+faam:KA5SjCqP-o3EVPDawg4PL a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:KA5SjCqP ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:KA5SjCqP a rdfs:Resource ;
+    rdfs:label "1er Concertino : pour la contre basse" ;
+    <> faam:DDH7fEFM,
+        faam:L7UbY6cm ;
+    bf:PublisherNumber "15992637",
+        "33509695010571",
+        "KCG-000352838" ;
+    bf:ShelfMark "II1362" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:9DYXmAtP ;
+    ns1:handwritten_annotation faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:gaLrAUbu,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000352838> .
+

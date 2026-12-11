@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+
+faam:ms3skPKQ-kKpMHJnSkKoC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1910" ;
+    rdf:object faam:F5XuWprz ;
+    rdf:predicate <> ;
+    rdf:subject faam:ms3skPKQ .
+
+faam:ms3skPKQ a rdfs:Resource ;
+    rdfs:label "Les sirènes: poème musical pour choeur à 8 voix mixtes, op. 1" ;
+    <> faam:F5XuWprz ;
+    bf:PublisherNumber "15992286",
+        "85742244905932",
+        "KCA-030902499117" ;
+    bf:ShelfMark "MM-MS-ANTOI-sirenes-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6720098/N> .
+

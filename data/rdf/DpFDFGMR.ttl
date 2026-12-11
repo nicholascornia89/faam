@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DpFDFGMR a rdfs:Resource ;
+    rdfs:label "Eduard Müller" ;
+    bf:PublisherNumber "23089449565430" ;
+    dc:description "Swiss organist (1912-1983)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Eduard Mueller" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:8ceb4FT8,
+        faam:RJXnqg6j ;
+    schema:birthDate "1912-10-12" ;
+    schema:birthPlace faam:F7Pfqgx7 ;
+    schema:deathDate "1983-05-16" ;
+    schema:deathPlace faam:jGe3RKPQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:XWcaJQty,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:oHTSDFRc .
+

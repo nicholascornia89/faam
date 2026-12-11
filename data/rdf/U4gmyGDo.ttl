@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:U4gmyGDo-BZP8AqYmUun7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ZrMahh8K ;
+    rdf:predicate <> ;
+    rdf:subject faam:U4gmyGDo .
+
+faam:U4gmyGDo-FRiN87H3EigY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DknDehba ;
+    rdf:predicate <> ;
+    rdf:subject faam:U4gmyGDo .
+
+faam:U4gmyGDo-PJyDq3bHAXiF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:U4gmyGDo ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:U4gmyGDo a rdfs:Resource ;
+    rdfs:label "D'Azémia : Ouverture : Arrangée Pour le Clavecin ou Forte-Piano, Avec Accompagnement de Violon ad libitum" ;
+    <> faam:DknDehba,
+        faam:X8CowJzi,
+        faam:ZrMahh8K ;
+    bf:PublisherNumber "15992750",
+        "50919256155498",
+        "KCG-000340932" ;
+    bf:ShelfMark "DS-1516-(9)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:nWQpamMY ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8rovk6Ag,
+        faam:WAQsFi5i,
+        faam:WiBZjkbR,
+        faam:XKwx4gZW,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:LoXSg3U3,
+        faam:Q8MBQBw7 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000340932> .
+

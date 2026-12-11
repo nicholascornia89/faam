@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ftRRiWWs a rdfs:Resource ;
+    rdfs:label "Felix Mottl" ;
+    bf:PublisherNumber "15996140",
+        "74060118816262" ;
+    dc:description "Austrian conductor and composer (1856-1911)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Felix Josef von Mottl" ;
+    wdt:P108 faam:QUvMmoNX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:7gNjY6F7,
+        faam:LRAqJaCT,
+        faam:aoybXRMY ;
+    schema:birthDate "1856-08-24" ;
+    schema:birthPlace faam:gznrCGdr ;
+    schema:deathDate "1911-07-02" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:XWcaJQty ;
+    schema:nationality faam:KWjNoJvm .
+

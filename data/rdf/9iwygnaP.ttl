@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9iwygnaP a rdfs:Resource ;
+    rdfs:label "Alfons Kranz" ;
+    bf:PublisherNumber "15088617783522",
+        "16002566" ;
+    dc:description "German publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1933-03-28" ;
+    schema:birthPlace faam:XbZmLcm4 ;
+    schema:deathDate "2019-07-05" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w ;
+    schema:nationality faam:CTNhzr7a .
+

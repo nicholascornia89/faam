@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MzcdPdoK a rdfs:Resource ;
+    rdfs:label "Giovanni Legrenzi" ;
+    bf:PublisherNumber "39084484411934" ;
+    dc:description "Italian composer (1626–1690)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5ZTUJVn2 ;
+    schema:birthDate "1626",
+        "1626-08-12" ;
+    schema:birthPlace faam:EUiebCku ;
+    schema:deathDate "1690",
+        "1690-05-27" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:eYiHyUu4 .
+

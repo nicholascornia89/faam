@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SSADVDXG a rdfs:Resource ;
+    rdfs:label "Francesco Antonio Vallotti" ;
+    bf:PublisherNumber "47745589260692" ;
+    dc:description "Italian composer, organist and music theorist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Vallotti" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:4qQWxuSP ;
+    schema:birthDate "1697-06-11" ;
+    schema:birthPlace faam:XsemBD2v ;
+    schema:deathDate "1780-01-10",
+        "1780-01-16" ;
+    schema:deathPlace faam:fdBRs3SB ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:ZhptKYF3,
+        faam:bX2aWAhB .
+

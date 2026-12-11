@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5rjASM2J a rdfs:Resource ;
+    rdfs:label "Francesco Gasparini" ;
+    bf:PublisherNumber "15995821",
+        "7535680276255" ;
+    dc:description "Italian composer and teacher (1668-1727)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:MzcdPdoK,
+        faam:QyGsVBr2,
+        faam:ZqXui2DM,
+        faam:kGtx9MnB ;
+    schema:birthDate "1668-03-19" ;
+    schema:birthPlace faam:n2ovPFtr ;
+    schema:deathDate "1727-02-22" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:FicTBGBH,
+        faam:HkbL2euD,
+        faam:TDF2knmi .
+

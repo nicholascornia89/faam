@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:B5HciH7c-4PaEfahVUkNA a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:B5HciH7c .
+
+faam:B5HciH7c-a7FCsRDRwAb2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:B5HciH7c .
+
+faam:B5HciH7c a rdfs:Resource ;
+    rdfs:label "Messe Papae Marcelli: à 6 voix" ;
+    <> faam:DDH7fEFM,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "16002807",
+        "17706358522147",
+        "KCA-030901762242" ;
+    bf:ShelfMark "MM-KA-OLVKA-archief-1507" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:P2qUeis2 ;
+    ns1:editiorial_annotation faam:8N6k5W5i,
+        faam:JXYgRRuc ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:TUdHPWU8 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Jz7WgRXa,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7045799/N> .
+

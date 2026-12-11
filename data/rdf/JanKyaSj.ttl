@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JanKyaSj a rdfs:Resource ;
+    rdfs:label "Pyotr Ilyich Tchaikovsky" ;
+    bf:PublisherNumber "16002450",
+        "32402510396573" ;
+    dc:description "Russian composer (1840–1893)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Chaikovsky",
+        "Chajkovskij",
+        "Peter Ilich Tchaikovsky",
+        "Peter Tchaikovsky",
+        "Piotr Ilyitch Tchaikovsky",
+        "Pyotr Il'ich Chaikovskiy",
+        "Pyotr Il'yich Tchaikovsky",
+        "Pyotr Tchaikovsky",
+        "Tchaikovsky",
+        "Tschaikowski",
+        "Tschaikowsky" ;
+    wdt:P108 faam:GjurMHUq ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:VwZmF2Uv ;
+    wdt:P737 faam:2jg6ozJX,
+        faam:VjdWmWeW ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1840-04-25" ;
+    schema:birthPlace faam:J3nRMGnQ ;
+    schema:deathDate "1893-10-25" ;
+    schema:deathPlace faam:ZpwbPoZj,
+        faam:kf3nZG2b ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:DEbEnXwM .
+

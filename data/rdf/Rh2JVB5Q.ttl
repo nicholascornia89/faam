@@ -1,0 +1,76 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Rh2JVB5Q-DP4JDDNKUhu6 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1839-01-27" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rh2JVB5Q ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Rh2JVB5Q-Gy74FZFEZy3f a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:iV4jFpzQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rh2JVB5Q ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Rh2JVB5Q-QHxDuwwv3Fvs a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rh2JVB5Q .
+
+faam:Rh2JVB5Q-b9ZckVArDHDo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rh2JVB5Q .
+
+faam:Rh2JVB5Q-kuRSFoctFGg4 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ZH9Tn89c ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rh2JVB5Q ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Rh2JVB5Q a rdfs:Resource ;
+    rdfs:label "Concerto : pour le Violon avec Accompagnement d'Orchestre ou de Piano : Op. 61." ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:TZfafBBe,
+        faam:ZH9Tn89c,
+        faam:iV4jFpzQ ;
+    bf:PublisherNumber "15992619",
+        "46300377711811",
+        "KCG-000333153" ;
+    bf:ShelfMark "II323(1)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:72jp5dwD ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:iyfjpyT2,
+        faam:mMrUGL4h ;
+    ns1:handwritten_annotation faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:TRs5bffo,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000333153> .
+

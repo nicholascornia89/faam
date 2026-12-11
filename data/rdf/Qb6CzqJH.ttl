@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Qb6CzqJH-58eDPmGcqNGk a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BHzSccaL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Qb6CzqJH .
+
+faam:Qb6CzqJH-E4Zv89Kwb2ZC a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1907" ;
+    rdf:object faam:YC8uM4xD ;
+    rdf:predicate <> ;
+    rdf:subject faam:Qb6CzqJH .
+
+faam:Qb6CzqJH a rdfs:Resource ;
+    rdfs:label "30 pièces classiques : pour trompette en b" ;
+    <> faam:BHzSccaL,
+        faam:YC8uM4xD ;
+    bf:PublisherNumber "15992258",
+        "44142050462139",
+        "KCA-030902707600" ;
+    bf:ShelfMark "MM-BT-HANDE-piece30-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7qCCArxX,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QHAoKPG8,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:HQVKy2Gm,
+        faam:WVAicT8o ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13125447/N> .
+

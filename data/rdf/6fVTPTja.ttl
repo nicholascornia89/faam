@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6fVTPTja a rdfs:Resource ;
+    rdfs:label "Albert Roussel" ;
+    bf:PublisherNumber "9105072079196" ;
+    dc:description "French composer (1869–1937)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Albert Charles Paul Marie Roussel" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:BpM59WrA,
+        faam:aGzkcUgh,
+        faam:iXRdd5ks ;
+    wdt:P737 faam:agWvDDr6 ;
+    schema:birthDate "1869-04-05" ;
+    schema:birthPlace faam:S3C3prJ2 ;
+    schema:deathDate "1937-08-23" ;
+    schema:deathPlace faam:N8tovzW4 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:aB6ga3Wq,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

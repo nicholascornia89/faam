@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ASGoypux a rdfs:Resource ;
+    rdfs:label "Naval Cadet Corps" ;
+    bf:PublisherNumber "16004748",
+        "16471203726393" ;
+    dc:description "cadet academy in Saint Petersburg, Russia" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:ZpwbPoZj ;
+    wdt:P17 faam:DEbEnXwM,
+        faam:c4DdDGWx .
+

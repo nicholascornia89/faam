@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GziVRsjy a rdfs:Resource ;
+    rdfs:label "Xavier Boisselot" ;
+    bf:PublisherNumber "15995969",
+        "29313523065985" ;
+    dc:description "Composer and piano maker (1811-1893)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1811-12-03" ;
+    schema:birthPlace faam:nSBiXUi9 ;
+    schema:deathDate "1893-04-08" ;
+    schema:deathPlace faam:FzyWhUYQ,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:KMRvA4zW,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

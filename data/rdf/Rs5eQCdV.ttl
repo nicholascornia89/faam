@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Rs5eQCdV a rdfs:Resource ;
+    rdfs:label "Charles University" ;
+    bf:PublisherNumber "16004783",
+        "46645357459605" ;
+    dc:description "oldest and largest university in the Czech Republic" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Charles-Ferdinand University",
+        "Karls-Universität Prag",
+        "Prague University",
+        "Universitas Carolina",
+        "University of Prague",
+        "Univerzita Karlova",
+        "Univerzita Karlova v Praze",
+        "cuni.cz" ;
+    wdt:P131 faam:iR3nZ9nb ;
+    wdt:P17 faam:3zhLxJ8g .
+

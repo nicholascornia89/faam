@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:56KJeqR7-Lei3kfMT2eoi a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ZmNH2Qss ;
+    rdf:predicate <> ;
+    rdf:subject faam:56KJeqR7 .
+
+faam:56KJeqR7-Q7xrP3sajQAb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:SuXFo92N ;
+    rdf:predicate <> ;
+    rdf:subject faam:56KJeqR7 ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:56KJeqR7-eWAVoRfeBAnW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:56KJeqR7 ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:56KJeqR7 a rdfs:Resource ;
+    rdfs:label "Patrouille persane pour piano" ;
+    <> faam:LQND7DE7,
+        faam:SuXFo92N,
+        faam:ZmNH2Qss ;
+    bf:PublisherNumber "15992783",
+        "6012282750527",
+        "KCA-TP-117692" ;
+    bf:ShelfMark "TP" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:iyfjpyT2,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:8rovk6Ag,
+        faam:nkttqptP ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6741332/N> .
+

@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3S5K8umC-3QAn3DNMhcBy a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1894" ;
+    rdf:object faam:bDoAvKvc ;
+    rdf:predicate <> ;
+    rdf:subject faam:3S5K8umC ;
+    wdt:P131 faam:neyfxrfu .
+
+faam:3S5K8umC-R5ZiBkpVapsF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:4aFMAhXz ;
+    rdf:predicate <> ;
+    rdf:subject faam:3S5K8umC .
+
+faam:3S5K8umC a rdfs:Resource ;
+    rdfs:label "The Principles of singing : a practical guide for vocalists and teachers, with vocal exercises / by Albert B. Bach" ;
+    <> faam:4aFMAhXz,
+        faam:bDoAvKvc ;
+    bf:PublisherNumber "16004169",
+        "2779998034675",
+        "OSU-b5903614" ;
+    bf:ShelfMark "MT820 .B23 1894aeb" ;
+    bf:heldBy faam:gN2uDguf ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://library.ohio-state.edu/record=b5903614> .
+

@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NsB7P8Xq-7b5B7EmXuPaS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:NsB7P8Xq ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:NsB7P8Xq-GG6MCJShmUKc a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TNHJFvC9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:NsB7P8Xq .
+
+faam:NsB7P8Xq-VwtF3D8wjTpM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1907-08-24" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:NsB7P8Xq ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:NsB7P8Xq a rdfs:Resource ;
+    rdfs:label "Immortalité" ;
+    <> faam:9JZUardt,
+        faam:TNHJFvC9 ;
+    bf:Note "L'Illustration, N. 3365" ;
+    bf:PublisherNumber "16005582",
+        "40783947697826",
+        "ORP-20143988p79" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CqEFpNwi-GFzsoC5vCGUd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:CqEFpNwi ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:CqEFpNwi-TmYyxLfXrnJJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:WXLXgEpt ;
+    rdf:predicate <> ;
+    rdf:subject faam:CqEFpNwi .
+
+faam:CqEFpNwi-jsn53VKqCFUj a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:CqEFpNwi .
+
+faam:CqEFpNwi a rdfs:Resource ;
+    rdfs:label "Zwölf Stücke : für die Orgel, op. 59" ;
+    <> faam:DDH7fEFM,
+        faam:QE9UrJXo,
+        faam:WXLXgEpt ;
+    bf:PublisherNumber "16004131",
+        "21168274072249",
+        "KCA-030904127690" ;
+    bf:ShelfMark "MM-TO-REGER-stuk59-1/2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:UGdEDHYb ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:iZiYk6VC,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """Inhalt.
+<ol>
+<li> Praeludium </li>
+<li> Pastorale</li>
+<li> Intermezzo</li>
+<li> Canon</li>
+<li> Toccata</li>
+<li> Fuge</li>
+</ol>""" ;
+    dcterms:subject faam:SvYJwPJH,
+        faam:T9uNf9Ax,
+        faam:TnbLqDio,
+        faam:UuRrGkeE,
+        faam:WgWRP5cq,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14807733/N> .
+

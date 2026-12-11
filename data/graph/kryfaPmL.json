@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kryfaPmL",
+      "label": "Gijón",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "label": "Spain",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eb7u4xWh",
+      "label": "Ignacio Prieto",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kryfaPmL",
+      "target": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eb7u4xWh",
+      "target": "https://nicholascornia89.github.io/faam/entity/kryfaPmL",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eb7u4xWh",
+      "target": "https://nicholascornia89.github.io/faam/entity/FLkzgv4J",
+      "property": "nationality"
+    }
+  ]
+}

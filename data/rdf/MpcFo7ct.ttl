@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MpcFo7ct a rdfs:Resource ;
+    rdfs:label "Maurice Senart" ;
+    bf:PublisherNumber "15995956",
+        "38741292053990" ;
+    dc:description "French music publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1878-01-29" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1962-05-23" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w ;
+    schema:nationality faam:BJqUa5Kf .
+

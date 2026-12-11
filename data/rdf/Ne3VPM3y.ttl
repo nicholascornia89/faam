@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ne3VPM3y a rdfs:Resource ;
+    rdfs:label "Orlando Morgan" ;
+    bf:PublisherNumber "15996020",
+        "40333512619804" ;
+    dc:description "English music teacher, composer and musicologist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "R. Orlando Morgan",
+        "Robert Orlando Morgan" ;
+    wdt:P108 faam:LymYwjCa ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:LymYwjCa ;
+    schema:birthDate "1865" ;
+    schema:birthPlace faam:XKACD2Ty ;
+    schema:deathDate "1956-05-16" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu .
+

@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PgtvMA6t a rdfs:Resource ;
+    rdfs:label "Joseph Joachim" ;
+    bf:PublisherNumber "42386749412354" ;
+    dc:description "Hungarian violinist, composer, and teacher (1831–1907)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Joseph Georg Maria Joachim",
+        "József Joachim" ;
+    wdt:P108 faam:BWLbwuDF,
+        faam:KCuuJYaL ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7,
+        faam:PBdH8TpS ;
+    schema:birthDate "1831-06-28" ;
+    schema:birthPlace faam:JZQLZDp9 ;
+    schema:deathDate "1907-08-15" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:AxAVvEqV,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:nuEgp7qK ;
+    schema:nationality faam:3U7ywGMJ .
+

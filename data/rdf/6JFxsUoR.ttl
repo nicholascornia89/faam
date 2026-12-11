@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6JFxsUoR a rdfs:Resource ;
+    rdfs:label "Hubert Ferdinand Kufferath" ;
+    bf:PublisherNumber "8376734311070" ;
+    dc:description "German composer, conductor, musicologist and music educator (1818–1896)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Hubert-Ferdinand Kufferath" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1818-06-10" ;
+    schema:birthPlace faam:NnSwBKHF ;
+    schema:deathDate "1896-06-23" ;
+    schema:deathPlace faam:D8uLnusk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty ;
+    schema:nationality faam:CTNhzr7a,
+        faam:KgyiaBt3 .
+

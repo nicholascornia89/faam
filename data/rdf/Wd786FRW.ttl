@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wd786FRW a rdfs:Resource ;
+    rdfs:label "Joseph en Egypt" ;
+    bf:PublisherNumber "16000388",
+        "55940578043758" ;
+    dc:creator faam:MwNG8YD2 ;
+    dc:description "biblical opera in 3 acts composed by Etienne Nicolas Mehul. First representation in 1807 at Opéra-Comique, rue Feydeau, Paris" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P7937 faam:3SXZtwXb .
+

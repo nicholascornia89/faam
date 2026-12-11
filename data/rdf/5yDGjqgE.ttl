@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5yDGjqgE a rdfs:Resource ;
+    rdfs:label "Giuseppe Cambini" ;
+    bf:PublisherNumber "15996187",
+        "7757771222709" ;
+    dc:description "Italian musician (1746-1825)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giuseppe Maria Cambini",
+        "Giuseppe Maria Gioacchino Cambini" ;
+    wdt:P1303 faam:2nFJpnZ8,
+        faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1746-02-13" ;
+    schema:birthPlace faam:kW5V4cox ;
+    schema:deathDate "1825-12-29" ;
+    schema:deathPlace faam:dtkJhYLf,
+        faam:gMFUgkLu ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:TDF2knmi ;
+    schema:nationality faam:NbmmLYHK,
+        faam:SGUpZ6gd,
+        faam:ZKpN3zof,
+        faam:exS3Z92c .
+

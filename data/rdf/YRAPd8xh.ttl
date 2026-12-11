@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YRAPd8xh-Busfr4mmZkn3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jWznwcYU ;
+    rdf:predicate <> ;
+    rdf:subject faam:YRAPd8xh .
+
+faam:YRAPd8xh-EnxQXJHD7r6D a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1846-01-25" ;
+    rdf:object faam:NwoWGVoL ;
+    rdf:predicate <> ;
+    rdf:subject faam:YRAPd8xh ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:YRAPd8xh a rdfs:Resource ;
+    rdfs:label "TANTUM ERGO" ;
+    <> faam:NwoWGVoL,
+        faam:jWznwcYU ;
+    bf:PublisherNumber "15992611",
+        "59440784799360",
+        "KCG-000357175" ;
+    bf:ShelfMark "II 11864" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:7qCCArxX,
+        faam:DT4vQExr,
+        faam:E4rhHet3,
+        faam:TK9UAG2p,
+        faam:kxAqh9HR ;
+    ns1:handwritten_annotation faam:MR3kLpuM,
+        faam:eSzqVmee,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:5aZz3L82,
+        faam:PriU9zu2 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3,
+        faam:nJY8Xxwz ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000357175> .
+

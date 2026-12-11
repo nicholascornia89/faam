@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eVhiNHAn a rdfs:Resource ;
+    rdfs:label "Adolf Duclos" ;
+    bf:PublisherNumber "15996183",
+        "71326205814029" ;
+    dc:description "Belgian writer, historian, archaeologist and inspector (1841-1925)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adolf Juliaan Duclos",
+        "Adolphe Julien Duclos",
+        "Adolphus Julianus Duclos" ;
+    wdt:P108 faam:n77CXd6E ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8AgGMFN4,
+        faam:9U8LuxuX,
+        faam:YX7LjaDe,
+        faam:czmHVmng,
+        faam:neFktRRX ;
+    schema:birthDate "1841-08-31" ;
+    schema:birthPlace faam:QRuTEdwa ;
+    schema:deathDate "1925-03-06" ;
+    schema:deathPlace faam:QRuTEdwa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:BRwtWtpf,
+        faam:RgNFJ8gc,
+        faam:TpKbLAmY,
+        faam:V9BqWe9x,
+        faam:YrCfZ8vh,
+        faam:eUa7qYMN,
+        faam:nrDVDBKf ;
+    schema:nationality faam:KgyiaBt3 .
+

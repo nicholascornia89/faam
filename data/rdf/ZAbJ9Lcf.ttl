@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZAbJ9Lcf-4DzVnCKq9hf3 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:W8EfwtH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZAbJ9Lcf .
+
+faam:ZAbJ9Lcf-ATSjpFAhSe9B a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZAbJ9Lcf .
+
+faam:ZAbJ9Lcf-UYFToHyWf9NR a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1887-05" ;
+    rdf:object faam:KQYeWCdx ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZAbJ9Lcf ;
+    wdt:P131 faam:PNeLQZnK .
+
+faam:ZAbJ9Lcf-ZdEuVFU2JsDg a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZAbJ9Lcf .
+
+faam:ZAbJ9Lcf a rdfs:Resource ;
+    rdfs:label "Fantasie für Pianoforte, Orchester und Chor, op. 80" ;
+    <> faam:2yHpmJQV,
+        faam:KQYeWCdx,
+        faam:TZfafBBe,
+        faam:W8EfwtH8 ;
+    bf:PublisherNumber "15992713",
+        "60896219957680",
+        "KCA-030903242334" ;
+    bf:ShelfMark "MM-TPT-BEETH-fanta80-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:RUMoSRYx ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:E4rhHet3,
+        faam:EXzrp8XT,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:3TH8dCwg,
+        faam:7WfWytMV,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:DQwB3wUJ,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:YVdQHjKd,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6728970/N> .
+

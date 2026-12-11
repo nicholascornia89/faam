@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Y37RQzq9 a rdfs:Resource ;
+    rdfs:label "Stephan Lück" ;
+    bf:PublisherNumber "16005018",
+        "58684476750223" ;
+    dc:description "dom kapellmeister (1806–1883)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Staphan Lück" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1806-01-09" ;
+    schema:birthPlace faam:BjUXRvQb ;
+    schema:deathDate "1883-11-03" ;
+    schema:deathPlace faam:ExRiZDqE ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:FAnA5Bgm,
+        faam:TDF2knmi,
+        faam:bX2aWAhB ;
+    schema:nationality faam:CTNhzr7a .
+

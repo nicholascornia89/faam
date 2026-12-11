@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CEjchGw4 a rdfs:Resource ;
+    rdfs:label "Maria Anfossi" ;
+    bf:PublisherNumber "16004163",
+        "19985567848325" ;
+    dc:description "Italian singer and music teacher" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre,
+        faam:YvQmwaaW ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:L7DPWnnr,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu,
+        faam:fj46nffV .
+

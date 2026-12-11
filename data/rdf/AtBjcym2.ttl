@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AtBjcym2 a rdfs:Resource ;
+    rdfs:label "Luigi Cherubini" ;
+    bf:PublisherNumber "15995934",
+        "17359856810256" ;
+    dc:description "Italian Classical and Romantic composer (1760–1842)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Cherubini",
+        "Louis-Charles-Zenobi-Salvador-Marie Cherubini",
+        "Luigi Maria Cherubini",
+        "Maria Luigi Carlo Zenobio Salvatore Cherubini",
+        "Marie Louis Charles Zanobi Salvador Cherubini" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:4kPSMxHb ;
+    schema:birthDate "1760-09-14" ;
+    schema:birthPlace faam:Wk99hCAF ;
+    schema:deathDate "1842-03-15" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:KmPGztnu,
+        faam:ZKpN3zof .
+

@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9vzkjaAp-E6veMZQhGP5G a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:4DVjqtyz ;
+    rdf:predicate <> ;
+    rdf:subject faam:9vzkjaAp .
+
+faam:9vzkjaAp-UKAvLVGU4hP2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:9vzkjaAp .
+
+faam:9vzkjaAp-cFVBFuEnuSSK a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:fFoWvPUh ;
+    rdf:predicate <> ;
+    rdf:subject faam:9vzkjaAp .
+
+faam:9vzkjaAp a rdfs:Resource ;
+    rdfs:label "Repertoire, 14 ausgewählte Stücke ... für Pianoforte." ;
+    <> faam:4DVjqtyz,
+        faam:PXYCpRXf,
+        faam:fFoWvPUh ;
+    bf:PublisherNumber "15501843513916",
+        "16005159",
+        "SML-2379" ;
+    bf:ShelfMark "M21 .L62" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:hwgDMQXJ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910349303405216> .
+

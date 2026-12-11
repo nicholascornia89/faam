@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7JHzNARd a rdfs:Resource ;
+    rdfs:label "Alexander Ossovsky" ;
+    bf:PublisherNumber "10332850870058" ;
+    dc:description "Musicologist, Russian writer (1871-1957)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Aleksandr Ossovski",
+        "Aleksandr Ossowski",
+        "Alexander Ossowski",
+        "Alexander Ossowsky",
+        "Alexander Vyacheslavovich Ossovsky" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mKcoWQVS ;
+    schema:birthDate "1871-03-19",
+        "1871-03-31" ;
+    schema:birthPlace faam:mxoUEEAx ;
+    schema:deathDate "1957-07-31" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:HkbL2euD,
+        faam:L7DPWnnr ;
+    schema:nationality faam:DEbEnXwM,
+        faam:c4DdDGWx .
+

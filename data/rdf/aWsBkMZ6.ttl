@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aWsBkMZ6 a rdfs:Resource ;
+    rdfs:label "Nikolaus Harnoncourt" ;
+    bf:PublisherNumber "15995793",
+        "63546606061558" ;
+    dc:description "Austrian conductor (1929–2016)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Count Johann Nikolaus de la Fontaine und d'Harnoncourt-Unverzagt",
+        "Johann Nikolaus Harnoncourt" ;
+    wdt:P108 faam:dTgzuywN ;
+    wdt:P1303 faam:2nFJpnZ8,
+        faam:FtcQuVXN ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7 ;
+    wdt:P737 faam:83TCj66i,
+        faam:B37kcT5B ;
+    schema:birthDate "1929-12-06" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "2016-03-05" ;
+    schema:deathPlace faam:YhU9fwhw ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:DxGATHZF,
+        faam:F6jyWvcL,
+        faam:JJEmNCK7,
+        faam:L7DPWnnr,
+        faam:R7KKRvQ6,
+        faam:TDF2knmi ;
+    schema:nationality faam:KWjNoJvm .
+

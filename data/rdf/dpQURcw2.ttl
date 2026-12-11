@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dpQURcw2 a rdfs:Resource ;
+    rdfs:label "Antonio Sacchini" ;
+    bf:PublisherNumber "15995960",
+        "70012564889415" ;
+    dc:description "Italian composer (1730–1786)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Antonio Maria Gasparo Gioacchino Sacchini",
+        "Antonio Maria Gasparo Sacchini" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2i632xua,
+        faam:ZZJDssmU,
+        faam:bB93wRkn ;
+    schema:birthDate "1730" ;
+    schema:birthPlace faam:Wk99hCAF,
+        faam:aL2z38d3 ;
+    schema:deathDate "1786" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp .
+

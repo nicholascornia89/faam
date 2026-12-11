@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UWSwdWvi-8ZZknnueKxzW a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1867" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:UWSwdWvi ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:UWSwdWvi-auFJh6Hd9iXK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Y7stG82h ;
+    rdf:predicate <> ;
+    rdf:subject faam:UWSwdWvi .
+
+faam:UWSwdWvi-ezMAwneW4j2n a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:XSsy2sVu ;
+    rdf:predicate <> ;
+    rdf:subject faam:UWSwdWvi ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:UWSwdWvi a rdfs:Resource ;
+    rdfs:label "Le farfadet : opéra comique en un acte" ;
+    <> faam:DDH7fEFM,
+        faam:XSsy2sVu,
+        faam:Y7stG82h ;
+    bf:PublisherNumber "15992472",
+        "51802641999142",
+        "KCA-030902614640" ;
+    bf:ShelfMark "MM-ZP-ADAM-farfade-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:LnhPQvt2 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:EqtAuzbH,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13205668/N> .
+

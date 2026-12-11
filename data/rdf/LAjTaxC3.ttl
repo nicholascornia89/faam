@@ -1,0 +1,73 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LAjTaxC3-88rAEQA9zqXG a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:LAjTaxC3 ;
+    wdt:P131 faam:g9oYkZyL .
+
+faam:LAjTaxC3-cSvcTepNFsK2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:LAjTaxC3 .
+
+faam:LAjTaxC3-geqBuaNMaTWV a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:WXLXgEpt ;
+    rdf:predicate <> ;
+    rdf:subject faam:LAjTaxC3 .
+
+faam:LAjTaxC3-ndVow3wwxcSC a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:LAjTaxC3 ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:LAjTaxC3 a rdfs:Resource ;
+    rdfs:label "Capriccio: B dur (abreise)" ;
+    <> faam:2yHpmJQV,
+        faam:GecAsFfL,
+        faam:WXLXgEpt,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992668",
+        "35487465832021",
+        "KCA-TP140299" ;
+    bf:ShelfMark "TP140299" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:ZDkwCfjK ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:93GDD9ND,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:PPhziStg ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6787551/N> .
+

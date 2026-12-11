@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3eoZBogt",
+      "label": "translation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JHKHS92V",
+      "label": "Die verkaufte Braut : komische Oper in drei Akten",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZGsPMhbm",
+      "label": "plainchant transcription",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JHKHS92V",
+      "target": "https://nicholascornia89.github.io/faam/entity/3eoZBogt",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZGsPMhbm",
+      "target": "https://nicholascornia89.github.io/faam/entity/3eoZBogt",
+      "property": "instance_of"
+    }
+  ]
+}

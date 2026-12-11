@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4gphtDSS-Ja4odyv82FcT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Q9hzqiq3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4gphtDSS .
+
+faam:4gphtDSS-U9XSkkpCZQ4P a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Qpi4vWw7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4gphtDSS ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:4gphtDSS-YxCyLBWBJqjU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NTvBj8eb ;
+    rdf:predicate <> ;
+    rdf:subject faam:4gphtDSS .
+
+faam:4gphtDSS-jN77dvHCKQtc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:4gphtDSS ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:4gphtDSS a rdfs:Resource ;
+    rdfs:label "Fantaisie : pour la Flûte avec Acc. de Piano ou Quatuor sur des motifs de l'Opéra de Gustave ou le Bal masqué : Opéra: 53" ;
+    <> faam:NTvBj8eb,
+        faam:Q9hzqiq3,
+        faam:Qpi4vWw7,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992736",
+        "5241158797290",
+        "KCG-000331412" ;
+    bf:ShelfMark "DS4645" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:6UEXnNtj ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:7TfyuFpZ,
+        faam:EqtAuzbH,
+        faam:LBfWd2va,
+        faam:amkJ6EBs,
+        faam:eJhxFoas,
+        faam:mMrUGL4h ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:DQwB3wUJ,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000331412> .
+

@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bHNYARLV a rdfs:Resource ;
+    rdfs:label "Frédéric Nicolas Duvernoy" ;
+    bf:PublisherNumber "65038416062598" ;
+    dc:description "composer and French horn player (1765-1838)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Frederic Nicolas Duvernoy" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:cLNoEZce ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1765-10-16" ;
+    schema:birthPlace faam:PgGjJVvF ;
+    schema:deathDate "1838-07-29" ;
+    schema:deathPlace faam:XYjq49o8 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:4oDTHpMV,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:gPszdmNe ;
+    schema:nationality faam:BJqUa5Kf .
+

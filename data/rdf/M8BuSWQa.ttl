@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:M8BuSWQa a rdfs:Resource ;
+    rdfs:label "Images, Book 2" ;
+    bf:PublisherNumber "16002431",
+        "37354789175615" ;
+    dc:creator faam:EzW7C9iv ;
+    dc:description "suite of 6 piano pieces by Claude Debussy" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Images" ;
+    wdt:P7937 faam:6wpp746x,
+        faam:KdGKqPWR .
+

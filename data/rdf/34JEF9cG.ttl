@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:34JEF9cG a rdfs:Resource ;
+    rdfs:label "Constant Pierre" ;
+    bf:PublisherNumber "16004125",
+        "2033246564819" ;
+    dc:description "French musicologist" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:XED8Jehz ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1855-08-24" ;
+    schema:birthPlace faam:dovA3X2G ;
+    schema:deathDate "1918-02-12" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf .
+

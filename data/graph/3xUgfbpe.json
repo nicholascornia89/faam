@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3xUgfbpe",
+      "label": "Bergen Municipality",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Sxuj4YAb",
+      "label": "Tanks Upper Secondary School",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QPjMrYRy",
+      "label": "Norway",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3xUgfbpe",
+      "target": "https://nicholascornia89.github.io/faam/entity/QPjMrYRy",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Sxuj4YAb",
+      "target": "https://nicholascornia89.github.io/faam/entity/3xUgfbpe",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Sxuj4YAb",
+      "target": "https://nicholascornia89.github.io/faam/entity/QPjMrYRy",
+      "property": "country"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "label": "alto",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/g3FMFoiZ",
+      "label": "voice type",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JadywWNZ",
+      "label": "Magnificat (in D-dur)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "label": "voice",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oQXzQeSL",
+      "label": "Trois Quatuors : pour Soprano, Contralte, Tenor & Basse",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/M6Wy5S4B",
+      "label": "Gott fähret auf mit Jauchzen",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LGixSzgF",
+      "label": "Passionsmusik : nach dem Evangelisten Matthäus",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z7tWxQzj",
+      "label": "Ach wie flüchtig, ach wie nichtig",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cFLgbBGC",
+      "label": "low voice",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "target": "https://nicholascornia89.github.io/faam/entity/g3FMFoiZ",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "target": "https://nicholascornia89.github.io/faam/entity/cFLgbBGC",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JadywWNZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/oQXzQeSL",
+      "target": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M6Wy5S4B",
+      "target": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LGixSzgF",
+      "target": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z7tWxQzj",
+      "target": "https://nicholascornia89.github.io/faam/entity/gVFJ3YRC",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JadywWNZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M6Wy5S4B",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LGixSzgF",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "instrumentation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z7tWxQzj",
+      "target": "https://nicholascornia89.github.io/faam/entity/NFAxdnVA",
+      "property": "instrumentation"
+    }
+  ]
+}

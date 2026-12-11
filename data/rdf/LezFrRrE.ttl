@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LezFrRrE-BUFB57mJWcEs a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YWvFQ75E ;
+    rdf:predicate <> ;
+    rdf:subject faam:LezFrRrE .
+
+faam:LezFrRrE-PTHP6cZ95AX8 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:fcUzVpvQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:LezFrRrE .
+
+faam:LezFrRrE-UWwNNCLcscj5 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ZH9Tn89c ;
+    rdf:predicate <> ;
+    rdf:subject faam:LezFrRrE ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LezFrRrE a rdfs:Resource ;
+    rdfs:label "Fantaisie pour piano et cor ou violon : sur des Thêmes de l'Opéra d'Otello de Rossini" ;
+    <> faam:YWvFQ75E,
+        faam:ZH9Tn89c,
+        faam:fcUzVpvQ ;
+    bf:PublisherNumber "16003997",
+        "36456667928382",
+        "KCG-000749979" ;
+    bf:ShelfMark "V-B-00439(2)-HA" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:553jii5u,
+        faam:gf7FahV7 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:LBfWd2va,
+        faam:b3QcSGeL,
+        faam:eSzqVmee,
+        faam:iyfjpyT2,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000749979> .
+

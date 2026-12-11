@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Kfr836HB a rdfs:Resource ;
+    rdfs:label "Hector Berlioz" ;
+    bf:PublisherNumber "15996066",
+        "34531170686289" ;
+    dc:description "French composer and conductor (1803–1869)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:AdNoqEfD,
+        faam:CUtvwUDL,
+        faam:GsYHbd4y,
+        faam:QE66HesX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:CCXXrNqc,
+        faam:SgJFWhdM ;
+    schema:birthDate "1803-12-11" ;
+    schema:birthPlace faam:bwMcFmUs ;
+    schema:deathDate "1869-03-08" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:3Kncf32R,
+        faam:5aTYuVxp,
+        faam:BPsUV5WT,
+        faam:ELKwPhtK,
+        faam:NdA6Fzv9,
+        faam:TDF2knmi,
+        faam:Tj5k8Dah,
+        faam:YrCfZ8vh,
+        faam:avB62pGy ;
+    schema:nationality faam:BJqUa5Kf .
+

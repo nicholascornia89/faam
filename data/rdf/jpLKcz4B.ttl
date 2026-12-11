@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jpLKcz4B a rdfs:Resource ;
+    rdfs:label "Rodolphe Massart" ;
+    bf:PublisherNumber "81739450182039" ;
+    dc:description "Belgian violinist and music teacher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:i7q3NVfw ;
+    schema:birthDate "1840",
+        "1840-10" ;
+    schema:birthPlace faam:nSKgHevT ;
+    schema:deathDate "1914" ;
+    schema:deathPlace faam:nSKgHevT ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9CVVGZdo,
+        faam:c5ZKjhf7 ;
+    schema:nationality faam:KgyiaBt3 .
+

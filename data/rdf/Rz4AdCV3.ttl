@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Rz4AdCV3 a rdfs:Resource ;
+    rdfs:label "Guido Gezelle" ;
+    bf:PublisherNumber "15996289",
+        "46884537737290" ;
+    dc:description "Belgian poet, journalist, teacher, monastery director and priest (1830–1899)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:9U8LuxuX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:9U8LuxuX,
+        faam:neFktRRX ;
+    wdt:P737 faam:3HuQsR4z,
+        faam:9UrXcvts,
+        faam:WFtzHq9o,
+        faam:i6yQPw7F ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1830-05-01" ;
+    schema:birthPlace faam:QRuTEdwa ;
+    schema:deathDate "1899-11-27" ;
+    schema:deathPlace faam:QRuTEdwa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:YrCfZ8vh,
+        faam:fKBqCJio ;
+    schema:nationality faam:KgyiaBt3 .
+

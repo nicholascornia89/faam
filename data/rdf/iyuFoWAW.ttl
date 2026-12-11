@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iyuFoWAW-RaPka464chd7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:iyuFoWAW .
+
+faam:iyuFoWAW-dSvmfwS4vmZq a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1925" ;
+    rdf:object faam:J9qyNZCR ;
+    rdf:predicate <> ;
+    rdf:subject faam:iyuFoWAW .
+
+faam:iyuFoWAW-nebYQjVxN6hx a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:iyuFoWAW ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:iyuFoWAW a rdfs:Resource ;
+    rdfs:label "1re Suite" ;
+    <> faam:J9qyNZCR,
+        faam:Ta5ni5cL,
+        faam:VHEan89z ;
+    bf:Note "Only conte N.3 is present." ;
+    bf:PublisherNumber "15992355",
+        "80113036274476",
+        "KCA-030903966619" ;
+    bf:ShelfMark "MM-TP-BENOI-conte1-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SLsmnpYr ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:AB4X4hGP,
+        faam:GpNEm7nw,
+        faam:JwqBvu9Z,
+        faam:LQE77nqs,
+        faam:PprjdkHE,
+        faam:eNyFmkHC,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """[h=1]1re Suite[/h]
+<ol>
+<li> Conte </li>
+<li> Ballade </li>
+<li> Conte </li>
+</ol>""" ;
+    dcterms:subject faam:KdGKqPWR,
+        faam:kfpMKnYN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12917288/N> .
+

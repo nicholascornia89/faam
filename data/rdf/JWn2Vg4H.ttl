@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JWn2Vg4H-BMEG4XYFe2Z5 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1906-01-13" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:JWn2Vg4H ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:JWn2Vg4H-ETnu3sJVtxD4 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:JWn2Vg4H ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:JWn2Vg4H-UN5jL5eZsKnW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BiMpVQUM ;
+    rdf:predicate <> ;
+    rdf:subject faam:JWn2Vg4H .
+
+faam:JWn2Vg4H a rdfs:Resource ;
+    rdfs:label "Valse oubliée" ;
+    <> faam:9JZUardt,
+        faam:BiMpVQUM ;
+    bf:Note "L'Illustration, N. 3281" ;
+    bf:PublisherNumber "16005558",
+        "32265139988370",
+        "ORP-20143988p55" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:KdGKqPWR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

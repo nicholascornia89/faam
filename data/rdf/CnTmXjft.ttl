@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CnTmXjft a rdfs:Resource ;
+    rdfs:label "University of Michigan" ;
+    bf:PublisherNumber "21073520326319" ;
+    dc:description "public research university in Ann Arbor, Michigan" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "The University of Michigan",
+        "U Michigan Ann Arbor",
+        "U of M",
+        "U of Michigan",
+        "U-M",
+        "UM",
+        "UMich",
+        "UMichigan",
+        "Univ of Michigan",
+        "Univ. of Michigan",
+        "University of Michigan Ann Arbor",
+        "University of Michigan, Ann Arbor",
+        "University of Michigan-Ann Arbor",
+        "University of Michigan–Ann Arbor",
+        "umich",
+        "umich.edu",
+        "umichigan",
+        "uofmichigan" ;
+    wdt:P131 faam:kpmRowEp ;
+    wdt:P17 faam:fiWxEeqn .
+

@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:9yzt9yRS a rdfs:Resource ;
+    rdfs:label "dramatico-musical work" ;
+    bf:PublisherNumber "15604811082669",
+        "16002342" ;
+    dc:description "opera, musical play or show, revue or pantomime for which music has been specially written; for ballet use \"choreographic work\" (Q58483088)" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "dramatic musical work",
+        "dramatic-musical work",
+        "musico-dramatic work" .
+

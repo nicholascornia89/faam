@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6RuEaDAJ a rdfs:Resource ;
+    rdfs:label "Louis Dorus" ;
+    bf:PublisherNumber "16003983",
+        "8639227188805" ;
+    dc:description "French university teacher and flutist (1812-1896)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:AdNoqEfD ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1812-03-01" ;
+    schema:birthPlace faam:a7fE358b ;
+    schema:deathDate "1896-06-09" ;
+    schema:deathPlace faam:R29qcGpo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:GSNsghRd,
+        faam:mgEAcxt4 ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:KgyiaBt3 .
+

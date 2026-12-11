@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fvcLuf3k a rdfs:Resource ;
+    rdfs:label "Hans Richter" ;
+    bf:PublisherNumber "74135279608200" ;
+    dc:description "Austrian-Hungarian orchestral and operatic conductor (1843-1916)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Baptist Isidor Richter" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7 ;
+    wdt:P737 faam:oTgRCA3V ;
+    schema:birthDate "1843-04-04" ;
+    schema:birthPlace faam:c7mRFMfo ;
+    schema:deathDate "1916-12-05" ;
+    schema:deathPlace faam:FugMPbQk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:3U7ywGMJ .
+

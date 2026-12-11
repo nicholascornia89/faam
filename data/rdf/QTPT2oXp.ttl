@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QTPT2oXp-9ZFQzBvjy3bC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1903-08-22" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:QTPT2oXp ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:QTPT2oXp-eUnxZ5tQWYjE a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:QTPT2oXp ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:QTPT2oXp a rdfs:Resource ;
+    rdfs:label "Après l'orage" ;
+    <> faam:9JZUardt ;
+    bf:Note "L'Illustration, N. 3156" ;
+    bf:PublisherNumber "16005482",
+        "43878055612597",
+        "ORP-20143700p33" ;
+    bf:ShelfMark "KTS1 H.11.map.006" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22188> .
+

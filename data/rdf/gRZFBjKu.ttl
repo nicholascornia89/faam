@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gRZFBjKu-9zg4Wgb243f9 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1843" ;
+    rdf:object faam:jZ5Za9W2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:gRZFBjKu ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:gRZFBjKu-GBcMcmVncG86 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jihjgQpH ;
+    rdf:predicate <> ;
+    rdf:subject faam:gRZFBjKu .
+
+faam:gRZFBjKu-WrSCtogsCkyY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:gRZFBjKu .
+
+faam:gRZFBjKu a rdfs:Resource ;
+    rdfs:label "Recueil des morceaux de musique ancienne. [Quatrième volume] [Música notada] :exécutés aux concerts de la Société de musique vocale religieuse et classique, fondée à Paris en 1843 sous le patronage de Mesdames La Mle. Duchesse d'Albufera ... et sous la Direction de Mr. Le Prince de la Moskowa" ;
+    <> faam:GecAsFfL,
+        faam:jZ5Za9W2,
+        faam:jihjgQpH ;
+    bf:Note "The first three pieces have been translated in Italian from the original German libretto." ;
+    bf:PublisherNumber "16004037",
+        "75093714510807",
+        "BNE-bdh0000138923" ;
+    bf:ShelfMark "M/1028" ;
+    bf:heldBy faam:GnkzLFgd ;
+    ns1:editiorial_annotation faam:AB4X4hGP,
+        faam:HKyA3Qzz,
+        faam:LtW88Gtx,
+        faam:QGRAMUu8,
+        faam:SRaiiKJr,
+        faam:UMravioT,
+        faam:eSzqVmee,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw,
+        faam:nJY8Xxwz ;
+    schema:url <http://bdh.bne.es/bnesearch/detalle/bdh0000138923> .
+

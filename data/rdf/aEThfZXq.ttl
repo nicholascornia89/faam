@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aEThfZXq-HCwk8zeex3tw a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DKrwNAM8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:aEThfZXq .
+
+faam:aEThfZXq-M2kGemxM4c28 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:aEThfZXq ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:aEThfZXq-M98SrAAXoPtP a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:V4Z9quf2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:aEThfZXq ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:aEThfZXq-hRYKYZU2dmaF a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:aEThfZXq .
+
+faam:aEThfZXq a rdfs:Resource ;
+    rdfs:label "Trois Grands Trios Concertants : Pour Trois Clarinettes le Dernier pour Clarinettes en Ut, Si b et La : 1 [-3] Livre Op. 12" ;
+    <> faam:DDH7fEFM,
+        faam:DKrwNAM8,
+        faam:KW3RZcDp,
+        faam:V4Z9quf2 ;
+    bf:PublisherNumber "15992718",
+        "62983738089188",
+        "KCG-000336431" ;
+    bf:ShelfMark "A-13 ONDERDEEL-1" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs,
+        faam:eSzqVmee,
+        faam:j3tnVzW5 ;
+    ns1:handwritten_annotation faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:MR3kLpuM,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:iyfjpyT2,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:2h2SFxjw,
+        faam:Mr4ByBuL,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:MVLRXXFR ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000336431> .
+

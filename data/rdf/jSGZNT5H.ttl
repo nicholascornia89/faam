@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jSGZNT5H a rdfs:Resource ;
+    rdfs:label "Joachim Hoffmann" ;
+    bf:PublisherNumber "80982666664989" ;
+    dc:description "German musician" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:KWARMZ2q,
+        faam:hzdpDjCd,
+        faam:oX8hC5bT ;
+    schema:birthDate "1784-01-01",
+        "1784-01-10" ;
+    schema:birthPlace faam:kGdWn4gy ;
+    schema:deathDate "1856-06-01" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:PYaeFADo .
+

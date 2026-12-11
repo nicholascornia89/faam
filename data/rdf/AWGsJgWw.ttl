@@ -1,0 +1,74 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AWGsJgWw-CmjR9VKHNEaj a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:AWGsJgWw .
+
+faam:AWGsJgWw-XhaEqTJjdmbQ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UnrnLejN ;
+    rdf:predicate <> ;
+    rdf:subject faam:AWGsJgWw .
+
+faam:AWGsJgWw-ZL2oJxDHfXZM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:AWGsJgWw ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:AWGsJgWw a rdfs:Resource ;
+    rdfs:label "Dix enfantines" ;
+    <> faam:DDH7fEFM,
+        faam:UnrnLejN,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992376",
+        "16608424489562",
+        "KCA-030901805918" ;
+    bf:ShelfMark "MM-TP-DEBOE-dixenfa-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:9FJ7fneq ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:eNyFmkHC,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:Jx8FMpyt,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:QeqFpJLJ,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<ol>
+<li> Petite Marche </li>
+<li>Tanagra </li>
+<li> Prière </li>
+<li> 100 à l’heure </li>
+<li> Tendresse </li>
+<li> Cantilena </li>
+<li> Jadis </li>
+<li> En valsant </li>
+<li> Fini l'école </li>
+<li> Czernyade </li>
+</ol>""" ;
+    dcterms:subject faam:6A3RvFCV,
+        faam:KdGKqPWR,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6718473/N> .
+

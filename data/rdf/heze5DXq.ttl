@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:heze5DXq-8WRpYV2Hj4DV a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:8mQfxw3N ;
+    rdf:predicate <> ;
+    rdf:subject faam:heze5DXq ;
+    wdt:P131 faam:AkFJMLpt .
+
+faam:heze5DXq-dK5HN6S6pGzN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:heze5DXq .
+
+faam:heze5DXq-mchbaaKuD2Va a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:KyANmEGx ;
+    rdf:predicate <> ;
+    rdf:subject faam:heze5DXq .
+
+faam:heze5DXq a rdfs:Resource ;
+    rdfs:label "Souterliedekens uit de XVIe eeuw" ;
+    <> faam:8mQfxw3N,
+        faam:DDH7fEFM,
+        faam:KyANmEGx ;
+    bf:PublisherNumber "16004020",
+        "77509749699737",
+        "KCA-KM59827" ;
+    bf:ShelfMark "UL-KM" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:8a5T7rJE ;
+    ns1:editiorial_annotation faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:hasPart """<ol>
+<li> Psalm </li>
+</ol>""" ;
+    dcterms:subject faam:8eHc2EdM,
+        faam:Gx3B7DJH,
+        faam:RV2os4Ug ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw .
+

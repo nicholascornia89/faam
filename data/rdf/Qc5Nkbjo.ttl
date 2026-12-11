@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Qc5Nkbjo a rdfs:Resource ;
+    rdfs:label "Willem Nicolaï" ;
+    bf:PublisherNumber "44175848140608" ;
+    dc:description "Dutch conductor, composer, musicologist and music educator (1829–1896)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nicolaï",
+        "W. F. G. Nicolaï",
+        "Willem Frederik Gerard Nicolaï" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1829-11-20" ;
+    schema:birthPlace faam:iA5dSjTz ;
+    schema:deathDate "1896-04-25" ;
+    schema:deathPlace faam:GEHEKxzR ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:UjV2U7Sh .
+

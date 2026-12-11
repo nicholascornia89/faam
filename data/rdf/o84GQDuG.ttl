@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:o84GQDuG-DUq8dfEz6k6Y a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:EjvQ4EcD ;
+    rdf:predicate <> ;
+    rdf:subject faam:o84GQDuG .
+
+faam:o84GQDuG-MeqsWc4eTDqq a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:o84GQDuG .
+
+faam:o84GQDuG-PqGbvZe7JBcX a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NPPV2XtG ;
+    rdf:predicate <> ;
+    rdf:subject faam:o84GQDuG .
+
+faam:o84GQDuG-hvy3LZAMgHGr a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:25bLvjC3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:o84GQDuG ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:o84GQDuG-isaYoUYXZWaZ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:o84GQDuG ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:o84GQDuG a rdfs:Resource ;
+    rdfs:label "Charles VI : opera in 5 bedrijven" ;
+    <> faam:25bLvjC3,
+        faam:DDH7fEFM,
+        faam:EjvQ4EcD,
+        faam:LQND7DE7,
+        faam:NPPV2XtG ;
+    bf:PublisherNumber "15992630",
+        "88177521158213",
+        "KCG-000348150" ;
+    bf:ShelfMark "II936" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:JteuXrMv ;
+    ns1:editiorial_annotation faam:8Au3ocED,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:EWcTRe2g,
+        faam:GpNEm7nw,
+        faam:LBfWd2va,
+        faam:LQE77nqs,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:QeqFpJLJ,
+        faam:TUdHPWU8 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000348150> .
+

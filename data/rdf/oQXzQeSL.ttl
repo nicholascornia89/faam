@@ -1,0 +1,70 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oQXzQeSL-CsLbK67Yoj58 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:biAt5GhS ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQXzQeSL ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:oQXzQeSL-E6dJFrgoq9tN a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQXzQeSL .
+
+faam:oQXzQeSL-J89tNmtFYbzJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AbReSA72 ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQXzQeSL .
+
+faam:oQXzQeSL-daPPEthTfmYn a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQXzQeSL ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:oQXzQeSL a rdfs:Resource ;
+    rdfs:label "Trois Quatuors : pour Soprano, Contralte, Tenor & Basse" ;
+    <> faam:AbReSA72,
+        faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:biAt5GhS ;
+    bf:PublisherNumber "15992580",
+        "88742953431468",
+        "KCG-000338557" ;
+    bf:ShelfMark "II 1876" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:9tkKrhbM,
+        faam:EqtAuzbH,
+        faam:UJ57Ew5y,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:hasPart """<ol>
+<li> Au bord de la mer </li>
+<li> Le sommeil</li>
+<li> L'orage</li>
+</ol>""" ;
+    dcterms:subject faam:6wpp746x,
+        faam:PriU9zu2,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:4YzWbco5,
+        faam:K94zCrpZ,
+        faam:PyGNLcfw,
+        faam:TicDHwYM,
+        faam:gVFJ3YRC ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000338557> .
+

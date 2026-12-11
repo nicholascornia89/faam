@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HADkrZop a rdfs:Resource ;
+    rdfs:label "Nikolay Zinin" ;
+    bf:PublisherNumber "29604904933150" ;
+    dc:description "Russian chemist (1812-1880)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nikolay Nikolaevich Zinin" ;
+    wdt:P108 faam:dMHW3waJ,
+        faam:nt6iNeSy ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:6Y3ZcTkG,
+        faam:nt6iNeSy ;
+    wdt:P737 faam:CuEsY7FX,
+        faam:UECthgZn ;
+    schema:birthDate "1812-08-13" ;
+    schema:birthPlace faam:Eaco4g5s ;
+    schema:deathDate "1880-02-06" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:W4yL2jDA,
+        faam:j8jxKN6U ;
+    schema:nationality faam:DEbEnXwM .
+

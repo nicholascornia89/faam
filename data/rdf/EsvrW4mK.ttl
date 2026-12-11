@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EsvrW4mK-TPCgaFuVgfJp a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1910" ;
+    rdf:object faam:Sfrz2XcR ;
+    rdf:predicate <> ;
+    rdf:subject faam:EsvrW4mK ;
+    wdt:P131 faam:96rVh94r .
+
+faam:EsvrW4mK-bZyXxbuYCRxj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1910" ;
+    rdf:object faam:VMT5R4Gp ;
+    rdf:predicate <> ;
+    rdf:subject faam:EsvrW4mK ;
+    wdt:P131 faam:96rVh94r .
+
+faam:EsvrW4mK a rdfs:Resource ;
+    rdfs:label "The English madrigal school : a guide to its practical use" ;
+    <> faam:Sfrz2XcR,
+        faam:VMT5R4Gp ;
+    bf:PublisherNumber "15992765",
+        "25171095702899",
+        "UTL-978107756" ;
+    bf:ShelfMark "ML2631 .F48 1920 MUSI N" ;
+    bf:heldBy faam:DwfPL64F ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:HHYqWvTC ;
+    ns1:handwritten_annotation faam:QeqFpJLJ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:EHXeMNgG,
+        faam:Gx3B7DJH,
+        faam:Jz7WgRXa,
+        faam:NkfcVjHM,
+        faam:TKrPz99q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA ;
+    schema:url <https://librarysearch.library.utoronto.ca/permalink/01UTORONTO_INST/14bjeso/alma991106383021406196> .
+

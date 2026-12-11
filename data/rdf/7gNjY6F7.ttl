@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7gNjY6F7 a rdfs:Resource ;
+    rdfs:label "Anton Bruckner" ;
+    bf:PublisherNumber "11090224668140" ;
+    dc:description "Austrian composer (1824-1896)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Josef Anton Bruckner",
+        "Joseph Anton Bruckner" ;
+    wdt:P108 faam:DRRhn6P7,
+        faam:LKYUjWFc ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7 ;
+    wdt:P737 faam:2Jym2pJc,
+        faam:NxCbN9uq,
+        faam:SC9Tasad ;
+    schema:birthDate "1824-09-04" ;
+    schema:birthPlace faam:9aVpAKsG ;
+    schema:deathDate "1896-10-11" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:XWcaJQty,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:PYaeFADo,
+        faam:WXHANYCp .
+

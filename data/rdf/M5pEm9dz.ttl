@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:M5pEm9dz a rdfs:Resource ;
+    rdfs:label "Friedrich Hermann" ;
+    bf:PublisherNumber "16005022",
+        "37273754207141" ;
+    dc:description "German composer and violinist (1828–1907)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:K9mQeF4d ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PBdH8TpS ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1828-02-01" ;
+    schema:birthPlace faam:RiB7qUPm ;
+    schema:deathDate "1907-09-27" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:CTNhzr7a .
+

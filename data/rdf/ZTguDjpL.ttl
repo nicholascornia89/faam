@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZTguDjpL a rdfs:Resource ;
+    rdfs:label "Hippolyte Monpou" ;
+    bf:PublisherNumber "15995957",
+        "61482638297397" ;
+    dc:description "French composer and organist (1804–1841)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "François Louis Hippolyte Monpou" ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Swi2Fgwj ;
+    schema:birthDate "1804-01-12" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1841-08-10" ;
+    schema:deathPlace faam:9UtMCEkJ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

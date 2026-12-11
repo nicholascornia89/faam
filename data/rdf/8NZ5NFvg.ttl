@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8NZ5NFvg a rdfs:Resource ;
+    rdfs:label "Tommaso Traetta" ;
+    bf:PublisherNumber "12434001775007",
+        "15995887" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Tommaso Michele Francesco Saverio Traetta",
+        "Tommaso Trajetta" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1727-03-30" ;
+    schema:birthPlace faam:oVTANpLu ;
+    schema:deathDate "1779-04-06" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:eYiHyUu4 .
+

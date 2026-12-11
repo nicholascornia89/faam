@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:i9KoMEB7 a rdfs:Resource ;
+    rdfs:label "Jean-Baptiste-Martin Thomas" ;
+    bf:PublisherNumber "78446682201650" ;
+    dc:description "French violinist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean Baptiste Martin Thomas" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1770-04-15" ;
+    schema:birthPlace faam:M5RyJnDy ;
+    schema:deathDate "1823-09-03" ;
+    schema:deathPlace faam:M5RyJnDy ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9CVVGZdo ;
+    schema:nationality faam:BJqUa5Kf .
+

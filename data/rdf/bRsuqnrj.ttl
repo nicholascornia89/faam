@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bRsuqnrj a rdfs:Resource ;
+    rdfs:label "Egon Petri" ;
+    bf:PublisherNumber "15996008",
+        "65330465678744" ;
+    dc:description "Dutch musician (1881-1962)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:e8u6MvuW ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:EYwyMZ7c,
+        faam:nUZcuEdf ;
+    wdt:P737 faam:2vdPrW4J ;
+    schema:birthDate "1881-03-23" ;
+    schema:birthPlace faam:52tHQZy7 ;
+    schema:deathDate "1962-05-27" ;
+    schema:deathPlace faam:HYYo8J7J ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:9CVVGZdo,
+        faam:T6nAVeGM,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:CGf6bUWt,
+        faam:RLM4EQQP,
+        faam:UjV2U7Sh,
+        faam:hvMhmZAp .
+

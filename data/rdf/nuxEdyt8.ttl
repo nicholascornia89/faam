@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nuxEdyt8-63uubRG8ZLk3 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:nuxEdyt8 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:nuxEdyt8-SrQpaPyCXk2i a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:nuxEdyt8 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:nuxEdyt8-ZoDHTHZGSA2H a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UVrhQznW ;
+    rdf:predicate <> ;
+    rdf:subject faam:nuxEdyt8 .
+
+faam:nuxEdyt8 a rdfs:Resource ;
+    rdfs:label "Fantaisie caractéristique : pour flûte : op. 16" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:UVrhQznW ;
+    bf:PublisherNumber "15992561",
+        "87797233216587",
+        "KCG-000329401" ;
+    bf:ShelfMark "A-1058" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:MdNmE4R2 ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:amkJ6EBs,
+        faam:eSzqVmee,
+        faam:m9rNaSAR ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:m9rNaSAR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:DQwB3wUJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000329401> .
+

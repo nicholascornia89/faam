@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AaF6WQEA a rdfs:Resource ;
+    rdfs:label "Hans von Bülow" ;
+    bf:PublisherNumber "15996016",
+        "16744535735831" ;
+    dc:description "German conductor and pianist (1830–1894)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Guido von Bülow",
+        "Hans Guido Freiherr von Bülow",
+        "Hans von Bulow" ;
+    wdt:P108 faam:Qi9t5Cvz ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8hu8F7Zd ;
+    wdt:P737 faam:6iVvX3mY,
+        faam:HTapdwzK ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1830-01-08" ;
+    schema:birthPlace faam:mRsCycJu ;
+    schema:deathDate "1894-02-12" ;
+    schema:deathPlace faam:Dh26tJDM ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:GSNsghRd,
+        faam:Xz53gcgf ;
+    schema:nationality faam:Bwqn3dni,
+        faam:CTNhzr7a .
+

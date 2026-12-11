@@ -1,0 +1,118 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "label": "time signature",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SRq2Zuhn",
+      "label": "La juive : opéra en cinq actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "label": "musical notation",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju",
+      "label": "numeric time signature",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "label": "duration",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "label": "conductor",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mkCY9LDD",
+      "label": "tempo",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "target": "https://nicholascornia89.github.io/faam/entity/mkCY9LDD",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "target": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "target": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "target": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SRq2Zuhn",
+      "target": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju",
+      "target": "https://nicholascornia89.github.io/faam/entity/LUbNb3Vy",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SRq2Zuhn",
+      "target": "https://nicholascornia89.github.io/faam/entity/mkCY9LDD",
+      "property": "handwritten_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SRq2Zuhn",
+      "target": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju",
+      "target": "https://nicholascornia89.github.io/faam/entity/mkCY9LDD",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju",
+      "target": "https://nicholascornia89.github.io/faam/entity/fxtj72S3",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju",
+      "target": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju",
+      "target": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "property": "used_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mkCY9LDD",
+      "target": "https://nicholascornia89.github.io/faam/entity/R9hADWGS",
+      "property": "musical_parameter"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mkCY9LDD",
+      "target": "https://nicholascornia89.github.io/faam/entity/AcFWzeQH",
+      "property": "used_by"
+    }
+  ]
+}

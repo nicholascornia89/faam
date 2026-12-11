@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3JesYteJ-3XYG2vo37LTj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:3JesYteJ .
+
+faam:3JesYteJ-6Qbcs33AcSCF a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:3JesYteJ .
+
+faam:3JesYteJ-XcjjdQ2FfCtL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:3JesYteJ .
+
+faam:3JesYteJ a rdfs:Resource ;
+    rdfs:label "Sonate n° 13 (allemande) / Domenico Scarlatti..." ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "16004009",
+        "2525824527586",
+        "BNF-43257906h" ;
+    bf:ShelfMark "FOL-VM-1 (7)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:FpHM2oK7 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k328872x/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43257906h> .
+

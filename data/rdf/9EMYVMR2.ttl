@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9EMYVMR2-FhToEm7frRc5 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:mGE5sZ7a ;
+    rdf:predicate <> ;
+    rdf:subject faam:9EMYVMR2 .
+
+faam:9EMYVMR2-JLXyjLUvP4Pk a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:W8EfwtH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:9EMYVMR2 ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:9EMYVMR2-Q48xFHjVoPK3 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1883-08" ;
+    rdf:object faam:QEgbnuJC ;
+    rdf:predicate <> ;
+    rdf:subject faam:9EMYVMR2 ;
+    wdt:P131 faam:PNeLQZnK .
+
+faam:9EMYVMR2-U7u4BxLsQH64 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:9EMYVMR2 .
+
+faam:9EMYVMR2 a rdfs:Resource ;
+    rdfs:label "Joh. Seb. Bach's Clavierwerke. 5, Das wohltemperirte Klavier, erster Teil (1722)" ;
+    <> faam:GecAsFfL,
+        faam:QEgbnuJC,
+        faam:W8EfwtH8,
+        faam:mGE5sZ7a ;
+    bf:PublisherNumber "14107593711705",
+        "16004262",
+        "BSB-991068972429707356" ;
+    bf:ShelfMark "4 Mus.pr. 2017.7841" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:EqtAuzbH,
+        faam:Jx8FMpyt,
+        faam:PprjdkHE,
+        faam:UJ57Ew5y ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:T9uNf9Ax,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11511717/manifest> ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11511717> .
+

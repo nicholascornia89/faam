@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jy9mndDY a rdfs:Resource ;
+    rdfs:label "Nicolas Métru" ;
+    bf:PublisherNumber "33169338505089" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Nicolas Metru" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1610" ;
+    schema:birthPlace faam:68BBHmAL ;
+    schema:deathDate "1663",
+        "1668" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:DxGATHZF ;
+    schema:nationality faam:BJqUa5Kf .
+

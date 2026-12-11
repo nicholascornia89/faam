@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hmD8cQGZ a rdfs:Resource ;
+    rdfs:label "Elisabeth Chojnacka" ;
+    bf:PublisherNumber "15996160",
+        "77722437783736" ;
+    dc:description "Polish harpsichordist (1939–2017)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Elżbieta Chojnacka" ;
+    wdt:P108 faam:dTgzuywN ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:23RU8kQt ;
+    wdt:P737 faam:Qj6RwzVa ;
+    schema:birthDate "1939-09-10" ;
+    schema:birthPlace faam:44272D3z ;
+    schema:deathDate "2017-05-28" ;
+    schema:deathPlace faam:mKRBMxaf ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:hMYL5Z9b ;
+    schema:nationality faam:CGf6bUWt .
+

@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cvNtPTvq",
+      "label": "La mascotte",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XC8Yynik",
+      "label": "Edmond Audran",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3SXZtwXb",
+      "label": "comic opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9TFwhCHq",
+      "label": "La Mascotte : opéra-comique en 3 actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HoH6TbZs",
+      "label": "La Mascotte : opéra-comique en 3 actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/743qkqfG",
+      "label": "La Mascotte : opéra-comique en 3 actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cvNtPTvq",
+      "target": "https://nicholascornia89.github.io/faam/entity/3SXZtwXb",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cvNtPTvq",
+      "target": "https://nicholascornia89.github.io/faam/entity/XC8Yynik",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TFwhCHq",
+      "target": "https://nicholascornia89.github.io/faam/entity/cvNtPTvq",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HoH6TbZs",
+      "target": "https://nicholascornia89.github.io/faam/entity/cvNtPTvq",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/743qkqfG",
+      "target": "https://nicholascornia89.github.io/faam/entity/cvNtPTvq",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TFwhCHq",
+      "target": "https://nicholascornia89.github.io/faam/entity/XC8Yynik",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HoH6TbZs",
+      "target": "https://nicholascornia89.github.io/faam/entity/3SXZtwXb",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HoH6TbZs",
+      "target": "https://nicholascornia89.github.io/faam/entity/XC8Yynik",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/743qkqfG",
+      "target": "https://nicholascornia89.github.io/faam/entity/XC8Yynik",
+      "property": "contributor"
+    }
+  ]
+}

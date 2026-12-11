@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4mkChNN8-DRnpqfSwei7V a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1871" ;
+    rdf:object faam:UVT9Scs8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mkChNN8 .
+
+faam:4mkChNN8-c9eHZQ3qnCN9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1713" ;
+    rdf:object faam:hEdrUvf9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mkChNN8 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:4mkChNN8-ko4udVNJghUc a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1871" ;
+    rdf:object faam:B7BWZfyU ;
+    rdf:predicate <> ;
+    rdf:subject faam:4mkChNN8 .
+
+faam:4mkChNN8 a rdfs:Resource ;
+    rdfs:label "Couperin's Werke / Teil 1 / hrsg. von Johannes Brahms" ;
+    <> faam:B7BWZfyU,
+        faam:UVT9Scs8,
+        faam:hEdrUvf9 ;
+    bf:PublisherNumber "15992798",
+        "5409926133150",
+        "SUH-819290386" ;
+    bf:ShelfMark "M B/1813: 1,2" ;
+    bf:heldBy faam:X5Rv9Bh5 ;
+    bf:instanceOf faam:c3xhJ6iT ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6hfQXjrV,
+        faam:93GDD9ND ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:NkfcVjHM,
+        faam:QHAoKPG8,
+        faam:Qw4zjHnS,
+        faam:T9uNf9Ax ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:Q8MBQBw7 ;
+    schema:url <https://katalogplus.sub.uni-hamburg.de/vufind/Record/819290386> .
+

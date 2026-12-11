@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:3u3udDbY a rdfs:Resource ;
+    rdfs:label "preface author" ;
+    bf:PublisherNumber "3705162870405" ;
+    dc:description "author of a preface" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "author of foreword",
+        "author of introduction",
+        "author of preface",
+        "foreword author",
+        "foreword writer",
+        "introducer",
+        "introduction author",
+        "prefacer",
+        "writer of foreword" .
+

@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QaFJztyY",
+      "label": "Rhapsody in Blue",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fn2MuUnv",
+      "label": "George Gershwin",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cKUudgGd",
+      "label": "Rhapsody in blue",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4tQBaATq",
+      "label": "symphonic music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DsBHiL3K",
+      "label": "rhapsody",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QaFJztyY",
+      "target": "https://nicholascornia89.github.io/faam/entity/DsBHiL3K",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QaFJztyY",
+      "target": "https://nicholascornia89.github.io/faam/entity/4tQBaATq",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/QaFJztyY",
+      "target": "https://nicholascornia89.github.io/faam/entity/fn2MuUnv",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cKUudgGd",
+      "target": "https://nicholascornia89.github.io/faam/entity/QaFJztyY",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cKUudgGd",
+      "target": "https://nicholascornia89.github.io/faam/entity/4tQBaATq",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cKUudgGd",
+      "target": "https://nicholascornia89.github.io/faam/entity/DsBHiL3K",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cKUudgGd",
+      "target": "https://nicholascornia89.github.io/faam/entity/fn2MuUnv",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AJ9DsBeF",
+      "label": "Pskov",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "label": "Russia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "label": "Modest Petrovich Mussorgsky",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AJ9DsBeF",
+      "target": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "target": "https://nicholascornia89.github.io/faam/entity/AJ9DsBeF",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "target": "https://nicholascornia89.github.io/faam/entity/3iEGZFo6",
+      "property": "nationality"
+    }
+  ]
+}

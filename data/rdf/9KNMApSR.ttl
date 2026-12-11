@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9KNMApSR a rdfs:Resource ;
+    rdfs:label "Goethe University Frankfurt" ;
+    bf:PublisherNumber "14279558093132",
+        "15991070" ;
+    dc:description "university in Frankfurt, Germany" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Johann Wolfgang Goethe University",
+        "Johann Wolfgang Goethe University Frankfurt",
+        "Johann Wolfgang Goethe-Universitaet Frankfurt",
+        "Johann Wolfgang Goethe-Universität Frankfurt am Main",
+        "University of Frankfurt am Main" ;
+    wdt:P131 faam:RiB7qUPm ;
+    wdt:P17 faam:CTNhzr7a .
+

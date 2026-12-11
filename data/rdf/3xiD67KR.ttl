@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3xiD67KR-ApnukE4MxbLQ a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:3xiD67KR .
+
+faam:3xiD67KR-K8fzku3BFBVk a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:gu6PFUDE ;
+    rdf:predicate <> ;
+    rdf:subject faam:3xiD67KR .
+
+faam:3xiD67KR a rdfs:Resource ;
+    rdfs:label "Marsch, op. 17" ;
+    <> faam:DDH7fEFM,
+        faam:gu6PFUDE ;
+    bf:PublisherNumber "15992327",
+        "3831090200939",
+        "KCA-030904386114" ;
+    bf:ShelfMark "MM-OO-TINEL-klokker-42" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:AZajKPyN ;
+    ns1:handwritten_annotation faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:L3JmRWH5 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:LFFKbemY,
+        faam:PyGNLcfw,
+        faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15166859/N> .
+

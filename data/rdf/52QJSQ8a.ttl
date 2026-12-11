@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:52QJSQ8a a rdfs:Resource ;
+    rdfs:label "Edvard Grieg" ;
+    bf:PublisherNumber "15996063",
+        "5878103117333" ;
+    dc:description "Norwegian composer and pianist (1843–1907)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Edoard Grieg",
+        "Edvard Hagerup Grieg",
+        "Grieg" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PBdH8TpS,
+        faam:Sxuj4YAb ;
+    wdt:P737 faam:GBEySAxU ;
+    schema:birthDate "1843-06-15" ;
+    schema:birthPlace faam:2cjzvsX6 ;
+    schema:deathDate "1907-09-04" ;
+    schema:deathPlace faam:2cjzvsX6 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:QPjMrYRy .
+

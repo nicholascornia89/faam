@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Cr37UFMR a rdfs:Resource ;
+    rdfs:label "Eduard de Hartog" ;
+    bf:PublisherNumber "15996274",
+        "21195863730305" ;
+    dc:description "Dutch composer and pianist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Edouard de Hartog" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1825-09-15" ;
+    schema:birthPlace faam:d5Z68PVs ;
+    schema:deathDate "1909-11-05" ;
+    schema:deathPlace faam:GEHEKxzR ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:Gmyihe9r ;
+    schema:nationality faam:UjV2U7Sh .
+

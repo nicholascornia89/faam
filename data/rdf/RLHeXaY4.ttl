@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RLHeXaY4-99dbWSuANeJg a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1840" ;
+    rdf:object faam:aML9Y4Xf ;
+    rdf:predicate <> ;
+    rdf:subject faam:RLHeXaY4 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:RLHeXaY4-j2QkfaVUPzvE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:aML9Y4Xf ;
+    rdf:predicate <> ;
+    rdf:subject faam:RLHeXaY4 .
+
+faam:RLHeXaY4 a rdfs:Resource ;
+    rdfs:label "Ecole de Garcia, Traité complet de l'art du chant par Manuel Garcia fils. 1ère partie" ;
+    <> faam:aML9Y4Xf ;
+    bf:Note "Only first part." ;
+    bf:PublisherNumber "16004206",
+        "45589389267089",
+        "BNF-43004209h" ;
+    bf:ShelfMark "VM8 A-100" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:2qoBxv5j ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k97506496/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43004209h> .
+

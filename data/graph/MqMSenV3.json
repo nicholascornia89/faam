@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MqMSenV3",
+      "label": "operetta",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9TFwhCHq",
+      "label": "La Mascotte : opéra-comique en 3 actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/743qkqfG",
+      "label": "La Mascotte : opéra-comique en 3 actes",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TFwhCHq",
+      "target": "https://nicholascornia89.github.io/faam/entity/MqMSenV3",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/743qkqfG",
+      "target": "https://nicholascornia89.github.io/faam/entity/MqMSenV3",
+      "property": "subject"
+    }
+  ]
+}

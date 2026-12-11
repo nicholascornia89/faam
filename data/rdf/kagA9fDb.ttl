@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kagA9fDb-7pWqFrKPJrSb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nPY6863Z ;
+    rdf:predicate <> ;
+    rdf:subject faam:kagA9fDb .
+
+faam:kagA9fDb-8SfyveLEYSCH a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:kagA9fDb .
+
+faam:kagA9fDb-JChQh8QpRm4y a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:3rt4YEZn ;
+    rdf:predicate <> ;
+    rdf:subject faam:kagA9fDb .
+
+faam:kagA9fDb-YEJRdyxbaxgT a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:H9Vpi47r ;
+    rdf:predicate <> ;
+    rdf:subject faam:kagA9fDb ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:kagA9fDb a rdfs:Resource ;
+    rdfs:label "Drie Songs" ;
+    <> faam:3rt4YEZn,
+        faam:DDH7fEFM,
+        faam:H9Vpi47r,
+        faam:nPY6863Z ;
+    bf:PublisherNumber "15992280",
+        "83226131189472",
+        "KCA-030902700829" ;
+    bf:ShelfMark "MM-LEPP-PEETE-drielie-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:a2g2Km3k ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:NRsZG792,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:bTYqbr5b ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:6A3RvFCV,
+        faam:nhyHiCdi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12863039/N> .
+

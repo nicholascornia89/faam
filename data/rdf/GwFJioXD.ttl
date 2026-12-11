@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GwFJioXD a rdfs:Resource ;
+    rdfs:label "Jules Demersseman" ;
+    bf:PublisherNumber "15995994",
+        "29194275057245" ;
+    dc:description "French composer and flutist (1833-1866)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jules Auguste Demersseman",
+        "Jules Auguste Édouard Demersseman",
+        "Jules-Auguste Demersseman" ;
+    wdt:P1303 faam:AdNoqEfD ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:Xt8m8K6L ;
+    schema:birthDate "1833-01-09" ;
+    schema:birthPlace faam:7XA3iAcG ;
+    schema:deathDate "1866-12-01" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:RVTQxuie ;
+    schema:nationality faam:BJqUa5Kf .
+

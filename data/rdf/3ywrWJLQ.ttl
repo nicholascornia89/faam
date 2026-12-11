@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3ywrWJLQ-8Ltsn96mZWZp a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:mK2saWSr ;
+    rdf:predicate <> ;
+    rdf:subject faam:3ywrWJLQ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3ywrWJLQ-edebfmfzmSBN a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1895" ;
+    rdf:object faam:fxWuS3y6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:3ywrWJLQ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3ywrWJLQ a rdfs:Resource ;
+    rdfs:label "Livre des motets (3e année)" ;
+    <> faam:fxWuS3y6,
+        faam:mK2saWSr ;
+    bf:Note "Musical Works metadata incomplete." ;
+    bf:PublisherNumber "16002801",
+        "3873603697393",
+        "KCA-KV105371" ;
+    bf:ShelfMark "KV" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:969NyBbd,
+        faam:QTnYsXCt,
+        faam:SubDvRy6,
+        faam:TYJ7EVnk,
+        faam:XiicSUpb,
+        faam:cumnH9QL,
+        faam:me4Hxt8u,
+        faam:n8Jsg8rS ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:D6RjeTWv,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eJvA3GyF,
+        faam:eSzqVmee,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:Jz7WgRXa,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:PyGNLcfw,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6790834/N> .
+

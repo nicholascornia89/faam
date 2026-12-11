@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GecAsFfL a rdfs:Resource ;
+    rdfs:label "Johann Sebastian Bach" ;
+    bf:PublisherNumber "15996220",
+        "28623788102433" ;
+    dc:description "German composer (1685–1750)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bach",
+        "J S Bach",
+        "J. S. Bach",
+        "J.S. Bach" ;
+    wdt:P108 faam:9G4CjNNd,
+        faam:LoHjhGG5,
+        faam:TigmA9vK,
+        faam:YCjvwqay,
+        faam:f8kuMrZc,
+        faam:n4Nm6KPa ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:WUohWj4H ;
+    wdt:P737 faam:6x4DceVp,
+        faam:8mBATjSW,
+        faam:BtEgXN5y,
+        faam:LZEG3pgN,
+        faam:NcsUmtLU ;
+    schema:birthDate "1685-03-21" ;
+    schema:birthPlace faam:9tUNpEZc ;
+    schema:deathDate "1750-07-28" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:AxAVvEqV,
+        faam:L7DPWnnr,
+        faam:NdA6Fzv9,
+        faam:R7KKRvQ6,
+        faam:RgNFJ8gc,
+        faam:TDF2knmi,
+        faam:ZhptKYF3,
+        faam:hMYL5Z9b,
+        faam:nuEgp7qK ;
+    schema:nationality faam:3XCRxG4o,
+        faam:CTNhzr7a,
+        faam:bXZtPe5G .
+

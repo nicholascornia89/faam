@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MTPhkSTp a rdfs:Resource ;
+    rdfs:label "Theodor Kroyer" ;
+    bf:PublisherNumber "38013518626681" ;
+    dc:description "German musicologist (1873-1945)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:8hu8F7Zd,
+        faam:Yr3wwkgS,
+        faam:fAbjif4V,
+        faam:o3myxgaX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:SZPVNBar,
+        faam:ksHYqUsH ;
+    schema:birthDate "1873-09-09" ;
+    schema:birthPlace faam:ndwv66mQ ;
+    schema:deathDate "1945-01-12" ;
+    schema:deathPlace faam:4bvag8U3 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:XWcaJQty ;
+    schema:nationality faam:CTNhzr7a .
+

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GHUiK4Wi",
+      "label": "Pastorale",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2Cu75SXC",
+      "label": "Lodewijk Mortelmans",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SMLfD4pe",
+      "label": "Pastorale",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GHUiK4Wi",
+      "target": "https://nicholascornia89.github.io/faam/entity/2Cu75SXC",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SMLfD4pe",
+      "target": "https://nicholascornia89.github.io/faam/entity/GHUiK4Wi",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SMLfD4pe",
+      "target": "https://nicholascornia89.github.io/faam/entity/2Cu75SXC",
+      "property": "contributor"
+    }
+  ]
+}

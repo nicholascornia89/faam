@@ -1,0 +1,147 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "label": "Wrocław",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "label": "University of Wrocław",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "label": "Poland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AeLkbfSd",
+      "label": "Willibald Alexis",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nfsjuNCe",
+      "label": "Moritz Moszkowski",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RruLS8iV",
+      "label": "Eduard Franck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/i2Y2ZK7H",
+      "label": "Max Kalbeck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/M6Wy5S4B",
+      "label": "Gott fähret auf mit Jauchzen",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z7tWxQzj",
+      "label": "Ach wie flüchtig, ach wie nichtig",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HHFWHpwD",
+      "label": "Adolph Friedrich Hesse",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/mG8TWxjt",
+      "label": "Frank Damrosch",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AeLkbfSd",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nfsjuNCe",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RruLS8iV",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/i2Y2ZK7H",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M6Wy5S4B",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z7tWxQzj",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HHFWHpwD",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HHFWHpwD",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/mG8TWxjt",
+      "target": "https://nicholascornia89.github.io/faam/entity/ghRTkNHk",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AeLkbfSd",
+      "target": "https://nicholascornia89.github.io/faam/entity/Yrqr9knc",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nfsjuNCe",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nfsjuNCe",
+      "target": "https://nicholascornia89.github.io/faam/entity/RruLS8iV",
+      "property": "influenced_by"
+    }
+  ]
+}

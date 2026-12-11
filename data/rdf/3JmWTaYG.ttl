@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3JmWTaYG a rdfs:Resource ;
+    rdfs:label "Messiah" ;
+    bf:PublisherNumber "16002421",
+        "2529813711173" ;
+    dc:creator faam:BHzSccaL ;
+    dc:description "1741 sacred oratorio by Handel" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "HWV 56",
+        "Handel's Messiah",
+        "Messiah, HWV 56",
+        "The Messiah" ;
+    wdt:P7937 faam:5vn5pemP .
+

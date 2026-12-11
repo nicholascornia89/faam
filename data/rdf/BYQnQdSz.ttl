@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BYQnQdSz a rdfs:Resource ;
+    rdfs:label "Ludwig Berger" ;
+    bf:PublisherNumber "18636676734890" ;
+    dc:description "German pianist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carl Ludwig Heinrich Berger" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:irJHKwbj ;
+    wdt:P737 faam:YwdYGCWW ;
+    schema:birthDate "1777-04-18" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1839-02-16" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:WN5PAeAx .
+

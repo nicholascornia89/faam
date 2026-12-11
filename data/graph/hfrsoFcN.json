@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hfrsoFcN",
+      "label": "Békésszentandrás",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "label": "Hungary",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/a7VLGgQh",
+      "label": "Edward Kilenyi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hfrsoFcN",
+      "target": "https://nicholascornia89.github.io/faam/entity/3U7ywGMJ",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/a7VLGgQh",
+      "target": "https://nicholascornia89.github.io/faam/entity/hfrsoFcN",
+      "property": "place_of_birth"
+    }
+  ]
+}

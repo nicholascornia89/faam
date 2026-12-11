@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5hPSWEcM a rdfs:Resource ;
+    rdfs:label "Fantaisie sur 'la Muette de Portici', Op.62" ;
+    bf:PublisherNumber "16005750",
+        "7215148025860" ;
+    dc:creator faam:ebFxib3Q ;
+    dcterms:type "MusicComposition" ;
+    wdt:P144 faam:i9Tg828C ;
+    wdt:P7937 faam:DQwB3wUJ,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR .
+

@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dFR5v6yY a rdfs:Resource ;
+    rdfs:label "University of Toulouse" ;
+    bf:PublisherNumber "15991103",
+        "68881146307503" ;
+    dc:description "former French university in Toulouse existing from 1229 to 1793, and 1896 to 1969" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Ancienne université de Toulouse",
+        "Former university of Toulouse",
+        "University of Toulouse (1896-1968)",
+        "Université de Toulouse" ;
+    wdt:P131 faam:S2syfUxp ;
+    wdt:P17 faam:BJqUa5Kf .
+

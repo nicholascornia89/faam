@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:a3XFSh3H a rdfs:Resource ;
+    rdfs:label "Gustave Legouix" ;
+    bf:PublisherNumber "16004371",
+        "62608607098506" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1843-01-01",
+        "1844-02-29" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1916-08-24" ;
+    schema:deathPlace faam:DbMYBSD2 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w ;
+    schema:nationality faam:BJqUa5Kf .
+

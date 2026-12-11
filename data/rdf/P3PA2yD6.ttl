@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:P3PA2yD6-CWofMuFeN7zf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BhzTmsge ;
+    rdf:predicate <> ;
+    rdf:subject faam:P3PA2yD6 .
+
+faam:P3PA2yD6-DJzUFtAv9kr3 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1867" ;
+    rdf:object faam:XoovAvRj ;
+    rdf:predicate <> ;
+    rdf:subject faam:P3PA2yD6 ;
+    wdt:P131 faam:HbLDHjBx .
+
+faam:P3PA2yD6 a rdfs:Resource ;
+    rdfs:label "Miserere : (Psalm 50) ; für Doppelchor u. Soli ; op. 26" ;
+    <> faam:BhzTmsge,
+        faam:XoovAvRj ;
+    bf:PublisherNumber "16005044",
+        "41099863964833",
+        "BSB-991078976969707356" ;
+    bf:ShelfMark "4 Mus.pr. 33841" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:editiorial_annotation faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:ZGsPMhbm,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:j3tnVzW5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Rn2iLGJr,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00037232/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb00037232> .
+

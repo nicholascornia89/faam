@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nKz4swxv-DBYkpbePtjiK a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1872" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:nKz4swxv ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:nKz4swxv a rdfs:Resource ;
+    rdfs:label "Matinées Musicales des Elèves du Conservatoire de Musique de Gand (1872-1878)" ;
+    <> faam:KW3RZcDp ;
+    bf:Note "Concert booklets of conservatoire examinations and public concerts." ;
+    bf:PublisherNumber "16005796",
+        "86632254420703",
+        "KCG-conpr_18721878" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:jSGDbTZp ;
+    dcterms:type "NotatedMusic" .
+

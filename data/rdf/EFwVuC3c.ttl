@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EFwVuC3c a rdfs:Resource ;
+    rdfs:label "Sergei Ivanovich Taneyev" ;
+    bf:PublisherNumber "23936807901025" ;
+    dc:description "Russian composer, pianist, music theorist and teacher (1856–1915)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Sergei Taneyev",
+        "Sergey Ivanovich Taneyev",
+        "Sergey Taneyev",
+        "Sergeĭ Ivanovich Taneev" ;
+    wdt:P108 faam:GjurMHUq ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:GjurMHUq ;
+    wdt:P737 faam:G5rs66Rg,
+        faam:JanKyaSj ;
+    schema:birthDate "1856",
+        "1856-11-13",
+        "1856-11-25" ;
+    schema:birthPlace faam:exESX6CY ;
+    schema:deathDate "1915-06-06",
+        "1915-06-19" ;
+    schema:deathPlace faam:dcKXdCgq,
+        faam:diUttN86 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:aB6ga3Wq ;
+    schema:nationality faam:DEbEnXwM .
+

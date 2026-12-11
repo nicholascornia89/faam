@@ -1,0 +1,59 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GTT3Hefh-A2t2vVknGXFW a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:GTT3Hefh .
+
+faam:GTT3Hefh-Hp9zRmH4G52T a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6Y4mMmBh ;
+    rdf:predicate <> ;
+    rdf:subject faam:GTT3Hefh .
+
+faam:GTT3Hefh-J3yxdUuaQiVx a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1956" ;
+    rdf:object faam:o5KLyHE3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:GTT3Hefh ;
+    wdt:P131 faam:RiB7qUPm .
+
+faam:GTT3Hefh a rdfs:Resource ;
+    rdfs:label "Große Sonate : für Flöte (Violine) und Gitarre, op. 85" ;
+    <> faam:6Y4mMmBh,
+        faam:DDH7fEFM,
+        faam:o5KLyHE3 ;
+    bf:PublisherNumber "15992526",
+        "28241031840360",
+        "KCA-030902194585" ;
+    bf:ShelfMark "UM-TGI-GIULI-sonat85-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:GepDoTXn,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:NRsZG792,
+        faam:aAsRZoVk,
+        faam:bTYqbr5b,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:RtkoMT89,
+        faam:gdZjhzFU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:7RKddazD,
+        faam:G8tgNnWV ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6757499/N> .
+

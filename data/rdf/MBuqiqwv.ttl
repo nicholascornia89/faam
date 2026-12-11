@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MBuqiqwv-6VYwNcth4Cut a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:gu6PFUDE ;
+    rdf:predicate <> ;
+    rdf:subject faam:MBuqiqwv .
+
+faam:MBuqiqwv-DosdvJ3FcDGY a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:MBuqiqwv ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:MBuqiqwv-Ga5RtY9y7dE6 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1892" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:MBuqiqwv ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:MBuqiqwv-WbSr6sim6q7V a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:MBuqiqwv .
+
+faam:MBuqiqwv a rdfs:Resource ;
+    rdfs:label "Alleluia. Op. 23" ;
+    <> faam:73rx6srk,
+        faam:CGy68nTi,
+        faam:X3yMqYb6,
+        faam:gu6PFUDE ;
+    bf:Note "Supplément à la Musica Sacra 1892-1893 No. 7-8." ;
+    bf:PublisherNumber "16005689",
+        "37482910386358",
+        "DPF-202502038" ;
+    bf:ShelfMark "ms-1892-07" ;
+    bf:heldBy faam:HkU9txzL ;
+    bf:instanceOf faam:dgeHaPam ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

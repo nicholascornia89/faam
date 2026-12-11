@@ -1,0 +1,135 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "label": "Basel",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fJ5g4Dib",
+      "label": "Bohuslav Martinů",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/K8fwsJjW",
+      "label": "Conrad Beck",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TNPjayZT",
+      "label": "Radio Basel",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "label": "Switzerland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4U9xMGUe",
+      "label": "Albert Fuchs",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dFEMxp4r",
+      "label": "Emil Hegar",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7vm6nMLX",
+      "label": "Antoinette Vischer",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "label": "Ernst Ferand",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fJ5g4Dib",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/K8fwsJjW",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TNPjayZT",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4U9xMGUe",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dFEMxp4r",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dFEMxp4r",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7vm6nMLX",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7vm6nMLX",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D5YqeXET",
+      "target": "https://nicholascornia89.github.io/faam/entity/5FxHYswx",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/K8fwsJjW",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/K8fwsJjW",
+      "target": "https://nicholascornia89.github.io/faam/entity/TNPjayZT",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TNPjayZT",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4U9xMGUe",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7vm6nMLX",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "nationality"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eYfpVzbV-FEAdDiFKFq8f a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1938" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:eYfpVzbV ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:eYfpVzbV-Uo6cCC7eGjzy a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:eYfpVzbV ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:eYfpVzbV-i6VP4mK3N7oX a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:eYfpVzbV .
+
+faam:eYfpVzbV-kWvqR5UiqmZ3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TPyyUA9Y ;
+    rdf:predicate <> ;
+    rdf:subject faam:eYfpVzbV .
+
+faam:eYfpVzbV a rdfs:Resource ;
+    rdfs:label "Ave Maria. Ad duas voces aequales comitante organo" ;
+    <> faam:73rx6srk,
+        faam:CGy68nTi,
+        faam:TPyyUA9Y,
+        faam:X3yMqYb6 ;
+    bf:Note "Supplementum ad periodicum MUSICA SACRA Junii 1938 (No. 2)." ;
+    bf:PublisherNumber "16005673",
+        "71427956538636",
+        "DPF-202502022" ;
+    bf:ShelfMark "ms-1938-02" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:7XBG3iZJ,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:mMrUGL4h ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7UGJWsQF,
+        faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EgkVbUEo a rdfs:Resource ;
+    rdfs:label "sostenuto" ;
+    bf:PublisherNumber "16002652",
+        "24787597188771" ;
+    ns1:musical_parameter faam:4AMPVsN8,
+        faam:R9hADWGS ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:48ukXYmB,
+        faam:D6RjeTWv,
+        faam:UJ57Ew5y ;
+    wdt:P31 faam:fxtj72S3 .
+

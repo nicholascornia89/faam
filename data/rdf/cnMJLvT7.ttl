@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cnMJLvT7 a rdfs:Resource ;
+    rdfs:label "Louis-Henri Obin" ;
+    bf:PublisherNumber "67987162996469" ;
+    dc:description "French bass (1820-1895)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:ds7atesc,
+        faam:mNynReve ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:VVNY89Aj ;
+    schema:birthDate "1820-08-04" ;
+    schema:birthPlace faam:AaTzkULf ;
+    schema:deathDate "1895-11-09" ;
+    schema:deathPlace faam:bQee2zg9,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy ;
+    schema:nationality faam:BJqUa5Kf .
+

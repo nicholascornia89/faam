@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ACbdo5Jg-PwBkvPDgpfq3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6iVvX3mY ;
+    rdf:predicate <> ;
+    rdf:subject faam:ACbdo5Jg .
+
+faam:ACbdo5Jg-Y37uGPzTyTQF a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:GgyGnGfG ;
+    rdf:predicate <> ;
+    rdf:subject faam:ACbdo5Jg .
+
+faam:ACbdo5Jg a rdfs:Resource ;
+    rdfs:label "Erstes Concert für Pianoforte und Orchester (S. 124)" ;
+    <> faam:6iVvX3mY,
+        faam:GgyGnGfG ;
+    bf:PublisherNumber "15992559",
+        "16002378060332",
+        "KCA-030904562375" ;
+    bf:ShelfMark "MM-TP-LISZT-conc1-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:3QPJAckD ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:HohjWQAt,
+        faam:amkJ6EBs,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15350731/N> .
+

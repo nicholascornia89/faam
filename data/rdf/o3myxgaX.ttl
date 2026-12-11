@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:o3myxgaX a rdfs:Resource ;
+    rdfs:label "Ludwig Maximilian University of Munich" ;
+    bf:PublisherNumber "15991051",
+        "88031147105177" ;
+    dc:description "public university in Munich, Germany" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "LMU",
+        "LMU Munich",
+        "Ludwig-Maximilians - University of Munich",
+        "Ludwig-Maximilians-University of Munich",
+        "Ludwig-Maximilians-Universität",
+        "Ludwig-Maximilians-Universität München",
+        "Munich University",
+        "University of Munich" ;
+    wdt:P131 faam:JUy7T4KK,
+        faam:nN8Xvyro,
+        faam:ndwv66mQ ;
+    wdt:P17 faam:CTNhzr7a .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9JxDrbSP a rdfs:Resource ;
+    rdfs:label "Renier van der Velden" ;
+    bf:PublisherNumber "14265642093294" ;
+    dc:description "(b Antwerp, Jan 14, 1910; d Antwerp, Jan 19, 1993). Belgian composer. He studied at the Antwerp Conservatory, but was mainly self-taught as a composer. In 1945 he was appointed music producer at the Antwerp radio studios, and was principal music prod" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:SGA8i9nK ;
+    wdt:P737 faam:9dCiGXXo,
+        faam:XfMboKRk ;
+    schema:birthDate "1910-01-01",
+        "1910-01-10",
+        "1910-01-14" ;
+    schema:birthPlace faam:ZkWK6BnV ;
+    schema:deathDate "1993-01-01",
+        "1993-01-19" ;
+    schema:deathPlace faam:VuwGJdma ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:KgyiaBt3 .
+

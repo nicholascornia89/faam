@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:U7Xvn7RZ-F8NyCGdrPPEc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1867" ;
+    rdf:object faam:NLkBVKsY ;
+    rdf:predicate <> ;
+    rdf:subject faam:U7Xvn7RZ ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:U7Xvn7RZ-GvVLdBj84HxK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FFvHWePM ;
+    rdf:predicate <> ;
+    rdf:subject faam:U7Xvn7RZ .
+
+faam:U7Xvn7RZ a rdfs:Resource ;
+    rdfs:label "Ecole chantante, 25 vocalises mélodiques élémentaires pour la medium de la voix d'après des fragments célèbres de Beethoven, Bellini, Dalayrac, Donizetti, Grétry, Haas, Haydn, Hummel, Méhul, Mozart, Reissiger, Rossini, Spohr, Weber, Zumsteg" ;
+    <> faam:FFvHWePM,
+        faam:NLkBVKsY ;
+    bf:PublisherNumber "16004110",
+        "51016823207047",
+        "BNF-43123936p" ;
+    bf:ShelfMark "VM8 A-131" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:HfUqmAjf,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:j3tnVzW5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9751416f/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43123936p> .
+

@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GWNPu33q a rdfs:Resource ;
+    rdfs:label "Victorin de Joncières" ;
+    bf:PublisherNumber "16005303",
+        "28341130393031" ;
+    dc:description "French composer (1839–1903)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Victorin Joncieres",
+        "Victorin de Joncieres" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:AWxaRSam,
+        faam:jHLdEc4N ;
+    schema:birthDate "1839-04-12" ;
+    schema:birthPlace faam:Ljiz7Pro ;
+    schema:deathDate "1903-10-26" ;
+    schema:deathPlace faam:jxKK4Mwd ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:6KMog4yD,
+        faam:ELKwPhtK ;
+    schema:nationality faam:BJqUa5Kf .
+

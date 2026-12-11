@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Sfrz2XcR a rdfs:Resource ;
+    rdfs:label "Edmund Fellowes" ;
+    bf:PublisherNumber "15996206",
+        "48215980835819" ;
+    dc:description "British musician (1870–1951)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Edmund Horace Fellowes",
+        "Reverend Edmund Horace Fellowes" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:WuKCNtNE ;
+    schema:birthDate "1870-11-11" ;
+    schema:birthPlace faam:96rVh94r ;
+    schema:deathDate "1951-12-21" ;
+    schema:deathPlace faam:LopakCZz ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:XUnTfp9g,
+        faam:avB62pGy,
+        faam:bX2aWAhB,
+        faam:jQjsdegi ;
+    schema:nationality faam:KmPGztnu .
+

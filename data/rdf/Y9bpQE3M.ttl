@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Y9bpQE3M-8Xp9QtTktSsw a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1967" ;
+    rdf:object faam:o8A78GYD ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y9bpQE3M .
+
+faam:Y9bpQE3M-95k9drm8goex a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1722" ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y9bpQE3M .
+
+faam:Y9bpQE3M-F4pvraYq2vQW a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y9bpQE3M .
+
+faam:Y9bpQE3M-Thj7Yd7km9DC a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1907" ;
+    rdf:object faam:8ALmZPzx ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y9bpQE3M .
+
+faam:Y9bpQE3M a rdfs:Resource ;
+    rdfs:label "The well-tempered clavier: 48 preludes and fugues" ;
+    <> faam:8ALmZPzx,
+        faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:o8A78GYD ;
+    bf:PublisherNumber "15992792",
+        "58907345453770",
+        "KCA-030901733573" ;
+    bf:ShelfMark "UM-TP-BACH-wohltem-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:93GDD9ND,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:atGzytDR,
+        faam:cbi3YyeP,
+        faam:eNyFmkHC,
+        faam:kxAqh9HR,
+        faam:kxUWNwiu,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:cbi3YyeP ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QHAoKPG8,
+        faam:T9uNf9Ax,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6748379/N> .
+

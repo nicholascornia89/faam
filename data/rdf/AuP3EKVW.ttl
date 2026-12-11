@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AuP3EKVW-6zbsJT76wNKg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1929-11-30" ;
+    rdf:object faam:YAikRAxA ;
+    rdf:predicate <> ;
+    rdf:subject faam:AuP3EKVW .
+
+faam:AuP3EKVW-aQd732QEPa9L a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:AuP3EKVW .
+
+faam:AuP3EKVW a rdfs:Resource ;
+    rdfs:label "Odelette persane" ;
+    <> faam:DDH7fEFM,
+        faam:YAikRAxA ;
+    bf:PublisherNumber "15996302",
+        "17400947123557",
+        "KCA-030902691366" ;
+    bf:ShelfMark "MM-DUBP-ROGIS-odelett-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7WfWytMV,
+        faam:hChNthvw,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM,
+        faam:8rovk6Ag ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13137684/N> .
+

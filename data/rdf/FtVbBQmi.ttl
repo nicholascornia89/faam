@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FtVbBQmi a rdfs:Resource ;
+    rdfs:label "Theodor W. Adorno" ;
+    bf:PublisherNumber "15995831",
+        "27145085548237" ;
+    dc:description "German philosopher, sociologist and theorist (1903–1969)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Teodor V. Adorno",
+        "Theodor Adorno",
+        "Theodor Ludwig Wiesengrund-Adorno",
+        "Theodor Wiesengrund",
+        "Theodor Wiesengrund Adorno",
+        "Theodor Wiesengrund-Adorno",
+        "Theodore W. Adorno" ;
+    wdt:P108 faam:9KNMApSR ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:9KNMApSR,
+        faam:N8neJZHT ;
+    wdt:P737 wdt:Q61078,
+        wdt:Q76826,
+        wdt:Q9061,
+        wdt:Q9235,
+        wdt:Q9358 ;
+    schema:birthDate "1903-09-11" ;
+    schema:birthPlace faam:RiB7qUPm ;
+    schema:deathDate "1969-08-06" ;
+    schema:deathPlace faam:DJxsF4LE ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:2QMV3tUK,
+        faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:6pfzESag,
+        faam:7gB5KWyy,
+        faam:ELKwPhtK,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:XyUL654N,
+        faam:YrCfZ8vh,
+        faam:ZRPRu8Sj,
+        faam:ndVT7GD6 ;
+    schema:nationality faam:CTNhzr7a,
+        faam:KWjNoJvm,
+        faam:RLM4EQQP,
+        faam:fiWxEeqn,
+        faam:oHTSDFRc .
+

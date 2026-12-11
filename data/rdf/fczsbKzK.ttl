@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fczsbKzK a rdfs:Resource ;
+    rdfs:label "Eugeen De Ridder" ;
+    bf:PublisherNumber "16004310",
+        "73531504623659" ;
+    dc:description "Belgian writer (1893-1962)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1893-06-24" ;
+    schema:deathDate "1962-04-13" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:YrCfZ8vh ;
+    schema:nationality faam:KgyiaBt3 .
+

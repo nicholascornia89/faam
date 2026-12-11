@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Noe7Aw8w a rdfs:Resource ;
+    rdfs:label "Henry Clough-Leighter" ;
+    bf:PublisherNumber "16002669",
+        "40663005338258" ;
+    dc:description "American composer and editor (1874-1956)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "H. Clough-Leighter" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1874-05-13" ;
+    schema:birthPlace faam:CFfbkr9h ;
+    schema:deathDate "1956-09-15" ;
+    schema:deathPlace faam:QoDt7U6Y ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:Xz53gcgf,
+        faam:jQjsdegi ;
+    schema:nationality faam:fiWxEeqn .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Fg7TKHYg a rdfs:Resource ;
+    rdfs:label "Paul Verlaine" ;
+    bf:PublisherNumber "16002354",
+        "26720207966045" ;
+    dc:description "French poet (1844–1896)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Paul-Marie Verlaine" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Ry7LeXZn ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1844-03-30" ;
+    schema:birthPlace faam:M5RyJnDy ;
+    schema:deathDate "1896-01-08" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:YrCfZ8vh,
+        faam:fKBqCJio ;
+    schema:nationality faam:BJqUa5Kf .
+

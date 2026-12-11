@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jJED4shs-7YmQkKju79wb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:jJED4shs .
+
+faam:jJED4shs-Fvfyf3fjdMVq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:jJED4shs .
+
+faam:jJED4shs-hjujg7nZyKhh a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:jJED4shs .
+
+faam:jJED4shs a rdfs:Resource ;
+    rdfs:label "Sonate n° 51 : menuet en si ♭ [pour piano] / Domenico Scarlatti" ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "16004012",
+        "80706877329451",
+        "BNF-43257971z" ;
+    bf:ShelfMark "FOL-VM-1 (206)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:dJWjJo32 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:SRaiiKJr,
+        faam:ZnCCVfkb,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:mMrUGL4h,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k328867g/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43257971z> .
+

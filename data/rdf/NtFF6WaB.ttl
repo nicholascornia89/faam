@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NtFF6WaB a rdfs:Resource ;
+    rdfs:label "Andre Robberechts" ;
+    bf:PublisherNumber "40820732284641" ;
+    dc:description "Belgian composer (1797–1860)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:MRVR7vBD,
+        faam:SgJFWhdM,
+        faam:iV4jFpzQ ;
+    schema:birthDate "1797-12-16" ;
+    schema:birthPlace faam:D8uLnusk ;
+    schema:deathDate "1860-05-23" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:XWcaJQty ;
+    schema:nationality faam:KgyiaBt3 .
+

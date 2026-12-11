@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:b3Rxq29c-DhKmBSKtuELD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1961" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:b3Rxq29c ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:b3Rxq29c-NGXqhAejEXW7 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:b3Rxq29c ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:b3Rxq29c-iiVkvkNWmhn3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:BCnvWaxh ;
+    rdf:predicate <> ;
+    rdf:subject faam:b3Rxq29c .
+
+faam:b3Rxq29c-kpTSJ6RGK2yR a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:b3Rxq29c .
+
+faam:b3Rxq29c a rdfs:Resource ;
+    rdfs:label "Ave verum. Ad duas voces aequales comitante organo" ;
+    <> faam:73rx6srk,
+        faam:BCnvWaxh,
+        faam:CGy68nTi,
+        faam:X3yMqYb6 ;
+    bf:Note "Supplementum ad periodicum MUSICA SACRA n. 1, 1961" ;
+    bf:PublisherNumber "16005667",
+        "64560331368487",
+        "DPF-202502016" ;
+    bf:ShelfMark "ms-1961-01" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

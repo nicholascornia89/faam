@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AQHXQNZM-6GjdVJ6UBfGe a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AsPJ6dfX ;
+    rdf:predicate <> ;
+    rdf:subject faam:AQHXQNZM .
+
+faam:AQHXQNZM-8rbLUf7dtGy8 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1871-08-08" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:AQHXQNZM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:AQHXQNZM-mURsmC6Pyuyk a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:AQHXQNZM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:AQHXQNZM a rdfs:Resource ;
+    rdfs:label "Quatrième Solo Pour le Cor : avec Accompt d'Orchestre ou de Piano : OEuvre IIe" ;
+    <> faam:AsPJ6dfX,
+        faam:DDH7fEFM,
+        faam:KW3RZcDp ;
+    bf:Note "The original instrument oboe has been substituted." ;
+    bf:PublisherNumber "15992627",
+        "16403037430918",
+        "KCG-000345310" ;
+    bf:ShelfMark "II412" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:handwritten_annotation faam:2niWvJiL,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:QHAoKPG8,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000345310> .
+

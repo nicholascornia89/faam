@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WAgLcNUe a rdfs:Resource ;
+    rdfs:label "mezzo-soprano" ;
+    bf:PublisherNumber "15990843",
+        "55034562056640" ;
+    dc:description "type of classical female singing voice whose vocal range lies between the soprano and the contralto voice" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "mezzo",
+        "mezzo-soprano voice",
+        "mezzosoprano",
+        "mezzosoprán" ;
+    wdt:P279 faam:Cv5BUeW7,
+        faam:NFAxdnVA,
+        faam:QRJDh2F3 ;
+    wdt:P31 faam:g3FMFoiZ .
+

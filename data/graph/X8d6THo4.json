@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/X8d6THo4",
+      "label": "Copenhagen",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UVrhQznW",
+      "label": "Joachim Andersen",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/E6CpszMv",
+      "label": "Pietro Mingotti",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UVrhQznW",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8d6THo4",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UVrhQznW",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8d6THo4",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/E6CpszMv",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8d6THo4",
+      "property": "place_of_death"
+    }
+  ]
+}

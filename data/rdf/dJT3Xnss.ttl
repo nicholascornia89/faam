@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dJT3Xnss a rdfs:Resource ;
+    rdfs:label "Mass in A major" ;
+    bf:PublisherNumber "16005081",
+        "68985213791560" ;
+    dc:creator faam:kGtx9MnB ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:N3dWHyYG,
+        faam:Y37RQzq9 ;
+    wdt:P7937 faam:BdJHjaCE,
+        faam:kNneakGU .
+

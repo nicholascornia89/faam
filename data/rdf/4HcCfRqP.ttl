@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4HcCfRqP a rdfs:Resource ;
+    rdfs:label "La favorite" ;
+    bf:PublisherNumber "16000697",
+        "4444811714637" ;
+    dc:description "1840 opera by Gaetano Donizetti" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P144 faam:GZDcX2UL ;
+    wdt:P7937 faam:7AXGCpck .
+

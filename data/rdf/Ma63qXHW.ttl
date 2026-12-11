@@ -1,0 +1,73 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ma63qXHW-5Ci5NdYsfVTt a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:ZCqsc6wV ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ma63qXHW .
+
+faam:Ma63qXHW-Eap675CPMbsi a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ma63qXHW .
+
+faam:Ma63qXHW-GyUzGrfvDHrb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1918" ;
+    rdf:object faam:8Qa3rC7h ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ma63qXHW ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Ma63qXHW-iBgYHpsYziLr a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:LFJgDfLj ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ma63qXHW .
+
+faam:Ma63qXHW a rdfs:Resource ;
+    rdfs:label "6 suites : pour violoncelle seul" ;
+    <> faam:8Qa3rC7h,
+        faam:GecAsFfL,
+        faam:LFJgDfLj,
+        faam:ZCqsc6wV ;
+    bf:PublisherNumber "16005601",
+        "38242964806039",
+        "KCA-030901199361" ;
+    bf:ShelfMark "MM-SC-BACH-suite6-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:62naNRmC ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:EXzrp8XT,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:jP8px5zn ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:7qCCArxX,
+        faam:K4TocMAK,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:GqVyixZo,
+        faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:Y5VdxeTi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6739633/N> .
+

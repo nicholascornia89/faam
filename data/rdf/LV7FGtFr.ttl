@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LV7FGtFr-4TyKCCAhVj8m a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:LV7FGtFr ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LV7FGtFr-778VVoftw2sD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:RgUZdzQN ;
+    rdf:predicate <> ;
+    rdf:subject faam:LV7FGtFr .
+
+faam:LV7FGtFr-VyFUknLmy6fS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905-09-02" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:LV7FGtFr ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LV7FGtFr a rdfs:Resource ;
+    rdfs:label "Air de Ballet Extrait de La Légende du Menetrier" ;
+    <> faam:9JZUardt,
+        faam:RgUZdzQN ;
+    bf:Note "L'Illustration, N. 3262" ;
+    bf:PublisherNumber "16005556",
+        "36117307397436",
+        "ORP-20143988p53" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:7AXGCpck,
+        faam:jvLF4xd6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Y32iiyWF a rdfs:Resource ;
+    rdfs:label "Ottorino Respighi" ;
+    bf:PublisherNumber "15996056",
+        "58681651071103" ;
+    dc:description "Italian composer, musicologist and conductor" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:LL5spm52 ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:K9mQeF4d ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7aSYFGEc ;
+    wdt:P737 faam:2vdPrW4J,
+        faam:DyTsrwPC,
+        faam:KhgLimM7,
+        faam:RX7geHVL,
+        faam:gwmSxNpA ;
+    schema:birthDate "1879-07-09" ;
+    schema:birthPlace faam:MxnLw4ay ;
+    schema:deathDate "1936-04-18" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

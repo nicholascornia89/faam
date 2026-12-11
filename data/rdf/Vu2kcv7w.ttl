@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vu2kcv7w a rdfs:Resource ;
+    rdfs:label "Giovanni Maria Bononcini" ;
+    bf:PublisherNumber "15995806",
+        "54531800943800" ;
+    dc:description "Italian violinist and composer (1642-1678)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:8j3Rxjfp,
+        faam:HdRiDhLK ;
+    schema:birthDate "1642-09-23" ;
+    schema:birthPlace faam:4ABPMiGk,
+        faam:iU2pomC5 ;
+    schema:deathDate "1678-11-18" ;
+    schema:deathPlace faam:iU2pomC5 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:HiywuUEM,
+        faam:HkbL2euD .
+

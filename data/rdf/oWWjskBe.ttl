@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oWWjskBe-FtNCsQAFP59X a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:KSxMSDj4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:oWWjskBe ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:oWWjskBe-JCwv5dLckKhb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:nytyiRSb ;
+    rdf:predicate <> ;
+    rdf:subject faam:oWWjskBe ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:oWWjskBe-VDCLddStrwsd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1929-09-21" ;
+    rdf:object faam:2Cu75SXC ;
+    rdf:predicate <> ;
+    rdf:subject faam:oWWjskBe ;
+    wdt:P131 faam:jwEHgVXa .
+
+faam:oWWjskBe a rdfs:Resource ;
+    rdfs:label "Intermezzo" ;
+    <> faam:2Cu75SXC,
+        faam:KSxMSDj4,
+        faam:nytyiRSb ;
+    bf:PublisherNumber "15992708",
+        "88947977101758",
+        "KCA-030904518088" ;
+    bf:ShelfMark "MM-TP-MORTE-inter-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:GpNEm7nw,
+        faam:LBfWd2va,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:atGzytDR,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:K4TocMAK,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Q4Gp8mbf ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6734525/N> .
+

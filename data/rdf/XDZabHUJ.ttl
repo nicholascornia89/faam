@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:XDZabHUJ a rdfs:Resource ;
+    rdfs:label "Book of Genesis" ;
+    bf:PublisherNumber "57088284629737" ;
+    dc:description "the first book of the Bible" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Gen",
+        "Gen.",
+        "Genesis",
+        "Genesis (Book of the Bible)",
+        "The Book of Genesis" .
+

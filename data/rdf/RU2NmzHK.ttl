@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RU2NmzHK a rdfs:Resource ;
+    rdfs:label "Bedřich Diviš Weber" ;
+    bf:PublisherNumber "45854569238048" ;
+    dc:description "Czech music educator and composer (1766-1842)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bedrich Divis Weber",
+        "Friedrich Dionis Weber",
+        "Friedrich Dionís Weber" ;
+    wdt:P108 faam:DDcZ9LJC ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:8sYLWB2A,
+        faam:WmRXBH5x,
+        faam:eQM3SXzG ;
+    schema:birthDate "1766-10-09" ;
+    schema:birthPlace faam:L749SXuN ;
+    schema:deathDate "1842-12-25" ;
+    schema:deathPlace faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:W4yL2jDA .
+

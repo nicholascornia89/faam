@@ -1,0 +1,15 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NRsZG792 a rdfs:Resource ;
+    rdfs:label "bounding" ;
+    bf:PublisherNumber "15992113",
+        "39916580906757" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P31 faam:DidEqfmX .
+

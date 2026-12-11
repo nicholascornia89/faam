@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:BRwtWtpf a rdfs:Resource ;
+    rdfs:label "school inspector" ;
+    bf:PublisherNumber "18415318555048" ;
+    dc:description "education supervisor" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "government inspector of schools",
+        "gymnasium inspector",
+        "inspector of educational institution",
+        "inspector of schools",
+        "schools inspector" .
+

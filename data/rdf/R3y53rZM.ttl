@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:R3y53rZM-8wbsNb2zkMhi a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SnTwYr4w ;
+    rdf:predicate <> ;
+    rdf:subject faam:R3y53rZM .
+
+faam:R3y53rZM-CpbT589gME5C a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:R3y53rZM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:R3y53rZM-SbaubDJBGcCs a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:R3y53rZM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:R3y53rZM-YRuyYk5r7vaE a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1871-08-13" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:R3y53rZM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:R3y53rZM a rdfs:Resource ;
+    rdfs:label "Psaume 18" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:SnTwYr4w ;
+    bf:Note "Series of signatures, probably of students: Rappe, De Porre, Corijn..." ;
+    bf:PublisherNumber "15992638",
+        "45030063864757",
+        "KCG-000355794" ;
+    bf:ShelfMark "II703" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:5xqtFbkb ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:8N6k5W5i,
+        faam:DawBtzdU,
+        faam:gaLrAUbu,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:RV2os4Ug,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000355794> .
+

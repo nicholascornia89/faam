@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wm9HGynC a rdfs:Resource ;
+    rdfs:label "Gian Francesco Malipiero" ;
+    bf:PublisherNumber "15996104",
+        "56216249999440" ;
+    dc:description "Italian composer of the 20th century (1882-1973)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7aSYFGEc,
+        faam:DRRhn6P7,
+        faam:FzWHjxg5 ;
+    wdt:P737 faam:3FddhNGM ;
+    schema:birthDate "1882-03-18" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1973-08-01" ;
+    schema:deathPlace faam:heKvsUAi ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:Tiv96JGs ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

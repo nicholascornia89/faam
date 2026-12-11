@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vp4ucERe a rdfs:Resource ;
+    rdfs:label "Thomas Dunhill" ;
+    bf:PublisherNumber "16002139",
+        "54361616966727" ;
+    dc:description "British composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Thomas Frederick Dunhill" ;
+    wdt:P108 faam:L5BeZMkD ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DbwZi636,
+        faam:EVBcTsBB ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1877-02-01" ;
+    schema:birthPlace faam:CryiACKA ;
+    schema:deathDate "1946-03-13" ;
+    schema:deathPlace faam:dDKDwjWr ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu .
+

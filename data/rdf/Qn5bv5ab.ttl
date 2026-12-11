@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Qn5bv5ab a rdfs:Resource ;
+    rdfs:label "Psalmodiae Vespertinae pro Defuctis" ;
+    bf:PublisherNumber "16002758",
+        "44518951595046" ;
+    dc:creator faam:AHLXh73G ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:mK2saWSr ;
+    wdt:P7937 faam:BdJHjaCE,
+        faam:J9FXU5XV,
+        faam:PDsiZFvp,
+        faam:RV2os4Ug,
+        faam:bzejmdkK,
+        faam:iwxZwihT .
+

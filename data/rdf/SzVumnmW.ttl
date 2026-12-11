@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SzVumnmW a rdfs:Resource ;
+    rdfs:label "Sibley Music Library" ;
+    bf:PublisherNumber "16004996",
+        "48854933032900" ;
+    dc:description "American music library of the Eastman School of Music, Rochester, NY" ;
+    dcterms:rightsHolder "© Eastman School of Music, University of Rochester" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:QsWjZWam ;
+    wdt:P17 faam:fiWxEeqn ;
+    wdt:P1813 "SML" ;
+    wdt:P856 <https://www.esm.rochester.edu/sibley/> .
+

@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EhfqYsML-BQDCEQAWs6nF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:R2Qp3NEU ;
+    rdf:predicate <> ;
+    rdf:subject faam:EhfqYsML .
+
+faam:EhfqYsML-Udxq87vNh4CU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:EhfqYsML ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:EhfqYsML-X5Rs3mtZtm8g a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1907-12-21" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:EhfqYsML ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:EhfqYsML a rdfs:Resource ;
+    rdfs:label "Musette" ;
+    <> faam:9JZUardt,
+        faam:R2Qp3NEU ;
+    bf:Note "L'Illustration, N. 3382" ;
+    bf:PublisherNumber "16005587",
+        "24819095815275",
+        "ORP-20143988p84" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

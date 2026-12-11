@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HKyA3Qzz a rdfs:Resource ;
+    rdfs:label "dynamic" ;
+    bf:PublisherNumber "15992201",
+        "29939679772190" ;
+    ns1:musical_parameter faam:4asnL3fC ;
+    dc:description "volume of a sound or note" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:FhGnBYy4,
+        faam:g6U2d6qZ ;
+    wdt:P31 faam:QAugiyuY .
+

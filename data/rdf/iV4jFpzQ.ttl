@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iV4jFpzQ a rdfs:Resource ;
+    rdfs:label "Pierre Baillot" ;
+    bf:PublisherNumber "15996078",
+        "79123542543775" ;
+    dc:description "French musician" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Pierre Marie François de Sales Baillot" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:MRVR7vBD ;
+    schema:birthDate "1771-10-01" ;
+    schema:birthPlace faam:dovA3X2G,
+        faam:dtkJhYLf ;
+    schema:deathDate "1842-09-15" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo ;
+    schema:nationality faam:BJqUa5Kf .
+

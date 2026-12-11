@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7FG3xHXk-YVndnbWwjLUG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:CEjchGw4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:7FG3xHXk .
+
+faam:7FG3xHXk-Yu4LX23WKBve a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1837" ;
+    rdf:object faam:CEjchGw4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:7FG3xHXk ;
+    wdt:P131 faam:96rVh94r .
+
+faam:7FG3xHXk a rdfs:Resource ;
+    rdfs:label "A theoretical and practical treatise on the art of singing = Trattato teorico-pratico sull'arte del canto / composed ... by Maria Anfossi." ;
+    <> faam:CEjchGw4 ;
+    bf:PublisherNumber "10228785575853",
+        "16004164",
+        "UML-68584532" ;
+    bf:heldBy faam:j5hTzft8 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:D6RjeTWv,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:DawBtzdU ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://search.lib.umich.edu/catalog/record/990028142270106381> .
+

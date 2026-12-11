@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:c3pcMa2E-7FiK4xExzjR8 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:6V4cnEUi ;
+    rdf:predicate <> ;
+    rdf:subject faam:c3pcMa2E .
+
+faam:c3pcMa2E-B5ZpA7UGDsuS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:c3pcMa2E .
+
+faam:c3pcMa2E-hMttCmvHiKdd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:c3pcMa2E .
+
+faam:c3pcMa2E a rdfs:Resource ;
+    rdfs:label "Les Clavecinistes de 1637 à 1790 : en trois volumes musique / [édité par] Amédée Méreaux." ;
+    <> faam:6V4cnEUi,
+        faam:PXYCpRXf,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "16005155",
+        "66528851577114",
+        "SML-18890" ;
+    bf:ShelfMark "M21 .M55" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:4ANJyJ6E,
+        faam:5desSPih,
+        faam:BpqErbq5,
+        faam:C3yy7VKT,
+        faam:EiKxgscr,
+        faam:Em6zN9bY,
+        faam:P6KNC7Pm,
+        faam:Vk8JV7ow,
+        faam:WGwyxeMv,
+        faam:XdKEQUBK,
+        faam:ZkJvqtYL,
+        faam:aihk265Z,
+        faam:bxP58X9M,
+        faam:dZrCKNXM,
+        faam:eJ86N3UF,
+        faam:fDGifj2B,
+        faam:hr9hGvFv ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910333563405216> .
+

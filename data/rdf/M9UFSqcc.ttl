@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:M9UFSqcc a rdfs:Resource ;
+    rdfs:label "La Gerusalemme liberata" ;
+    bf:PublisherNumber "16002536",
+        "37398913322212" ;
+    dc:description "epic poem by the Italian poet Torquato Tasso first published in 1581; tells a mythified account of the First Crusade in which Christian knights led by Godfrey of Bouillon battle to take Jerusalem" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Jerusalem Delivered" ;
+    wdt:P7937 faam:ioTVtkmN .
+

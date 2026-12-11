@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fcb7732q a rdfs:Resource ;
+    rdfs:label "Armand Machabey" ;
+    bf:PublisherNumber "16002465",
+        "73517196001754" ;
+    dc:description "French musicologist (1886-1966)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Armand Machabey older",
+        "Armand Machabey senior" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:X3H7fQfB ;
+    wdt:P737 faam:DDbKfxqu ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1886-05-07" ;
+    schema:birthPlace faam:T363SwX4 ;
+    schema:deathDate "1966-08-31" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw ;
+    schema:nationality faam:BJqUa5Kf .
+

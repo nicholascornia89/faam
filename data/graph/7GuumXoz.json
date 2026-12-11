@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "label": "Toronto",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "label": "Canada",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "label": "University of Toronto Libraries",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "target": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    }
+  ]
+}

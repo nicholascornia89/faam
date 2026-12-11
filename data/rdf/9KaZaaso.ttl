@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9KaZaaso a rdfs:Resource ;
+    rdfs:label "Louis Brassin" ;
+    bf:PublisherNumber "14286909470421",
+        "16005617" ;
+    dc:description "Belgian musician (1836-1884)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei,
+        faam:VwZmF2Uv ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PBdH8TpS ;
+    wdt:P737 faam:WmRXBH5x ;
+    ns1:role faam:6UPEJgTQ,
+        faam:YvQmwaaW ;
+    schema:birthDate "1836-06-24" ;
+    schema:birthPlace faam:UM2PMNQA ;
+    schema:deathDate "1884-05-05" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty ;
+    schema:nationality faam:KgyiaBt3 .
+

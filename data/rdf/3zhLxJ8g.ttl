@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:3zhLxJ8g a rdfs:Resource ;
+    rdfs:label "Czech Republic" ;
+    bf:PublisherNumber "15998716",
+        "3899164590164" ;
+    dc:description "country in Central Europe" ;
+    dcterms:type "Place" ;
+    skos:altLabel "CZ",
+        "CZE",
+        "CZR",
+        "Czechia" .
+

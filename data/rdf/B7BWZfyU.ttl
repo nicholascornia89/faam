@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:B7BWZfyU a rdfs:Resource ;
+    rdfs:label "Johannes Brahms" ;
+    bf:PublisherNumber "15996147",
+        "17771276335880" ;
+    dc:description "German composer (1833–1897)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Brahms",
+        "J. Brahms" ;
+    wdt:P108 faam:DRRhn6P7,
+        faam:MBCTh4Kb,
+        faam:eXihr5eD ;
+    wdt:P1303 faam:2nFJpnZ8,
+        faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:WVLULWiW ;
+    schema:birthDate "1833-05-07" ;
+    schema:birthPlace faam:TrVTMFdZ ;
+    schema:deathDate "1897-04-03" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:TrVTMFdZ .
+

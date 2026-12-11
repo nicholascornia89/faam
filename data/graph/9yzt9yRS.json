@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9yzt9yRS",
+      "label": "dramatico-musical work",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YpBxmuaF",
+      "label": "Karel van Gelderland: rol van den hertog",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "label": "Quentin Durward",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V6W5MAQr",
+      "label": "Charles Levadé",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YpBxmuaF",
+      "target": "https://nicholascornia89.github.io/faam/entity/9yzt9yRS",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "target": "https://nicholascornia89.github.io/faam/entity/9yzt9yRS",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6W5MAQr",
+      "target": "https://nicholascornia89.github.io/faam/entity/9yzt9yRS",
+      "property": "instance_of"
+    }
+  ]
+}

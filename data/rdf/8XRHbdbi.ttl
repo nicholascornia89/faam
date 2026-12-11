@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8XRHbdbi-arhbQvgyJKUu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jm4QpjVW ;
+    rdf:predicate <> ;
+    rdf:subject faam:8XRHbdbi .
+
+faam:8XRHbdbi-jjFcGhU9TySD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1830" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:8XRHbdbi ;
+    wdt:P131 faam:3TKaEaEL .
+
+faam:8XRHbdbi a rdfs:Resource ;
+    rdfs:label "Vollständige theoretisch-practische Pianoforte-Schule: von dem ersten Anfange bis zur höchsten Ausbildung fortschreitend und mit allen nöthigen zu diesem Zwecke eigends componirten zahlreichen Beispielen. 1" ;
+    <> faam:DDH7fEFM,
+        faam:jm4QpjVW ;
+    bf:PublisherNumber "12737985413710",
+        "16005730",
+        "BSB-991122653899707356" ;
+    bf:ShelfMark "4 Mus.th. 326-1" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:3mWYRrkr ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:hasPart "Vol. 1" ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:TKrPz99q,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00040544/manifest> ;
+    wdt:P870 faam:LoXSg3U3,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb00040544> .
+

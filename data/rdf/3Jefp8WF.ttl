@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3Jefp8WF-EnMJG6H4NPN8 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:3Jefp8WF .
+
+faam:3Jefp8WF-Wareyjuwedc4 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:XfuAuirY ;
+    rdf:predicate <> ;
+    rdf:subject faam:3Jefp8WF ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:3Jefp8WF-dhgKtf9cvZDa a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:3Jefp8WF ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:3Jefp8WF-mxf4uLR9zfVU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DKrwNAM8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:3Jefp8WF .
+
+faam:3Jefp8WF a rdfs:Resource ;
+    rdfs:label "Trois Trios : Pour Trois Clarinettes : Opéra 8" ;
+    <> faam:DDH7fEFM,
+        faam:DKrwNAM8,
+        faam:KW3RZcDp,
+        faam:XfuAuirY ;
+    bf:PublisherNumber "15992571",
+        "2525700675247",
+        "KCG-000336430" ;
+    bf:ShelfMark "A-13 ONDERDEEL-2" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:GcutmK87 ;
+    ns1:editiorial_annotation faam:UJ57Ew5y,
+        faam:m9rNaSAR ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:QJBnZkeJ,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:MVLRXXFR ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000336430> .
+

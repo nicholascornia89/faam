@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VVp4w8zT",
+      "label": "military personnel",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/igKquX5h",
+      "label": "Rudolf Nováček",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZrMahh8K",
+      "label": "Nicolas Dalayrac",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/igKquX5h",
+      "target": "https://nicholascornia89.github.io/faam/entity/VVp4w8zT",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZrMahh8K",
+      "target": "https://nicholascornia89.github.io/faam/entity/VVp4w8zT",
+      "property": "occupation"
+    }
+  ]
+}

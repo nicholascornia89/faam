@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KtzL5gXa a rdfs:Resource ;
+    rdfs:label "Sigiswald Kuijken" ;
+    bf:PublisherNumber "15995813",
+        "34981965190667" ;
+    dc:description "Belgian musician" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:H5vuG5rM,
+        faam:K4cyR6ei ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:K9mQeF4d ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    schema:birthDate "1944-02-16" ;
+    schema:birthPlace faam:LLig8HvV ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:nuEgp7qK ;
+    schema:nationality faam:KgyiaBt3 .
+

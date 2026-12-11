@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CCKvSYB5",
+      "label": "Andante and Scherzo capriccioso, Op.16",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "label": "Ferdinand David",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZBYUC5fa",
+      "label": "August Wilhelmj",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PPhziStg",
+      "label": "capriccio",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "label": "string music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AWoQ5Jp7",
+      "label": "Andante e scherzo capriccioso, op. 16",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CCKvSYB5",
+      "target": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CCKvSYB5",
+      "target": "https://nicholascornia89.github.io/faam/entity/PPhziStg",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CCKvSYB5",
+      "target": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CCKvSYB5",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZBYUC5fa",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AWoQ5Jp7",
+      "target": "https://nicholascornia89.github.io/faam/entity/CCKvSYB5",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZBYUC5fa",
+      "target": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AWoQ5Jp7",
+      "target": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AWoQ5Jp7",
+      "target": "https://nicholascornia89.github.io/faam/entity/2LiJbewP",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AWoQ5Jp7",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZBYUC5fa",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8M7WteGe-BkqJEbRVZjuK a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:8M7WteGe .
+
+faam:8M7WteGe-Z5oQPhTE8yZ6 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:APcZWn33 ;
+    rdf:predicate <> ;
+    rdf:subject faam:8M7WteGe .
+
+faam:8M7WteGe-jNqELKmQnXCe a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1886" ;
+    rdf:object faam:bksidguC ;
+    rdf:predicate <> ;
+    rdf:subject faam:8M7WteGe ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:8M7WteGe a rdfs:Resource ;
+    rdfs:label "Les templiers : opéra en 5 actes" ;
+    <> faam:APcZWn33,
+        faam:DDH7fEFM,
+        faam:bksidguC ;
+    bf:Note "Diagrams of stage plot" ;
+    bf:PublisherNumber "12384330862650",
+        "15992544",
+        "KCA-030903458518" ;
+    bf:ShelfMark "UM-ZP-LITOL-templie-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:2t9sEy6N ;
+    ns1:editiorial_annotation faam:EqtAuzbH ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:AB4X4hGP,
+        faam:UMravioT,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF,
+        faam:jvLF4xd6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6895034/N> .
+

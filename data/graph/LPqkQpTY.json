@@ -1,0 +1,93 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "label": "Singet dem Herrn ein neues Lied, SWV 35",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RV2os4Ug",
+      "label": "psalm",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "label": "motet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FK7nUCLe",
+      "label": "3 Psalmen : für Doppelchor",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BhzTmsge",
+      "label": "Franz Wüllner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/J9FXU5XV",
+      "label": "Venetian polychoral style",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Ztsjgg35",
+      "label": "Heinrich Schütz",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "target": "https://nicholascornia89.github.io/faam/entity/RV2os4Ug",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "target": "https://nicholascornia89.github.io/faam/entity/ik3NwdWW",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "target": "https://nicholascornia89.github.io/faam/entity/J9FXU5XV",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ztsjgg35",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "target": "https://nicholascornia89.github.io/faam/entity/BhzTmsge",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FK7nUCLe",
+      "target": "https://nicholascornia89.github.io/faam/entity/LPqkQpTY",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FK7nUCLe",
+      "target": "https://nicholascornia89.github.io/faam/entity/RV2os4Ug",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FK7nUCLe",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ztsjgg35",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FK7nUCLe",
+      "target": "https://nicholascornia89.github.io/faam/entity/BhzTmsge",
+      "property": "contributor"
+    }
+  ]
+}

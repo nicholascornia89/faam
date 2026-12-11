@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2fGCSgNP a rdfs:Resource ;
+    rdfs:label "Paul Dukas" ;
+    bf:PublisherNumber "1277502366276",
+        "15996103" ;
+    dc:description "French composer (1865–1935)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:QimxbfF6,
+        faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:3AQABnvw,
+        faam:4zadhKNp,
+        faam:gYLkYPva ;
+    schema:birthDate "1865-10-01" ;
+    schema:birthPlace faam:TonYSRCv ;
+    schema:deathDate "1935-05-17" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:XWcaJQty,
+        faam:bSHypyYG,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

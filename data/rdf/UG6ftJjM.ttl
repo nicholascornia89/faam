@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UG6ftJjM-PyRUDWfuEuLG a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1906" ;
+    rdf:object faam:3mKop7xs ;
+    rdf:predicate <> ;
+    rdf:subject faam:UG6ftJjM .
+
+faam:UG6ftJjM-oPU4PXfU9rEb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:UG6ftJjM .
+
+faam:UG6ftJjM a rdfs:Resource ;
+    rdfs:label "Andante: voor bazuin" ;
+    <> faam:3mKop7xs,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992556",
+        "51310291738759",
+        "KCA-030901762945" ;
+    bf:ShelfMark "MM-BB-BENOI-andan-7" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:DT4vQExr,
+        faam:TK9UAG2p ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:E4rhHet3,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:WfkJpufF,
+        faam:i6ZUL4z4 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6759565/N> .
+

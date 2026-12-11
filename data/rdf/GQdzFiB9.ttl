@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GQdzFiB9 a rdfs:Resource ;
+    rdfs:label "Jean-Baptiste Lully" ;
+    bf:PublisherNumber "16004283",
+        "28144739640220" ;
+    dc:description "Italian-born French composer (1632–1687)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giovanni Battista Lulli",
+        "Lulli" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Jy9mndDY,
+        faam:Lyor6fZo,
+        faam:mPRFJRqS ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1632-11-28" ;
+    schema:birthPlace faam:Wk99hCAF ;
+    schema:deathDate "1687-03-22" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:SGUpZ6gd,
+        faam:ZKpN3zof .
+

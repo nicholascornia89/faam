@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aR29uPAQ a rdfs:Resource ;
+    rdfs:label "Adam de la Halle" ;
+    bf:PublisherNumber "16004274",
+        "63345621474460" ;
+    dc:description "French poet, composer and trouvère" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adam de La Hale",
+        "Adam le Bossu",
+        "Adam the Hunchback",
+        "Le bossu d'Arras",
+        "The Hunchback of Arras" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1240" ;
+    schema:birthPlace faam:bTa6kXe8 ;
+    schema:deathDate "1288" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:fKBqCJio ;
+    schema:nationality faam:SGUpZ6gd .
+

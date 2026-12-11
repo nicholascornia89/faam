@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:h64cbr2z a rdfs:Resource ;
+    rdfs:label "Alessandro Besozzi" ;
+    bf:PublisherNumber "15995812",
+        "76379756579048" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:HcmSE474 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1702-07-22" ;
+    schema:birthPlace faam:9TePw2GP ;
+    schema:deathDate "1793-07-26" ;
+    schema:deathPlace faam:B2uxVJLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:FPRyBmX6 .
+

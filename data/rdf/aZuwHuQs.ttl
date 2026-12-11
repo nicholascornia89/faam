@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aZuwHuQs a rdfs:Resource ;
+    rdfs:label "Bartolomeo Cordans" ;
+    bf:PublisherNumber "16005113",
+        "63651158354752" ;
+    dc:description "Italian composer (1698-1757)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Menegali (?)" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1698-03-12",
+        "1700-01-01" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1757-01-01",
+        "1757-05-14" ;
+    schema:deathPlace faam:eJmMkrYF ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:eYiHyUu4 .
+

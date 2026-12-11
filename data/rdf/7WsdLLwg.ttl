@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7WsdLLwg-65p7ah4YtQGS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:7WsdLLwg ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:7WsdLLwg-b3STF8M3weZD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:mfjhG288 ;
+    rdf:predicate <> ;
+    rdf:subject faam:7WsdLLwg .
+
+faam:7WsdLLwg-i9gNg3qw5hsh a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905-08-12" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:7WsdLLwg ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:7WsdLLwg a rdfs:Resource ;
+    rdfs:label "Maia" ;
+    <> faam:9JZUardt,
+        faam:mfjhG288 ;
+    bf:Note "L'Illustration, N. 3259" ;
+    bf:PublisherNumber "10764643754780",
+        "16005554",
+        "ORP-20143988p51" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

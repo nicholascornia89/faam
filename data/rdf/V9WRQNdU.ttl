@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:V9WRQNdU-7ZmspozfaFKD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:aWgnWnGb ;
+    rdf:predicate <> ;
+    rdf:subject faam:V9WRQNdU .
+
+faam:V9WRQNdU-mkZHgYo6cSXc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1926" ;
+    rdf:object faam:WcAqRjDY ;
+    rdf:predicate <> ;
+    rdf:subject faam:V9WRQNdU ;
+    wdt:P131 faam:Tex3XPhr .
+
+faam:V9WRQNdU a rdfs:Resource ;
+    rdfs:label "Melba method / by Dame Nellie Melba" ;
+    <> faam:WcAqRjDY,
+        faam:aWgnWnGb ;
+    bf:PublisherNumber "16004195",
+        "53039401753820",
+        "NLA-1340307" ;
+    bf:ShelfMark "MUS NL m 784.932 M517" ;
+    bf:heldBy faam:6Uf4nC8s ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogue.nla.gov.au/catalog/1340307> .
+

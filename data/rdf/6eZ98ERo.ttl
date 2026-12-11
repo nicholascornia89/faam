@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6eZ98ERo-4wZJxJQjsBTj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:BpM59WrA ;
+    rdf:predicate <> ;
+    rdf:subject faam:6eZ98ERo ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:6eZ98ERo-Eua9i25JxR84 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:6eZ98ERo .
+
+faam:6eZ98ERo-McrPxy7yKjUQ a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:mK2saWSr ;
+    rdf:predicate <> ;
+    rdf:subject faam:6eZ98ERo .
+
+faam:6eZ98ERo-SfBDEwmstjJm a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:6eZ98ERo ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:6eZ98ERo a rdfs:Resource ;
+    rdfs:label "Alma redemptoris mater : antienne à 4 voix à la Très Sainte Vierge : pour le temps de l'avent à la purification" ;
+    <> faam:BpM59WrA,
+        faam:LQND7DE7,
+        faam:mK2saWSr,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992693",
+        "9072989571012",
+        "KCA-030901761509" ;
+    bf:ShelfMark "MM-KA-OLVKA-archief-977" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:gmk2WSuD ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:EgkVbUEo,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:ZGsPMhbm,
+        faam:aAsRZoVk,
+        faam:jLreunkg,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7048592/N> .
+

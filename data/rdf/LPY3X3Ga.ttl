@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LPY3X3Ga-L86AvxoQqsqZ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1930" ;
+    rdf:object faam:edLpYFer ;
+    rdf:predicate <> ;
+    rdf:subject faam:LPY3X3Ga .
+
+faam:LPY3X3Ga a rdfs:Resource ;
+    rdfs:label "Symphonie : voor koren en orkest" ;
+    <> faam:edLpYFer ;
+    bf:Note "The original barcode has been changed to 03090388671." ;
+    bf:PublisherNumber "15992550",
+        "35926446962090",
+        "KCA-030901243292" ;
+    bf:ShelfMark "MM-MS-DEVOC-symf-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2niWvJiL,
+        faam:48ukXYmB,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:TUdHPWU8,
+        faam:bTYqbr5b,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:YVdQHjKd,
+        faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6800753/N> .
+

@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BuMSmVX8 a rdfs:Resource ;
+    rdfs:label "Louise-Rosalie Lefebvre" ;
+    bf:PublisherNumber "19354889794224" ;
+    dc:description "French actress, dancer, and singer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1755-06-18" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1821-09-22" ;
+    schema:deathPlace faam:2SqPgzUd ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:E57MkHSb,
+        faam:F6jyWvcL,
+        faam:TD8KzuyD ;
+    schema:nationality faam:BJqUa5Kf .
+

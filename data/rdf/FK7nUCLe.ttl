@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FK7nUCLe-7fx2jrZNVuQ6 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1935" ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:FK7nUCLe ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:FK7nUCLe-ST7JVPg86LzX a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:BhzTmsge ;
+    rdf:predicate <> ;
+    rdf:subject faam:FK7nUCLe .
+
+faam:FK7nUCLe-nWQUtSxunbcD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ztsjgg35 ;
+    rdf:predicate <> ;
+    rdf:subject faam:FK7nUCLe .
+
+faam:FK7nUCLe a rdfs:Resource ;
+    rdfs:label "3 Psalmen : für Doppelchor" ;
+    <> faam:BhzTmsge,
+        faam:QE9UrJXo,
+        faam:Ztsjgg35 ;
+    bf:PublisherNumber "16005045",
+        "26000184787641",
+        "BSB-991078508549707356" ;
+    bf:ShelfMark "4 Mus.pr. 7891" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:Hd5mxSyD,
+        faam:LPqkQpTY,
+        faam:hBgFgCGz ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:j3tnVzW5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:EHXeMNgG,
+        faam:Gx3B7DJH,
+        faam:RV2os4Ug,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00130016/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb00130016> .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eb7u4xWh a rdfs:Resource ;
+    rdfs:label "Ignacio Prieto" ;
+    bf:PublisherNumber "16005643",
+        "71511639877968" ;
+    dc:description "Spanish composer and organist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "José Ignacio Prieto" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1900-08-12" ;
+    schema:birthPlace faam:kryfaPmL ;
+    schema:deathDate "1980-12-11" ;
+    schema:deathPlace faam:aF8DdEwS ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:FLkzgv4J .
+

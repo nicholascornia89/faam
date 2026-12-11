@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CFfbkr9h a rdfs:Resource ;
+    rdfs:label "Washington, D.C." ;
+    bf:PublisherNumber "20017447634805" ;
+    dc:description "capital city of the United States of America" ;
+    dcterms:type "Location" ;
+    skos:altLabel "City of Washington, D.C.",
+        "D.C. Washington",
+        "District of Columbia",
+        "Federal City (D.C.)",
+        "Nation's Capital (D.C.)",
+        "The District",
+        "Washington City, D.C.",
+        "Washington, District of Columbia" ;
+    wdt:P17 faam:fiWxEeqn .
+

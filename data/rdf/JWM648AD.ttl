@@ -1,0 +1,56 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JWM648AD-E3yCiwMH9KKC a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:JWM648AD .
+
+faam:JWM648AD-RwCHaBCsN2ta a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:25bLvjC3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:JWM648AD ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:JWM648AD-aYHf75Zb9QQG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Y7stG82h ;
+    rdf:predicate <> ;
+    rdf:subject faam:JWM648AD .
+
+faam:JWM648AD a rdfs:Resource ;
+    rdfs:label "Le Chalet : Opéra-comique en un acte" ;
+    <> faam:25bLvjC3,
+        faam:DDH7fEFM,
+        faam:Y7stG82h ;
+    bf:Note "Staging instructions written by unknown director or actor." ;
+    bf:PublisherNumber "15992652",
+        "32250135177494",
+        "KCG-000742404" ;
+    bf:ShelfMark "MES-097" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:amkJ6EBs,
+        faam:ieqEGEHo,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:67eZKUUR,
+        faam:7AXGCpck,
+        faam:96Uobb4a ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000742404> .
+

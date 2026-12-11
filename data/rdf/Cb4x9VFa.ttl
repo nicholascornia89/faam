@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Cb4x9VFa a rdfs:Resource ;
+    rdfs:label "Johann Gottfried Kuntsch" ;
+    bf:PublisherNumber "20682532484162" ;
+    dc:description "German organist and teacher (1775–1855)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Gottfried Kuntzsch" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1775-12-20" ;
+    schema:birthPlace faam:AhAvFfSb ;
+    schema:deathDate "1855-03-12" ;
+    schema:deathPlace faam:dWdfCqBK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:ZhptKYF3 .
+

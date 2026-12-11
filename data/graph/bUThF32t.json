@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bUThF32t",
+      "label": "String Octet, Op.20",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RV7gSF6E",
+      "label": "Ottetto : Pour quatre Violons, deux Altos, deux Violoncelles : Oeuv. 20",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "label": "string music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/h7iqGs87",
+      "label": "Felix Mendelssohn",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bUThF32t",
+      "target": "https://nicholascornia89.github.io/faam/entity/4Jjg5FwX",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bUThF32t",
+      "target": "https://nicholascornia89.github.io/faam/entity/h7iqGs87",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RV7gSF6E",
+      "target": "https://nicholascornia89.github.io/faam/entity/bUThF32t",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RV7gSF6E",
+      "target": "https://nicholascornia89.github.io/faam/entity/h7iqGs87",
+      "property": "contributor"
+    }
+  ]
+}

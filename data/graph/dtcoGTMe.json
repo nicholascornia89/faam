@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dtcoGTMe",
+      "label": "Humoristische jubelgroet",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6EsgsPFB",
+      "label": "Humoresca",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Ta5ni5cL",
+      "label": "Peter Benoit",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QapAmARZ",
+      "label": "symphonic poem",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dtcoGTMe",
+      "target": "https://nicholascornia89.github.io/faam/entity/QapAmARZ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dtcoGTMe",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ta5ni5cL",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6EsgsPFB",
+      "target": "https://nicholascornia89.github.io/faam/entity/dtcoGTMe",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6EsgsPFB",
+      "target": "https://nicholascornia89.github.io/faam/entity/QapAmARZ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6EsgsPFB",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ta5ni5cL",
+      "property": "contributor"
+    }
+  ]
+}

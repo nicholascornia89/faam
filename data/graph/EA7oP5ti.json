@@ -1,0 +1,87 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EA7oP5ti",
+      "label": "Missa super Beatus qui intelligit, LV 920",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WWYhpBVq",
+      "label": "parody mass",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "label": "mass",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kkHrN3TP",
+      "label": "Orlande de Lassus",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SNqvxVFu",
+      "label": "Messe \"Beatus qui intelligit\" für sechs Singstimmen ; nebst der gleichnamigen Motette von Orlandus Lassus",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PiHf7TsH",
+      "label": "Johann Gottfried Ferrenberg",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EA7oP5ti",
+      "target": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EA7oP5ti",
+      "target": "https://nicholascornia89.github.io/faam/entity/WWYhpBVq",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EA7oP5ti",
+      "target": "https://nicholascornia89.github.io/faam/entity/kkHrN3TP",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EA7oP5ti",
+      "target": "https://nicholascornia89.github.io/faam/entity/PiHf7TsH",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SNqvxVFu",
+      "target": "https://nicholascornia89.github.io/faam/entity/EA7oP5ti",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SNqvxVFu",
+      "target": "https://nicholascornia89.github.io/faam/entity/WWYhpBVq",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SNqvxVFu",
+      "target": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SNqvxVFu",
+      "target": "https://nicholascornia89.github.io/faam/entity/PiHf7TsH",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SNqvxVFu",
+      "target": "https://nicholascornia89.github.io/faam/entity/kkHrN3TP",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DYkLZpTt a rdfs:Resource ;
+    rdfs:label "Raymond Herreman" ;
+    bf:PublisherNumber "16002514",
+        "22558232808917" ;
+    dc:description "Belgian poet and journalist (1896–1971)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1896-08-21" ;
+    schema:birthPlace faam:5ChJETkp ;
+    schema:deathDate "1971-03-06" ;
+    schema:deathPlace faam:XsjPV59x ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:3Kncf32R,
+        faam:fKBqCJio ;
+    schema:nationality faam:KgyiaBt3 .
+

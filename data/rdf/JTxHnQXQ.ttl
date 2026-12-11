@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JTxHnQXQ-9U8HnTMYeVox a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1876" ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:JTxHnQXQ .
+
+faam:JTxHnQXQ-L4WJZ7AR3Hqo a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:JTxHnQXQ .
+
+faam:JTxHnQXQ a rdfs:Resource ;
+    rdfs:label "Charlotte Corday: entre acte, valse de la scène de bal" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992322",
+        "32168429005051",
+        "KCA-030901609484" ;
+    bf:ShelfMark "MM-OO-BENOI-charlot-38 MM-OO-BENOI-charlot-38" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:QnXpBz6u ;
+    ns1:handwritten_annotation faam:93GDD9ND,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7021658/N> .
+

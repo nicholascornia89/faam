@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QkiKacS9 a rdfs:Resource ;
+    rdfs:label "Jan Ladislav Dussek" ;
+    bf:PublisherNumber "15996154",
+        "44472448807018" ;
+    dc:description "Czech composer and pianist (1760–1812)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jan Vaclav Dusik",
+        "Jan Václav Dusík",
+        "Johann Ladislaus Dussek",
+        "Václav Jan Dusík" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:dZVktTWg ;
+    schema:birthDate "1760-02-12" ;
+    schema:birthPlace faam:QJLrt6ET ;
+    schema:deathDate "1812-03-20" ;
+    schema:deathPlace faam:ZC3PyamC ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:3zhLxJ8g .
+

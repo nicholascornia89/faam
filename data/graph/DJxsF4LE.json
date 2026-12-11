@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DJxsF4LE",
+      "label": "Visp",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "label": "Switzerland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FtVbBQmi",
+      "label": "Theodor W. Adorno",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DJxsF4LE",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FtVbBQmi",
+      "target": "https://nicholascornia89.github.io/faam/entity/DJxsF4LE",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FtVbBQmi",
+      "target": "https://nicholascornia89.github.io/faam/entity/oHTSDFRc",
+      "property": "nationality"
+    }
+  ]
+}

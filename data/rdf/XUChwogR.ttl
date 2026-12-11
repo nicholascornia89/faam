@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XUChwogR a rdfs:Resource ;
+    rdfs:label "Louis Niedermeyer" ;
+    bf:PublisherNumber "15995977",
+        "57590173499303" ;
+    dc:description "composer (1802-1861)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Abraham Louis Niedermeyer" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1802-04-27" ;
+    schema:birthPlace faam:FXfyoxgj ;
+    schema:deathDate "1861-03-15" ;
+    schema:deathPlace faam:D4xdfGtX,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:oHTSDFRc .
+

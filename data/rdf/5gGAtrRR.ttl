@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5gGAtrRR-S7DRvSVTiJwR a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2Aq24AkF ;
+    rdf:predicate <> ;
+    rdf:subject faam:5gGAtrRR .
+
+faam:5gGAtrRR-byzBkBJmLNgh a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:5gGAtrRR .
+
+faam:5gGAtrRR-esEwfGygpjyk a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:GFV4FAhY ;
+    rdf:predicate <> ;
+    rdf:subject faam:5gGAtrRR ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:5gGAtrRR a rdfs:Resource ;
+    rdfs:label "Marlborough - Op. 42" ;
+    <> faam:2Aq24AkF,
+        faam:DDH7fEFM,
+        faam:GFV4FAhY ;
+    bf:PublisherNumber "16005386",
+        "7176475028783",
+        "ORP-20143702p4" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:ASkufuku,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:NxRMTXgV,
+        faam:amkJ6EBs,
+        faam:hJoKsjEm,
+        faam:k6GNqQ5D ;
+    ns1:handwritten_annotation faam:PprjdkHE,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

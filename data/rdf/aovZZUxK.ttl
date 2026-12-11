@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aovZZUxK a rdfs:Resource ;
+    rdfs:label "Leopold Jansa" ;
+    bf:PublisherNumber "15996178",
+        "64131680959928" ;
+    dc:description "Czech violinist, music educator and composer (1795–1875)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:KWARMZ2q,
+        faam:jxaMCSNZ ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1795-03-23" ;
+    schema:birthPlace faam:SLUNLZXB ;
+    schema:deathDate "1875-01-25" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:GSNsghRd ;
+    schema:nationality faam:3zhLxJ8g,
+        faam:RM9imfPD,
+        faam:WaVFWWCZ .
+

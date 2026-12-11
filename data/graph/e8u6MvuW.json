@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/e8u6MvuW",
+      "label": "Hochschule für Musik Berlin",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bRsuqnrj",
+      "label": "Egon Petri",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/chVHcWVu",
+      "label": "Andreas Moser",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kaapaG6k",
+      "label": "Karl Heinrich Barth",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bRsuqnrj",
+      "target": "https://nicholascornia89.github.io/faam/entity/e8u6MvuW",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/chVHcWVu",
+      "target": "https://nicholascornia89.github.io/faam/entity/e8u6MvuW",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kaapaG6k",
+      "target": "https://nicholascornia89.github.io/faam/entity/e8u6MvuW",
+      "property": "employer"
+    }
+  ]
+}

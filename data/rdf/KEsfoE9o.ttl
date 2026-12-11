@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KEsfoE9o a rdfs:Resource ;
+    rdfs:label "Louis-François Chaft" ;
+    bf:PublisherNumber "33674696607216" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:CwfQNWVm,
+        faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1780-09-30" ;
+    schema:birthPlace faam:6PcXdHQv ;
+    schema:deathDate "1856-12-02" ;
+    schema:deathPlace faam:mfnsFcRY ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:2zxXnZ9G,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JJQew7Vj",
+      "label": "cantor",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RVtkmyF4",
+      "label": "Gregorio Allegri",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NcsUmtLU",
+      "label": "Johann Christoph Bach III",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RVtkmyF4",
+      "target": "https://nicholascornia89.github.io/faam/entity/JJQew7Vj",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NcsUmtLU",
+      "target": "https://nicholascornia89.github.io/faam/entity/JJQew7Vj",
+      "property": "occupation"
+    }
+  ]
+}

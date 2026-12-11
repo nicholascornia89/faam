@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FcNvQNuY a rdfs:Resource ;
+    rdfs:label "Missa brevis" ;
+    bf:PublisherNumber "16002463",
+        "26592333513330" ;
+    dc:creator faam:nHfR4BAi ;
+    dc:description "work by Palestrina" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Missa Brevis" ;
+    wdt:P5202 faam:mK2saWSr ;
+    wdt:P7937 faam:kNneakGU .
+

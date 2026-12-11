@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eBb7qGqs a rdfs:Resource ;
+    rdfs:label "Josef Proksch" ;
+    bf:PublisherNumber "70704895150360" ;
+    dc:description "Czech music educator and pianist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:KRinQr9C,
+        faam:eBizXjKN ;
+    schema:birthDate "1794-08-04" ;
+    schema:birthPlace faam:fVfY7Qza ;
+    schema:deathDate "1864-12-20" ;
+    schema:deathPlace faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:bSHypyYG,
+        faam:bX2aWAhB ;
+    schema:nationality faam:PYaeFADo .
+

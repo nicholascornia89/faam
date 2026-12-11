@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JnHemjk2 a rdfs:Resource ;
+    rdfs:label "Jean-Féry Rebel" ;
+    bf:PublisherNumber "16005059",
+        "32796817065837" ;
+    dc:description "French Baroque composer and violinist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean-Fery Rebel" ;
+    wdt:P108 faam:TV7mnbMP ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:GQdzFiB9 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1666-04-18" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1747-01-02" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:BJqUa5Kf .
+

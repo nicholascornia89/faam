@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:C7MaY9BP-F4QGd9oC2efk a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:C7MaY9BP .
+
+faam:C7MaY9BP-Pw74YHzhko9R a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:C7MaY9BP .
+
+faam:C7MaY9BP-jd2rsskvYmTx a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5YrR8BxV ;
+    rdf:predicate <> ;
+    rdf:subject faam:C7MaY9BP .
+
+faam:C7MaY9BP a rdfs:Resource ;
+    rdfs:label "Huit petits préludes et fugues, trois préludes, neuf fugues, cinq fantaisies" ;
+    <> faam:5YrR8BxV,
+        faam:DDH7fEFM,
+        faam:GecAsFfL ;
+    bf:PublisherNumber "15992344",
+        "19732232688357",
+        "KCA-030902707634" ;
+    bf:ShelfMark "MM-TO-BACH-oeuvrec-5" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:HeEL7b5v ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD,
+        faam:iZiYk6VC ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:8N6k5W5i,
+        faam:AXPMg3hj,
+        faam:Jx8FMpyt,
+        faam:NRsZG792,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:iZiYk6VC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:T9uNf9Ax,
+        faam:WgWRP5cq,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13125745/N> .
+

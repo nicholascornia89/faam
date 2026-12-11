@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7vm6nMLX a rdfs:Resource ;
+    rdfs:label "Antoinette Vischer" ;
+    bf:PublisherNumber "11583825916646",
+        "15996159" ;
+    dc:description "Swiss harpsichordist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:ANygk75M ;
+    schema:birthDate "1909-02-13" ;
+    schema:birthPlace faam:5FxHYswx ;
+    schema:deathDate "1973-01-01" ;
+    schema:deathPlace faam:5FxHYswx ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:hMYL5Z9b ;
+    schema:nationality faam:oHTSDFRc .
+

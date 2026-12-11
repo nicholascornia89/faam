@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Ppvs4voc",
+      "label": "Czechoslovakia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fJ5g4Dib",
+      "label": "Bohuslav Martinů",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "label": "Josef Suk",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fJ5g4Dib",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ppvs4voc",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "target": "https://nicholascornia89.github.io/faam/entity/Ppvs4voc",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/fJ5g4Dib",
+      "target": "https://nicholascornia89.github.io/faam/entity/FtmMkvtb",
+      "property": "influenced_by"
+    }
+  ]
+}

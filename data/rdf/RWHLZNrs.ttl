@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RWHLZNrs a rdfs:Resource ;
+    rdfs:label "Technical University of Braunschweig" ;
+    bf:PublisherNumber "15991042",
+        "45932164064032" ;
+    dc:description "university" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Braunschweig University of Technology",
+        "TU Braunschweig",
+        "Technische Universität Braunschweig",
+        "University of Braunschweig – Institute of Technology",
+        "University of Brunswick – Institute of Technology",
+        "tu-braunschweig.de" ;
+    wdt:P131 faam:KBtiJzBc ;
+    wdt:P17 faam:CTNhzr7a .
+

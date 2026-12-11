@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "label": "Le Barbier de Séville, Op.6",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RLBjKxP5",
+      "label": "Hugo Becker",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iGWTaGKR",
+      "label": "Adrien-François Servais",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JoDhf5R4",
+      "label": "Grande fantaisie sur des motifs de l'opéra Le Barbier de Seville de Rossini : op. 6",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9RaqjwnY",
+      "label": "The Barber of Seville (Il barbiere di Siviglia)",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "label": "fantasia",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WiBZjkbR",
+      "label": "arrangement",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "target": "https://nicholascornia89.github.io/faam/entity/WiBZjkbR",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "target": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "target": "https://nicholascornia89.github.io/faam/entity/iGWTaGKR",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "target": "https://nicholascornia89.github.io/faam/entity/RLBjKxP5",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "target": "https://nicholascornia89.github.io/faam/entity/9RaqjwnY",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JoDhf5R4",
+      "target": "https://nicholascornia89.github.io/faam/entity/ibtAhZeL",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JoDhf5R4",
+      "target": "https://nicholascornia89.github.io/faam/entity/WiBZjkbR",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JoDhf5R4",
+      "target": "https://nicholascornia89.github.io/faam/entity/iGWTaGKR",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JoDhf5R4",
+      "target": "https://nicholascornia89.github.io/faam/entity/RLBjKxP5",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9RaqjwnY",
+      "target": "https://nicholascornia89.github.io/faam/entity/iGWTaGKR",
+      "property": "adapted_by"
+    }
+  ]
+}

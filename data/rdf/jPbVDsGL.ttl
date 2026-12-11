@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jPbVDsGL a rdfs:Resource ;
+    rdfs:label "Rabat" ;
+    bf:PublisherNumber "80891165660190" ;
+    dc:description "capital of Gozo, an island of the Maltese archipelago" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Ir-Rabat",
+        "Victoria" ;
+    wdt:P17 faam:2MU3eQVp .
+

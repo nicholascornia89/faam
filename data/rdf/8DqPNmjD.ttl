@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8DqPNmjD a rdfs:Resource ;
+    rdfs:label "Marcel Samuel-Rousseau" ;
+    bf:PublisherNumber "12135150927512",
+        "16005306" ;
+    dc:description "French composer, organist and opera director (1882-1955)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Marcel Auguste Louis Samuel-Rousseau" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:jpmhK7bg ;
+    schema:birthDate "1882-08-18" ;
+    schema:birthPlace faam:4oBhHZid ;
+    schema:deathDate "1955-06-11" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:XWcaJQty,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

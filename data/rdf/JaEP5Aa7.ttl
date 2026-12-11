@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JaEP5Aa7 a rdfs:Resource ;
+    rdfs:label "Melchior Vulpis" ;
+    bf:PublisherNumber "16004058",
+        "32383288767161" ;
+    dc:description "German singer and composer (1570–1615)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Melchior Fuchs",
+        "Melchior Vulpius" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1570-01-01" ;
+    schema:birthPlace faam:7XkBp6fQ ;
+    schema:deathDate "1615-08-07" ;
+    schema:deathPlace faam:XknFGbRv ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:CTNhzr7a .
+

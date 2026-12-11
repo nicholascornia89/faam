@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/fDqtTBeV",
+      "label": "archivist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "label": "Charles Bouvet",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UnPqhMAn",
+      "label": "Ludovico Antonio Muratori",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z6CjfM5F",
+      "target": "https://nicholascornia89.github.io/faam/entity/fDqtTBeV",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UnPqhMAn",
+      "target": "https://nicholascornia89.github.io/faam/entity/fDqtTBeV",
+      "property": "occupation"
+    }
+  ]
+}

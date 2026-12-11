@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VjdWmWeW a rdfs:Resource ;
+    rdfs:label "Anton Rubinstein" ;
+    bf:PublisherNumber "16002802",
+        "54209749499794" ;
+    dc:description "Russian pianist, composer and conductor (1829–1894)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Anton G. Rubinštejn",
+        "Anton Gregorovich Rubinstein",
+        "Anton Grigorevich Rubinstein",
+        "Anton Grigoryevich Rubinstein" ;
+    wdt:P108 faam:VwZmF2Uv ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:BqciCWRq,
+        faam:JUuCMm3W,
+        faam:LGDvCCZt ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1829-11-16" ;
+    schema:birthPlace faam:YEJyVtYU ;
+    schema:deathDate "1894-11-08" ;
+    schema:deathPlace faam:BqcksJYr,
+        faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:3iEGZFo6,
+        faam:DEbEnXwM .
+

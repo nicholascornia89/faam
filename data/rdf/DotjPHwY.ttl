@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DotjPHwY-43um2SpcpAHr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:XqwGf95J ;
+    rdf:predicate <> ;
+    rdf:subject faam:DotjPHwY .
+
+faam:DotjPHwY-iyByzCYpsZQq a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:DotjPHwY .
+
+faam:DotjPHwY a rdfs:Resource ;
+    rdfs:label "Les Amazones: polka" ;
+    <> faam:DDH7fEFM,
+        faam:XqwGf95J ;
+    bf:PublisherNumber "15992335",
+        "23077733891058",
+        "KCA-030901842382" ;
+    bf:ShelfMark "MM-SHO-GOBBA-amazone-36" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:gb6MiJbD ;
+    ns1:handwritten_annotation faam:4AqAfYnf,
+        faam:E4rhHet3,
+        faam:HohjWQAt,
+        faam:PprjdkHE,
+        faam:QGRAMUu8 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7080239/N> .
+

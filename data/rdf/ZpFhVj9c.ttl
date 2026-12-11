@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZpFhVj9c a rdfs:Resource ;
+    rdfs:label "Giovanni Paisiello" ;
+    bf:PublisherNumber "15996135",
+        "62187697677070" ;
+    dc:description "Italian composer of the Classical era (1740-1816)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:9C5ZHtsW,
+        faam:H3JZbqth,
+        faam:UW7rTuGD,
+        faam:ZZJDssmU ;
+    schema:birthDate "1740-05-09" ;
+    schema:birthPlace faam:bQv4KuMJ ;
+    schema:deathDate "1816-06-05" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:ZxQvWKbx .
+

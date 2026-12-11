@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7FEDzwnv-Dbpi6MbYgBNj a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:7FEDzwnv .
+
+faam:7FEDzwnv-jHmnQK3KWXmS a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:7FEDzwnv .
+
+faam:7FEDzwnv a rdfs:Resource ;
+    rdfs:label "Aria uit het Voicespel Isa: voor soprano-stem met klavierbegeleiding" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "10227688246462",
+        "16002632",
+        "KCA-030902413019" ;
+    bf:ShelfMark "MM-ZL-BENOI-isa-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:EgdteRr6 ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:NRsZG792,
+        faam:aAsRZoVk ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8eHc2EdM,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12935675/N> .
+

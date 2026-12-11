@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JHZDg7uM-9nKgNoodidVQ a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:AaF6WQEA ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHZDg7uM .
+
+faam:JHZDg7uM-Jc7mRvdUyPkY a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:WvqsGBqo ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHZDg7uM .
+
+faam:JHZDg7uM-iPFuAfGHgj25 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHZDg7uM .
+
+faam:JHZDg7uM a rdfs:Resource ;
+    rdfs:label "Klassische Klavierwerke aus Hans von Bülow's Concertprogrammen = Classical pianoforte pieces from the concertprogrammes of Hans von Bülow / revidirt und mit genauen Fingersatz- und Vortragsbezeichnungen herausgegeben von Hans von Bülow." ;
+    <> faam:AaF6WQEA,
+        faam:PXYCpRXf,
+        faam:WvqsGBqo ;
+    bf:PublisherNumber "16005158",
+        "31811582226106",
+        "SML-11727" ;
+    bf:ShelfMark "M21 .B92" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:Ap6aFBd2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:MbASmHy9,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910336433405216> .
+

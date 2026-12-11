@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Vbm8a4j7-7csAv8xniraU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1928" ;
+    rdf:object faam:mSjvHyCe ;
+    rdf:predicate <> ;
+    rdf:subject faam:Vbm8a4j7 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Vbm8a4j7-i8mmbn2V8mN9 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1914" ;
+    rdf:object faam:4bJXjG2F ;
+    rdf:predicate <> ;
+    rdf:subject faam:Vbm8a4j7 .
+
+faam:Vbm8a4j7-iwjDjGpV3pu5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:Vbm8a4j7 .
+
+faam:Vbm8a4j7 a rdfs:Resource ;
+    rdfs:label "Clavecin bien tempéré, [1re partie] pour piano. J.-S. Bach. Avec analyses et conseils sur l'interprétation par Georges Sporck.... Premier [-deuxième] recueil... [BWV 846-869]" ;
+    <> faam:4bJXjG2F,
+        faam:GecAsFfL,
+        faam:mSjvHyCe ;
+    bf:Note "Volume 2 instead of 1 as stated in the item description in BnF." ;
+    bf:PublisherNumber "16004006",
+        "53939957104901",
+        "BNF-428267676" ;
+    bf:ShelfMark "FOL-VM12-11512 (2)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:bTYqbr5b,
+        faam:cbi3YyeP,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:T9uNf9Ax,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k321193w/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb428267676> .
+

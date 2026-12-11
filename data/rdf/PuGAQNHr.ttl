@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PuGAQNHr a rdfs:Resource ;
+    rdfs:label "Giovanni Antonio Riccieri" ;
+    bf:PublisherNumber "42810478443687" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ricieri, Rizieri, Rizzieri" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:7D9M4FGx ;
+    schema:birthDate "1679-05-12" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1746-05-15" ;
+    schema:deathPlace faam:MxnLw4ay ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:hDX6cHLo ;
+    schema:nationality faam:eYiHyUu4 .
+

@@ -1,0 +1,79 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4MMhcBUy-EHUmWoTKuQEK a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1843" ;
+    rdf:object faam:jZ5Za9W2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4MMhcBUy ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:4MMhcBUy-MxU6JL55XenX a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:jZ5Za9W2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:4MMhcBUy .
+
+faam:4MMhcBUy-eHrLdoW4iJzZ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:4MMhcBUy .
+
+faam:4MMhcBUy a rdfs:Resource ;
+    rdfs:label "Recueil des morceaux de musique ancienne exécutés aux concerts de la Société de musique vocale religieuse et classique, fondée à Paris en 1843..., sous la direction de Mr. le Prince de la Moskowa. Vol. 1 (nos 1-7)" ;
+    <> faam:jZ5Za9W2,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992759",
+        "4573277644579",
+        "BNF-43090486d" ;
+    bf:ShelfMark "VM7-3084 (1)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:4cGZC6bC,
+        faam:7d4eJK2f,
+        faam:P2qUeis2,
+        faam:Qz6nenHY,
+        faam:Xz6TXMHk,
+        faam:biERyymK,
+        faam:nxBdrGWL ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:9tkKrhbM,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:atGzytDR,
+        faam:cCCEmXB7,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:TUdHPWU8,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7UGJWsQF,
+        faam:BdJHjaCE,
+        faam:DrGjSfwU,
+        faam:Gx3B7DJH,
+        faam:YJViDXyp,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k320254x/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://catalogue.bnf.fr/ark:/12148/cb43090486d> .
+

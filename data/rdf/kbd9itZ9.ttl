@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kbd9itZ9 a rdfs:Resource ;
+    rdfs:label "Faculty of Arts of Paris" ;
+    bf:PublisherNumber "83258618159269" ;
+    dc:description "French educational institution, 1808–1970" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Faculty of Arts and Letters of Paris",
+        "Université de Paris; faculté des lettres et sciences humaines" ;
+    wdt:P131 faam:dtkJhYLf ;
+    wdt:P17 faam:BJqUa5Kf .
+

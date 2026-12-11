@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Q8KpiYwX a rdfs:Resource ;
+    rdfs:label "Budapest" ;
+    bf:PublisherNumber "43224245382995" ;
+    dc:description "capital and largest city of Hungary" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Alt-Ofen",
+        "Buda",
+        "Buda Pest",
+        "Buda-Pest",
+        "Buda-Pesth",
+        "Budapest, Hungary",
+        "Budapesta",
+        "Budapeszt",
+        "Budapešť",
+        "Budim",
+        "Budon",
+        "Budín",
+        "Ofen",
+        "Pest",
+        "Pešta",
+        "Pešť" ;
+    wdt:P17 faam:3U7ywGMJ .
+

@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iYvVho7R a rdfs:Resource ;
+    rdfs:label "John Major" ;
+    bf:PublisherNumber "79256373513221" ;
+    dc:description "Scottish philosopher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Haddingtonus Scotus",
+        "Joannes Majoris",
+        "John Mair" ;
+    wdt:P108 wdt:Q192775,
+        faam:P5SkNTZx,
+        faam:X3H7fQfB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 wdt:Q43499,
+        wdt:Q716415,
+        wdt:Q868 ;
+    schema:gender faam:ku2dT5kg .
+

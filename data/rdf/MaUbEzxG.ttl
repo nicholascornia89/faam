@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MaUbEzxG a rdfs:Resource ;
+    rdfs:label "Franz Lauska" ;
+    bf:PublisherNumber "38256533431502" ;
+    dc:description "Moravian piano teach and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Franz Seraphin Lauska" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1764",
+        "1764-01-13",
+        "1769-01-13" ;
+    schema:birthPlace faam:kbnwViaQ ;
+    schema:deathDate "1825",
+        "1825-04-18" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM .
+

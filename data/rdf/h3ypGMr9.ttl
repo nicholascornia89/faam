@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:h3ypGMr9-4PKFj9fKBEu8 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:XS2SS3Y7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:h3ypGMr9 .
+
+faam:h3ypGMr9-J4WSjgBFiRMv a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:h3ypGMr9 ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:h3ypGMr9 a rdfs:Resource ;
+    rdfs:label "Trois Trios : d'une Difficulté Progressive pour le Violoncelle, Viola et Violoncelle : Oeuv. 38" ;
+    <> faam:QE9UrJXo,
+        faam:XS2SS3Y7 ;
+    bf:PublisherNumber "15992610",
+        "76308879978133",
+        "KCG-000735370" ;
+    bf:ShelfMark "DS-1185" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:kwAQei8C ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:GepDoTXn,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:GqVyixZo,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:K9mQeF4d ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000735370> .
+

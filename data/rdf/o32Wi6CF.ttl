@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:o32Wi6CF a rdfs:Resource ;
+    rdfs:label "Giovanni Battista Zingoni" ;
+    bf:PublisherNumber "15995880",
+        "88004986630261" ;
+    dc:description "Italian tenor and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giovanni Battista Zingone" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1718-01-01" ;
+    schema:birthPlace faam:Wk99hCAF ;
+    schema:deathDate "1811-04-21" ;
+    schema:deathPlace faam:Fv7guzCB ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq .
+

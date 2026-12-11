@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZJ3kGktM-Vb5nQk3hiDZb a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZJ3kGktM .
+
+faam:ZJ3kGktM-gHBASYgD3Uj3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:A43szu5o ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZJ3kGktM .
+
+faam:ZJ3kGktM a rdfs:Resource ;
+    rdfs:label "1er Sextuor : Pour Piano Forte, 2 Violons, Alto, Violoncelle et Contrebasse : Opera 79" ;
+    <> faam:A43szu5o,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992589",
+        "61151613221095",
+        "KCG-000334849" ;
+    bf:ShelfMark "II-A-56" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:XnoHQntY ;
+    ns1:handwritten_annotation faam:GepDoTXn,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:P6oPC63c,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:PyGNLcfw,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334849> .
+

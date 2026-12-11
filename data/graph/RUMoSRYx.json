@@ -1,0 +1,98 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "label": "Choral Fantasy, Op.80",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZAbJ9Lcf",
+      "label": "Fantasie für Pianoforte, Orchester und Chor, op. 80",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KQYeWCdx",
+      "label": "Franz Kullak",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YVdQHjKd",
+      "label": "choral music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PNUCXvjA",
+      "label": "fantasy",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TZfafBBe",
+      "label": "Ludwig van Beethoven",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iHeydB2F",
+      "label": "piano concerto",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "target": "https://nicholascornia89.github.io/faam/entity/PNUCXvjA",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "target": "https://nicholascornia89.github.io/faam/entity/YVdQHjKd",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "target": "https://nicholascornia89.github.io/faam/entity/iHeydB2F",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "target": "https://nicholascornia89.github.io/faam/entity/TZfafBBe",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "target": "https://nicholascornia89.github.io/faam/entity/KQYeWCdx",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZAbJ9Lcf",
+      "target": "https://nicholascornia89.github.io/faam/entity/RUMoSRYx",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZAbJ9Lcf",
+      "target": "https://nicholascornia89.github.io/faam/entity/iHeydB2F",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZAbJ9Lcf",
+      "target": "https://nicholascornia89.github.io/faam/entity/YVdQHjKd",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZAbJ9Lcf",
+      "target": "https://nicholascornia89.github.io/faam/entity/TZfafBBe",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZAbJ9Lcf",
+      "target": "https://nicholascornia89.github.io/faam/entity/KQYeWCdx",
+      "property": "contributor"
+    }
+  ]
+}

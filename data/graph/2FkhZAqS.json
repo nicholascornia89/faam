@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2FkhZAqS",
+      "label": "Andronico",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/d6k8Jy2L",
+      "label": "Joseph Ghys",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "label": "Variations Concertantes et Faciles : pour piano et [violon]: op. 18/ par J. Ghys",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EDypzUCA",
+      "label": "Variations concertantes et Faciles, Op. 18",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kv4NyzvW",
+      "label": "Saverio Mercadante",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2FkhZAqS",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2FkhZAqS",
+      "target": "https://nicholascornia89.github.io/faam/entity/kv4NyzvW",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/2FkhZAqS",
+      "target": "https://nicholascornia89.github.io/faam/entity/d6k8Jy2L",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "target": "https://nicholascornia89.github.io/faam/entity/2FkhZAqS",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EDypzUCA",
+      "target": "https://nicholascornia89.github.io/faam/entity/2FkhZAqS",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "target": "https://nicholascornia89.github.io/faam/entity/EDypzUCA",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "target": "https://nicholascornia89.github.io/faam/entity/kv4NyzvW",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "target": "https://nicholascornia89.github.io/faam/entity/d6k8Jy2L",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EDypzUCA",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EDypzUCA",
+      "target": "https://nicholascornia89.github.io/faam/entity/d6k8Jy2L",
+      "property": "creator"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XnoHQntY",
+      "label": "Piano Sextet No.1, Op.79",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "label": "chamber music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/P6oPC63c",
+      "label": "sextet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/A43szu5o",
+      "label": "Henri Bertini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZJ3kGktM",
+      "label": "1er Sextuor : Pour Piano Forte, 2 Violons, Alto, Violoncelle et Contrebasse : Opera 79",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XnoHQntY",
+      "target": "https://nicholascornia89.github.io/faam/entity/P6oPC63c",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XnoHQntY",
+      "target": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XnoHQntY",
+      "target": "https://nicholascornia89.github.io/faam/entity/A43szu5o",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZJ3kGktM",
+      "target": "https://nicholascornia89.github.io/faam/entity/XnoHQntY",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZJ3kGktM",
+      "target": "https://nicholascornia89.github.io/faam/entity/P6oPC63c",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZJ3kGktM",
+      "target": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ZJ3kGktM",
+      "target": "https://nicholascornia89.github.io/faam/entity/A43szu5o",
+      "property": "contributor"
+    }
+  ]
+}

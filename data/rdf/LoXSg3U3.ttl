@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LoXSg3U3 a rdfs:Resource ;
+    rdfs:label "fortepiano" ;
+    bf:PublisherNumber "15990805",
+        "36749204459422" ;
+    dc:description "early piano, around 1700 up to the early 19th century" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "pianoforte" ;
+    wdt:P279 faam:PyGNLcfw ;
+    wdt:P31 faam:E2Sb746q .
+

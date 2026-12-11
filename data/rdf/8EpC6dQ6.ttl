@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8EpC6dQ6 a rdfs:Resource ;
+    rdfs:label "Frédéric Chopin" ;
+    bf:PublisherNumber "12168726576523",
+        "15995992" ;
+    dc:description "Polish composer and pianist (1810–1849)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:23RU8kQt ;
+    wdt:P737 faam:9CUwP2xx,
+        faam:ChZT6NPF,
+        faam:JHkVzjNY ;
+    schema:birthDate "1810-02-22" ;
+    schema:birthPlace faam:jrX3MpYb ;
+    schema:deathDate "1849-10-17" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:NdA6Fzv9,
+        faam:T6nAVeGM,
+        faam:bSHypyYG,
+        faam:bX2aWAhB ;
+    schema:nationality faam:6ZRHbQvi,
+        faam:BJqUa5Kf,
+        faam:C9YPHAFh,
+        faam:CGf6bUWt,
+        faam:DEbEnXwM,
+        faam:HTKawyNA .
+

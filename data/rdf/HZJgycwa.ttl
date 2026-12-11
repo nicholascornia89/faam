@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HZJgycwa a rdfs:Resource ;
+    rdfs:label "Friedrich Schneider" ;
+    bf:PublisherNumber "15995961",
+        "30396690762698" ;
+    dc:description "German composer and conductor" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Johann Christian Friedrich Schneider" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8hu8F7Zd ;
+    wdt:P737 faam:HhnH6unc,
+        faam:LQSbaCfU ;
+    schema:birthDate "1786-01-03" ;
+    schema:birthPlace faam:cKuetbkq ;
+    schema:deathDate "1853-11-23" ;
+    schema:deathPlace faam:gdGLgxyG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:Bwqn3dni .
+

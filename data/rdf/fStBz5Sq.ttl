@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fStBz5Sq a rdfs:Resource ;
+    rdfs:label "Boris de Schlözer" ;
+    bf:PublisherNumber "16002812",
+        "73184511970946" ;
+    dc:description "Russian Translator (1881–1969)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Boris de Schloezer" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:GecAsFfL ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1881-12-08" ;
+    schema:birthPlace faam:5bmWHkNF ;
+    schema:deathDate "1969-10-07" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:4oKtB5xy ;
+    schema:nationality faam:3iEGZFo6,
+        faam:BJqUa5Kf,
+        faam:DEbEnXwM .
+

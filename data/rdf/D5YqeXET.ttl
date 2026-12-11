@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D5YqeXET a rdfs:Resource ;
+    rdfs:label "Ernst Ferand" ;
+    bf:PublisherNumber "15996055",
+        "21625315422505" ;
+    dc:description "Hungarian musicologist (1887-1972)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ernest T. Ferand",
+        "Ernest Thomas Ferand",
+        "Ernst Thomas Ferand" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:NCABARog,
+        faam:T3wMSaR4 ;
+    schema:birthDate "1887-03-05" ;
+    schema:birthPlace faam:Q8KpiYwX ;
+    schema:deathDate "1972-05-29" ;
+    schema:deathPlace faam:5FxHYswx ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:L7DPWnnr ;
+    schema:nationality faam:3U7ywGMJ .
+

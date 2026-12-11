@@ -1,0 +1,42 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iMzLtaAv-AavFSeyLZa4g a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1910" ;
+    rdf:object faam:axRs2osF ;
+    rdf:predicate <> ;
+    rdf:subject faam:iMzLtaAv ;
+    wdt:P131 faam:bbhvKkZo .
+
+faam:iMzLtaAv-DBZGm9VrCaCv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5rZmZPuR ;
+    rdf:predicate <> ;
+    rdf:subject faam:iMzLtaAv .
+
+faam:iMzLtaAv a rdfs:Resource ;
+    rdfs:label "Traité d'Harmonisation du Chant Gregorien" ;
+    <> faam:5rZmZPuR,
+        faam:axRs2osF ;
+    bf:PublisherNumber "15992715",
+        "78881426352787",
+        "KCA-KGR9426" ;
+    bf:ShelfMark "KGR" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:UJ57Ew5y,
+        faam:ZGsPMhbm ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:AC7hDY3Z,
+        faam:Mk25KX72,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA .
+

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "label": "Canberra",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "label": "Australia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "label": "National Library of Australia",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "target": "https://nicholascornia89.github.io/faam/entity/PMzjRPbJ",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6Uf4nC8s",
+      "target": "https://nicholascornia89.github.io/faam/entity/hApfbUfq",
+      "property": "country"
+    }
+  ]
+}

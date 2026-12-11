@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fNsjhW8Z a rdfs:Resource ;
+    rdfs:label "Benoît Pollet" ;
+    bf:PublisherNumber "16005747",
+        "73047059213827" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Benoit Pollet" ;
+    wdt:P1303 faam:C7WiTTAH ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1753-01-01" ;
+    schema:birthPlace faam:nPbmLBUV ;
+    schema:deathDate "1823-04-16" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

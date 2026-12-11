@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8cygiHEB a rdfs:Resource ;
+    rdfs:label "organ" ;
+    bf:PublisherNumber "12928965813945",
+        "15990799" ;
+    dc:description "musical keyboard instrument" ;
+    dcterms:type "Concept" ;
+    wdt:P279 faam:L9szjsBt,
+        faam:a3eyUydT ;
+    wdt:P31 faam:BnwWc34X .
+

@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XA7QMkqk-NC2RQnRRqJ2d a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1979-06" ;
+    rdf:object faam:MjskrVov ;
+    rdf:predicate <> ;
+    rdf:subject faam:XA7QMkqk .
+
+faam:XA7QMkqk-SuYiJVbNzyFu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:QwGYdnmk ;
+    rdf:predicate <> ;
+    rdf:subject faam:XA7QMkqk .
+
+faam:XA7QMkqk-ZsZVJ4euBVk5 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1898" ;
+    rdf:object faam:WvqsGBqo ;
+    rdf:predicate <> ;
+    rdf:subject faam:XA7QMkqk .
+
+faam:XA7QMkqk a rdfs:Resource ;
+    rdfs:label "Symphony No. 3, Movement III" ;
+    <> faam:MjskrVov,
+        faam:QwGYdnmk,
+        faam:WvqsGBqo ;
+    bf:PublisherNumber "16003958",
+        "56969643230742",
+        "WML-768389" ;
+    bf:ShelfMark "uu_mckay_asc" ;
+    bf:heldBy faam:Wdj3hQU8 ;
+    bf:instanceOf faam:89Si6XR8 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:mkCY9LDD,
+        faam:oCWmrh75 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://collections.lib.utah.edu/ark:/87278/s6dc0z9n> .
+

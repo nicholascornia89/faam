@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aGSrytRN-7agayZjNWjdo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DyTsrwPC ;
+    rdf:predicate <> ;
+    rdf:subject faam:aGSrytRN .
+
+faam:aGSrytRN-LjDfPA6ifFiw a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:aGSrytRN .
+
+faam:aGSrytRN-ccnfhm2nJTHt a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:KLcqFTj4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:aGSrytRN ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:aGSrytRN-gw6Y3F5SsLmt a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:eqc4UJfy ;
+    rdf:predicate <> ;
+    rdf:subject faam:aGSrytRN .
+
+faam:aGSrytRN a rdfs:Resource ;
+    rdfs:label "Le chef d'armée = Il condotierro" ;
+    <> faam:DDH7fEFM,
+        faam:DyTsrwPC,
+        faam:KLcqFTj4,
+        faam:eqc4UJfy ;
+    bf:PublisherNumber "15992276",
+        "63051827690474",
+        "KCA-030902499422" ;
+    bf:ShelfMark "MM-LEPP-MOESS-chefdar-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:KLwzvJCC ;
+    ns1:handwritten_annotation faam:AB4X4hGP ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:nhyHiCdi ;
+    dcterms:type "NotatedMusic" ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12981585/N> .
+

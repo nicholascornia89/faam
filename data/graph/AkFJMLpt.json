@@ -1,0 +1,116 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "label": "Rotterdam",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hBcFSi6N",
+      "label": "Francine Lepage",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "label": "Variations Concertantes et Faciles : pour piano et [violon]: op. 18/ par J. Ghys",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4DUXUR2w",
+      "label": "ECRIN DES JEUNES FLUTISTES: trois airs variés sur des motifs de Donizetti, Mercadante, Bellini, pour flûte et piano/par Berbiguier [et A. Miné ?].",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Z4Mej9De",
+      "label": "Jan Hendrik Paling",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9dCiGXXo",
+      "label": "Karel Candael",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "label": "Netherlands",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9UFKY99S",
+      "label": "Berthold Tours",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/heze5DXq",
+      "label": "Souterliedekens uit de XVIe eeuw",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LoUFQ6jY",
+      "label": "Les délices de l'opéra : rondos, fantaisies, mosaïque et variations sur des thêmes favorits des opéras modernes: pour la flûte avec accompagnement de pianoforte",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hBcFSi6N",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V6P9ruNu",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4DUXUR2w",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Z4Mej9De",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9dCiGXXo",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9UFKY99S",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/heze5DXq",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LoUFQ6jY",
+      "target": "https://nicholascornia89.github.io/faam/entity/AkFJMLpt",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4DUXUR2w",
+      "target": "https://nicholascornia89.github.io/faam/entity/Z4Mej9De",
+      "property": "contributor"
+    }
+  ]
+}

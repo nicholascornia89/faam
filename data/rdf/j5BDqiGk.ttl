@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:j5BDqiGk-kDp6uCGG2D6a a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:biAt5GhS ;
+    rdf:predicate <> ;
+    rdf:subject faam:j5BDqiGk ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:j5BDqiGk a rdfs:Resource ;
+    rdfs:label "Méthode de chant" ;
+    <> faam:biAt5GhS ;
+    bf:Note "Signature by G. Duprez dated 8 May 1838" ;
+    bf:PublisherNumber "16004109",
+        "80259226742055",
+        "BNF-428941994" ;
+    bf:ShelfMark "VM8 A-48" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:EgkVbUEo,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9752100v/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb428941994> .
+

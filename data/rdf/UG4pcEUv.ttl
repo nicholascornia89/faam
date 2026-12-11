@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UG4pcEUv a rdfs:Resource ;
+    rdfs:label "flat sign" ;
+    bf:PublisherNumber "16002351",
+        "51309180381748" ;
+    ns1:musical_parameter faam:2kxvrpzm ;
+    dc:description "musical sign (accidental) lowering the pitch of a note by one chromatic semitone (factor 2^(1/12))" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "bemolle",
+        "flat",
+        "♭",
+        "♭-sign" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:YvQmwaaW,
+        faam:oMERLdSN ;
+    wdt:P279 faam:8N6k5W5i ;
+    wdt:P31 faam:fxtj72S3 .
+

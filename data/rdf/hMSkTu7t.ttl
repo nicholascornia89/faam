@@ -1,0 +1,70 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hMSkTu7t-5PmH4j68DZwr a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:hMSkTu7t .
+
+faam:hMSkTu7t-8wz8e4kCYutv a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1893" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:hMSkTu7t .
+
+faam:hMSkTu7t-h3KjZPB9cZ8M a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2jFYNXvn ;
+    rdf:predicate <> ;
+    rdf:subject faam:hMSkTu7t .
+
+faam:hMSkTu7t a rdfs:Resource ;
+    rdfs:label "Légende du Doudou" ;
+    <> faam:2jFYNXvn,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992261",
+        "76907523489527",
+        "KCA-030902639415" ;
+    bf:ShelfMark "MM-DUBP-BAUDO-legende-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:4bLsvwPs,
+        faam:7qCCArxX,
+        faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:jP8px5zn,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:WiBZjkbR,
+        faam:f7RFYPbC ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:283gAK79,
+        faam:39kKrHn6,
+        faam:DarGmFi8,
+        faam:LhfzpyFP,
+        faam:SRXTUjuW,
+        faam:WVAicT8o,
+        faam:WfkJpufF,
+        faam:fpwubqWj,
+        faam:hnX8hYwi,
+        faam:i6ZUL4z4 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12957071/N> .
+

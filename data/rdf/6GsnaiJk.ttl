@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6GsnaiJk-4CUNnDGekiq2 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:6GsnaiJk .
+
+faam:6GsnaiJk-UXQDv79dzoN7 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:6GsnaiJk .
+
+faam:6GsnaiJk a rdfs:Resource ;
+    rdfs:label "Yolande : lyrische legende" ;
+    <> faam:AedSA8fV,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992313",
+        "8329693666185",
+        "KCA-030902567517" ;
+    bf:ShelfMark "MM-MS-WAMBA-yolande-3" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:DawBtzdU,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:PprjdkHE,
+        faam:aAsRZoVk,
+        faam:gaLrAUbu,
+        faam:jLreunkg ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:PNUCXvjA,
+        faam:eZ6Y2bh8,
+        faam:jvLF4xd6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7062538/N> .
+

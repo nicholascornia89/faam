@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7Yq4QTtg-ZVwBhwo4H64K a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:VbkbTd78 ;
+    rdf:predicate <> ;
+    rdf:subject faam:7Yq4QTtg .
+
+faam:7Yq4QTtg-c3cb26LNCGdu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1865" ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:7Yq4QTtg ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:7Yq4QTtg-jZvLNSLi3azF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1865" ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:7Yq4QTtg ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:7Yq4QTtg a rdfs:Resource ;
+    rdfs:label "L'art de phraser et de cadencer : leçons de chant pour développer le médium de la voix / par F. Chiaromonte" ;
+    <> faam:VbkbTd78,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "10831685680475",
+        "16004106",
+        "BNF-42908059w" ;
+    bf:ShelfMark "VM8 A-55 (1)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k97498784/manifest.json> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb42908059w> .
+

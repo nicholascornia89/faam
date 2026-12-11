@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZR4bMGvs",
+      "label": "Esperantist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Yaqy4rQR",
+      "label": "Paul Otlet",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Rg9gr2Zq",
+      "label": "Lou Harrison",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Yaqy4rQR",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZR4bMGvs",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Rg9gr2Zq",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZR4bMGvs",
+      "property": "occupation"
+    }
+  ]
+}

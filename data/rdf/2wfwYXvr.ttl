@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2wfwYXvr a rdfs:Resource ;
+    rdfs:label "Jean d'Udine" ;
+    bf:PublisherNumber "16005352",
+        "1840539431382" ;
+    dc:description "French composer and musicologist (1870-1938)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Albert Cozanet" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1870-07-01" ;
+    schema:birthPlace faam:G4yB26b9 ;
+    schema:deathDate "1938-05-09" ;
+    schema:deathPlace faam:4vRY7nEc ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:cuxAGzGF,
+        faam:fKBqCJio,
+        faam:kKHZ7uCV ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:H5vuG5rM a rdfs:Resource ;
+    rdfs:label "Royal Conservatory of The Hague" ;
+    bf:PublisherNumber "15991064",
+        "29458180687861" ;
+    dc:description "conservatory in The Hague, Netherlands" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:GEHEKxzR ;
+    wdt:P17 faam:BWX2VNz4 .
+

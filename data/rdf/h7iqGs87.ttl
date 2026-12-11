@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:h7iqGs87 a rdfs:Resource ;
+    rdfs:label "Felix Mendelssohn" ;
+    bf:PublisherNumber "15995938",
+        "76437051037349" ;
+    dc:description "German composer, pianist, organist and conductor of Jewish descent (1809–1847)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Felix Mendelssohn Bartholdy",
+        "Felix Mendelssohn-Bartholdy",
+        "Jakob Ludwig Felix Mendelssohn Bartholdy",
+        "Mendelssohn",
+        "Mendelssohn-Bartholdy" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:YqhiCoLK ;
+    wdt:P737 faam:BYQnQdSz,
+        faam:MaUbEzxG,
+        faam:SHxocKpW,
+        faam:WmRXBH5x,
+        faam:fqtj7Nqz,
+        faam:nmvHNzAd ;
+    schema:birthDate "1809-02-03" ;
+    schema:birthPlace faam:TrVTMFdZ ;
+    schema:deathDate "1847-11-04" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:ZhptKYF3,
+        faam:mGWMWMfo ;
+    schema:nationality faam:Bwqn3dni .
+

@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XUEtAHJM-DozZH7RK92iJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:C3NTYuH8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:XUEtAHJM .
+
+faam:XUEtAHJM-DvuqhqnVnTH5 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:XUEtAHJM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:XUEtAHJM-ecmpZgiAoEA7 a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1859-06-02" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:XUEtAHJM ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:XUEtAHJM a rdfs:Resource ;
+    rdfs:label "ALCESTE /opera in 5 bedrijven op tekst-van, Calzabigi alleen Ie bedri.lf Air Divinités du Styx parti.i en 2.2.1.5.0./ô2.2.2./2.0.5./0. handschrift (kopie)" ;
+    <> faam:C3NTYuH8,
+        faam:DDH7fEFM,
+        faam:KW3RZcDp ;
+    bf:Note "Signature: Lievens." ;
+    bf:PublisherNumber "15992628",
+        "57591484567015",
+        "KCG-000346605" ;
+    bf:ShelfMark "II-555" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:A9QGmHYC ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:DawBtzdU,
+        faam:HKyA3Qzz,
+        faam:QeqFpJLJ,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu,
+        faam:jP8px5zn,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:9t6BfJ2T,
+        faam:G8tgNnWV,
+        faam:HcmSE474,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:WfkJpufF,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000346605> .
+

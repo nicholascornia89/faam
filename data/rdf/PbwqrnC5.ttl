@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PbwqrnC5 a rdfs:Resource ;
+    rdfs:label "Victor Dourlen" ;
+    bf:PublisherNumber "42217024960131" ;
+    dc:description "French composer and pedagogue" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Victor Charles Paul Dourlen",
+        "Victor-Charles-Paul Dourlen" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:DE4nnG5T,
+        faam:G4co3etX,
+        faam:MMwKNSFQ ;
+    schema:birthDate "1780-11-03" ;
+    schema:birthPlace faam:9jqz3dRR ;
+    schema:deathDate "1864-01-08" ;
+    schema:deathPlace faam:4vRY7nEc ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf .
+

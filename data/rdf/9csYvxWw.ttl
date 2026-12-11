@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9csYvxWw-HA6NSqwQvF3C a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:XLmyCS7h ;
+    rdf:predicate <> ;
+    rdf:subject faam:9csYvxWw .
+
+faam:9csYvxWw-exeCfTCucS9A a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:9csYvxWw .
+
+faam:9csYvxWw a rdfs:Resource ;
+    rdfs:label "Concerto N° 1 : en Ut mineur pour Deux Violons avec accompagnement de quintette et piano ou clavecin" ;
+    <> faam:GecAsFfL,
+        faam:XLmyCS7h ;
+    bf:PublisherNumber "14880171056771",
+        "15992562",
+        "KCG-000331957" ;
+    bf:ShelfMark "SEC 4-(1)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:jgeid3z2 ;
+    ns1:handwritten_annotation faam:48ukXYmB,
+        faam:7qCCArxX,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000331957> .
+

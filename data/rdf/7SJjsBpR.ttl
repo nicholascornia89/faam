@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7SJjsBpR a rdfs:Resource ;
+    rdfs:label "Jean-Joseph Mouret" ;
+    bf:PublisherNumber "10607671175237",
+        "16005063" ;
+    dc:description "French composer (1682-1738)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1682-04-11" ;
+    schema:birthPlace faam:fbR7p85K ;
+    schema:deathDate "1738-12-20" ;
+    schema:deathPlace faam:cHNBXqjF ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

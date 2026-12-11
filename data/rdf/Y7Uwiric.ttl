@@ -1,0 +1,44 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Y7Uwiric-CbcEs92ktyST a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1906" ;
+    rdf:object faam:DzK8Nnk8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Y7Uwiric ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Y7Uwiric a rdfs:Resource ;
+    rdfs:label "Ancienne musique de luth (XVIe et XVIIe siècles) : adaptée pour l'exécution sur la harpe chromatique" ;
+    <> faam:DzK8Nnk8 ;
+    bf:PublisherNumber "15996296",
+        "58834618059556",
+        "KCA-030901267440" ;
+    bf:ShelfMark "UM-THA-DALLI-ancienn-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:DEL3dtgx,
+        faam:Egi8dQkt,
+        faam:HKyA3Qzz,
+        faam:Jx8FMpyt,
+        faam:UJ57Ew5y,
+        faam:atGzytDR,
+        faam:eSzqVmee,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QcMzBmwV,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:C7WiTTAH ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6746871/N> .
+

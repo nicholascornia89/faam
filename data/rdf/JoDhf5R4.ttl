@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JoDhf5R4-BAxyUGaVvzrG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:iGWTaGKR ;
+    rdf:predicate <> ;
+    rdf:subject faam:JoDhf5R4 .
+
+faam:JoDhf5R4-GMwo4kwgnXcm a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:JoDhf5R4 ;
+    wdt:P131 faam:g9oYkZyL .
+
+faam:JoDhf5R4-NZQiqZ3jgS26 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:RLBjKxP5 ;
+    rdf:predicate <> ;
+    rdf:subject faam:JoDhf5R4 .
+
+faam:JoDhf5R4-oSSr8RLNPZYe a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YWvFQ75E ;
+    rdf:predicate <> ;
+    rdf:subject faam:JoDhf5R4 .
+
+faam:JoDhf5R4 a rdfs:Resource ;
+    rdfs:label "Grande fantaisie sur des motifs de l'opéra Le Barbier de Seville de Rossini : op. 6" ;
+    <> faam:RLBjKxP5,
+        faam:X8CowJzi,
+        faam:YWvFQ75E,
+        faam:iGWTaGKR ;
+    bf:PublisherNumber "16005043",
+        "32828737177160",
+        "BSB-991094740449707356" ;
+    bf:ShelfMark "Mus.Schott.Ha 10005-1" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:ibtAhZeL ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:9tkKrhbM,
+        faam:GepDoTXn,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:TWwN9yoM,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:mMrUGL4h ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:GqVyixZo,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00147951/manifest> ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb00147951> .
+

@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bCvwLLdh a rdfs:Resource ;
+    rdfs:label "Jean-Baptiste Arban" ;
+    bf:PublisherNumber "15995995",
+        "64886432596866" ;
+    dc:description "French cornetist, conductor, composer and pedagogue (1825–1889)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Arban",
+        "J-B Arban",
+        "J. B. Arban",
+        "J.-B. Arban",
+        "Joseph Jean-Baptiste Laurent Arban" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:HQVKy2Gm ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:SL7zNX3f ;
+    schema:birthDate "1825-02-28" ;
+    schema:birthPlace faam:bbhvKkZo ;
+    schema:deathDate "1889-04-08" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:SdTsrosX,
+        faam:TDF2knmi,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

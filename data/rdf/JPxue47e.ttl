@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JPxue47e-E6GQSa4xomMc a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:JPxue47e .
+
+faam:JPxue47e-k4jy2ueMQcha a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Naw52sHU ;
+    rdf:predicate <> ;
+    rdf:subject faam:JPxue47e ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:JPxue47e-kncii5dJQ5rn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:n3iBdnNB ;
+    rdf:predicate <> ;
+    rdf:subject faam:JPxue47e .
+
+faam:JPxue47e a rdfs:Resource ;
+    rdfs:label "Nocturne : pour piano" ;
+    <> faam:DDH7fEFM,
+        faam:Naw52sHU,
+        faam:n3iBdnNB ;
+    bf:Note "Dedicated to Ms. Louisa Merck." ;
+    bf:PublisherNumber "15992395",
+        "32031621684213",
+        "KCA-030904711634" ;
+    bf:ShelfMark "MM-TP-GILSO-noctu-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:NxRMTXgV,
+        faam:QyAptNqX,
+        faam:eJhxFoas ;
+    ns1:handwritten_annotation faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:YsZjAKhZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6797898/N> .
+

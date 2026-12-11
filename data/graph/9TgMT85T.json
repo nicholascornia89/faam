@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "label": "8 Humoresques, Op.101",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SGB8L355",
+      "label": "Antonín Dvořák",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JXgmU5ov",
+      "label": "Fritz Kreisler",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Pq8rPMzF",
+      "label": "Humoreska, op. 101 no. 7 = Célèbre humoresque",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KdGKqPWR",
+      "label": "piano cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6wpp746x",
+      "label": "programme music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Y5VdxeTi",
+      "label": "suite",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "target": "https://nicholascornia89.github.io/faam/entity/KdGKqPWR",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "target": "https://nicholascornia89.github.io/faam/entity/6wpp746x",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "target": "https://nicholascornia89.github.io/faam/entity/Y5VdxeTi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "target": "https://nicholascornia89.github.io/faam/entity/SGB8L355",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "target": "https://nicholascornia89.github.io/faam/entity/JXgmU5ov",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Pq8rPMzF",
+      "target": "https://nicholascornia89.github.io/faam/entity/9TgMT85T",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Pq8rPMzF",
+      "target": "https://nicholascornia89.github.io/faam/entity/SGB8L355",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Pq8rPMzF",
+      "target": "https://nicholascornia89.github.io/faam/entity/JXgmU5ov",
+      "property": "contributor"
+    }
+  ]
+}

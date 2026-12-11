@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GfcsqPhn a rdfs:Resource ;
+    rdfs:label "transliteration" ;
+    bf:PublisherNumber "15992184",
+        "28658517001469" ;
+    ns1:musical_parameter faam:4AMPVsN8 ;
+    dc:description "conversion of a text from one script to another" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:eBGrzZAP,
+        faam:oMERLdSN ;
+    wdt:P279 faam:AB4X4hGP .
+

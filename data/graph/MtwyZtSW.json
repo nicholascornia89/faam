@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MtwyZtSW",
+      "label": "6 Sonatas, Op.2",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YwdYGCWW",
+      "label": "Muzio Clementi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nJai3Wij",
+      "label": "Six Sonatas : for the Harpsichord or Piano Forte with an Accompanyment for a German Flûte or Violin : Op. II",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "label": "sonata",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MtwyZtSW",
+      "target": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MtwyZtSW",
+      "target": "https://nicholascornia89.github.io/faam/entity/YwdYGCWW",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nJai3Wij",
+      "target": "https://nicholascornia89.github.io/faam/entity/MtwyZtSW",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nJai3Wij",
+      "target": "https://nicholascornia89.github.io/faam/entity/RtkoMT89",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nJai3Wij",
+      "target": "https://nicholascornia89.github.io/faam/entity/YwdYGCWW",
+      "property": "contributor"
+    }
+  ]
+}

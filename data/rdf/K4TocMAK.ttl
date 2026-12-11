@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:K4TocMAK a rdfs:Resource ;
+    rdfs:label "slur" ;
+    bf:PublisherNumber "15996294",
+        "33317373959015" ;
+    ns1:musical_parameter faam:4AMPVsN8,
+        faam:R9hADWGS ;
+    dc:description "symbol in musical notation" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P279 faam:48ukXYmB ;
+    wdt:P31 faam:fxtj72S3 .
+

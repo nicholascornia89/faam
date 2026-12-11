@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ShwaYjzf-fU77NfKwE27J a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SyLfjkFQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:ShwaYjzf .
+
+faam:ShwaYjzf a rdfs:Resource ;
+    rdfs:label "Etrennes lyriques : méthode raisonnée pour exercer la voix et la préparer aux plus grandes difficultés" ;
+    <> faam:SyLfjkFQ ;
+    bf:PublisherNumber "16004303",
+        "48287334442624",
+        "KCA-030902603726" ;
+    bf:ShelfMark "MMPO-ZOE-MEES-etrenne-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6743652/N> .
+

@@ -1,0 +1,59 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mW66jj2Y-A47G3AA26kQM a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1872" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:mW66jj2Y ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:mW66jj2Y-ePDmfPLphwhM a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1842" ;
+    rdf:object faam:2TucE7F9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:mW66jj2Y .
+
+faam:mW66jj2Y a rdfs:Resource ;
+    rdfs:label "Quintette : pour Piano, 2 Violons, Alto & Violoncelle : Op. 44" ;
+    <> faam:2TucE7F9,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992647",
+        "85023349448655",
+        "KCG-000741205" ;
+    bf:ShelfMark "A-585" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:EqtAuzbH,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:QeqFpJLJ,
+        faam:TUdHPWU8,
+        faam:XTCWoPBm,
+        faam:atGzytDR,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:jP8px5zn,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000741205> .
+

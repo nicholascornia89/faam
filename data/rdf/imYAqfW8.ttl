@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:imYAqfW8-TiMCbdoHQgDJ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nXRqon53 ;
+    rdf:predicate <> ;
+    rdf:subject faam:imYAqfW8 .
+
+faam:imYAqfW8 a rdfs:Resource ;
+    rdfs:label "Anleitung zum Generalbass-Spielen : Harmonie-Übungen am Klavier" ;
+    <> faam:nXRqon53 ;
+    bf:PublisherNumber "16004299",
+        "79688790995031",
+        "KCA-030903702279" ;
+    bf:ShelfMark "MM-MEUTW-RIEMA-anleitu-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:awRfkzzU,
+        faam:gKMU7J89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14139213/N> .
+

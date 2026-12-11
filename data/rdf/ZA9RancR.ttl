@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZA9RancR-YazSLGM5TKn7 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1959" ;
+    rdf:object faam:ThMz2zA8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZA9RancR .
+
+faam:ZA9RancR-mftMDASMbTxp a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ThMz2zA8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZA9RancR ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:ZA9RancR-mxwDRw8QBs48 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1955" ;
+    rdf:object faam:ThMz2zA8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ZA9RancR .
+
+faam:ZA9RancR a rdfs:Resource ;
+    rdfs:label "De bron in de eenzame tempel : voor piano = La source dans les ruines du temple : pour piano" ;
+    <> faam:ThMz2zA8 ;
+    bf:PublisherNumber "15992384",
+        "60880654570490",
+        "KCA-030902929402" ;
+    bf:ShelfMark "MM-TP-DURLE-bronind-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:UJ57Ew5y,
+        faam:b3QcSGeL,
+        faam:eJhxFoas,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:7WfWytMV,
+        faam:7qCCArxX,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:kxAqh9HR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x,
+        faam:PNUCXvjA,
+        faam:QapAmARZ,
+        faam:jvLF4xd6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6810650/N> .
+

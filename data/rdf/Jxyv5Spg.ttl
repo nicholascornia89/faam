@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jxyv5Spg a rdfs:Resource ;
+    rdfs:label "Johann Baptist Schenk" ;
+    bf:PublisherNumber "33164010653936" ;
+    dc:description "Austrian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:D2t3sjFc ;
+    schema:birthDate "1753-11-30",
+        "1761-11-30" ;
+    schema:birthPlace faam:n5RNe6c2 ;
+    schema:deathDate "1836-11-29",
+        "1836-12-29" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:bX2aWAhB ;
+    schema:nationality faam:PYaeFADo .
+

@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FshUpZtG-KHJ8W2sdiXg8 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1863" ;
+    rdf:object faam:8RjeFw2P ;
+    rdf:predicate <> ;
+    rdf:subject faam:FshUpZtG .
+
+faam:FshUpZtG-WQPNNUGj9VCD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:FshUpZtG .
+
+faam:FshUpZtG-kcxNctU2UgxK a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:FshUpZtG .
+
+faam:FshUpZtG-kw79iaLe8fW5 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:g4BVigYv ;
+    rdf:predicate <> ;
+    rdf:subject faam:FshUpZtG .
+
+faam:FshUpZtG a rdfs:Resource ;
+    rdfs:label "Missa \"tu es Petrus\": sex vocum" ;
+    <> faam:8RjeFw2P,
+        faam:DDH7fEFM,
+        faam:g4BVigYv,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992788",
+        "27117942395420",
+        "BSB-991099181519707356" ;
+    bf:ShelfMark "999/Mus.958-1,4" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:2bLETYjG ;
+    ns1:editiorial_annotation faam:8N6k5W5i,
+        faam:HHYqWvTC,
+        faam:JXYgRRuc,
+        faam:kxUWNwiu ;
+    ns1:handwritten_annotation faam:aC7fDAzE,
+        faam:ePSpfWmF ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:WWYhpBVq,
+        faam:WiBZjkbR,
+        faam:ZMpsLcpT,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11108433/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11108433> .
+

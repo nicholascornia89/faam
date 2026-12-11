@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MPBGQsTN a rdfs:Resource ;
+    rdfs:label "Louis Kéfer" ;
+    bf:PublisherNumber "15996265",
+        "37868845010315" ;
+    dc:description "Belgian violinist and composer (1842–1926)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louis Kefer" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1842-12-06" ;
+    schema:birthPlace faam:FJq4fJxc ;
+    schema:deathDate "1926-04-25" ;
+    schema:deathPlace faam:ZWEd5tvV ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:KgyiaBt3 .
+

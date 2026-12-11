@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:G8NSYYsW a rdfs:Resource ;
+    rdfs:label "Joseph Dominique Fabry-Garat" ;
+    bf:PublisherNumber "15996191",
+        "27586636429441" ;
+    dc:description "French singer and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Joseph-Dominique-Fabry Garat" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1774" ;
+    schema:birthPlace faam:8id9Fcsj ;
+    schema:deathDate "1833" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aSEajUXE a rdfs:Resource ;
+    rdfs:label "Salvatore Marchesi" ;
+    bf:PublisherNumber "16004288",
+        "63387400291920" ;
+    dc:description "Italian musician, translator, singer and opera singer (1822-1908)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Salvador de Castrone Marchesi",
+        "Salvatore Marchesi, cavaliere de Castrone",
+        "Salvatore de Castrone della Rajata" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1822-01-15" ;
+    schema:birthPlace faam:ccLL7z6z ;
+    schema:deathDate "1908-02-20" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9giCtFiy,
+        faam:L7DPWnnr ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

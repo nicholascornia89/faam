@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EraFFsn9",
+      "label": "Berceuse No.1",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/R4SyinuD",
+      "label": "Félix Renard",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EsLGr2Yy",
+      "label": "Berceuse",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/L3Geqij6",
+      "label": "berceuse",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EraFFsn9",
+      "target": "https://nicholascornia89.github.io/faam/entity/L3Geqij6",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EraFFsn9",
+      "target": "https://nicholascornia89.github.io/faam/entity/R4SyinuD",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EsLGr2Yy",
+      "target": "https://nicholascornia89.github.io/faam/entity/EraFFsn9",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EsLGr2Yy",
+      "target": "https://nicholascornia89.github.io/faam/entity/L3Geqij6",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EsLGr2Yy",
+      "target": "https://nicholascornia89.github.io/faam/entity/R4SyinuD",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BLnh4CjG-6NynsqcM7tQb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1915" ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:BLnh4CjG ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:BLnh4CjG-AwHuvFL5XExt a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:BLnh4CjG ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:BLnh4CjG-jUjNnsM7thT4 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:4ad55yoD ;
+    rdf:predicate <> ;
+    rdf:subject faam:BLnh4CjG .
+
+faam:BLnh4CjG-kTocVUvFNt2Q a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:BLnh4CjG .
+
+faam:BLnh4CjG a rdfs:Resource ;
+    rdfs:label "Concerto Italien : klavecimbel" ;
+    <> faam:4ad55yoD,
+        faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:MpcFo7ct ;
+    bf:PublisherNumber "15992685",
+        "18238300028993",
+        "KCG-000331927" ;
+    bf:ShelfMark "II 15286" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:2hkfvFN4 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:93GDD9ND,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LBfWd2va,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gb6MiJbD,
+        faam:jLreunkg ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:X8NxipyB,
+        faam:me6W6HAh ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000331927> .
+

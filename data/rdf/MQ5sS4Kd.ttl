@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MQ5sS4Kd a rdfs:Resource ;
+    rdfs:label "Francesco Foggia" ;
+    bf:PublisherNumber "16005186",
+        "37899900982499" ;
+    dc:description "Italian composer of the Baroque" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:4KdX6pir,
+        faam:5wG4dxFC,
+        faam:9zEoHUZY ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1604-01-01" ;
+    schema:birthPlace faam:D7zj8y2m ;
+    schema:deathDate "1688-01-08" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 .
+

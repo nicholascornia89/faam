@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TpT4SaZw-dQHAmA2J8VXR a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NSkqAh3R ;
+    rdf:predicate <> ;
+    rdf:subject faam:TpT4SaZw .
+
+faam:TpT4SaZw-hSZCo4SCBCET a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1857-01" ;
+    rdf:object faam:Asu9TycB ;
+    rdf:predicate <> ;
+    rdf:subject faam:TpT4SaZw ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:TpT4SaZw a rdfs:Resource ;
+    rdfs:label "Vole Vite" ;
+    <> faam:Asu9TycB,
+        faam:NSkqAh3R ;
+    bf:PublisherNumber "16005403",
+        "50465141867126",
+        "ORP-20143702p21" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WVLULWiW a rdfs:Resource ;
+    rdfs:label "Eduard Marxsen" ;
+    bf:PublisherNumber "55674242224933" ;
+    dc:description "German musician (1806–1887)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:oX8hC5bT ;
+    schema:birthDate "1806-07-23" ;
+    schema:birthPlace faam:kiL6uaCq ;
+    schema:deathDate "1887-11-18" ;
+    schema:deathPlace faam:bkXhkVyZ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:TrVTMFdZ .
+

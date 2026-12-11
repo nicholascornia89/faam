@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hBcFSi6N a rdfs:Resource ;
+    rdfs:label "Francine Lepage" ;
+    bf:PublisherNumber "16002818",
+        "76570269592559" ;
+    dc:description "Belgian mezzo soprano" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA,
+        faam:WAgLcNUe ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:SGA8i9nK ;
+    ns1:role faam:9QaFAsRL,
+        faam:oMERLdSN ;
+    schema:birthDate "1915" ;
+    schema:birthPlace faam:AkFJMLpt ;
+    schema:deathDate "2006" ;
+    schema:deathPlace faam:kVTGUsJ5 ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:oJ9qmRVq ;
+    schema:nationality faam:KgyiaBt3,
+        faam:UjV2U7Sh .
+

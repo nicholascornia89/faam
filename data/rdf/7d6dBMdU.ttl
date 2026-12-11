@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7d6dBMdU a rdfs:Resource ;
+    rdfs:label "Karl Straube" ;
+    bf:PublisherNumber "10977641078432" ;
+    dc:description "German church musician, organist, and choral conductor (1873-1950)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Montgomery Rufus Karl Siegfried Straube",
+        "Montgomery Rufus Karl/Carl Siegfried Straube" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:mn3ByMJ7 ;
+    schema:birthDate "1873-01-06" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1950-04-27" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:R7KKRvQ6,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:CTNhzr7a .
+

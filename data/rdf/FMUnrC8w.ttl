@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FMUnrC8w-GMCvKaVTpbfm a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:FMUnrC8w .
+
+faam:FMUnrC8w-LEZDe5wNPHTf a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1830" ;
+    rdf:object faam:mkSw8Mik ;
+    rdf:predicate <> ;
+    rdf:subject faam:FMUnrC8w ;
+    wdt:P131 faam:GEHEKxzR .
+
+faam:FMUnrC8w-d5aZgk9uVxBv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:FMUnrC8w .
+
+faam:FMUnrC8w-kFqRUmEnwxzn a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:jm4QpjVW ;
+    rdf:predicate <> ;
+    rdf:subject faam:FMUnrC8w .
+
+faam:FMUnrC8w a rdfs:Resource ;
+    rdfs:label "Le Clavecin bien tempéré ou Préludes et fugues, 1ère partie. Dans tous les tons et demi-tons sur les modes majeurs et mineurs" ;
+    <> faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:jm4QpjVW,
+        faam:mkSw8Mik ;
+    bf:PublisherNumber "15992795",
+        "26081417288915",
+        "ORP-20140416" ;
+    bf:ShelfMark "KTS1 C3.03 01A41" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:dwdaRArz ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:eJhxFoas,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:QHAoKPG8,
+        faam:T9uNf9Ax,
+        faam:YLBjfZTJ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://www.cageweb.be/catalog/orp01:000000051> .
+

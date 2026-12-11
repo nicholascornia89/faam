@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wdj3hQU8 a rdfs:Resource ;
+    rdfs:label "J. William Marriott Digital Library" ;
+    bf:PublisherNumber "16002377",
+        "55962192688950" ;
+    dc:description "academic library, University of Utah" ;
+    dcterms:rightsHolder "© University of Utah" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "J. Willard Marriott Library",
+        "Marriott Library",
+        "University of Utah Library" ;
+    wdt:P131 faam:93rjADoC ;
+    wdt:P17 faam:fiWxEeqn ;
+    wdt:P1813 "WML" ;
+    wdt:P856 <https://collections.lib.utah.edu/>,
+        <https://collections.lib.utah.edu/browse> .
+

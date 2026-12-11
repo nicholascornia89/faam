@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:k9sUmmyE a rdfs:Resource ;
+    rdfs:label "Václav Tomášek" ;
+    bf:PublisherNumber "82375535317821" ;
+    dc:description "Czech music educator and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Vaclav Tomasek",
+        "Václav Jan Tomášek",
+        "Wenzel Johann Tumaschek",
+        "Wenzel Tomascheck" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Rs5eQCdV ;
+    wdt:P737 faam:Qt2HQRMQ ;
+    schema:birthDate "1774-04-17" ;
+    schema:birthPlace faam:cJ65UGzr ;
+    schema:deathDate "1820-04-03",
+        "1850-04-03" ;
+    schema:deathPlace faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:CLPvKLfc,
+        faam:bSHypyYG ;
+    schema:nationality faam:PYaeFADo .
+

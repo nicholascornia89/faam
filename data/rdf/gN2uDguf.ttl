@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gN2uDguf a rdfs:Resource ;
+    rdfs:label "Ohio State University Libraries" ;
+    bf:PublisherNumber "16004165",
+        "74972574205894" ;
+    dc:description "academic publisher based in United States" ;
+    dcterms:rightsHolder "© Ohio State University Libraries" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "The Ohio State University Libraries" ;
+    wdt:P131 faam:UEnzixqE ;
+    wdt:P17 faam:fiWxEeqn ;
+    wdt:P1813 "OSU" ;
+    wdt:P856 <https://library.ohio-state.edu/> .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bksidguC a rdfs:Resource ;
+    rdfs:label "Enoch & Cie (Costallat)" ;
+    bf:PublisherNumber "16004030",
+        "65981979818794" ;
+    dc:description "French music publisher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Enoch & Cie",
+        "Enoch Père et Fils",
+        "Enoch et Cie",
+        "Enoch frères et Costallat",
+        "Éditions Enoch et Cie" ;
+    wdt:P31 faam:HmGw8E8i ;
+    ns1:role faam:7tdgMgre ;
+    schema:nationality faam:BJqUa5Kf .
+

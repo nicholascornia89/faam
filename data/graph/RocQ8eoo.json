@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "label": "Prussia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/irJHKwbj",
+      "label": "Alma Mater Viadrina",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/karjSL3s",
+      "label": "Königsberg",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/auG86feK",
+      "label": "Frederick William University Berlin",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WqiSzZBk",
+      "label": "Arnold Mendelssohn",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/irJHKwbj",
+      "target": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/karjSL3s",
+      "target": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/auG86feK",
+      "target": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WqiSzZBk",
+      "target": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "property": "nationality"
+    }
+  ]
+}

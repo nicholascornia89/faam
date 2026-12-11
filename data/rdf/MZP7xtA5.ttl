@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MZP7xtA5-AQUKXtAER67N a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1923-01-18" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:MZP7xtA5 .
+
+faam:MZP7xtA5-EmcwVyMr7wzf a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1944-03-22" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:MZP7xtA5 .
+
+faam:MZP7xtA5-SYxTy3EUCWuM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Naw52sHU ;
+    rdf:predicate <> ;
+    rdf:subject faam:MZP7xtA5 ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:MZP7xtA5-cue839T4vVft a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:n3iBdnNB ;
+    rdf:predicate <> ;
+    rdf:subject faam:MZP7xtA5 .
+
+faam:MZP7xtA5 a rdfs:Resource ;
+    rdfs:label "Nocturne : pour piano" ;
+    <> faam:DDH7fEFM,
+        faam:Naw52sHU,
+        faam:n3iBdnNB ;
+    bf:PublisherNumber "15992394",
+        "38218940711919",
+        "KCA-030904711626" ;
+    bf:ShelfMark "MM-TP-GILSO-noctu-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:NxRMTXgV,
+        faam:QyAptNqX,
+        faam:eJhxFoas,
+        faam:mMrUGL4h ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:8N6k5W5i,
+        faam:HKyA3Qzz,
+        faam:Jx8FMpyt,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:YsZjAKhZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6783592/N> .
+

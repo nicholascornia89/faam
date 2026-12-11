@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PfBrZaPV a rdfs:Resource ;
+    rdfs:label "Édouard Mangin" ;
+    bf:PublisherNumber "16005310",
+        "42327743668002" ;
+    dc:description "French conductor and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Eugène Édouard Bocquet",
+        "Eugène Édouard Mangin",
+        "Eugène Édouard Mangin-Bocquet" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1837-12-07" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1907-05-24" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:bX2aWAhB ;
+    schema:nationality faam:BJqUa5Kf .
+

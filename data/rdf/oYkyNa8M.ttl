@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oYkyNa8M-GkV2wZHsBDfG a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:oYkyNa8M .
+
+faam:oYkyNa8M-XGQaGFqnx8kb a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Lu42eLG2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:oYkyNa8M ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:oYkyNa8M-gsZ3fcFg9EFS a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:oYkyNa8M .
+
+faam:oYkyNa8M a rdfs:Resource ;
+    rdfs:label "3e Suite" ;
+    <> faam:DDH7fEFM,
+        faam:Lu42eLG2,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992366",
+        "89025136065793",
+        "KCA-030903966601" ;
+    bf:ShelfMark "MM-TP-BENOI-conte3-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SLsmnpYr ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """[h=1]3me Suite[/h]
+<ol>
+<li> Conte </li>
+</ol>""" ;
+    dcterms:subject faam:KdGKqPWR,
+        faam:kfpMKnYN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12916155/N> .
+

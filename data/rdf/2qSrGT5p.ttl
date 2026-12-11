@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2qSrGT5p a rdfs:Resource ;
+    rdfs:label "Niccolo Pasquali" ;
+    bf:PublisherNumber "15996257",
+        "1626882992263" ;
+    dc:description "Italian music theorist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Niccolò Pasquali" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1718" ;
+    schema:birthPlace faam:fj46nffV ;
+    schema:deathDate "1757-10-13" ;
+    schema:deathPlace faam:neyfxrfu ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo .
+

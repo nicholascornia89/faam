@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RymqrzdX a rdfs:Resource ;
+    rdfs:label "Mélanie Bonis" ;
+    bf:PublisherNumber "16005340",
+        "46875324905864" ;
+    dc:description "French composer (1858-1937)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Melanie Bonis",
+        "Mél Bonis" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:GsCCwH8o,
+        faam:LSsGLeBh,
+        faam:NHz6sSN9,
+        faam:gYLkYPva,
+        faam:iY78UHRF ;
+    schema:birthDate "1858-01-21" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1937-03-18" ;
+    schema:deathPlace faam:LkjqCmKC ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nTAx3eUj-5GVgSQC7Ybbo a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:25bLvjC3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:nTAx3eUj ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:nTAx3eUj a rdfs:Resource ;
+    rdfs:label "Grand trio pour violon, alto et violoncelle" ;
+    <> faam:25bLvjC3,
+        faam:giGMGFod ;
+    bf:PublisherNumber "16004383",
+        "86878284745907",
+        "KCA-KMT175228" ;
+    bf:ShelfMark "KMT" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:HKyA3Qzz,
+        faam:QfLRrJ2B,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:2h2SFxjw,
+        faam:4Jjg5FwX,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6782893/N> .
+

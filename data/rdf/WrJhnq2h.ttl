@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WrJhnq2h a rdfs:Resource ;
+    rdfs:label "Marie-Antoinette Got-Roy" ;
+    bf:PublisherNumber "56393406335541" ;
+    dc:description "French pianist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Marie-Antoinette Got",
+        "Marie-Antoinette Roy" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:gender faam:KsQFUkWz .
+

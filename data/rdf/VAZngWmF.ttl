@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VAZngWmF-V2ZSSprnvC9p a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NNF4zeEn ;
+    rdf:predicate <> ;
+    rdf:subject faam:VAZngWmF .
+
+faam:VAZngWmF a rdfs:Resource ;
+    rdfs:label "Het hemelbed : ballet . Halewijn : pianouitreksel . Blaaskwintet" ;
+    <> faam:NNF4zeEn ;
+    bf:PublisherNumber "15992296",
+        "53075727942784",
+        "KCA-030902610788" ;
+    bf:ShelfMark "MM-MS-STERN-hemelbe-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:RkZNQ7Ju,
+        faam:gaLrAUbu,
+        faam:hJoKsjEm,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Mr4ByBuL,
+        faam:Qw4zjHnS,
+        faam:Th5WvPTu ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:WVAicT8o,
+        faam:WfkJpufF ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13207450/N> .
+

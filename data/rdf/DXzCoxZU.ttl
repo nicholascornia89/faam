@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DXzCoxZU a rdfs:Resource ;
+    rdfs:label "Giordano Bruno" ;
+    bf:PublisherNumber "15996166",
+        "22532278221470" ;
+    dc:description "Italian Dominican friar, philosopher and mathematician (1548–1600)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Filippo Bruno" ;
+    wdt:P108 faam:6ofJp6ht,
+        faam:M5vog5yS,
+        faam:X3H7fQfB,
+        faam:dFR5v6yY,
+        faam:fXUQkDkR,
+        faam:iMu832U5 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:hutLKFB5 ;
+    wdt:P737 wdt:Q154751,
+        wdt:Q192374,
+        wdt:Q193660,
+        wdt:Q39837,
+        wdt:Q47154,
+        wdt:Q619 ;
+    schema:birthDate "1548-01-01" ;
+    schema:birthPlace faam:Avdx8mhj ;
+    schema:deathDate "1600-02-17" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:6pfzESag,
+        faam:7KWSTbms,
+        faam:8dXsYNvZ,
+        faam:HpeKzcJG,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:ZMWtK7uE,
+        faam:fKBqCJio ;
+    schema:nationality faam:ZxQvWKbx .
+

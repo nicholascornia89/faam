@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7EruFrpX a rdfs:Resource ;
+    rdfs:label "Oscar de Lagoanère" ;
+    bf:PublisherNumber "10215466973852",
+        "16005289" ;
+    dc:description "composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1853-08-25" ;
+    schema:deathDate "1918-05-23" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:TDF2knmi .
+

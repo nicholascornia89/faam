@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oQb73oWT-A2SkSzTHdHRR a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQb73oWT .
+
+faam:oQb73oWT-FTZ9Gy5bRdyP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:LLpPqfa8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQb73oWT .
+
+faam:oQb73oWT-KdWXY3hCfiAn a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:o8A78GYD ;
+    rdf:predicate <> ;
+    rdf:subject faam:oQb73oWT ;
+    wdt:P131 faam:96rVh94r .
+
+faam:oQb73oWT a rdfs:Resource ;
+    rdfs:label "Violin concerto : G major, KV 216 = Concierto para violin: sol mayor, KV 216" ;
+    <> faam:DDH7fEFM,
+        faam:LLpPqfa8,
+        faam:o8A78GYD ;
+    bf:PublisherNumber "15992339",
+        "88744817984068",
+        "KCA-030902809604" ;
+    bf:ShelfMark "MM-SV-MOZAR-conc216-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:gb6MiJbD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:TUdHPWU8,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14001255/N> .
+

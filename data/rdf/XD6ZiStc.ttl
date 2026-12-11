@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XD6ZiStc-BNjASe3A2aBW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:XD6ZiStc .
+
+faam:XD6ZiStc-DVGVkcTtHVSj a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:XD6ZiStc .
+
+faam:XD6ZiStc a rdfs:Resource ;
+    rdfs:label "Sonate: pour trombone" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992555",
+        "57072029715175",
+        "KCA-030901762986" ;
+    bf:ShelfMark "MM-BB-BENOI-sonat-6" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:K4TocMAK,
+        faam:gb6MiJbD,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:WfkJpufF,
+        faam:i6ZUL4z4 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6735606/N> .
+

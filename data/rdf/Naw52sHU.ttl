@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Naw52sHU a rdfs:Resource ;
+    rdfs:label "Georges Oertel" ;
+    bf:PublisherNumber "16004136",
+        "40227357682934" ;
+    dc:description "Belgian music publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:MwhmFC4w ;
+    schema:nationality faam:KgyiaBt3 .
+

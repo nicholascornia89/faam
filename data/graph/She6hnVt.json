@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/She6hnVt",
+      "label": "Amadora",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HcTKrVvo",
+      "label": "Lisbon Theatre and Film School",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9n8LTSuY",
+      "label": "Portugal",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/She6hnVt",
+      "target": "https://nicholascornia89.github.io/faam/entity/9n8LTSuY",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HcTKrVvo",
+      "target": "https://nicholascornia89.github.io/faam/entity/She6hnVt",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HcTKrVvo",
+      "target": "https://nicholascornia89.github.io/faam/entity/9n8LTSuY",
+      "property": "country"
+    }
+  ]
+}

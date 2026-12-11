@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7j5F7bbp-2baTTdDuHyzd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:NmUZYjP7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:7j5F7bbp .
+
+faam:7j5F7bbp-ZyCJ65wrJgaz a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1904" ;
+    rdf:object faam:5VzqwoVR ;
+    rdf:predicate <> ;
+    rdf:subject faam:7j5F7bbp .
+
+faam:7j5F7bbp-bgCYPubfEZBz a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:7j5F7bbp .
+
+faam:7j5F7bbp a rdfs:Resource ;
+    rdfs:label "Early keyboard music; a collection of pieces written for the virginal, spinet, harpsichord, and clavichord. / Edited by Louis Oesterle." ;
+    <> faam:5VzqwoVR,
+        faam:NmUZYjP7,
+        faam:PXYCpRXf ;
+    bf:PublisherNumber "11182585142467",
+        "16005160",
+        "SML-22768" ;
+    bf:ShelfMark "M21 .O29Os" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:3E7PqLiY,
+        faam:3r4BmVYC,
+        faam:4ANJyJ6E,
+        faam:Ap6aFBd2,
+        faam:EKYkshGz,
+        faam:FELxTbej,
+        faam:JHg9MPVu,
+        faam:QrZt6tiH,
+        faam:S34Tqfw6,
+        faam:T4sv9BQU,
+        faam:VuSjJQzj,
+        faam:bxvFoyt2,
+        faam:c6PJKqJM,
+        faam:f2dE7bHv,
+        faam:fDw9JihK,
+        faam:hwgDMQXJ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910344333405216> .
+

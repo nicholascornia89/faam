@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5mXYqyLd a rdfs:Resource ;
+    rdfs:label "László Erkel" ;
+    bf:PublisherNumber "7357214344796" ;
+    dc:description "Hungarian pianist and conductor (1845-1896)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Laszlo Erkel" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1845-04-09" ;
+    schema:birthPlace faam:FzdobhCq ;
+    schema:deathDate "1896-12-03" ;
+    schema:deathPlace faam:eKiujosP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:3U7ywGMJ .
+

@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XU5msyZD a rdfs:Resource ;
+    rdfs:label "Louis Maes" ;
+    bf:PublisherNumber "16005218",
+        "57586003170215" ;
+    dc:description "canoer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1913-02-06" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:VYrq55RB ;
+    schema:nationality faam:KgyiaBt3 .
+

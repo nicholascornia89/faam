@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:KmPGztnu a rdfs:Resource ;
+    rdfs:label "United Kingdom" ;
+    bf:PublisherNumber "15998732",
+        "34720798469016" ;
+    dc:description "country in north-west Europe" ;
+    dcterms:type "Place" ;
+    skos:altLabel "G B",
+        "G B R",
+        "Great Britain",
+        "Great Britain and Northern Ireland",
+        "The UK",
+        "The United Kingdom of Great Britain and Northern Ireland",
+        "U K",
+        "United Kingdom of Great Britain and Northern Ireland" .
+

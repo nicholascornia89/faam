@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jZ54gutD a rdfs:Resource ;
+    rdfs:label "Mikhail Glinka" ;
+    bf:PublisherNumber "16002806",
+        "81215820479699" ;
+    dc:description "Russian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Michael Glinka",
+        "Mikhail Ivanovich Glinka" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:KhD9q6LS ;
+    wdt:P737 faam:BqciCWRq,
+        faam:Dp6ZykXE,
+        faam:FWUq3YE9,
+        faam:eCb8HyWC ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1804-05-20" ;
+    schema:birthPlace faam:8S4Aou9U,
+        faam:cPw73oYR ;
+    schema:deathDate "1857-02-03" ;
+    schema:deathPlace faam:PNeLQZnK,
+        faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:3iEGZFo6,
+        faam:DEbEnXwM .
+

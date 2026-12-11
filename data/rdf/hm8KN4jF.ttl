@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hm8KN4jF a rdfs:Resource ;
+    rdfs:label "Charles Bannelier" ;
+    bf:PublisherNumber "15996042",
+        "77719542783301" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1840-03-15" ;
+    schema:deathDate "1899-09-30" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:ELKwPhtK,
+        faam:dve6FwYg .
+

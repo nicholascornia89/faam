@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Xqd8kuF3 a rdfs:Resource ;
+    rdfs:label "Eugen d'Albert" ;
+    bf:PublisherNumber "16004216",
+        "58325090825848" ;
+    dc:description "Scottish-born German pianist and composer (1864-1932)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Eugen Francis Charles d'Albert",
+        "Eugene d`Albert" ;
+    wdt:P108 faam:KCuuJYaL ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:L5BeZMkD ;
+    wdt:P737 faam:6iVvX3mY ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1864-04-10" ;
+    schema:birthPlace faam:Zu83hTYV ;
+    schema:deathDate "1932-03-03" ;
+    schema:deathPlace faam:4kTGUfXP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:GSNsghRd,
+        faam:T6nAVeGM ;
+    schema:nationality faam:CTNhzr7a,
+        faam:KmPGztnu .
+

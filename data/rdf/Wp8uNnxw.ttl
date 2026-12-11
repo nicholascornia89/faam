@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wp8uNnxw a rdfs:Resource ;
+    rdfs:label "Dublin" ;
+    bf:PublisherNumber "56318918741198" ;
+    dc:description "capital and largest city of Ireland" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Baile Átha Cliath",
+        "City of Dublin",
+        "Dublin city",
+        "Dublin, Ireland" ;
+    wdt:P17 faam:6zGBQwwr .
+

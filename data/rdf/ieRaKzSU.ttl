@@ -1,0 +1,75 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ieRaKzSU-P2tdrHh7JFQh a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:GK7UXWTC ;
+    rdf:predicate <> ;
+    rdf:subject faam:ieRaKzSU ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:ieRaKzSU-WeuBDahRaXRs a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1913-03-16" ;
+    rdf:object faam:2gUssDxo ;
+    rdf:predicate <> ;
+    rdf:subject faam:ieRaKzSU ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:ieRaKzSU-cqVMHYt9MyTs a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:3EGSrwCz ;
+    rdf:predicate <> ;
+    rdf:subject faam:ieRaKzSU .
+
+faam:ieRaKzSU-emReBdGqiGSq a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1921-06-21" ;
+    rdf:object faam:X9GjfsUf ;
+    rdf:predicate <> ;
+    rdf:subject faam:ieRaKzSU ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:ieRaKzSU-j5eWqwjF73nU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:NmUZYjP7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ieRaKzSU ;
+    wdt:P131 faam:4V2kvX5b .
+
+faam:ieRaKzSU a rdfs:Resource ;
+    rdfs:label "Pagina d'amore: eine Episode für Orchester, Op. 10 / Stucken, van der, Frank. - Berlin, [1891]" ;
+    <> faam:2gUssDxo,
+        faam:3EGSrwCz,
+        faam:GK7UXWTC,
+        faam:NmUZYjP7,
+        faam:X9GjfsUf ;
+    bf:PublisherNumber "15992560",
+        "79444751869646",
+        "KCA-030901697265" ;
+    bf:ShelfMark "MM-OO-VANDERS-pagina-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:M2iWG9YX ;
+    ns1:handwritten_annotation faam:7WfWytMV,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:QeqFpJLJ,
+        faam:SRaiiKJr,
+        faam:TLaaNgbw,
+        faam:eSzqVmee,
+        faam:gb6MiJbD,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:6wpp746x,
+        faam:QapAmARZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6889927/N> .
+

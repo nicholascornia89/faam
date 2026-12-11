@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/irJHKwbj",
+      "label": "Alma Mater Viadrina",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BYQnQdSz",
+      "label": "Ludwig Berger",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dZVktTWg",
+      "label": "Carl Philipp Emanuel Bach",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "label": "Prussia",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/irJHKwbj",
+      "target": "https://nicholascornia89.github.io/faam/entity/RocQ8eoo",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BYQnQdSz",
+      "target": "https://nicholascornia89.github.io/faam/entity/irJHKwbj",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dZVktTWg",
+      "target": "https://nicholascornia89.github.io/faam/entity/irJHKwbj",
+      "property": "educated_at"
+    }
+  ]
+}

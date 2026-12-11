@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AWxaRSam a rdfs:Resource ;
+    rdfs:label "Aimé Leborne" ;
+    bf:PublisherNumber "16632313970908" ;
+    dc:description "French composer and music educator" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Aime Ambroise Simon Leborne",
+        "Aimé Ambroise Simon Leborne" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1797-12-29" ;
+    schema:birthPlace faam:4g8XzGFP ;
+    schema:deathDate "1866-04-01" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:BJqUa5Kf .
+

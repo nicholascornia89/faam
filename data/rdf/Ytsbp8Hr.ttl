@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ytsbp8Hr a rdfs:Resource ;
+    rdfs:label "Jacobus de Kerle" ;
+    bf:PublisherNumber "16002766",
+        "60391586956341" ;
+    dc:description "Flemish composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jakob De Kerle" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1531-01-01" ;
+    schema:birthPlace faam:jXVX5ptj ;
+    schema:deathDate "1591-01-07" ;
+    schema:deathPlace faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:g34DguxF .
+

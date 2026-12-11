@@ -1,0 +1,73 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LmEwcu8w-6KrubMQePh6C a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1869" ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:LmEwcu8w .
+
+faam:LmEwcu8w-b9cBiqHdwp4W a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FKbhwaox ;
+    rdf:predicate <> ;
+    rdf:subject faam:LmEwcu8w .
+
+faam:LmEwcu8w-mcuZMJ2NaSa5 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1870" ;
+    rdf:object faam:8RjeFw2P ;
+    rdf:predicate <> ;
+    rdf:subject faam:LmEwcu8w .
+
+faam:LmEwcu8w a rdfs:Resource ;
+    rdfs:label "Missa \"secunda\": ad quatuor voces inaequales" ;
+    <> faam:8RjeFw2P,
+        faam:FKbhwaox,
+        faam:UJq8vYVd ;
+    bf:PublisherNumber "15992785",
+        "36670688344574",
+        "BSB-991077342629707356" ;
+    bf:ShelfMark "2 Mus.pr. 2039" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:Vy2S6p6t ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:9tkKrhbM,
+        faam:E4rhHet3,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:atGzytDR,
+        faam:c8jBELvt,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:jLreunkg,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Jz7WgRXa,
+        faam:WiBZjkbR,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:kNneakGU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11133488/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11133488> .
+

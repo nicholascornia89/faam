@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:fnwvXE54 a rdfs:Resource ;
+    rdfs:label "George Buchanan" ;
+    bf:PublisherNumber "73872694927928" ;
+    dc:description "Scottish historian and humanist scholar; (1506-1582)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Seòras Bochanan" ;
+    wdt:P108 faam:P5SkNTZx,
+        faam:fjdADgJc ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:P5SkNTZx,
+        faam:X3H7fQfB ;
+    wdt:P737 faam:iYvVho7R ;
+    schema:birthDate "1506-02",
+        "1506-02-01" ;
+    schema:birthPlace faam:QPMQsN25 ;
+    schema:deathDate "1582-09-28",
+        "1582-09-29" ;
+    schema:deathPlace faam:neyfxrfu ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oKtB5xy,
+        faam:6pfzESag,
+        faam:CaE8K7ZF,
+        faam:Ln6fxh2R,
+        faam:QXjRD4uh,
+        faam:YrCfZ8vh,
+        faam:fKBqCJio,
+        faam:nrDVDBKf ;
+    schema:nationality faam:S72kemb9 .
+

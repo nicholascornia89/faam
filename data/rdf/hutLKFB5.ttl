@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hutLKFB5 a rdfs:Resource ;
+    rdfs:label "University of Naples Federico II" ;
+    bf:PublisherNumber "16004763",
+        "78020398846128" ;
+    dc:description "university in Naples" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Federico II",
+        "Naples University",
+        "UNINA",
+        "Universita degli Studi di Napoli Federico II",
+        "Università degli Studi di Napoli Federico II",
+        "Università di Napoli Federico II" ;
+    wdt:P131 faam:mSVELu4H ;
+    wdt:P17 faam:fj46nffV .
+

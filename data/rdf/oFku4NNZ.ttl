@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:oFku4NNZ a rdfs:Resource ;
+    rdfs:label "José Tragó" ;
+    bf:PublisherNumber "88442050866904" ;
+    dc:description "Spanish pianist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jose Trago" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:4qkTmvrk ;
+    wdt:P737 faam:2atFVcT2,
+        faam:4zadhKNp ;
+    schema:birthDate "1856-09-25",
+        "1857-01-01",
+        "1857-09-25" ;
+    schema:birthPlace faam:kaDD9e3a ;
+    schema:deathDate "1934-01-01",
+        "1934-01-03" ;
+    schema:deathPlace faam:kaDD9e3a ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:FLkzgv4J .
+

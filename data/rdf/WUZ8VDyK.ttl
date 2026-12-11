@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WUZ8VDyK a rdfs:Resource ;
+    rdfs:label "André Gedalge" ;
+    bf:PublisherNumber "16005323",
+        "55647558266753" ;
+    dc:description "French composer (1856-1926)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Andre Gedalge" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:gYLkYPva ;
+    schema:birthDate "1856-12-27" ;
+    schema:birthPlace faam:U8VE48Nt ;
+    schema:deathDate "1926-02-05" ;
+    schema:deathPlace faam:gJh9rCNb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:XWcaJQty,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

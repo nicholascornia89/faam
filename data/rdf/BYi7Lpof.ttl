@@ -1,0 +1,14 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BYi7Lpof a rdfs:Resource ;
+    rdfs:label "Somerset" ;
+    bf:PublisherNumber "18647094804022" ;
+    dc:description "unitary authority area in Somerset, England (doesn't include Bath and North-East Somerset or North Somerset)" ;
+    dcterms:type "Location" ;
+    wdt:P17 faam:KmPGztnu .
+

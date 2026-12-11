@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/M2iWG9YX",
+      "label": "Pagina d'Amore, Op.10",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3EGSrwCz",
+      "label": "Frank Van der Stucken",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "label": "Pagina d'amore: eine Episode für Orchester, Op. 10 / Stucken, van der, Frank. - Berlin, [1891]",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6wpp746x",
+      "label": "programme music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QapAmARZ",
+      "label": "symphonic poem",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M2iWG9YX",
+      "target": "https://nicholascornia89.github.io/faam/entity/QapAmARZ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M2iWG9YX",
+      "target": "https://nicholascornia89.github.io/faam/entity/6wpp746x",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/M2iWG9YX",
+      "target": "https://nicholascornia89.github.io/faam/entity/3EGSrwCz",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "target": "https://nicholascornia89.github.io/faam/entity/M2iWG9YX",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "target": "https://nicholascornia89.github.io/faam/entity/QapAmARZ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "target": "https://nicholascornia89.github.io/faam/entity/6wpp746x",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ieRaKzSU",
+      "target": "https://nicholascornia89.github.io/faam/entity/3EGSrwCz",
+      "property": "contributor"
+    }
+  ]
+}

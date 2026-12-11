@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hUzCSsxA a rdfs:Resource ;
+    rdfs:label "Mikhail Ippolitov-Ivanov" ;
+    bf:PublisherNumber "77166514785122" ;
+    dc:description "Russian and Soviet composer, conductor , musicologist and music teacher (1859–1935)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Mikhail Mikhailovich Ippolitov-Ivanov",
+        "Mikhail Mikhaylovich Ippolitov-Ivanov" ;
+    wdt:P108 faam:GjurMHUq ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:gender faam:ku2dT5kg .
+

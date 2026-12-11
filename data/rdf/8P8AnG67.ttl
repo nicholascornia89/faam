@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8P8AnG67 a rdfs:Resource ;
+    rdfs:label "Louis Pierre Deffès" ;
+    bf:PublisherNumber "12453313145948",
+        "16005245" ;
+    dc:description "French composer (1819-1900)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louis Pierre Deffes" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    schema:birthDate "1819-07-25" ;
+    schema:birthPlace faam:S2syfUxp ;
+    schema:deathDate "1900-05-28" ;
+    schema:deathPlace faam:S2syfUxp ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

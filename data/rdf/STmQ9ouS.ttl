@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:STmQ9ouS a rdfs:Resource ;
+    rdfs:label "Piano Concerto No.1, Op.11" ;
+    bf:PublisherNumber "16002471",
+        "47801057453817" ;
+    dc:creator faam:8EpC6dQ6 ;
+    dc:description "piano concerto by Frédéric Chopin" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Chopin piano concerto no. 1",
+        "Concerto for Piano and Orchestra no. 1 in E minor, op. 11",
+        "Piano Concerto No. 1",
+        "Piano Concerto in E minor",
+        "Piano Concerto, Op. 11" ;
+    wdt:P7937 faam:iHeydB2F .
+

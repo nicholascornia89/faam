@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CUN9XcXb a rdfs:Resource ;
+    rdfs:label "Chicago" ;
+    bf:PublisherNumber "20452795776300" ;
+    dc:description "city and county seat of Cook County, and largest city in State of Illinois, United States of America" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Chi-Raq",
+        "Chi-Town",
+        "Chicago, IL",
+        "Chicago, Illinois",
+        "Chitown",
+        "City by the Lake",
+        "City of Broad Shoulders",
+        "City of Chicago",
+        "The Queen of the West",
+        "The Second City",
+        "The Windy City" ;
+    wdt:P17 faam:fiWxEeqn .
+

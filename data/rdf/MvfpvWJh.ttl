@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MvfpvWJh a rdfs:Resource ;
+    rdfs:label "Irma Van Dijck" ;
+    bf:PublisherNumber "16002626",
+        "38949225531729" ;
+    dc:description "Belgian singer and music teacher" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:SGA8i9nK ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:oMERLdSN ;
+    schema:birthDate "1909-11-09" ;
+    schema:birthPlace faam:bSzLPudk ;
+    schema:deathDate "1953-07-16" ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:L7DPWnnr,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:KgyiaBt3 .
+

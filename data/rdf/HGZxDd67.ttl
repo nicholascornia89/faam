@@ -1,0 +1,72 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HGZxDd67-BDWmf63fsKLx a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:HGZxDd67 ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:HGZxDd67-EEBP3ug6fiNn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:9z8RdMRP ;
+    rdf:predicate <> ;
+    rdf:subject faam:HGZxDd67 .
+
+faam:HGZxDd67-Fo5Vsorw2J6r a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1963" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:HGZxDd67 ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:HGZxDd67-ayKQzCyx2YnU a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:73rx6srk ;
+    rdf:predicate <> ;
+    rdf:subject faam:HGZxDd67 .
+
+faam:HGZxDd67 a rdfs:Resource ;
+    rdfs:label "Duo cantus mariani. Ad quatuor voces inaequales comitante organo" ;
+    <> faam:73rx6srk,
+        faam:9z8RdMRP,
+        faam:CGy68nTi,
+        faam:X3yMqYb6 ;
+    bf:Note "Supplementum ad Periodicum MUSICA SACRA No. 3, 1963" ;
+    bf:PublisherNumber "16005682",
+        "29822837288273",
+        "DPF-202502031" ;
+    bf:ShelfMark "ms-1963-03" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:QGRAMUu8,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee,
+        faam:iZiYk6VC,
+        faam:kxAqh9HR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7UGJWsQF,
+        faam:BdJHjaCE,
+        faam:Rn2iLGJr,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

@@ -1,0 +1,120 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WWCbaaWA-F43tufv9pbts a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1897" ;
+    rdf:object faam:5gAsc3pE ;
+    rdf:predicate <> ;
+    rdf:subject faam:WWCbaaWA ;
+    wdt:P131 faam:mSVELu4H .
+
+faam:WWCbaaWA-G2fVcFNE4XtF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:4DVjqtyz ;
+    rdf:predicate <> ;
+    rdf:subject faam:WWCbaaWA .
+
+faam:WWCbaaWA-ciyKdc5uzX3n a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:WWCbaaWA .
+
+faam:WWCbaaWA a rdfs:Resource ;
+    rdfs:label "24 Stücke : für Pianoforte / Domenico Scarlatti ; revidirt, mit Fingersatz versehen und in Form von Suiten geordnet von Alessandro Longo." ;
+    <> faam:4DVjqtyz,
+        faam:5gAsc3pE,
+        faam:PXYCpRXf ;
+    bf:PublisherNumber "16005152",
+        "55703801632727",
+        "SML-22722" ;
+    bf:ShelfMark "M24 .S286L" ;
+    bf:heldBy faam:SzVumnmW ;
+    bf:instanceOf faam:357ntWL4,
+        faam:3E7PqLiY,
+        faam:8SKwUNox,
+        faam:9iCZWFnx,
+        faam:BWv8f3xb,
+        faam:BhtLighL,
+        faam:C3yy7VKT,
+        faam:DvJ3bpUT,
+        faam:EMUQTmGM,
+        faam:EiKxgscr,
+        faam:FELxTbej,
+        faam:JRsJdaCi,
+        faam:QrZt6tiH,
+        faam:STg3Uysd,
+        faam:TYQqGgsx,
+        faam:Tf8w3zMs,
+        faam:Vk8JV7ow,
+        faam:VuSjJQzj,
+        faam:Z56GR4x7,
+        faam:dJWjJo32,
+        faam:hXDHrCXH,
+        faam:nUNzzvyU ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:DEL3dtgx,
+        faam:EXzrp8XT,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:SRaiiKJr,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<h2>Suite I</h2>
+<ol>
+<li>K.11</li>
+<li>K.2</li>
+<li>K.159</li>
+<h2>Suite II</h2>
+<li>K.551</li>
+<li>unknown</li>
+<li>K.545</li>
+<h2>Suite III</h2>
+<li>K.19</li>
+<li>K.17</li>
+<li>K.519</li>
+<h2>Suite IV</h2>
+<li>K.26</li>
+<li>K.5</li>
+<li>K.533</li>
+<h2>Suite V</h2>
+<li>K.517</li>
+<li>K.44</li>
+<li>K.18</li>
+<h2>Suite VI</h2>
+<li>K.12</li>
+<li>K.544</li>
+<li>K.241</li>
+<h2>Suite VII</h2>
+<li>K.14</li>
+<li>K.27</li>
+<li>K.477</li>
+<h2>Suite VIII</h2>
+<li>K.25</li>
+<li>K.430</li>
+<li>K.24</li>
+</ol>""" ;
+    dcterms:subject faam:FDSkv45i,
+        faam:Gx3B7DJH,
+        faam:RtkoMT89,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9910590713405216> .
+

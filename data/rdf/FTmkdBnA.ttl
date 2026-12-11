@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FTmkdBnA a rdfs:Resource ;
+    rdfs:label "Igor Stravinsky" ;
+    bf:PublisherNumber "15996148",
+        "26297401216739" ;
+    dc:description "Russian composer (1882–1971)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "I. Strawinsky",
+        "Igor Fedorovich Stravinsky",
+        "Igor Feodorovich Stravinsky",
+        "Igor Fyodorovich Stravinsky",
+        "Igor Stravinski",
+        "Igor Stravinskii",
+        "Igor Strawinski",
+        "Igor Strawinskij",
+        "Igor Strawinsky",
+        "Jgor Strawinsky",
+        "Stravinsky" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7rEtykNP,
+        faam:atPgtkXM ;
+    wdt:P737 faam:3qxHzY3Z,
+        faam:DyTsrwPC ;
+    schema:birthDate "1882-06-18" ;
+    schema:birthPlace faam:UVXp6EbH,
+        faam:ZpwbPoZj ;
+    schema:deathDate "1971-04-06" ;
+    schema:deathPlace faam:j3uWLALG ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:BPsUV5WT,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:3iEGZFo6,
+        faam:BJqUa5Kf,
+        faam:DEbEnXwM,
+        faam:fiWxEeqn,
+        faam:oHTSDFRc .
+

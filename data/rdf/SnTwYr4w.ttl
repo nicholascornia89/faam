@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SnTwYr4w a rdfs:Resource ;
+    rdfs:label "Benedetto Marcello" ;
+    bf:PublisherNumber "15996252",
+        "48442190996975" ;
+    dc:description "Italian composer, writer, advocate, magistrate, and teacher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Benedetto Giacomo Marcello" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5rjASM2J,
+        faam:kGtx9MnB ;
+    schema:birthDate "1686-08-09" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1739-07-24" ;
+    schema:deathPlace faam:iomhbiHx ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:QBx3kSJW,
+        faam:YrCfZ8vh,
+        faam:fKBqCJio ;
+    schema:nationality faam:eYiHyUu4 .
+

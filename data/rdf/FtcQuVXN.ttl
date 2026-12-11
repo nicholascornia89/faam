@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FtcQuVXN a rdfs:Resource ;
+    rdfs:label "viol" ;
+    bf:PublisherNumber "15990818",
+        "27149189070158" ;
+    dc:description "one of a family of bowed, fretted and stringed instruments" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "gamba (family of viols)",
+        "viola da gamba (family of viols)" ;
+    wdt:P279 faam:nY5G3yfD ;
+    wdt:P31 faam:BnwWc34X .
+

@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KoszR7PU a rdfs:Resource ;
+    rdfs:label "Madrigals, Book 4, SV 75–93" ;
+    bf:PublisherNumber "16002809",
+        "34806675834242" ;
+    dc:creator faam:J2JS4FwU ;
+    dc:description "Fourth book of madrigals by Claudio Monteverdi" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Q3413638" ;
+    wdt:P5202 faam:Wm9HGynC ;
+    wdt:P7937 faam:EHXeMNgG,
+        faam:Jz7WgRXa .
+

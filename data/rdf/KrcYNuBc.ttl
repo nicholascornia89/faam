@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KrcYNuBc a rdfs:Resource ;
+    rdfs:label "Richard Hammer" ;
+    bf:PublisherNumber "34900264932307" ;
+    dc:description "French violinist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:9Zw2Drsu,
+        faam:QGEdkwHf ;
+    schema:birthDate "1828-11-18" ;
+    schema:birthPlace faam:Hxo3K2XM ;
+    schema:deathDate "1907-11-29" ;
+    schema:deathPlace faam:cM2H2J7X ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:9CVVGZdo ;
+    schema:nationality faam:BJqUa5Kf .
+

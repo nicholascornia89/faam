@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "label": "Russian Socialist Federative Soviet Republic",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GjurMHUq",
+      "label": "Moscow Conservatory",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "label": "Faculty of Physics and Mathematics of Moscow Imperial University",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/biyCSdJp",
+      "label": "Maximilian Steinberg",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FVjZrbAX",
+      "label": "Meyerhold State Theatre",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GjurMHUq",
+      "target": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CNca7fBj",
+      "target": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/biyCSdJp",
+      "target": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FVjZrbAX",
+      "target": "https://nicholascornia89.github.io/faam/entity/eeLsSgs5",
+      "property": "country"
+    }
+  ]
+}

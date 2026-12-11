@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cXSqKR3A",
+      "label": "Violin Concerto No.2, Op.32",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "label": "Charles Auguste de Bériot",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "label": "concerto",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kfBH8WGm",
+      "label": "Second concerto : pour le violon avec Accompt. d'Orchestre ou de Piano : Op. 32",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cXSqKR3A",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/cXSqKR3A",
+      "target": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kfBH8WGm",
+      "target": "https://nicholascornia89.github.io/faam/entity/cXSqKR3A",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kfBH8WGm",
+      "target": "https://nicholascornia89.github.io/faam/entity/X8NxipyB",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kfBH8WGm",
+      "target": "https://nicholascornia89.github.io/faam/entity/SfdhwsSz",
+      "property": "contributor"
+    }
+  ]
+}

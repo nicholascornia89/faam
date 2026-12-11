@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FruzaB3V-LohfJs27ShMb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1893" ;
+    rdf:object faam:UnrnLejN ;
+    rdf:predicate <> ;
+    rdf:subject faam:FruzaB3V .
+
+faam:FruzaB3V a rdfs:Resource ;
+    rdfs:label "Allegro con fuoco" ;
+    <> faam:UnrnLejN ;
+    bf:PublisherNumber "15992290",
+        "27091180265925",
+        "KCA-030902125688" ;
+    bf:ShelfMark "MM-MS-DEBOE-allegro-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:iU7rbTo2 ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:MR3kLpuM,
+        faam:TUdHPWU8 ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:WgWRP5cq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7088413/N> .
+

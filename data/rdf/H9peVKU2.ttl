@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:H9peVKU2 a rdfs:Resource ;
+    rdfs:label "Rehearsal letter" ;
+    bf:PublisherNumber "15992127",
+        "29591600436222" ;
+    ns1:musical_parameter faam:R9hADWGS ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P31 faam:XQ7Dcasr,
+        faam:fxtj72S3 .
+

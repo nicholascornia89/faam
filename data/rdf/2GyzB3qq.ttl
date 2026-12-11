@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2GyzB3qq a rdfs:Resource ;
+    rdfs:label "Henry Deutsch" ;
+    bf:PublisherNumber "16005315",
+        "513836133389" ;
+    dc:description "French businessman (1846–1919)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henri Deutsch de la Meurthe" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1846-09-25" ;
+    schema:birthPlace faam:UxpLFV5P ;
+    schema:deathDate "1919-11-24" ;
+    schema:deathPlace faam:mpaqtXTK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JHFisiMX,
+        faam:WDVe9MGS ;
+    schema:nationality faam:BJqUa5Kf .
+

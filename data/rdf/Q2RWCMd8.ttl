@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Q2RWCMd8 a rdfs:Resource ;
+    rdfs:label "Umberto Eco" ;
+    bf:PublisherNumber "15995800",
+        "43021881251247" ;
+    dc:description "Italian semiotician, essayist, philosopher, literary critic, and novelist (1932–2016)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Dedalus",
+        "Eco Umberto",
+        "Humberto Eco",
+        "Oumperto Eko",
+        "U. Eco",
+        "Umberto Ecco",
+        "Umberto Eccounstino",
+        "Umberto Eko" ;
+    wdt:P108 faam:C9KemtRC,
+        faam:NzskaK6T ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:CpLMi4in ;
+    wdt:P737 wdt:Q187520,
+        wdt:Q35610,
+        wdt:Q6882,
+        wdt:Q909,
+        wdt:Q9312,
+        wdt:Q9438 ;
+    schema:birthDate "1932-01-05" ;
+    schema:birthPlace faam:YKkfPuHC ;
+    schema:deathDate "2016-02-19" ;
+    schema:deathPlace faam:CBAqGowo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oKtB5xy,
+        faam:6pfzESag,
+        faam:K6kyECJ7,
+        faam:KHLuLrh2,
+        faam:NdvmaeTr,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:Z82mUmvc,
+        faam:ZRPRu8Sj,
+        faam:aC8eXrrE,
+        faam:bSHypyYG,
+        faam:mT6Jf8WQ,
+        faam:nrDVDBKf ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

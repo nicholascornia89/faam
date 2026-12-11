@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mUwfzkxw-GTzbKzVoye5d a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5MMa69Kf ;
+    rdf:predicate <> ;
+    rdf:subject faam:mUwfzkxw .
+
+faam:mUwfzkxw-emSDXUkbrnDc a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1842" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:mUwfzkxw ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:mUwfzkxw a rdfs:Resource ;
+    rdfs:label "Dernier Concerto : pour Piano, avec Accompagnement d'Orchestre : N° 1. des Oeuvres Posthumes" ;
+    <> faam:5MMa69Kf,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992596",
+        "84984590597228",
+        "KCG-000350255" ;
+    bf:ShelfMark "II643" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:XgffK43M ;
+    ns1:handwritten_annotation faam:gaLrAUbu,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:Lifw9vuE,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000350255> .
+

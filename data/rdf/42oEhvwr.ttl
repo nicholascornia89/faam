@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:42oEhvwr a rdfs:Resource ;
+    rdfs:label "Giuseppe Corsi" ;
+    bf:PublisherNumber "16002671",
+        "3937005195507" ;
+    dc:description "Italian composer and priest" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Celani" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:AmY4DwdD,
+        faam:UnvF8mDQ,
+        faam:epncX6P9 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1631" ;
+    schema:birthPlace faam:RhcWEJyz ;
+    schema:deathDate "1691-03-10" ;
+    schema:deathPlace faam:4WT7e6AA,
+        faam:iU2pomC5 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:me4GX7oo ;
+    schema:nationality faam:fj46nffV .
+

@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DpgviBL9 a rdfs:Resource ;
+    rdfs:label "André Grétry" ;
+    bf:PublisherNumber "15996091",
+        "23104929646789" ;
+    dc:description "composer from present-day Belgium (1741–1813)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Andre Gretry",
+        "André Ernest Modeste Grétry",
+        "André-Ernest-Modeste Grétry",
+        "Grétry" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:6LQXxG6q ;
+    wdt:P737 wdt:Q135972935,
+        faam:3KJ4atqX,
+        faam:VpDWgsTc,
+        faam:bknvSTij ;
+    schema:birthDate "1741-02-08" ;
+    schema:birthPlace faam:W2oVnchf ;
+    schema:deathDate "1813-09-24" ;
+    schema:deathPlace faam:DjwLrnKK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:Vi5jLqLB .
+

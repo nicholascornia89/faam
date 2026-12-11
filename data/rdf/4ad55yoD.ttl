@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4ad55yoD a rdfs:Resource ;
+    rdfs:label "Blanche Selva" ;
+    bf:PublisherNumber "15996041",
+        "5028372925202" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Marie Blanche Selva" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:agWvDDr6 ;
+    schema:birthDate "1884-01-29" ;
+    schema:birthPlace faam:7Gk2ghcA ;
+    schema:deathDate "1942-12-03" ;
+    schema:deathPlace faam:jCrJm9Qk ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

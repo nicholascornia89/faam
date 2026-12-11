@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WQgAxW85 a rdfs:Resource ;
+    rdfs:label "Nîmes" ;
+    bf:PublisherNumber "55514610486795" ;
+    dc:description "city and prefecture of the Gard department in the Occitanie region of Southern France" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Nimes",
+        "Nismes" ;
+    wdt:P17 faam:BJqUa5Kf .
+

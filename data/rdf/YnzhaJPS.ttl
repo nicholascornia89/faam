@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YnzhaJPS a rdfs:Resource ;
+    rdfs:label "Jacobus Gallus" ;
+    bf:PublisherNumber "15996241",
+        "60190080893358" ;
+    dc:description "Slovenian Renaissance composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jacob Handl",
+        "Jacobus Gallus Carniolus",
+        "Jakobus Gallus" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1550-07-03" ;
+    schema:birthPlace faam:RvAc2jXn,
+        faam:XMU4WE3Z ;
+    schema:deathDate "1591-07-18" ;
+    schema:deathPlace faam:iR3nZ9nb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:bXZtPe5G .
+

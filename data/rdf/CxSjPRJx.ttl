@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CxSjPRJx a rdfs:Resource ;
+    rdfs:label "Toledo" ;
+    bf:PublisherNumber "21415860453531" ;
+    dc:description "municipality in central Spain" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Municipality of Toledo",
+        "Toledo Municipality",
+        "Toledo municipality",
+        "Toledo, Castile-La Mancha",
+        "Toledo, Spain" ;
+    wdt:P17 faam:FLkzgv4J .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4rMryHtz a rdfs:Resource ;
+    rdfs:label "Georg Otto" ;
+    bf:PublisherNumber "5567973528725" ;
+    dc:description "German composer (ca. 1550-1618)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Georg Otto Torgensis",
+        "Georgius Otto",
+        "Georgius Ottonus" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:c3FZaJwm ;
+    schema:birthDate "1550" ;
+    schema:birthPlace faam:XknFGbRv ;
+    schema:deathDate "1618" ;
+    schema:deathPlace faam:322brsk4 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:QJhBdvTq .
+

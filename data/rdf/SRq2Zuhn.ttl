@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SRq2Zuhn-AFT2Bm8CYGaF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:NPPV2XtG ;
+    rdf:predicate <> ;
+    rdf:subject faam:SRq2Zuhn .
+
+faam:SRq2Zuhn-CsSz62kkw7Bi a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:25bLvjC3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:SRq2Zuhn ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:SRq2Zuhn-at7FKQRdbCUk a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:SRq2Zuhn .
+
+faam:SRq2Zuhn-c2PHpgyhkm9s a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:25bLvjC3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:SRq2Zuhn ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:SRq2Zuhn a rdfs:Resource ;
+    rdfs:label "La juive : opéra en cinq actes" ;
+    <> faam:25bLvjC3,
+        faam:DDH7fEFM,
+        faam:NPPV2XtG ;
+    bf:PublisherNumber "15992543",
+        "47734643558987",
+        "KCA-030903467311" ;
+    bf:ShelfMark "UM-ZP-HALEV-juive-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:eoBS6Wh2 ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:JwqBvu9Z,
+        faam:LUbNb3Vy,
+        faam:QeqFpJLJ,
+        faam:TUdHPWU8,
+        faam:mhohuJYG,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14271060/N> .
+

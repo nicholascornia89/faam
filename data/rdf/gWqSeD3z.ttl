@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gWqSeD3z a rdfs:Resource ;
+    rdfs:label "Carl Maria von Weber" ;
+    bf:PublisherNumber "15995949",
+        "75274944837809" ;
+    dc:description "German Romantic composer (1786–1826)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Carl Maria Friedrich Ernst von Weber",
+        "Karl Maria von Weber" ;
+    wdt:P1303 faam:PyGNLcfw,
+        faam:QE66HesX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DRRhn6P7 ;
+    wdt:P737 faam:WFTMnokN ;
+    schema:birthDate "1786-11-18" ;
+    schema:birthPlace faam:5E9hgnEC,
+        faam:6msS3oug ;
+    schema:deathDate "1826-06-05" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4rgowLtK,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:LdnPvsKv,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:5ACxU9Sm .
+

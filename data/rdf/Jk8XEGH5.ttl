@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Jk8XEGH5 a rdfs:Resource ;
+    rdfs:label "Anton Halm" ;
+    bf:PublisherNumber "32722729220577" ;
+    dc:description "Austrian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1789",
+        "1789-06-04",
+        "1789-06-05" ;
+    schema:birthPlace faam:YSPc9pRY ;
+    schema:deathDate "1872",
+        "1872-04-06" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:bX2aWAhB,
+        faam:c5ZKjhf7 .
+

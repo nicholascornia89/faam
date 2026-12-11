@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HukqvpyP-CypfuZvjZag2 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:WPQvKy8d ;
+    rdf:predicate <> ;
+    rdf:subject faam:HukqvpyP ;
+    wdt:P131 faam:4V2kvX5b .
+
+faam:HukqvpyP-S5UP9vJV7iAq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nPY6863Z ;
+    rdf:predicate <> ;
+    rdf:subject faam:HukqvpyP .
+
+faam:HukqvpyP-T4AKvsjwdjxT a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:HukqvpyP .
+
+faam:HukqvpyP a rdfs:Resource ;
+    rdfs:label "Symphonic fantasy : (based on an Easter Plainsong), op. 13" ;
+    <> faam:DDH7fEFM,
+        faam:WPQvKy8d,
+        faam:nPY6863Z ;
+    bf:PublisherNumber "15992529",
+        "31098358188681",
+        "KCA-030903081898" ;
+    bf:ShelfMark "UM-TO-PEETE-fanta13-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:UJ57Ew5y,
+        faam:iZiYk6VC,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:AXPMg3hj,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:DQwB3wUJ,
+        faam:WgWRP5cq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6740338/N> .
+

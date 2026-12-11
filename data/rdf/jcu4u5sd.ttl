@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jcu4u5sd a rdfs:Resource ;
+    rdfs:label "Frans Gittens" ;
+    bf:PublisherNumber "16002601",
+        "81347593291706" ;
+    dc:description "Belgian writer (1842-1911)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1842-12-17" ;
+    schema:birthPlace faam:bSzLPudk ;
+    schema:deathDate "1911-06-26" ;
+    schema:deathPlace faam:bSzLPudk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:BPsUV5WT,
+        faam:fKBqCJio ;
+    schema:nationality faam:KgyiaBt3 .
+

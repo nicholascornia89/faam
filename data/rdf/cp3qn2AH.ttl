@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cp3qn2AH-J6mpJUMM6TD9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:cp3qn2AH .
+
+faam:cp3qn2AH-NhWtHn6oyEMU a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1877" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:cp3qn2AH ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:cp3qn2AH-SpwrCfqiZAVr a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:cp3qn2AH .
+
+faam:cp3qn2AH a rdfs:Resource ;
+    rdfs:label "Rubens-marsch: op motiven der Rubens-cantate" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL ;
+    bf:PublisherNumber "15992373",
+        "68045257315083",
+        "KCA-030902146544" ;
+    bf:ShelfMark "MM-TP-BENOI-rubensm-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:69eP37xK ;
+    ns1:handwritten_annotation faam:DawBtzdU,
+        faam:GpNEm7nw,
+        faam:TUdHPWU8,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:L3JmRWH5,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7060489/N> .
+

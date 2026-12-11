@@ -1,0 +1,78 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JrarmXTr-AefqrXHDEW2C a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrarmXTr .
+
+faam:JrarmXTr-K8gjD3GyWME3 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1913" ;
+    rdf:object faam:hmLMZgkn ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrarmXTr ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:JrarmXTr-ajSFXJFi3TYb a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1913" ;
+    rdf:object faam:hmLMZgkn ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrarmXTr ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:JrarmXTr-bQ39oNbMBPLK a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:WXLXgEpt ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrarmXTr .
+
+faam:JrarmXTr a rdfs:Resource ;
+    rdfs:label "Ouverture : in H moll" ;
+    <> faam:GecAsFfL,
+        faam:WXLXgEpt,
+        faam:hmLMZgkn ;
+    bf:PublisherNumber "15992682",
+        "32944358251905",
+        "KCG-000749031" ;
+    bf:ShelfMark "SEC-3-(1)-onderdeel 1" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:6Uqsuno5 ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:NRsZG792,
+        faam:QGRAMUu8,
+        faam:QeqFpJLJ,
+        faam:RkZNQ7Ju,
+        faam:TUdHPWU8,
+        faam:aAsRZoVk,
+        faam:bTYqbr5b,
+        faam:c2dmjbDM,
+        faam:crUkNjhF,
+        faam:gaLrAUbu,
+        faam:hJoKsjEm,
+        faam:m9rNaSAR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:WiBZjkbR,
+        faam:XKwx4gZW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3,
+        faam:k59fQ7su ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000749031> .
+

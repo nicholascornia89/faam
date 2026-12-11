@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Xdoc9XJj-T8Pd5oxoGD8f a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1893" ;
+    rdf:object faam:jtE66RbA ;
+    rdf:predicate <> ;
+    rdf:subject faam:Xdoc9XJj ;
+    wdt:P131 faam:PNeLQZnK .
+
+faam:Xdoc9XJj-YWy3ovP77ztp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:B7BWZfyU ;
+    rdf:predicate <> ;
+    rdf:subject faam:Xdoc9XJj .
+
+faam:Xdoc9XJj-hjugStJL4sEj a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:Xdoc9XJj .
+
+faam:Xdoc9XJj a rdfs:Resource ;
+    rdfs:label "Clavierstücke" ;
+    <> faam:2yHpmJQV,
+        faam:B7BWZfyU,
+        faam:jtE66RbA ;
+    bf:PublisherNumber "15992696",
+        "57919839394436",
+        "KCA-030904673826" ;
+    bf:ShelfMark "MM-TP-BRAHM-stuk119-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:Zp5JddRF ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:9tkKrhbM,
+        faam:EgkVbUEo,
+        faam:eSzqVmee,
+        faam:j3tnVzW5 ;
+    ns1:handwritten_annotation faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:TLaaNgbw,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<ol>
+<li> Intermezzo </li>
+<li> Intermezzo</li>
+<li> Intermezzo </li>
+<li> Rhapsodie </li>
+</ol>""" ;
+    dcterms:subject faam:DsBHiL3K,
+        faam:KdGKqPWR,
+        faam:Q4Gp8mbf ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6738134/N> .
+

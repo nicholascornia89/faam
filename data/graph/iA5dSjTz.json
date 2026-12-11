@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/iA5dSjTz",
+      "label": "Leiden",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Qc5Nkbjo",
+      "label": "Willem Nicolaï",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GzWH52Di",
+      "label": "Mario van Overeem",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7m3W3JXh",
+      "label": "Leiden University",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "label": "Zes Latijnse lofgeVoiceen : 2 en 3 gelijke stemmen",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "label": "Netherlands",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/iA5dSjTz",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Qc5Nkbjo",
+      "target": "https://nicholascornia89.github.io/faam/entity/iA5dSjTz",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GzWH52Di",
+      "target": "https://nicholascornia89.github.io/faam/entity/iA5dSjTz",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7m3W3JXh",
+      "target": "https://nicholascornia89.github.io/faam/entity/iA5dSjTz",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7rBoR88j",
+      "target": "https://nicholascornia89.github.io/faam/entity/iA5dSjTz",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7m3W3JXh",
+      "target": "https://nicholascornia89.github.io/faam/entity/BWX2VNz4",
+      "property": "country"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2Aq24AkF a rdfs:Resource ;
+    rdfs:label "Lucien-Léon Guillaume Lambert" ;
+    bf:PublisherNumber "16005230",
+        "302651503456" ;
+    dc:description "French pianist and composer of African-American Creole descent" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Lucien Lambert",
+        "Lucien Lambert Jr.",
+        "Lucien-Leon Guillaume Lambert" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1858-01-05" ;
+    schema:birthPlace faam:YEUtoF36 ;
+    schema:deathDate "1945-01-21" ;
+    schema:deathPlace faam:o83fMws4 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

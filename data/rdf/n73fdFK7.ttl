@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:n73fdFK7-ZVWegqif3A35 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:n73fdFK7 .
+
+faam:n73fdFK7-fgv6VYFYBpgF a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:n73fdFK7 ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:n73fdFK7-gMqLhWNEcEfS a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:XU5msyZD ;
+    rdf:predicate <> ;
+    rdf:subject faam:n73fdFK7 .
+
+faam:n73fdFK7 a rdfs:Resource ;
+    rdfs:label "Quatre Morceaux" ;
+    <> faam:DDH7fEFM,
+        faam:X8CowJzi,
+        faam:XU5msyZD ;
+    bf:PublisherNumber "16005366",
+        "86187970725797",
+        "ORP-20143703p7" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:Jx8FMpyt,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:cRkwexHH ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

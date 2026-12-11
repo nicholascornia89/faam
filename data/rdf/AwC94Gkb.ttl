@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AwC94Gkb-57JKhWHRuhjc a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:AwC94Gkb .
+
+faam:AwC94Gkb-iDenP24QzGU4 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:AwC94Gkb .
+
+faam:AwC94Gkb-nZ4MaUr5mrQK a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1908" ;
+    rdf:object faam:MpcFo7ct ;
+    rdf:predicate <> ;
+    rdf:subject faam:AwC94Gkb ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:AwC94Gkb a rdfs:Resource ;
+    rdfs:label "Sonate n° 8 (sarabande) / Domenico Scarlatti... ; révision par Vincent d'Indy" ;
+    <> faam:MpcFo7ct,
+        faam:PXYCpRXf,
+        faam:agWvDDr6 ;
+    bf:PublisherNumber "16004016",
+        "17462982880617",
+        "BNF-43257952p" ;
+    bf:ShelfMark "FOL-VM-1 (10)" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:dqTwfFzk ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k328871j/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43257952p> .
+

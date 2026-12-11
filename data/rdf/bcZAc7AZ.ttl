@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bcZAc7AZ a rdfs:Resource ;
+    rdfs:label "Felice Blangini" ;
+    bf:PublisherNumber "15996195",
+        "65696439696904" ;
+    dc:description "Italian composer (1781-1841)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giuseppe Marco Maria Felice Blangini" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1781-11-18" ;
+    schema:birthPlace faam:B2uxVJLf ;
+    schema:deathDate "1841-12-18" ;
+    schema:deathPlace faam:XYjq49o8,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:HrJb4zkG,
+        faam:JJEmNCK7,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

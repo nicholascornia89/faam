@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:B37kcT5B a rdfs:Resource ;
+    rdfs:label "Paul Grümmer" ;
+    bf:PublisherNumber "17631832076280" ;
+    dc:description "German musician (1879-1965)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:DRRhn6P7 ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PBdH8TpS ;
+    wdt:P737 faam:5F6uGb6k ;
+    schema:birthDate "1879-02-26" ;
+    schema:birthPlace faam:5irHnG3f ;
+    schema:deathDate "1965-10-30" ;
+    schema:deathPlace faam:Ue7wJucs ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:JJEmNCK7,
+        faam:bX2aWAhB ;
+    schema:nationality faam:CTNhzr7a .
+

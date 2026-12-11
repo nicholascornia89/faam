@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:83TCj66i a rdfs:Resource ;
+    rdfs:label "Josef Mertin" ;
+    bf:PublisherNumber "11778836874019" ;
+    dc:description "Austrian musician, organ builder and pioneer of early music" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2pCqJqh6,
+        faam:383CM2RQ,
+        faam:GsCdFckm,
+        faam:NtfUK4LJ,
+        faam:bse8XyJQ ;
+    schema:birthDate "1904-03-21" ;
+    schema:birthPlace faam:aqJiouEX ;
+    schema:deathDate "1998-02-16" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:8tGGAfvG,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:KWjNoJvm .
+

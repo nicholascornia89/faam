@@ -1,0 +1,114 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "label": "Lucia di Lammermoor",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HU73MUnK",
+      "label": "Der junge Opernfreund, Op.61",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "label": "opera",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ",
+      "label": "Gaetano Donizetti",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YM8k9nyE",
+      "label": "DER JUNGE OPERNFREUND",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JbE9VQs8",
+      "label": "Les Délices de l'Opéra",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aovZZUxK",
+      "label": "Leopold Jansa",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4r2egU9G",
+      "label": "The Bride of Lammermoor",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "target": "https://nicholascornia89.github.io/faam/entity/aovZZUxK",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "target": "https://nicholascornia89.github.io/faam/entity/4r2egU9G",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HU73MUnK",
+      "target": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YM8k9nyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JbE9VQs8",
+      "target": "https://nicholascornia89.github.io/faam/entity/HBHobTC5",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HU73MUnK",
+      "target": "https://nicholascornia89.github.io/faam/entity/aovZZUxK",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YM8k9nyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/7AXGCpck",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YM8k9nyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/HU73MUnK",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YM8k9nyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YM8k9nyE",
+      "target": "https://nicholascornia89.github.io/faam/entity/aovZZUxK",
+      "property": "contributor"
+    }
+  ]
+}

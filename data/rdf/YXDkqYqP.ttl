@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YXDkqYqP a rdfs:Resource ;
+    rdfs:label "Henri Du Mont" ;
+    bf:PublisherNumber "59648592534921" ;
+    dc:description "composer from the Southern Netherlands" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henri Dumont",
+        "Henry de Thier" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:SLWY5bVu,
+        faam:XN7jXg8q ;
+    schema:birthDate "1610-01-01" ;
+    schema:birthPlace faam:HX3wVQLx ;
+    schema:deathDate "1684-05-08" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,60 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LLpPqfa8 a rdfs:Resource ;
+    rdfs:label "Wolfgang Amadeus Mozart" ;
+    bf:PublisherNumber "15995920",
+        "35833399264713" ;
+    dc:description "Austrian composer of the Classical period (1756–1791)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Apollo Mozzart",
+        "Joannes Chrysostomus Wolfgangus Amadeus Mozart",
+        "Joannes Chrysostomus Wolfgangus Theophilus Amadeus Mozart",
+        "Johann Chrysostom Wolfgang Amadeus Mozart",
+        "Johann Chrysostomos Wolfgang Gottlieb Mozart",
+        "Johannes Chrisostomus Wolfgangus Theophilus Mozart",
+        "Mozart",
+        "Mozhate",
+        "V. A. Mocartas",
+        "Volphnkank Amedaios Motsart",
+        "W. A. Mozart",
+        "Wolfgang Amadeus Chrysostom Mozart",
+        "Wolfgang Amadè Mozart",
+        "Wolfgang Gottlieb Mozart",
+        "Wolfgango Amadeo Mozart" ;
+    wdt:P108 faam:2FFSLYnM,
+        faam:YQcPFtoJ ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:9tZzpwmB,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:LoXSg3U3,
+        faam:PyGNLcfw,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:3KJ4atqX,
+        faam:F9d5oekT,
+        faam:WnttmCCm,
+        faam:ePnALoCw ;
+    schema:birthDate "1756-01-27" ;
+    schema:birthPlace faam:JCkvuhys ;
+    schema:deathDate "1791-12-05" ;
+    schema:deathPlace faam:SzBL7Li4,
+        faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:ZhptKYF3,
+        faam:bX2aWAhB ;
+    schema:nationality faam:bXZtPe5G,
+        faam:jzSuLNvo,
+        faam:k9jEdy5a .
+

@@ -1,0 +1,77 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "label": "aspect of sound",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UvWNJ65R",
+      "label": "pitch",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HKyA3Qzz",
+      "label": "dynamic",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nATnZoRn",
+      "label": "timbre",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ChXNxbcx",
+      "label": "loudness",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4Z2Q29EE",
+      "label": "echo",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UvWNJ65R",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UvWNJ65R",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HKyA3Qzz",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nATnZoRn",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nATnZoRn",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ChXNxbcx",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4Z2Q29EE",
+      "target": "https://nicholascornia89.github.io/faam/entity/QAugiyuY",
+      "property": "instance_of"
+    }
+  ]
+}

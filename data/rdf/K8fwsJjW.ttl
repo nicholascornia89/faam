@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:K8fwsJjW a rdfs:Resource ;
+    rdfs:label "Conrad Beck" ;
+    bf:PublisherNumber "15996119",
+        "33461867270743" ;
+    dc:description "Swiss composer (1901-1989)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Conrad Arthur Beck" ;
+    wdt:P108 faam:TNPjayZT ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:NCFq3aXa,
+        faam:UtCQwJAp ;
+    schema:birthDate "1901-06-16" ;
+    schema:birthPlace faam:9AC4GTSY ;
+    schema:deathDate "1989-10-31" ;
+    schema:deathPlace faam:5FxHYswx ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:oHTSDFRc .
+

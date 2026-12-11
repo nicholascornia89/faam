@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Pdpnxx5P-LsZD6RchNP6P a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PyZVTJJW ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pdpnxx5P .
+
+faam:Pdpnxx5P-g6gWbCyKg5vB a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:AuPnyKmn ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pdpnxx5P ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Pdpnxx5P a rdfs:Resource ;
+    rdfs:label "Villanelle : pour Flûte (ou Hautbois) et Violoncelle : Op. 12" ;
+    <> faam:AuPnyKmn,
+        faam:PyZVTJJW ;
+    bf:PublisherNumber "15992778",
+        "42281375485494",
+        "KCG-000735537" ;
+    bf:ShelfMark "DS-1320" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:Keadazpp ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:HohjWQAt ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:DDmh36uo,
+        faam:Gx3B7DJH,
+        faam:Rn2iLGJr ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:AdNoqEfD,
+        faam:HcmSE474 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000735537> .
+

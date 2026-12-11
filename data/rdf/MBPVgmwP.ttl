@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MBPVgmwP a rdfs:Resource ;
+    rdfs:label "Theodor Döhler" ;
+    bf:PublisherNumber "15995950",
+        "37464648121215" ;
+    dc:description "German composer and pianist (1814-1856)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:6mW6mAX7,
+        faam:SC9Tasad,
+        faam:jm4QpjVW ;
+    schema:birthDate "1814-04-20" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1856-02-21" ;
+    schema:deathPlace faam:Wk99hCAF ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:CTNhzr7a .
+

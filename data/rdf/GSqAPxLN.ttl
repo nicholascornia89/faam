@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GSqAPxLN a rdfs:Resource ;
+    rdfs:label "Antonio Vivaldi" ;
+    bf:PublisherNumber "15995842",
+        "28220047678910" ;
+    dc:description "Italian composer and violinist (1678-1741)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "A. Vivaldis",
+        "Antonio Luciano Vivaldi",
+        "Antonio Vivarudi",
+        "Prete rosso",
+        "Vivaldi" ;
+    wdt:P108 faam:3uThKJZd,
+        faam:M55uT5Cp,
+        faam:hsjALgYF ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:Q8MBQBw7,
+        faam:SLzwbqqw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:4cWGCPTD,
+        faam:MzcdPdoK ;
+    schema:birthDate "1678-03-04" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1741-07-28" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:FicTBGBH,
+        faam:Gmyihe9r,
+        faam:GnKPfQfS,
+        faam:HpeKzcJG,
+        faam:L7DPWnnr,
+        faam:QJhBdvTq,
+        faam:bX2aWAhB ;
+    schema:nationality faam:eYiHyUu4 .
+

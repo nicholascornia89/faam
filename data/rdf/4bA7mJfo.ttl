@@ -1,0 +1,80 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4bA7mJfo-GNRshn485FYy a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1906" ;
+    rdf:object faam:AedSA8fV ;
+    rdf:predicate <> ;
+    rdf:subject faam:4bA7mJfo ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:4bA7mJfo-V88yXDgyEiHa a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:4bA7mJfo .
+
+faam:4bA7mJfo-mHAup3NNYYs5 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:4bA7mJfo .
+
+faam:4bA7mJfo a rdfs:Resource ;
+    rdfs:label "[Convoluut]" ;
+    <> faam:AedSA8fV,
+        faam:UJq8vYVd,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "16002773",
+        "5046452079501",
+        "KCA-030902645172" ;
+    bf:ShelfMark "MM-KA-OLVKA-archief-554" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:5e4P3qxK ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:Cbxx8HUs,
+        faam:E4rhHet3,
+        faam:EgkVbUEo,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:TK9UAG2p,
+        faam:hChNthvw,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7WfWytMV,
+        faam:93GDD9ND,
+        faam:QeqFpJLJ,
+        faam:TUdHPWU8 ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:XyayZhMR,
+        faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:8cygiHEB,
+        faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:HcmSE474,
+        faam:K9mQeF4d,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW,
+        faam:WVAicT8o,
+        faam:WfkJpufF,
+        faam:i6ZUL4z4,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12984815/N> .
+

@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:SvYJwPJH a rdfs:Resource ;
+    rdfs:label "pastoral" ;
+    bf:PublisherNumber "15990657",
+        "48719184635691" ;
+    dc:description "musical genre that depicts the characters and scenes of rural life or is expressive of its atmosphere" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "pastorale",
+        "pastorella" .
+

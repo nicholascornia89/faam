@@ -1,0 +1,62 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:L5HhDw7w-9cGWaVHtSASz a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:GFV4FAhY ;
+    rdf:predicate <> ;
+    rdf:subject faam:L5HhDw7w ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:L5HhDw7w-QkQQQDPf9HwK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AsPJ6dfX ;
+    rdf:predicate <> ;
+    rdf:subject faam:L5HhDw7w .
+
+faam:L5HhDw7w-eCUUPEsHedAs a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:L5HhDw7w ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:L5HhDw7w a rdfs:Resource ;
+    rdfs:label "Septième Solo : Pour Le Cor avec Piano obligé : Oeuvre 23" ;
+    <> faam:AsPJ6dfX,
+        faam:GFV4FAhY,
+        faam:KW3RZcDp ;
+    bf:PublisherNumber "15992717",
+        "35300483493773",
+        "KCG-000345313" ;
+    bf:ShelfMark "A-307" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:9tkKrhbM,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:amkJ6EBs,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Mr4ByBuL,
+        faam:QHAoKPG8,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000345313> .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cNVb9K8h a rdfs:Resource ;
+    rdfs:label "Luca Marenzio" ;
+    bf:PublisherNumber "15996240",
+        "67169039099079" ;
+    dc:description "Italian composer (1553-1599)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Luca Marenzi" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5Y8CNfeG ;
+    schema:birthDate "1553-10-18" ;
+    schema:birthPlace faam:UN2GwACe ;
+    schema:deathDate "1599-08-22" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:Bk3pdD3B,
+        faam:eYiHyUu4 .
+

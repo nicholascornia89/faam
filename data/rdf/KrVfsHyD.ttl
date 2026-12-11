@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KrVfsHyD-BPDbAXDzYBXF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1899" ;
+    rdf:object faam:X9dMHKAY ;
+    rdf:predicate <> ;
+    rdf:subject faam:KrVfsHyD .
+
+faam:KrVfsHyD-EPEXuFS4vY4X a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1903" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:KrVfsHyD ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:KrVfsHyD a rdfs:Resource ;
+    rdfs:label "The science of the art of singing / by Anna Lankow. English translation by E. Buek. Combined with practical exercising material, by Anna Lankow and Manuel Garcia ... Die wissenschaft des kunst-gesanges, von Anna Lankow. Mit praktischem uebungs-material, von Anna Lankow und Manuel Garcia." ;
+    <> faam:LQND7DE7,
+        faam:X9dMHKAY ;
+    bf:PublisherNumber "16005051",
+        "34896132236147",
+        "UML-62718187" ;
+    bf:ShelfMark "MT 840 .L29 1903" ;
+    bf:heldBy faam:j5hTzft8 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:kpGZyoEa ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:ZS9h3s2q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://search.lib.umich.edu/catalog/record/990015520010106381> .
+

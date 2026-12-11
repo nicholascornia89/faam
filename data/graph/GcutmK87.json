@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/GcutmK87",
+      "label": "3 Trios for Clarinets, Op.8",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "label": "chamber music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DKrwNAM8",
+      "label": "Jacques-Jules Bouffil",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/QJBnZkeJ",
+      "label": "clarinet music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3Jefp8WF",
+      "label": "Trois Trios : Pour Trois Clarinettes : Opéra 8",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GcutmK87",
+      "target": "https://nicholascornia89.github.io/faam/entity/QJBnZkeJ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GcutmK87",
+      "target": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/GcutmK87",
+      "target": "https://nicholascornia89.github.io/faam/entity/DKrwNAM8",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3Jefp8WF",
+      "target": "https://nicholascornia89.github.io/faam/entity/GcutmK87",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3Jefp8WF",
+      "target": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3Jefp8WF",
+      "target": "https://nicholascornia89.github.io/faam/entity/QJBnZkeJ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3Jefp8WF",
+      "target": "https://nicholascornia89.github.io/faam/entity/DKrwNAM8",
+      "property": "contributor"
+    }
+  ]
+}

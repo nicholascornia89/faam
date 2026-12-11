@@ -1,0 +1,93 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ALRvk7kh-6ENoVhGLJGdg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kGtx9MnB ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh-7GQFLBNLgf6U a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:K79S8mEL ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh-EAt9Wr468hPa a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:CZXiTVLe ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh-GUhYvJ6bZ2tP a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1843" ;
+    rdf:object faam:jZ5Za9W2 ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:ALRvk7kh-PLMr7FFEUKRP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AmY4DwdD ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh-QvJv5aLh6QCU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:g84jRUjK ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh-XUneEp5GgXJg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:cNVb9K8h ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh-eKiRkS8GZN2F a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5dnsPezu ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALRvk7kh .
+
+faam:ALRvk7kh a rdfs:Resource ;
+    rdfs:label "Recueil des morceaux de musique ancienne. [onzième volume] [Música notada] :exécutés aux concerts de la Société de Musique vocale religieuse et classique, fondée à Paris en 1843 sous le patronage des Mesdames la Mle. Duchesse d'Albufera ... et sous la direction de M. Le Prince de la Moskova" ;
+    <> faam:5dnsPezu,
+        faam:AmY4DwdD,
+        faam:CZXiTVLe,
+        faam:K79S8mEL,
+        faam:cNVb9K8h,
+        faam:g84jRUjK,
+        faam:jZ5Za9W2,
+        faam:kGtx9MnB ;
+    bf:PublisherNumber "16004036",
+        "16270911622173",
+        "BNE-bdh0000161254" ;
+    bf:ShelfMark "M/1035" ;
+    bf:heldBy faam:GnkzLFgd ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <http://bdh.bne.es/bnesearch/detalle/bdh0000161254> .
+

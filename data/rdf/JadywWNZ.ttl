@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JadywWNZ-2bnmpbZmG5hs a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1864" ;
+    rdf:object faam:8CYEAfXV ;
+    rdf:predicate <> ;
+    rdf:subject faam:JadywWNZ ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:JadywWNZ-QAWNsmSp8e66 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:T4UPmCxj ;
+    rdf:predicate <> ;
+    rdf:subject faam:JadywWNZ .
+
+faam:JadywWNZ-eCdkVKam2SHm a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:JadywWNZ .
+
+faam:JadywWNZ a rdfs:Resource ;
+    rdfs:label "Magnificat (in D-dur)" ;
+    <> faam:8CYEAfXV,
+        faam:GecAsFfL,
+        faam:T4UPmCxj ;
+    bf:PublisherNumber "16004334",
+        "32397495912478",
+        "BSB-991076581699707356" ;
+    bf:ShelfMark "4 Mus.pr. 20312" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:MzXwocsM ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:LtW88Gtx,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:LmDaVvmF,
+        faam:PDpgJKK6,
+        faam:fsof5n4h,
+        faam:gKMU7J89,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11146327/manifest> ;
+    wdt:P870 faam:4YzWbco5,
+        faam:K94zCrpZ,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw,
+        faam:TicDHwYM,
+        faam:gVFJ3YRC,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11146327> .
+

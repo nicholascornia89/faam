@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MiP8Tgm9 a rdfs:Resource ;
+    rdfs:label "Baylor University Libraries" ;
+    bf:PublisherNumber "16004170",
+        "38527613885575" ;
+    dc:description "private Baptist university in Waco, Texas, United States" ;
+    dcterms:rightsHolder "© Baylor University" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Baylor",
+        "Baylor University" ;
+    wdt:P131 faam:PRypTrE3 ;
+    wdt:P17 faam:fiWxEeqn ;
+    wdt:P1813 "BUL" ;
+    wdt:P856 <https://digitalcollections-baylor.quartexcollections.com/> .
+

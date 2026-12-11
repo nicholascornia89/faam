@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YN9YE9DH-8QRdmXtceGzb a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:QwGYdnmk ;
+    rdf:predicate <> ;
+    rdf:subject faam:YN9YE9DH .
+
+faam:YN9YE9DH-Uka2Zr2RxEDk a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:MjskrVov ;
+    rdf:predicate <> ;
+    rdf:subject faam:YN9YE9DH .
+
+faam:YN9YE9DH a rdfs:Resource ;
+    rdfs:label "Symphony No. 7, Movement I" ;
+    <> faam:MjskrVov,
+        faam:QwGYdnmk ;
+    bf:PublisherNumber "16003973",
+        "59337384510900",
+        "WML-1293986" ;
+    bf:ShelfMark "uu_mckay_asc" ;
+    bf:heldBy faam:Wdj3hQU8 ;
+    bf:instanceOf faam:J3SiYkmQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://collections.lib.utah.edu/ark:/87278/s6c28v1f> .
+

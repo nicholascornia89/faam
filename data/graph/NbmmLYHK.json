@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NbmmLYHK",
+      "label": "First French Empire",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5yDGjqgE",
+      "label": "Giuseppe Cambini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nX6FcnrF",
+      "label": "Gaspare Spontini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/K4cyR6ei",
+      "label": "Royal Conservatory of Brussels",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/5yDGjqgE",
+      "target": "https://nicholascornia89.github.io/faam/entity/NbmmLYHK",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nX6FcnrF",
+      "target": "https://nicholascornia89.github.io/faam/entity/NbmmLYHK",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/K4cyR6ei",
+      "target": "https://nicholascornia89.github.io/faam/entity/NbmmLYHK",
+      "property": "country"
+    }
+  ]
+}

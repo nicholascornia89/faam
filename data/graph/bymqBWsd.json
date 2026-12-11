@@ -1,0 +1,28 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bymqBWsd",
+      "label": "Shiraz",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/57nJD8mo",
+      "label": "Hafez",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/57nJD8mo",
+      "target": "https://nicholascornia89.github.io/faam/entity/bymqBWsd",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/57nJD8mo",
+      "target": "https://nicholascornia89.github.io/faam/entity/bymqBWsd",
+      "property": "place_of_death"
+    }
+  ]
+}

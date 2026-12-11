@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NoxQ6cZE a rdfs:Resource ;
+    rdfs:label "Pier Francesco Tosi" ;
+    bf:PublisherNumber "15995850",
+        "40674014446182" ;
+    dc:description "Italian castrato singer, composer and writer on music" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Pietro Francesco Tosi" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1654-08-13" ;
+    schema:birthPlace faam:YzTdTYdd ;
+    schema:deathDate "1732-04-01" ;
+    schema:deathPlace faam:McJC9Mfx ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:E57MkHSb,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:oJ9qmRVq .
+

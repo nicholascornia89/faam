@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:F8KZBxxj a rdfs:Resource ;
+    rdfs:label "Girolamo Crescentini" ;
+    bf:PublisherNumber "16005713",
+        "25630003941305" ;
+    dc:description "Italian singer castrato" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jerôme Crescentini" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:XH8d5ayu ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1762-02-02",
+        "1766-02-02" ;
+    schema:birthPlace faam:5oWixN3u ;
+    schema:deathDate "1846-04-24" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9giCtFiy,
+        faam:HrJb4zkG,
+        faam:L7DPWnnr,
+        faam:hXHpzrob,
+        faam:oJ9qmRVq .
+

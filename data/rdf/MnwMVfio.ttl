@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MnwMVfio a rdfs:Resource ;
+    rdfs:label "Margaret Cavendish, Duchess of Newcastle-upon-Tyne" ;
+    bf:PublisherNumber "15996165",
+        "38684191415412" ;
+    dc:description "English aristocrat, prolific writer, and scientist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Duchess of Newcastle Margaret Cavendish",
+        "Margaret Cavendish",
+        "Margaret Cavendish Newcastle",
+        "Margaret Cavendish, Duchess of Newcastle",
+        "Margaret Duchess of Newcastle",
+        "Margaret Lucas" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1623-01-01" ;
+    schema:birthPlace faam:SHeA24rE ;
+    schema:deathDate "1673-12-15" ;
+    schema:deathPlace faam:cR66R5HF ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:6pfzESag,
+        faam:NdvmaeTr,
+        faam:YrCfZ8vh,
+        faam:c7DJTAj9,
+        faam:efo9JT9K,
+        faam:fKBqCJio,
+        faam:nzNB9DtJ ;
+    schema:nationality faam:cR66R5HF .
+

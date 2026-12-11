@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WxxWm8Vn a rdfs:Resource ;
+    rdfs:label "Schuberth & Co." ;
+    bf:PublisherNumber "16005015",
+        "56621932884332" ;
+    dc:description "musical publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:HmGw8E8i ;
+    ns1:role faam:7tdgMgre .
+

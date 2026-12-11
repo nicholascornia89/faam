@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kpGZyoEa a rdfs:Resource ;
+    rdfs:label "diagram" ;
+    bf:PublisherNumber "16004362",
+        "83692092544925" ;
+    dc:description "plan, drawing, sketch or outline to show how something works or the relationships between the parts of a whole" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "graphical representation",
+        "scheme" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:2qoBxv5j ;
+    wdt:P31 faam:DidEqfmX .
+

@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iSW3dqPK-HvirBkFyheeq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ThMz2zA8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:iSW3dqPK ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:iSW3dqPK-XzTqskbSVzdG a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:iSW3dqPK .
+
+faam:iSW3dqPK-YCZUbRGZ2M8G a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1955" ;
+    rdf:object faam:ThMz2zA8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:iSW3dqPK .
+
+faam:iSW3dqPK a rdfs:Resource ;
+    rdfs:label "De bron in de eenzame tempel : voor piano = La source dans les ruines du temple : pour piano" ;
+    <> faam:DDH7fEFM,
+        faam:ThMz2zA8 ;
+    bf:PublisherNumber "15992385",
+        "79035879030965",
+        "KCA-030902929378" ;
+    bf:ShelfMark "MM-TP-DURLE-bronind-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:UJ57Ew5y,
+        faam:eJhxFoas,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:TUdHPWU8,
+        faam:b3QcSGeL,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x,
+        faam:PNUCXvjA,
+        faam:QapAmARZ,
+        faam:jvLF4xd6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6810650/N> .
+

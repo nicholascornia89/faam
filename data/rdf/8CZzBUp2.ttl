@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8CZzBUp2 a rdfs:Resource ;
+    rdfs:label "Werner Icking Music Archive" ;
+    bf:PublisherNumber "12091594775304",
+        "15992253" ;
+    dc:description "Web archive of public domain sheet music" ;
+    dcterms:rightsHolder "Public Domain" ;
+    dcterms:type "Organization" ;
+    wdt:P17 faam:CTNhzr7a ;
+    wdt:P1813 "WIA" ;
+    wdt:P31 faam:HmGw8E8i ;
+    wdt:P856 <https://www.icking-music-archive.org/index.php> .
+

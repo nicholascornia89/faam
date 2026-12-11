@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:aqZsHrbA a rdfs:Resource ;
+    rdfs:label "Ennio Porrino" ;
+    bf:PublisherNumber "16004183",
+        "64187825436431" ;
+    dc:description "Italian composer (1910–1959)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:LL5spm52 ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1910-01-20" ;
+    schema:birthPlace faam:3hWfto8B ;
+    schema:deathDate "1959-09-25" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

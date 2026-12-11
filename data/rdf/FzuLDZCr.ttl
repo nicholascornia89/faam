@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FzuLDZCr a rdfs:Resource ;
+    rdfs:label "Vincenzo Bellini" ;
+    bf:PublisherNumber "15995906",
+        "27365146898838" ;
+    dc:description "Italian opera composer (1801–1835)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bellini",
+        "Vincenzo Salvatore Carmelo Francesco Bellini" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:ixCUViLR ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1801-11-03" ;
+    schema:birthPlace faam:DJX6R4dq ;
+    schema:deathDate "1835-09-23" ;
+    schema:deathPlace faam:ai8ByuFL ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf,
+        faam:eAez2eZy,
+        faam:fj46nffV .
+

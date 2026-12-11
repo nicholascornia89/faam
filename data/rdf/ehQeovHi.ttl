@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ehQeovHi a rdfs:Resource ;
+    rdfs:label "Pierre Aelberts" ;
+    bf:PublisherNumber "15996170",
+        "71727496942477" ;
+    dc:description "Belgian editor" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1899-04-19" ;
+    schema:birthPlace faam:bSzLPudk ;
+    schema:deathDate "1983-03-23" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:jQjsdegi ;
+    schema:nationality faam:KgyiaBt3 .
+

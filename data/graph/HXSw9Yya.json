@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HXSw9Yya",
+      "label": "Cavatina, Op.41",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "label": "Convoluut Dubar B319",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WT5t4PfA",
+      "label": "Oscar Schmidt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HXSw9Yya",
+      "target": "https://nicholascornia89.github.io/faam/entity/WT5t4PfA",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "target": "https://nicholascornia89.github.io/faam/entity/HXSw9Yya",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VYJpRxFp",
+      "target": "https://nicholascornia89.github.io/faam/entity/WT5t4PfA",
+      "property": "contributor"
+    }
+  ]
+}

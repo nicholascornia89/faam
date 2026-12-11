@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QvKjp2ZU a rdfs:Resource ;
+    rdfs:label "Ein feste Burg ist unser Gott, BWV 80" ;
+    bf:PublisherNumber "16002794",
+        "44801830188875" ;
+    dc:creator faam:GecAsFfL ;
+    dc:description "chorale cantata by Johann Sebastian Bach" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Ein feste Burg ist unser Gott" ;
+    wdt:P144 faam:WnZM3HzT ;
+    wdt:P5202 faam:MdFCS4qM ;
+    wdt:P7937 faam:LCBnZLoP .
+

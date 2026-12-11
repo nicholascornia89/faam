@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SL7zNX3f a rdfs:Resource ;
+    rdfs:label "François Dauverné" ;
+    bf:PublisherNumber "47538479281630" ;
+    dc:description "French musician (1799-1874)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:WVAicT8o ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:kSk8eUE3 ;
+    schema:birthDate "1799-02-16" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1874-11-04" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:SdTsrosX,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

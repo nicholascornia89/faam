@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jiooCs7A-42w76Dd9wFya a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jnXsRCEa ;
+    rdf:predicate <> ;
+    rdf:subject faam:jiooCs7A ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:jiooCs7A-4UZzZD3ZRRsR a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jm4QpjVW ;
+    rdf:predicate <> ;
+    rdf:subject faam:jiooCs7A .
+
+faam:jiooCs7A-J42SsQD2aWyj a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:jiooCs7A ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:jiooCs7A-YG2Lrc8gUXjE a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:jiooCs7A ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:jiooCs7A a rdfs:Resource ;
+    rdfs:label "2me. Quintette ou Sextuor : pour deux Violons, deux Altos, Violoncelle et Contrebasse (ad libitum) : Op. 51" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:jm4QpjVW,
+        faam:jnXsRCEa ;
+    bf:Note "Only violin part." ;
+    bf:PublisherNumber "15992600",
+        "81550208284907",
+        "KCG-000356465" ;
+    bf:ShelfMark "DS-1125" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:FA3sCouY ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:UM7y2NCo,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000356465> .
+

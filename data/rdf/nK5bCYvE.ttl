@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nK5bCYvE a rdfs:Resource ;
+    rdfs:label "Keyboard Sonata in E minor, K.15" ;
+    bf:PublisherNumber "16003407",
+        "86600684680305" ;
+    dc:creator faam:PXYCpRXf ;
+    dc:description "sonata by Domenico Scarlatti" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Sonata K. 15" ;
+    wdt:P5202 faam:jm4QpjVW ;
+    wdt:P7937 faam:RtkoMT89 .
+

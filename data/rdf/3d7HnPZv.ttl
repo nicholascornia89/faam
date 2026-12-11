@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3d7HnPZv a rdfs:Resource ;
+    rdfs:label "Oreste Ravanello" ;
+    bf:PublisherNumber "16002696",
+        "3158448165748" ;
+    dc:description "Italian musician (1871–1938)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:FzWHjxg5 ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1871-08-25" ;
+    schema:birthPlace faam:CgZzMq22 ;
+    schema:deathDate "1938-07-02" ;
+    schema:deathPlace faam:fdBRs3SB ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:Xz53gcgf ;
+    schema:nationality faam:Fkfrx6rD,
+        faam:fj46nffV .
+

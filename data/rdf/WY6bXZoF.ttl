@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WY6bXZoF-6yaQNH6u7PrK a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1859-03-27" ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:WY6bXZoF ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:WY6bXZoF-7vub8XxbcKo7 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:WY6bXZoF ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:WY6bXZoF-SPKYDBq2oR4s a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DpgviBL9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:WY6bXZoF .
+
+faam:WY6bXZoF a rdfs:Resource ;
+    rdfs:label "LUCILE /komische opera in één bedrijf op tekst van Marmontel OEuvre IIe/Lucile/Comedie en un acte/Et en Vers/Dédiée/A son Excellence, Monseigneur,/ / / / /Par/Andre Gretry/ / /5 janv. 1769/Gravée par Dézauche/ /A Paris/ OP 4° 7071" ;
+    <> faam:DDH7fEFM,
+        faam:DpgviBL9,
+        faam:KW3RZcDp ;
+    bf:Note "Excerpts." ;
+    bf:PublisherNumber "15992629",
+        "55768783817029",
+        "KCG-000347228" ;
+    bf:ShelfMark "A-1903 (BIS)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:HKyA3Qzz,
+        faam:TUdHPWU8,
+        faam:ePSpfWmF,
+        faam:gaLrAUbu,
+        faam:mhohuJYG,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:KEwR4rEs,
+        faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000347228> .
+

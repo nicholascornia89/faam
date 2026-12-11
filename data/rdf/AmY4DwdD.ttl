@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AmY4DwdD a rdfs:Resource ;
+    rdfs:label "Giacomo Carissimi" ;
+    bf:PublisherNumber "16004039",
+        "17132001262289" ;
+    dc:description "Italian composer (1605–1674)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Xvwzn58s,
+        faam:eCxVbAyG ;
+    schema:birthDate "1605-04-18" ;
+    schema:birthPlace faam:HexLhPPm ;
+    schema:deathDate "1674-01-12" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:Bk3pdD3B,
+        faam:fj46nffV .
+

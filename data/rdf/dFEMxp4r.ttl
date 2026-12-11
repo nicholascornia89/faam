@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dFEMxp4r a rdfs:Resource ;
+    rdfs:label "Emil Hegar" ;
+    bf:PublisherNumber "68874697094733" ;
+    dc:description "(1843-1921)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PBdH8TpS ;
+    wdt:P737 faam:7FTvdvo6,
+        faam:DVfZGTfW ;
+    schema:birthDate "1843-01-03" ;
+    schema:birthPlace faam:5FxHYswx ;
+    schema:deathDate "1921-06-13" ;
+    schema:deathPlace faam:5FxHYswx ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:JJEmNCK7 .
+

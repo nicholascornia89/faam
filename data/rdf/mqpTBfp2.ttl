@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mqpTBfp2 a rdfs:Resource ;
+    rdfs:label "Camille Saint-Saëns" ;
+    bf:PublisherNumber "15996054",
+        "85700468752221" ;
+    dc:description "French composer, organist, conductor and pianist (1835–1921)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Camille Saint-Saens",
+        "Charles-Camille Saint-Saëns",
+        "Saint-Saens",
+        "Saint-Saëns" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:C2HMXPaX,
+        faam:NPPV2XtG ;
+    schema:birthDate "1835-10-09" ;
+    schema:birthPlace faam:ZqNTqCWm ;
+    schema:deathDate "1921-12-16" ;
+    schema:deathPlace faam:9Nm8pu9T ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:ZhptKYF3,
+        faam:c5ZKjhf7 ;
+    schema:nationality faam:BJqUa5Kf .
+

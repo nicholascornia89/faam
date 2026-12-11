@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7YSFtSr4-EdVcnswZSuuQ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:7YSFtSr4 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:7YSFtSr4-ZSWceCUb8F5y a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SLJQN3cG ;
+    rdf:predicate <> ;
+    rdf:subject faam:7YSFtSr4 .
+
+faam:7YSFtSr4 a rdfs:Resource ;
+    rdfs:label "Fantaisie en Trio : Sur un Air Espagnol : Composée pour Piano haut-bois & Basson" ;
+    <> faam:DDH7fEFM,
+        faam:SLJQN3cG ;
+    bf:PublisherNumber "10817968061180",
+        "15992620",
+        "KCG-000337150" ;
+    bf:ShelfMark "II 1071" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:handwritten_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:8rovk6Ag,
+        faam:DQwB3wUJ,
+        faam:T8imwPYo,
+        faam:fsof5n4h ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:9t6BfJ2T,
+        faam:HcmSE474,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000337150> .
+

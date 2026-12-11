@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eTHnUDJZ-GGgZGAaN4LQ6 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1932-07" ;
+    rdf:object faam:Y38WFUP4 ;
+    rdf:predicate <> ;
+    rdf:subject faam:eTHnUDJZ ;
+    wdt:P131 faam:QQM2oR6B .
+
+faam:eTHnUDJZ-GqPKuSwXmaZr a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1933" ;
+    rdf:object faam:435bQM6q ;
+    rdf:predicate <> ;
+    rdf:subject faam:eTHnUDJZ ;
+    wdt:P131 faam:52tHQZy7 .
+
+faam:eTHnUDJZ-VR6JBvzYdnSC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:hEdrUvf9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:eTHnUDJZ .
+
+faam:eTHnUDJZ a rdfs:Resource ;
+    rdfs:label "François Couperin: Musik für cembalo" ;
+    <> faam:435bQM6q,
+        faam:Y38WFUP4,
+        faam:hEdrUvf9 ;
+    bf:PublisherNumber "16004378",
+        "71243215632772",
+        "KCA-VU15216" ;
+    bf:ShelfMark "VU" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:HKyA3Qzz ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """<ul>
+<li> Première Courante </li>
+<li> La Nanette </li>
+<li> La Voluptueuse </li>
+<li> Fureurs Bachiques</li>
+<li> Les Moissonneurs </li>
+<li> Les Baricades Mistérieuses </li>
+<li> Le Moucheron </li>
+<li> Le Fileuse </li>
+<li> Le Couperin</li>
+</ul>""" ;
+    dcterms:subject faam:Gx3B7DJH ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:Q8MBQBw7 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6754132/N> .
+

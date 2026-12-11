@@ -1,0 +1,68 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2BArFkGf-8n4NbrhTHDLD a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:2BArFkGf ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:2BArFkGf-enpcFd3nNGWU a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6fNCgBTJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:2BArFkGf .
+
+faam:2BArFkGf-nPhDfUeprf9s a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:fSBXq2xs ;
+    rdf:predicate <> ;
+    rdf:subject faam:2BArFkGf ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:2BArFkGf a rdfs:Resource ;
+    rdfs:label "Prélude et meneuet : Extraits du Capitaine Fracasse Transcrits pour Flûte, Hautbois, Clarinette, Cor et Basson" ;
+    <> faam:6fNCgBTJ,
+        faam:DDH7fEFM,
+        faam:fSBXq2xs ;
+    bf:PublisherNumber "16003990",
+        "313990794547",
+        "KCG-000735722" ;
+    bf:ShelfMark "DS-1389" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:j7QvGcV9 ;
+    ns1:editiorial_annotation faam:3TH8dCwg,
+        faam:7WfWytMV,
+        faam:93GDD9ND,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:JwqBvu9Z ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:Qw4zjHnS,
+        faam:T9uNf9Ax,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:HcmSE474,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000735722> .
+

@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NHGexEDd-H2p8dXkoJZTV a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:V6W5MAQr ;
+    rdf:predicate <> ;
+    rdf:subject faam:NHGexEDd .
+
+faam:NHGexEDd-KoBV9cP8qWxo a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1905-09-02" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:NHGexEDd ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:NHGexEDd-STDpp7rLQPzR a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:NHGexEDd ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:NHGexEDd a rdfs:Resource ;
+    rdfs:label "Les Héretiques" ;
+    <> faam:9JZUardt,
+        faam:V6W5MAQr ;
+    bf:Note "L'Illustration, N. 3262" ;
+    bf:PublisherNumber "16005555",
+        "39621210317501",
+        "ORP-20143988p52" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

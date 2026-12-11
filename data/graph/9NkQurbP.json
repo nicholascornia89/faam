@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9NkQurbP",
+      "label": "Romania",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Pn73fQ3N",
+      "label": "Bucharest",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DpNySsgB",
+      "label": "Sânnicolau Mare",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kgc3ZdF7",
+      "label": "Nikolaus Lenau Theoretical High School",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/4cQKphDr",
+      "label": "Timișoara",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Pn73fQ3N",
+      "target": "https://nicholascornia89.github.io/faam/entity/9NkQurbP",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DpNySsgB",
+      "target": "https://nicholascornia89.github.io/faam/entity/9NkQurbP",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kgc3ZdF7",
+      "target": "https://nicholascornia89.github.io/faam/entity/9NkQurbP",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/4cQKphDr",
+      "target": "https://nicholascornia89.github.io/faam/entity/9NkQurbP",
+      "property": "country"
+    }
+  ]
+}

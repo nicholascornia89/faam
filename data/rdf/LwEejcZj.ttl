@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LwEejcZj-BYZhw28neBy6 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:hDZWUwZz ;
+    rdf:predicate <> ;
+    rdf:subject faam:LwEejcZj .
+
+faam:LwEejcZj-GQ6kELfkczkR a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:mwTt9mNa ;
+    rdf:predicate <> ;
+    rdf:subject faam:LwEejcZj ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LwEejcZj-axWSRBR5KnwH a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:GFV4FAhY ;
+    rdf:predicate <> ;
+    rdf:subject faam:LwEejcZj ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:LwEejcZj-inb662A9RQfi a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:8vWb9eDu ;
+    rdf:predicate <> ;
+    rdf:subject faam:LwEejcZj .
+
+faam:LwEejcZj a rdfs:Resource ;
+    rdfs:label "LE MAÎTRE DE CHAPELLE ou LE SOUPER IMPRÉVU. No. 2. Grande scène : Ah! quel plaisir de pressentir sa gloire!" ;
+    <> faam:8vWb9eDu,
+        faam:GFV4FAhY,
+        faam:hDZWUwZz,
+        faam:mwTt9mNa ;
+    bf:PublisherNumber "15992644",
+        "37013474607578",
+        "KCG-000122135" ;
+    bf:ShelfMark "II 249" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:6Xu4rccf ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:HKyA3Qzz,
+        faam:mMrUGL4h,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:eSzqVmee,
+        faam:gb6MiJbD,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000122135> .
+

@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8fRMPni7 a rdfs:Resource ;
+    rdfs:label "Presbyterian Ladies' College" ;
+    bf:PublisherNumber "13012397022995",
+        "16004736" ;
+    dc:description "school for girls in Burwood, Victoria" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "PLC",
+        "Presbyterian Ladies' College Burwood" ;
+    wdt:P131 faam:i3TAbiBE ;
+    wdt:P17 faam:hApfbUfq .
+

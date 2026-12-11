@@ -1,0 +1,69 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Q2yxnA9u-9TdAbWDcMYto a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6UrJ5gwo ;
+    rdf:predicate <> ;
+    rdf:subject faam:Q2yxnA9u .
+
+faam:Q2yxnA9u-KpTRFkWonam9 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:MvfpvWJh ;
+    rdf:predicate <> ;
+    rdf:subject faam:Q2yxnA9u ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:Q2yxnA9u-mRCDWCrsjzLW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1897" ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:Q2yxnA9u ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Q2yxnA9u a rdfs:Resource ;
+    rdfs:label "Lied van Reinilde: voor soprano" ;
+    <> faam:6UrJ5gwo,
+        faam:MvfpvWJh,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "16002627",
+        "43041416112369",
+        "KCA-030902762449" ;
+    bf:ShelfMark "MM-ZL-BLOCK-herberg-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:mSGe59oN ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:AB4X4hGP,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LBfWd2va,
+        faam:LQE77nqs ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7XBG3iZJ,
+        faam:7qCCArxX,
+        faam:8N6k5W5i,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:QeqFpJLJ,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:8eHc2EdM,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6792416/N> .
+

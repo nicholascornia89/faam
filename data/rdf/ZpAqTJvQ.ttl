@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZpAqTJvQ a rdfs:Resource ;
+    rdfs:label "Tomás Luis de Victoria" ;
+    bf:PublisherNumber "15996216",
+        "62184773215735" ;
+    dc:description "Spanish composer (c. 1548 – 1611)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Tomas Luis de Victoria" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:2eFQYZR9 ;
+    wdt:P737 faam:H2w2eF7A,
+        faam:koZRWEgi,
+        faam:nHfR4BAi ;
+    schema:birthDate "1548" ;
+    schema:birthPlace faam:FigjqUbp ;
+    schema:deathDate "1611-08-27" ;
+    schema:deathPlace faam:kaDD9e3a ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:FLkzgv4J .
+

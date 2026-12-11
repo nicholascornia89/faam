@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RsSE2YQa-K49UqWAYavgD a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1840" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:RsSE2YQa ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:RsSE2YQa-LFuPmEiiAVgS a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2LiJbewP ;
+    rdf:predicate <> ;
+    rdf:subject faam:RsSE2YQa .
+
+faam:RsSE2YQa a rdfs:Resource ;
+    rdfs:label "Introduction et variations sur un thème Russe" ;
+    <> faam:2LiJbewP,
+        faam:LQND7DE7 ;
+    bf:PublisherNumber "16004322",
+        "46657735638776",
+        "BSB-991076960579707356" ;
+    bf:ShelfMark "4 Mus.pr. 11595" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:ifuQx2Fe ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:E4rhHet3,
+        faam:GepDoTXn,
+        faam:SRaiiKJr,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:LmDaVvmF,
+        faam:PJUnFxn4,
+        faam:WNi3kBiq ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11145186/manifest> ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11145186> .
+

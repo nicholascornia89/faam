@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LQND7DE7 a rdfs:Resource ;
+    rdfs:label "Breitkopf & Härtel" ;
+    bf:PublisherNumber "15996193",
+        "35954827636496" ;
+    dc:description "German music publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:7tdgMgre,
+        faam:GzrFBnVM,
+        faam:HmGw8E8i .
+

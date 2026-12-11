@@ -1,0 +1,68 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mDndmG7f-4eDrQAoBbjsd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:mDndmG7f ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:mDndmG7f-YGofAzdJVr3g a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:mDndmG7f .
+
+faam:mDndmG7f-irqq5wJUUuWC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:TZfafBBe ;
+    rdf:predicate <> ;
+    rdf:subject faam:mDndmG7f .
+
+faam:mDndmG7f a rdfs:Resource ;
+    rdfs:label "Sonate F dur : für Pianoforte und Horn, op.17" ;
+    <> faam:DDH7fEFM,
+        faam:LQND7DE7,
+        faam:TZfafBBe ;
+    bf:PublisherNumber "15992741",
+        "84464705046688",
+        "KCA-030904770226" ;
+    bf:ShelfMark "MM-BH-BEETH-sonat17-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:J6QmeNZJ ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:BUfQmokL,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:NRsZG792,
+        faam:QGRAMUu8,
+        faam:SRaiiKJr,
+        faam:TUdHPWU8,
+        faam:aAsRZoVk,
+        faam:atGzytDR,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:ieqEGEHo,
+        faam:kxAqh9HR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:RtkoMT89,
+        faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6760910/N> .
+

@@ -1,0 +1,85 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SVrADgnM-BEifMmV8AQqu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kGtx9MnB ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVrADgnM .
+
+faam:SVrADgnM-DQCH3T9kvB85 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ThkYFbhy ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVrADgnM .
+
+faam:SVrADgnM-KWxERYDWy2KW a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVrADgnM .
+
+faam:SVrADgnM-dHdc3DTqYQMo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVrADgnM .
+
+faam:SVrADgnM-iYfpPwRMQwYM a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1887" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVrADgnM ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:SVrADgnM-kuiyA9ZkPDRC a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X3yMqYb6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:SVrADgnM ;
+    wdt:P131 faam:QRuTEdwa .
+
+faam:SVrADgnM a rdfs:Resource ;
+    rdfs:label "Supplément à la Musica sacra, 1887-88 N.1" ;
+    <> faam:73rx6srk,
+        faam:CGy68nTi,
+        faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:ThkYFbhy,
+        faam:X3yMqYb6,
+        faam:kGtx9MnB ;
+    bf:Note "Supplément à la Musica Sacra 1887-1888 No. 1." ;
+    bf:PublisherNumber "16005691",
+        "47872511742211",
+        "DPF-202502040" ;
+    bf:ShelfMark "ms-1887-01" ;
+    bf:heldBy faam:HkU9txzL ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:SRaiiKJr,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:mMrUGL4h ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:ZQLNVHnN ;
+    dcterms:subject faam:7UGJWsQF,
+        faam:BdJHjaCE,
+        faam:Gx3B7DJH,
+        faam:WgWRP5cq,
+        faam:WiBZjkbR,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

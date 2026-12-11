@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FNpcYETu",
+      "label": "Royal Irish Academy of Music",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "label": "Ireland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Wp8uNnxw",
+      "label": "Dublin",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LoNNNoeu",
+      "label": "Michele Esposito",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FNpcYETu",
+      "target": "https://nicholascornia89.github.io/faam/entity/Wp8uNnxw",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FNpcYETu",
+      "target": "https://nicholascornia89.github.io/faam/entity/9zXKNESX",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LoNNNoeu",
+      "target": "https://nicholascornia89.github.io/faam/entity/FNpcYETu",
+      "property": "employer"
+    }
+  ]
+}

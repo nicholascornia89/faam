@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3rzdvLHA a rdfs:Resource ;
+    rdfs:label "Claude Goudimel" ;
+    bf:PublisherNumber "3635200865753" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1505" ;
+    schema:birthPlace faam:6Sf2qfGX ;
+    schema:deathDate "1572-08-24",
+        "1572-08-28" ;
+    schema:deathPlace faam:bbhvKkZo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:jQjsdegi ;
+    schema:nationality faam:BJqUa5Kf .
+

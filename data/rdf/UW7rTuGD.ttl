@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UW7rTuGD a rdfs:Resource ;
+    rdfs:label "Carlo Cotumacci" ;
+    bf:PublisherNumber "51791155290656" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1709-01-01" ;
+    schema:birthPlace faam:hJNXHSiJ ;
+    schema:deathDate "1785-07-29" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 .
+

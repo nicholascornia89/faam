@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4ui9s7MM a rdfs:Resource ;
+    rdfs:label "Otto Nicolai" ;
+    bf:PublisherNumber "15996268",
+        "5683064462176" ;
+    dc:description "street in Augsburg, Bayern, Germany" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Otto-Nicolai-Straße" ;
+    wdt:P31 faam:hMpQR39F .
+

@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ko8hPPyn-ME4hnE8wNE2A a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:ZH9Tn89c ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ko8hPPyn ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Ko8hPPyn-dtmGAQDHRAJC a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:KkjWWRKk ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ko8hPPyn .
+
+faam:Ko8hPPyn-gLJG9FYvoy6g a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jzuVKd9W ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ko8hPPyn .
+
+faam:Ko8hPPyn a rdfs:Resource ;
+    rdfs:label "Il cavaliere e l'eremita : (No. 5 d'Ivanhoe, paroles françaises de Belanger) : duetto per baritono e basso = (Le chevalier et l'heremit)" ;
+    <> faam:KkjWWRKk,
+        faam:ZH9Tn89c,
+        faam:jzuVKd9W ;
+    bf:PublisherNumber "16005746",
+        "34780623307328",
+        "BSB-991144119456307356" ;
+    bf:ShelfMark "Mus.Schott.Ha 13798-2" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:a6Jz8RDd ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:iyfjpyT2,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:AB4X4hGP,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:jvLF4xd6,
+        faam:nhyHiCdi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00155779/manifest> ;
+    wdt:P870 faam:K94zCrpZ,
+        faam:LqkpKZa7,
+        faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb00155779> .
+

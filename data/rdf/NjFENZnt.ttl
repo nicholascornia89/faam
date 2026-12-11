@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NjFENZnt a rdfs:Resource ;
+    rdfs:label "Jules Duprato" ;
+    bf:PublisherNumber "40512056676959" ;
+    dc:description "French composer (1827–1892)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jules Laurent Anacharsis Duprato" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:AWxaRSam ;
+    schema:birthDate "1827-08-20" ;
+    schema:birthPlace faam:WQgAxW85 ;
+    schema:deathDate "1892-05-20" ;
+    schema:deathPlace faam:b7wEcknU ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:hnyh7RvW ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:B7PgUtbR-CkcVJkZLrejb a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1917" ;
+    rdf:object faam:Vp4ucERe ;
+    rdf:predicate <> ;
+    rdf:subject faam:B7PgUtbR ;
+    wdt:P131 faam:96rVh94r .
+
+faam:B7PgUtbR a rdfs:Resource ;
+    rdfs:label "29 sonatas" ;
+    <> faam:7xXPQtWA,
+        faam:PXYCpRXf,
+        faam:Vp4ucERe ;
+    bf:PublisherNumber "16005607",
+        "17778601315589",
+        "KCA-030903597976" ;
+    bf:ShelfMark "UM-TP-SCARL-sona29-1/2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:3E7PqLiY,
+        faam:6VQqp9E6,
+        faam:BWv8f3xb,
+        faam:BhtLighL,
+        faam:C3yy7VKT,
+        faam:EABhjNSH,
+        faam:FELxTbej,
+        faam:JHg9MPVu,
+        faam:KmgJHDdU,
+        faam:QrZt6tiH,
+        faam:TYQqGgsx,
+        faam:YLuLv5SF,
+        faam:cPkc4qtx,
+        faam:fr2hnQEu ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:9tkKrhbM,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:TLaaNgbw,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14416189/N> .
+

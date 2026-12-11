@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GzWH52Di a rdfs:Resource ;
+    rdfs:label "Mario van Overeem" ;
+    bf:PublisherNumber "16005641",
+        "29306172224503" ;
+    dc:description "Dutch composer and music educator" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1872-05-26" ;
+    schema:birthPlace faam:iA5dSjTz ;
+    schema:deathDate "1946" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:UjV2U7Sh .
+

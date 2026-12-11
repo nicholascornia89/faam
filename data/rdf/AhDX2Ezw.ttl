@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AhDX2Ezw-DbSr2T6xsS2D a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1907-04-20" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:AhDX2Ezw ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:AhDX2Ezw-J3T5Qz76Zwyw a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:2KAxZjyd ;
+    rdf:predicate <> ;
+    rdf:subject faam:AhDX2Ezw .
+
+faam:AhDX2Ezw-UdH3tMAHNptc a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:AhDX2Ezw ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:AhDX2Ezw a rdfs:Resource ;
+    rdfs:label "Circé. Récit de Polites" ;
+    <> faam:2KAxZjyd,
+        faam:9JZUardt ;
+    bf:Note "L'Illustration, N. 3347" ;
+    bf:PublisherNumber "16005579",
+        "16983666167144",
+        "ORP-20143988p76" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

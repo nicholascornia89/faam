@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:EsLGr2Yy-3PmVVpo8Upga a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:R4SyinuD ;
+    rdf:predicate <> ;
+    rdf:subject faam:EsLGr2Yy .
+
+faam:EsLGr2Yy-auzn3f5fXiP6 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:EsLGr2Yy .
+
+faam:EsLGr2Yy a rdfs:Resource ;
+    rdfs:label "Berceuse" ;
+    <> faam:DDH7fEFM,
+        faam:R4SyinuD ;
+    bf:PublisherNumber "15992523",
+        "25150282965586",
+        "KCA-030904192652" ;
+    bf:ShelfMark "UM-SC-RENAR-berce-2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:EraFFsn9 ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:eNyFmkHC,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:GqVyixZo,
+        faam:L3Geqij6 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14794102/N> .
+

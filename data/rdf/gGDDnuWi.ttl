@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gGDDnuWi a rdfs:Resource ;
+    rdfs:label "Alfred Moffat" ;
+    bf:PublisherNumber "16002404",
+        "74772998047285" ;
+    dc:description "Scottish musician and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Alfred Edward Moffat" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:GS7s34A5 ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1863-12-04" ;
+    schema:birthPlace faam:neyfxrfu ;
+    schema:deathDate "1950-06-06" ;
+    schema:deathPlace faam:aSj2yDYD ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu .
+

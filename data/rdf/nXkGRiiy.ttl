@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:nXkGRiiy-3DHNf3ftx5t4 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:ivLCrpn3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:nXkGRiiy .
+
+faam:nXkGRiiy-LqVtwc9FDmeg a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1876" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:nXkGRiiy ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:nXkGRiiy-My7ngQPBHPEg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:nXkGRiiy .
+
+faam:nXkGRiiy-Q9irChUFSWzy a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:muPeVVwX ;
+    rdf:predicate <> ;
+    rdf:subject faam:nXkGRiiy .
+
+faam:nXkGRiiy a rdfs:Resource ;
+    rdfs:label "Pierluigi da Palestrina's Werke. 6: Fünf-, sechs- und achtstimmige Motetten aus dem Nachlaß" ;
+    <> faam:LQND7DE7,
+        faam:ivLCrpn3,
+        faam:muPeVVwX,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992770",
+        "87035509912855",
+        "BSB-991082708099707356" ;
+    bf:ShelfMark "S nv/Ol 2-4/6" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:editiorial_annotation faam:JXYgRRuc ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11346495/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11346495> .
+

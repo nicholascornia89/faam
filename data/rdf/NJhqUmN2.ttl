@@ -1,0 +1,45 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NJhqUmN2 a rdfs:Resource ;
+    rdfs:label "Giosuè Carducci" ;
+    bf:PublisherNumber "39670660097979" ;
+    dc:description "Italian poet and teacher (1835-1907)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giosue Alessandro Giuseppe Carducci",
+        "Giosue Carducci",
+        "Giosuè Alessandro Giuseppe Carducci" ;
+    wdt:P108 faam:AfjP44UA,
+        faam:NzskaK6T,
+        faam:gxzXao2B ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:2vqA3xHH,
+        faam:Q8R6Cvdd ;
+    wdt:P737 faam:B5XWBHNt,
+        faam:UTTBNpBT ;
+    schema:birthDate "1835-01-01",
+        "1835-07-27",
+        "1835-07-28" ;
+    schema:birthPlace faam:MdBVEitN,
+        faam:hA8qLaBL ;
+    schema:deathDate "1907",
+        "1907-02-08",
+        "1907-02-16" ;
+    schema:deathPlace faam:MxnLw4ay,
+        faam:hA8qLaBL ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:3Kncf32R,
+        faam:7gohDEi3,
+        faam:XWcaJQty,
+        faam:YrCfZ8vh,
+        faam:ZRPRu8Sj,
+        faam:fKBqCJio,
+        faam:mgCuy3HQ ;
+    schema:nationality faam:Fkfrx6rD .
+

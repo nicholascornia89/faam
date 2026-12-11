@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3HZTjert a rdfs:Resource ;
+    rdfs:label "Horn Concerto No.2 K 417" ;
+    bf:PublisherNumber "16005021",
+        "2488268268383" ;
+    dc:creator faam:LLpPqfa8 ;
+    dc:description "concerto for French horn and orchestra by W. A. Mozart" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Horn Concerto No. 2",
+        "Horn Concerto No. 2 in E-flat Major, K. 417",
+        "Horn Concerto No. 2 in E-flat major" ;
+    wdt:P5202 faam:GBEySAxU ;
+    wdt:P7937 faam:Mr4ByBuL,
+        faam:X8NxipyB .
+

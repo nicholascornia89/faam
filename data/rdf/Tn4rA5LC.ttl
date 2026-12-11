@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Tn4rA5LC a rdfs:Resource ;
+    rdfs:label "bar" ;
+    bf:PublisherNumber "15992122",
+        "50383192573270" ;
+    ns1:musical_parameter faam:R9hADWGS ;
+    dc:description "time unit in rhythmic musical notation" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "bar line",
+        "double bar",
+        "measure" ;
+    wdt:P1535 faam:6UPEJgTQ ;
+    wdt:P279 faam:M2g4cXkE ;
+    wdt:P31 faam:XQ7Dcasr,
+        faam:fxtj72S3 .
+

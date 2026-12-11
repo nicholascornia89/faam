@@ -1,0 +1,52 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8cgKp2bQ-cJK8Bxfqa8QY a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:aDqMJZoH ;
+    rdf:predicate <> ;
+    rdf:subject faam:8cgKp2bQ ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:8cgKp2bQ-csRQjUVNF3PB a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FTmkdBnA ;
+    rdf:predicate <> ;
+    rdf:subject faam:8cgKp2bQ .
+
+faam:8cgKp2bQ-j7rHxGDb53XG a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:8cgKp2bQ .
+
+faam:8cgKp2bQ a rdfs:Resource ;
+    rdfs:label "Quatre études, op. 2" ;
+    <> faam:2yHpmJQV,
+        faam:FTmkdBnA,
+        faam:aDqMJZoH ;
+    bf:PublisherNumber "12918516436588",
+        "15992701",
+        "KCA-030904303523" ;
+    bf:ShelfMark "UM-TP-STRAV-studi7-1/2/3/4" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:Wdoc9Ngd ;
+    ns1:editiorial_annotation faam:8Au3ocED,
+        faam:EqtAuzbH,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:TLaaNgbw,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Fs2ZbaMQ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6709314/N> .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7pnGH4i6 a rdfs:Resource ;
+    rdfs:label "University of Tübingen" ;
+    bf:PublisherNumber "11378749060618",
+        "16004780" ;
+    dc:description "public research university in Tübingen, Germany" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Eberhard Karl University of Tübingen",
+        "Eberhard Karls University",
+        "Eberhard Karls University of Tübingen",
+        "Eberhard Karls University, Tübingen",
+        "Eberhard-Karls-Universität Tübingen",
+        "Tübingen University",
+        "UT",
+        "University of Tubingen",
+        "University of Tuebingen",
+        "uni-tuebingen.de" ;
+    wdt:P131 faam:98FugADU ;
+    wdt:P17 faam:CTNhzr7a .
+

@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BKmKvWTD a rdfs:Resource ;
+    rdfs:label "Friedrich Schiller University Jena" ;
+    bf:PublisherNumber "18203178974882" ;
+    dc:description "university located in Jena, Thuringia, Germany" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "Alma Mater Jenensis",
+        "Friedrich-Schiller-Universität Jena",
+        "Jena University",
+        "University of Jena" ;
+    wdt:P17 faam:CTNhzr7a .
+

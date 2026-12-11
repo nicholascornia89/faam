@@ -1,0 +1,48 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AxMBR9qk-BNAeh5gMA4QV a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:AsPJ6dfX ;
+    rdf:predicate <> ;
+    rdf:subject faam:AxMBR9qk .
+
+faam:AxMBR9qk-mfnBk8ZzHLU4 a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1841" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:AxMBR9qk ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:AxMBR9qk a rdfs:Resource ;
+    rdfs:label "Deuxième Solo : Pour Le Cor avec Accompagnement de deux Violons, Alto, et Basse, flûte, Clarinettes, Cors et Bassons : Opéra 7." ;
+    <> faam:AsPJ6dfX,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992625",
+        "17502719534985",
+        "KCG-000345308" ;
+    bf:ShelfMark "II 1361" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:4fo2oaDC ;
+    ns1:handwritten_annotation faam:JwqBvu9Z,
+        faam:m9rNaSAR,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:LmDaVvmF,
+        faam:QHAoKPG8,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000345308> .
+

@@ -1,0 +1,68 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RFC5qVoj-CTJSVDmSNT7Z a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:WPQvKy8d ;
+    rdf:predicate <> ;
+    rdf:subject faam:RFC5qVoj ;
+    wdt:P131 faam:96rVh94r .
+
+faam:RFC5qVoj-JU8pWDyKqhyS a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1840" ;
+    rdf:object faam:29damiGF ;
+    rdf:predicate <> ;
+    rdf:subject faam:RFC5qVoj ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:RFC5qVoj-KnEDXBiaK2sF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:h7iqGs87 ;
+    rdf:predicate <> ;
+    rdf:subject faam:RFC5qVoj .
+
+faam:RFC5qVoj-NKbg3HRuKnmQ a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:RFC5qVoj .
+
+faam:RFC5qVoj a rdfs:Resource ;
+    rdfs:label "Der LXXXXVste Psalm für Chor und Orchester op. 46" ;
+    <> faam:29damiGF,
+        faam:DDH7fEFM,
+        faam:WPQvKy8d,
+        faam:h7iqGs87 ;
+    bf:PublisherNumber "16002561",
+        "45414553540649",
+        "ORP-20140284e" ;
+    bf:ShelfMark "KTS1 C2.60 Map.021e" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:Zcbf7A8n ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:E4rhHet3,
+        faam:GpNEm7nw,
+        faam:LQE77nqs ;
+    ns1:handwritten_annotation faam:H9peVKU2,
+        faam:PprjdkHE,
+        faam:UMravioT,
+        faam:aAsRZoVk,
+        faam:gaLrAUbu,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:LmDaVvmF,
+        faam:Rn2iLGJr ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://koha.orpheusinstituut.be/cgi-bin/koha/catalogue/detail.pl?biblionumber=4925> .
+

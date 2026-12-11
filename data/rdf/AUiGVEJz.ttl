@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AUiGVEJz-CreDUPehFDZb a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:AUiGVEJz .
+
+faam:AUiGVEJz-GHTcgiLbK76r a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:Rz4AdCV3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:AUiGVEJz .
+
+faam:AUiGVEJz-JPnzZh5PFN4H a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nPY6863Z ;
+    rdf:predicate <> ;
+    rdf:subject faam:AUiGVEJz .
+
+faam:AUiGVEJz a rdfs:Resource ;
+    rdfs:label "O Maria die daar staat : lied voor sopraan of tenor" ;
+    <> faam:DDH7fEFM,
+        faam:Rz4AdCV3,
+        faam:nPY6863Z ;
+    bf:PublisherNumber "15992281",
+        "16555108080479",
+        "KCA-030902700712" ;
+    bf:ShelfMark "MM-LEPP-PEETE-omaria-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:KC4gnA6k ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:3TH8dCwg,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:QeqFpJLJ,
+        faam:TLaaNgbw,
+        faam:UJ57Ew5y,
+        faam:aAsRZoVk,
+        faam:eSzqVmee ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12858959/N> .
+

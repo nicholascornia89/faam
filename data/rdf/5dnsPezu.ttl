@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5dnsPezu a rdfs:Resource ;
+    rdfs:label "Orlando Gibbons" ;
+    bf:PublisherNumber "16004084",
+        "7092063837111" ;
+    dc:description "English composer, virginalist and organist (1583-1625)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7Lpv6eh3,
+        faam:D7tPHizN ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1583-12-25" ;
+    schema:birthPlace faam:G55Yyhx6 ;
+    schema:deathDate "1625-06-05" ;
+    schema:deathPlace faam:nFRxeXYZ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:KmPGztnu,
+        faam:cR66R5HF .
+

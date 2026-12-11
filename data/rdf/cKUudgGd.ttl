@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cKUudgGd-46rcutV3bJcW a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1927" ;
+    rdf:object faam:8jDWaZXx ;
+    rdf:predicate <> ;
+    rdf:subject faam:cKUudgGd ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:cKUudgGd-Y6i5En95eSEF a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:cKUudgGd .
+
+faam:cKUudgGd-f89XYCgP9SBt a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:fn2MuUnv ;
+    rdf:predicate <> ;
+    rdf:subject faam:cKUudgGd .
+
+faam:cKUudgGd a rdfs:Resource ;
+    rdfs:label "Rhapsody in blue" ;
+    <> faam:8jDWaZXx,
+        faam:DDH7fEFM,
+        faam:fn2MuUnv ;
+    bf:PublisherNumber "15992534",
+        "67065743327378",
+        "KCA-0309044064458" ;
+    bf:ShelfMark "UM-TP-GERSH-rhapsod-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:QaFJztyY ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:iyfjpyT2,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:DawBtzdU,
+        faam:NRsZG792,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:4tQBaATq,
+        faam:DsBHiL3K,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6757116/N> .
+

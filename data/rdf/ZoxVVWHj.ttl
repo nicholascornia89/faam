@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ZoxVVWHj a rdfs:Resource ;
+    rdfs:label "Paul Delmet" ;
+    bf:PublisherNumber "16005319",
+        "62177943890372" ;
+    dc:description "French composer (1862-1904)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1862-06-17" ;
+    schema:birthPlace faam:D4xdfGtX ;
+    schema:deathDate "1904-10-24" ;
+    schema:deathPlace faam:SFiJwAPH ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:oJ9qmRVq ;
+    schema:nationality faam:BJqUa5Kf .
+

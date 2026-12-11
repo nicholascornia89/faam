@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Bir7HzXZ",
+      "label": "musical instrument part",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/heTepEsp",
+      "label": "Traité de la pédale, ou : Méthode de son emploi au piano : avec exemples tirés des concerts historiques donnés par Antoine Rubinstein",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AXPMg3hj",
+      "label": "pedal keyboard",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BCLeS5SR",
+      "label": "con sordina",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "label": "musical instrument part",
+      "class": "Annotation",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/heTepEsp",
+      "target": "https://nicholascornia89.github.io/faam/entity/Bir7HzXZ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AXPMg3hj",
+      "target": "https://nicholascornia89.github.io/faam/entity/Bir7HzXZ",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BCLeS5SR",
+      "target": "https://nicholascornia89.github.io/faam/entity/Bir7HzXZ",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "target": "https://nicholascornia89.github.io/faam/entity/Bir7HzXZ",
+      "property": "instance_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/heTepEsp",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "property": "editorial_annotation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AXPMg3hj",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BCLeS5SR",
+      "target": "https://nicholascornia89.github.io/faam/entity/dcpEysXL",
+      "property": "subclass_of"
+    }
+  ]
+}

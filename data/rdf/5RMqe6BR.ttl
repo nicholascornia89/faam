@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:5RMqe6BR a rdfs:Resource ;
+    rdfs:label "Hubert Parry" ;
+    bf:PublisherNumber "6665445727916" ;
+    dc:description "British composer, teacher and historian (1848–1918)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "C. Hubert H. Parry",
+        "Charles Hubert Parry",
+        "Sir Charles Hubert Hastings Parry",
+        "Sir Charles Hubert Hastings Parry, 1st Bt." ;
+    wdt:P108 faam:M5vog5yS ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:gender faam:ku2dT5kg .
+

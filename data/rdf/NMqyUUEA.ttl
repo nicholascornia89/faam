@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NMqyUUEA a rdfs:Resource ;
+    rdfs:label "Otto Goldschmidt" ;
+    bf:PublisherNumber "16002468",
+        "39778447368509" ;
+    dc:description "German composer, conductor and pianist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Otto Moritz David Goldschmidt" ;
+    wdt:P108 faam:EVBcTsBB ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:PBdH8TpS ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1829-08-21" ;
+    schema:birthPlace faam:TrVTMFdZ ;
+    schema:deathDate "1907-02-24" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:TrVTMFdZ .
+

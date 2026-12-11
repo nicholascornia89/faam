@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:X3NQ7YkX a rdfs:Resource ;
+    rdfs:label "Die Geschöpfe des Prometheus, Op.43" ;
+    bf:PublisherNumber "16004228",
+        "56738590848866" ;
+    dc:creator faam:TZfafBBe ;
+    dc:description "musical composition by Beethoven" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "The Creatures of Prometheus" ;
+    wdt:P7937 faam:6wpp746x,
+        faam:Th5WvPTu .
+

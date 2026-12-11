@@ -1,0 +1,97 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/KLwzvJCC",
+      "label": "Songs and Dances of Death",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/aGSrytRN",
+      "label": "Le chef d'armée = Il condotierro",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "label": "song cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "label": "Modest Petrovich Mussorgsky",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LerwzdwB",
+      "label": "Le chef d'armée = Il condotierro",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DyTsrwPC",
+      "label": "Nikolai Rimsky-Korsakov",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KLwzvJCC",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KLwzvJCC",
+      "target": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/KLwzvJCC",
+      "target": "https://nicholascornia89.github.io/faam/entity/DyTsrwPC",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aGSrytRN",
+      "target": "https://nicholascornia89.github.io/faam/entity/KLwzvJCC",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LerwzdwB",
+      "target": "https://nicholascornia89.github.io/faam/entity/KLwzvJCC",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aGSrytRN",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aGSrytRN",
+      "target": "https://nicholascornia89.github.io/faam/entity/DyTsrwPC",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/aGSrytRN",
+      "target": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LerwzdwB",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LerwzdwB",
+      "target": "https://nicholascornia89.github.io/faam/entity/eqc4UJfy",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LerwzdwB",
+      "target": "https://nicholascornia89.github.io/faam/entity/DyTsrwPC",
+      "property": "contributor"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MdNmE4R2",
+      "label": "Fantaisie caractéristique, Op.16",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UVrhQznW",
+      "label": "Joachim Andersen",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nuxEdyt8",
+      "label": "Fantaisie caractéristique : pour flûte : op. 16",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "label": "fantasia",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2uZm833M",
+      "label": "flute music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MdNmE4R2",
+      "target": "https://nicholascornia89.github.io/faam/entity/2uZm833M",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MdNmE4R2",
+      "target": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MdNmE4R2",
+      "target": "https://nicholascornia89.github.io/faam/entity/UVrhQznW",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nuxEdyt8",
+      "target": "https://nicholascornia89.github.io/faam/entity/MdNmE4R2",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nuxEdyt8",
+      "target": "https://nicholascornia89.github.io/faam/entity/DQwB3wUJ",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nuxEdyt8",
+      "target": "https://nicholascornia89.github.io/faam/entity/UVrhQznW",
+      "property": "contributor"
+    }
+  ]
+}

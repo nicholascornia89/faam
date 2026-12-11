@@ -1,0 +1,53 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UqeeR5k9-Gqk5aR69iZpw a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1848" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:UqeeR5k9 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:UqeeR5k9-WCP9yMKZcJzu a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5MMa69Kf ;
+    rdf:predicate <> ;
+    rdf:subject faam:UqeeR5k9 .
+
+faam:UqeeR5k9 a rdfs:Resource ;
+    rdfs:label "Septet in C \"Militaire\" Oeuvre 114 : voor piano, Flute, Clarinet, trompet, Violin, cello en DoubleBass" ;
+    <> faam:5MMa69Kf,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992605",
+        "52461313045396",
+        "KCG-000350286" ;
+    bf:ShelfMark "II-5 (BIS)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:3xLNkWfw ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:UM7y2NCo ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:MVLRXXFR,
+        faam:PyGNLcfw,
+        faam:WVAicT8o,
+        faam:i6ZUL4z4 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000350286> .
+

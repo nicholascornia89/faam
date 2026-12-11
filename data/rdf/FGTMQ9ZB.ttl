@@ -1,0 +1,43 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FGTMQ9ZB-Uvccmzf2U38i a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:FGTMQ9ZB .
+
+faam:FGTMQ9ZB-UzZnQr7MRVrE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:bDTxxMMK ;
+    rdf:predicate <> ;
+    rdf:subject faam:FGTMQ9ZB .
+
+faam:FGTMQ9ZB a rdfs:Resource ;
+    rdfs:label "Le billet de Marguerite" ;
+    <> faam:DDH7fEFM,
+        faam:bDTxxMMK ;
+    bf:PublisherNumber "15992493",
+        "25909064637204",
+        "KCA-030901604147" ;
+    bf:ShelfMark "MM-ZP-GEVAE-billet-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:KcmpZp6N ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:AB4X4hGP ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:7012907/N> .
+

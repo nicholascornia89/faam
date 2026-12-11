@@ -1,0 +1,21 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2hkfvFN4 a rdfs:Resource ;
+    rdfs:label "Italienisches Konzert, BWV 971" ;
+    bf:PublisherNumber "1363232754557",
+        "16005755" ;
+    dc:creator faam:GecAsFfL ;
+    dc:description "composition for keyboard by J. S. Bach" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "BWV 971",
+        "Concerto in the Italian Style, BWV 971",
+        "Italian Concerto" ;
+    wdt:P5202 faam:4ad55yoD ;
+    wdt:P7937 faam:me6W6HAh .
+

@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hsjALgYF a rdfs:Resource ;
+    rdfs:label "Teatro San Angelo" ;
+    bf:PublisherNumber "15991075",
+        "77946285430732" ;
+    dc:description "opera house in Venice (Italy)" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:CgZzMq22 ;
+    wdt:P17 faam:fj46nffV .
+

@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jKKzbBBu a rdfs:Resource ;
+    rdfs:label "Workers' Youth Theatre" ;
+    bf:PublisherNumber "15991093",
+        "80744662866345" ;
+    dc:description "Soviet theatre type" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "TRAM" ;
+    wdt:P131 faam:ZpwbPoZj,
+        faam:diUttN86 ;
+    wdt:P17 faam:c4DdDGWx .
+

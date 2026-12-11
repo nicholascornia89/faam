@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2mb4qe86 a rdfs:Resource ;
+    rdfs:label "transposition" ;
+    bf:PublisherNumber "1494633002971",
+        "15992190" ;
+    ns1:musical_parameter faam:2kxvrpzm ;
+    dc:description "operation in music of moving multiple notes by the same interval" ;
+    dcterms:type "Annotation" ;
+    skos:altLabel "music transposition",
+        "musical transposition",
+        "pitch translation invariance",
+        "transposing music",
+        "transposition (music)",
+        "transposition of music" ;
+    wdt:P1535 faam:6UPEJgTQ,
+        faam:AcFWzeQH,
+        faam:oMERLdSN ;
+    wdt:P279 faam:2f7Dvee6 ;
+    wdt:P31 faam:Dy8pmS8i .
+

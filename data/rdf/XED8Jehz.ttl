@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XED8Jehz a rdfs:Resource ;
+    rdfs:label "Conservatoire National Supérieur de Musique et de Danse" ;
+    bf:PublisherNumber "15991028",
+        "57110269700549" ;
+    dc:description "French music conservatories" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "CNSMD",
+        "Conservatoires nationaux supérieurs de musique et de danse" ;
+    wdt:P17 faam:BJqUa5Kf .
+

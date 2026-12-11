@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SRXTUjuW a rdfs:Resource ;
+    rdfs:label "horn" ;
+    bf:PublisherNumber "15990811",
+        "47724076044199" ;
+    dc:description "valved brass instrument with coiled tubing and flared bell" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "French horn",
+        "corno" ;
+    wdt:P279 faam:3GZUL235,
+        faam:9YTvabMZ ;
+    wdt:P31 faam:BnwWc34X .
+

@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:mb2dSRKt-7otp3eV5wifz a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:mb2dSRKt ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:mb2dSRKt-C78HsyA7VnSn a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:mb2dSRKt .
+
+faam:mb2dSRKt-DviPnh5tVgVU a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:NETLpz9B ;
+    rdf:predicate <> ;
+    rdf:subject faam:mb2dSRKt .
+
+faam:mb2dSRKt a rdfs:Resource ;
+    rdfs:label "Pièces pour le Clavecin par Domenico Scarlatti" ;
+    <> faam:NETLpz9B,
+        faam:PXYCpRXf,
+        faam:VHEan89z ;
+    bf:PublisherNumber "16005604",
+        "85192748946929",
+        "KCA-030903514823" ;
+    bf:ShelfMark "TP79481" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:9iVmFoBa,
+        faam:QrZt6tiH,
+        faam:bxvFoyt2,
+        faam:c6PJKqJM,
+        faam:e7jMwfQy ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:EXzrp8XT,
+        faam:EqtAuzbH,
+        faam:LBfWd2va,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:RtkoMT89 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw .
+

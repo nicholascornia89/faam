@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SN5baita a rdfs:Resource ;
+    rdfs:label "Enrique Broca" ;
+    bf:PublisherNumber "47605628264834" ;
+    dc:description "Spanish author" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1843-01-01" ;
+    schema:deathDate "1900-01-01" ;
+    schema:hasOccupation faam:bUujp3hi ;
+    schema:nationality faam:FLkzgv4J .
+

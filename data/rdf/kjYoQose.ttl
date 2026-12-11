@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kjYoQose a rdfs:Resource ;
+    rdfs:label "Albrecht Agthe" ;
+    bf:PublisherNumber "83530379056350" ;
+    dc:description "German music teacher and composer (1790–1873)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Wilhelm Johann Albrecht Agthe" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:LihVFXxn ;
+    schema:birthDate "1790-04-13",
+        "1790-04-14",
+        "1790-07-13" ;
+    schema:birthPlace faam:TVRNYs7b ;
+    schema:deathDate "1873-10-08" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr ;
+    schema:nationality faam:CrgDNiwB .
+

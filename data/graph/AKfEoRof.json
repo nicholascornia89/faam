@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "label": "classical pianist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/96zMohM3",
+      "label": "Maria Yudina",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/F3VbzW4A",
+      "label": "Luigi Boccherini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Vup4ZmHU",
+      "label": "Vasily Safonov",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SdwWMFaU",
+      "label": "Louise Farrenc",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jEedCePC",
+      "label": "István Thomán",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8ALmZPzx",
+      "label": "Béla Bartók",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/96zMohM3",
+      "target": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/F3VbzW4A",
+      "target": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Vup4ZmHU",
+      "target": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SdwWMFaU",
+      "target": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jEedCePC",
+      "target": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8ALmZPzx",
+      "target": "https://nicholascornia89.github.io/faam/entity/AKfEoRof",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8ALmZPzx",
+      "target": "https://nicholascornia89.github.io/faam/entity/jEedCePC",
+      "property": "influenced_by"
+    }
+  ]
+}

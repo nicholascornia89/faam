@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jn82yUTV-oF6ubuvGaU4g a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1765" ;
+    rdf:object faam:2qSrGT5p ;
+    rdf:predicate <> ;
+    rdf:subject faam:jn82yUTV ;
+    wdt:P131 faam:96rVh94r .
+
+faam:jn82yUTV a rdfs:Resource ;
+    rdfs:label "Thorough-Bass Made Easy" ;
+    <> faam:2qSrGT5p ;
+    bf:PublisherNumber "15992799",
+        "81663461323752",
+        "ORP-20145655" ;
+    bf:ShelfMark "KTS1 C3.25 03J48" ;
+    bf:heldBy faam:U7DY6oXy ;
+    bf:instanceOf faam:PWqdX6Dh ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6hfQXjrV,
+        faam:LtW88Gtx,
+        faam:ePSpfWmF ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Mk25KX72,
+        faam:NkfcVjHM,
+        faam:awRfkzzU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt ;
+    schema:url <https://www.cageweb.be/catalog/orp01:000000648> .
+

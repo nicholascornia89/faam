@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3mKop7xs",
+      "label": "Alfons Devestele",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9QaFAsRL",
+      "label": "scholar (owner)",
+      "class": "Role",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UG6ftJjM",
+      "label": "Andante: voor bazuin",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/3mKop7xs",
+      "target": "https://nicholascornia89.github.io/faam/entity/9QaFAsRL",
+      "property": "role"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UG6ftJjM",
+      "target": "https://nicholascornia89.github.io/faam/entity/3mKop7xs",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/UG6ftJjM",
+      "target": "https://nicholascornia89.github.io/faam/entity/9QaFAsRL",
+      "property": "contributor"
+    }
+  ]
+}

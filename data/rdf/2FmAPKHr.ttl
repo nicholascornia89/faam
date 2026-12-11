@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2FmAPKHr-5GsYneFFCpV6 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:8FF7aNKs ;
+    rdf:predicate <> ;
+    rdf:subject faam:2FmAPKHr .
+
+faam:2FmAPKHr-6k4NDQrjk7zv a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:2FmAPKHr .
+
+faam:2FmAPKHr-k9HztDdvFZnF a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:2FmAPKHr .
+
+faam:2FmAPKHr a rdfs:Resource ;
+    rdfs:label "Kammersuite : für Streichorchester oder Streichquartett, op. 69" ;
+    <> faam:8FF7aNKs,
+        faam:DDH7fEFM ;
+    bf:PublisherNumber "15992332",
+        "471814965885",
+        "KCA-030902813853" ;
+    bf:ShelfMark "MM-OS-UNGER-kammers-19" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:DawBtzdU,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:QeqFpJLJ,
+        faam:SRaiiKJr,
+        faam:TLaaNgbw,
+        faam:aAsRZoVk,
+        faam:eSzqVmee,
+        faam:gaLrAUbu,
+        faam:hJoKsjEm,
+        faam:ieqEGEHo,
+        faam:jP8px5zn ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:UM7y2NCo,
+        faam:Y5VdxeTi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d,
+        faam:i6ZUL4z4 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:14010171/N> .
+

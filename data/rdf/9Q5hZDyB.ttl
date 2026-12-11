@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9Q5hZDyB-G8cXVGVAtieN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SgJFWhdM ;
+    rdf:predicate <> ;
+    rdf:subject faam:9Q5hZDyB .
+
+faam:9Q5hZDyB-bHbQwqNNoxuj a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:9Q5hZDyB ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:9Q5hZDyB a rdfs:Resource ;
+    rdfs:label "24 Trio's : voor 3 French Horns : Opus 82." ;
+    <> faam:KW3RZcDp,
+        faam:SgJFWhdM ;
+    bf:PublisherNumber "14441026831905",
+        "15992645",
+        "KCG-000363791" ;
+    bf:ShelfMark "II403" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:UmVZ55Gc ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:KxvTqqX5 ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:Mr4ByBuL ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:SRXTUjuW ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000363791> .
+

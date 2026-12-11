@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ZoPM2cvq",
+      "label": "collection volume",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "label": "18 Ausgewählte Klavierstücke in Form von Suiten",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/P4Dx2A8T",
+      "label": "Convoluut : werken voor piano.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/bighvtSj",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZoPM2cvq",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/P4Dx2A8T",
+      "target": "https://nicholascornia89.github.io/faam/entity/ZoPM2cvq",
+      "property": "subject"
+    }
+  ]
+}

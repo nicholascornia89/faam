@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Y7stG82h a rdfs:Resource ;
+    rdfs:label "Adolphe Adam" ;
+    bf:PublisherNumber "15995951",
+        "58848420355113" ;
+    dc:description "French composer (1803–1856)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adolphe C. Adam",
+        "Adolphe Charles Adam",
+        "Adolphe-Charles Adam" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:C2HMXPaX,
+        faam:DE4nnG5T ;
+    schema:birthDate "1803-07-24" ;
+    schema:birthPlace faam:2SqPgzUd ;
+    schema:deathDate "1856-05-03" ;
+    schema:deathPlace faam:XYjq49o8 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:6KMog4yD,
+        faam:ELKwPhtK,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:BJqUa5Kf .
+

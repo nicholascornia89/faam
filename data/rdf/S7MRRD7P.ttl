@@ -1,0 +1,77 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:S7MRRD7P-CGUK3csKwZRg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:S7MRRD7P .
+
+faam:S7MRRD7P-JaPq6y5D3ZMX a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1914-07" ;
+    rdf:object faam:2vdPrW4J ;
+    rdf:predicate <> ;
+    rdf:subject faam:S7MRRD7P ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:S7MRRD7P-KJANJed78zFH a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2yHpmJQV ;
+    rdf:predicate <> ;
+    rdf:subject faam:S7MRRD7P .
+
+faam:S7MRRD7P-KiWXebNyKTqn a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:S7MRRD7P ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:S7MRRD7P a rdfs:Resource ;
+    rdfs:label "Capriccio : sopra la lontananza del fratello dilettissimo = Capriccio : über die Abreise des vielgeliebten bruders" ;
+    <> faam:2vdPrW4J,
+        faam:2yHpmJQV,
+        faam:GecAsFfL,
+        faam:LQND7DE7 ;
+    bf:PublisherNumber "15992663",
+        "47100701305467",
+        "KCA-030904465058" ;
+    bf:ShelfMark "MM-TP-BACHJS-capr992-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:ZDkwCfjK ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:HHYqWvTC,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:ASkufuku,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:K4TocMAK,
+        faam:LQE77nqs,
+        faam:NxRMTXgV,
+        faam:TLaaNgbw,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:PPhziStg ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6787552/N> .
+

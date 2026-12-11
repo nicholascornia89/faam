@@ -1,0 +1,38 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7PzeiwdV a rdfs:Resource ;
+    rdfs:label "Pierre Gassendi" ;
+    bf:PublisherNumber "10528795211361" ;
+    dc:description "French philosopher, astronomer, mathematician, priest, and scientist (*1592 – †1655)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:6Vvj8JHc,
+        faam:C9KemtRC ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:6Vvj8JHc,
+        faam:6iHzMmE5 ;
+    wdt:P737 faam:jFoNaH3L ;
+    schema:birthDate "1592",
+        "1592-01-22" ;
+    schema:birthPlace faam:YR6599Sg ;
+    schema:deathDate "1655",
+        "1655-10-24" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:44m57Ax2,
+        faam:6pfzESag,
+        faam:7KWSTbms,
+        faam:8dXsYNvZ,
+        faam:EU8pReRh,
+        faam:YrCfZ8vh,
+        faam:ZMWtK7uE,
+        faam:eUa7qYMN,
+        faam:efo9JT9K,
+        faam:gPszdmNe ;
+    schema:nationality faam:SGUpZ6gd .
+

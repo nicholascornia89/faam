@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wdoc9Ngd a rdfs:Resource ;
+    rdfs:label "4 Etudes, K009" ;
+    bf:PublisherNumber "16004199",
+        "55964941873250" ;
+    dc:creator faam:FTmkdBnA ;
+    dc:description "collection of études composed by Igor Stravinsky" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Four Etudes, op. 7",
+        "Quatre études, Op. 7" ;
+    wdt:P7937 faam:Fs2ZbaMQ .
+

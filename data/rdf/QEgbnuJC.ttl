@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QEgbnuJC a rdfs:Resource ;
+    rdfs:label "Hans Bischoff" ;
+    bf:PublisherNumber "15996068",
+        "43442523178546" ;
+    dc:description "German entomologist (1889–1960)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Bischoff",
+        "H. Bischoff",
+        "H. C. O. Bischoff",
+        "Hans Carl Otto Bischoff" ;
+    wdt:P108 faam:8PSLj3qD ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1889-11-30" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1960-03-18" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:37VwazuT,
+        faam:9XmbbLQ7,
+        faam:USPJozKA,
+        faam:kHuJoonW .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CHYcv62R a rdfs:Resource ;
+    rdfs:label "Ernest Ansermet" ;
+    bf:PublisherNumber "15996113",
+        "20081840949464" ;
+    dc:description "Swiss conductor (1883–1969)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ernest Alexandre Ansermet" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:DB24rWGv ;
+    schema:birthDate "1883-11-11" ;
+    schema:birthPlace faam:V3oBfwCr ;
+    schema:deathDate "1969-02-20" ;
+    schema:deathPlace faam:eJe565fW ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:bX2aWAhB ;
+    schema:nationality faam:oHTSDFRc .
+

@@ -1,0 +1,105 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "label": "University of Toronto Libraries",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ALFv8zHy",
+      "label": "Twenty elementary and progressive vocalises : op. 15bis : with Italian words : for the medium of the voice, the same transposed for alto",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EomjUFQk",
+      "label": "Musurgia vocalis: an essay on the history and theory of music, and on the qualities, capabilities, and management of the human voice.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/EsvrW4mK",
+      "label": "The English madrigal school : a guide to its practical use",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WnMVpjjE",
+      "label": "Weihnachts-Kantate, für Sopran- und Alt-Solo, weiblichen Chor und Pianoforte. Op. 170",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "label": "Canada",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V8zdaiFC",
+      "label": "Caruso's method of voice production : the scientific culture of the voice",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "label": "Toronto",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eiDYWXvf",
+      "label": "Échos du temps passé.",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "target": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ALFv8zHy",
+      "target": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EomjUFQk",
+      "target": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/EsvrW4mK",
+      "target": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/WnMVpjjE",
+      "target": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/V8zdaiFC",
+      "target": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eiDYWXvf",
+      "target": "https://nicholascornia89.github.io/faam/entity/DwfPL64F",
+      "property": "holding_institution"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/7GuumXoz",
+      "target": "https://nicholascornia89.github.io/faam/entity/cLTo9Vvg",
+      "property": "country"
+    }
+  ]
+}

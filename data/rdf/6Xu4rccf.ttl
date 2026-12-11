@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6Xu4rccf a rdfs:Resource ;
+    rdfs:label "Le maître de chapelle" ;
+    bf:PublisherNumber "16000967",
+        "8844903351607" ;
+    dc:creator faam:hDZWUwZz ;
+    dc:description "opéra comique in two acts by Fernando Paer" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Le maitre de chapelle",
+        "Le souper imprevu",
+        "Le souper imprévu",
+        "The Music Master",
+        "The Unexpected Dinner" ;
+    wdt:P5202 faam:mwTt9mNa ;
+    wdt:P7937 faam:7AXGCpck,
+        faam:96Uobb4a .
+

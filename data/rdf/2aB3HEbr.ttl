@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2aB3HEbr a rdfs:Resource ;
+    rdfs:label "Hans Bronsart von Schellendorff" ;
+    bf:PublisherNumber "1102914915294" ;
+    dc:description "German composer (1830-1913)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Hans Bronsart Von Schellendorf",
+        "Hans Bronsart von Schellendorf" ;
+    wdt:P108 faam:HEvY8fvF,
+        faam:VmG6FMMo,
+        faam:bNiuGkz8 ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:YqhiCoLK ;
+    wdt:P737 faam:6iVvX3mY,
+        faam:BqciCWRq ;
+    schema:birthDate "1830-02-11" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1913-11-03" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:WN5PAeAx .
+

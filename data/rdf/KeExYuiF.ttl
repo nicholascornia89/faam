@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KeExYuiF a rdfs:Resource ;
+    rdfs:label "Josef Reicha" ;
+    bf:PublisherNumber "34475725537765" ;
+    dc:description "Czech composer and violoncellist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1752-02-12",
+        "1752-03-13" ;
+    schema:birthPlace faam:N4s6hsD5,
+        faam:iR3nZ9nb ;
+    schema:deathDate "1795-03-05" ;
+    schema:deathPlace faam:G8KijfkK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7,
+        faam:TDF2knmi .
+

@@ -1,0 +1,49 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GrG9ovrp-EuonmuHKyznh a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Ni5ELcfk ;
+    rdf:predicate <> ;
+    rdf:subject faam:GrG9ovrp ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:GrG9ovrp-GjmysLtCLoC9 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:jWznwcYU ;
+    rdf:predicate <> ;
+    rdf:subject faam:GrG9ovrp .
+
+faam:GrG9ovrp a rdfs:Resource ;
+    rdfs:label "Fantaisie Pour Piano et Cor : Sur l'Air Ecossair ; Intercalé dans la dame blanche ; Dédiée à Mademoiselle Cæli Lainé" ;
+    <> faam:Ni5ELcfk,
+        faam:jWznwcYU ;
+    bf:PublisherNumber "15992748",
+        "29023300458874",
+        "KCG-000749978" ;
+    bf:ShelfMark "V-B-00439(1)-HA" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:mFwNz8F3 ;
+    ns1:editiorial_annotation faam:E4rhHet3,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:amkJ6EBs,
+        faam:iyfjpyT2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:DQwB3wUJ,
+        faam:Qw4zjHnS,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000749978> .
+

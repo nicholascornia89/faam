@@ -1,0 +1,34 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HhxfMz5i-VwbFefLRufxQ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1861" ;
+    rdf:object faam:eqaR2nEP ;
+    rdf:predicate <> ;
+    rdf:subject faam:HhxfMz5i .
+
+faam:HhxfMz5i a rdfs:Resource ;
+    rdfs:label "10 études d'expression pour le piano op. 20" ;
+    <> faam:eqaR2nEP ;
+    bf:PublisherNumber "16005725",
+        "30693909484543",
+        "BNF-43130126n" ;
+    bf:ShelfMark "VM8 S-506" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:NkfcVjHM,
+        faam:RnvRZsHk,
+        faam:fCPKhUxw ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k15088330/manifest.json> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb43130126n> .
+

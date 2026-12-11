@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HGEn5JDv a rdfs:Resource ;
+    rdfs:label "Maximilian Stadler" ;
+    bf:PublisherNumber "29811298036351" ;
+    dc:description "Austrian composer, musicologist and pianist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Abbé Stadler",
+        "Maximilian Johann Karl Dominik Stadler" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1748-08-04" ;
+    schema:birthPlace faam:RoPQ4qvE ;
+    schema:deathDate "1833-11-08" ;
+    schema:deathPlace faam:UvT8FR5N ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:kKY7zLoa ;
+    schema:nationality faam:PYaeFADo .
+

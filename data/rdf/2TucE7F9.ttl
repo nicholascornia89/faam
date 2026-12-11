@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2TucE7F9 a rdfs:Resource ;
+    rdfs:label "Robert Schumann" ;
+    bf:PublisherNumber "15995987",
+        "888458619475" ;
+    dc:description "German composer, pianist and critic (1810–1856)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Robert Alexander Schumann",
+        "Robert Kurt Schumann" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8hu8F7Zd ;
+    wdt:P737 faam:Cb4x9VFa,
+        faam:HTapdwzK,
+        faam:M99CQ2qt ;
+    schema:birthDate "1810-06-08" ;
+    schema:birthPlace faam:dWdfCqBK ;
+    schema:deathDate "1856-07-29" ;
+    schema:deathPlace faam:G8KijfkK,
+        faam:KtQWKhig ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:YrCfZ8vh ;
+    schema:nationality faam:Bwqn3dni .
+

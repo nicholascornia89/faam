@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WVAicT8o a rdfs:Resource ;
+    rdfs:label "trumpet" ;
+    bf:PublisherNumber "15990795",
+        "55668376039797" ;
+    dc:description "musical instrument" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "B-flat trumpet",
+        "Bb trumpet",
+        "B♭ trumpet",
+        "natural trumpet",
+        "slide trumpet",
+        "valve trumpet" ;
+    wdt:P279 faam:WYosPPz6 ;
+    wdt:P31 faam:BnwWc34X .
+

@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WEKxnWvU-2gTCkovVa6PE a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:8RjeFw2P ;
+    rdf:predicate <> ;
+    rdf:subject faam:WEKxnWvU .
+
+faam:WEKxnWvU-hyW9ExhtjAsY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:WEKxnWvU .
+
+faam:WEKxnWvU a rdfs:Resource ;
+    rdfs:label "Ueber das Dirigiren katholischer Kirchenmusik nebst Bemerkungen über den Gesangsunterricht &c." ;
+    <> faam:8RjeFw2P,
+        faam:UJq8vYVd ;
+    bf:PublisherNumber "16005029",
+        "55159494207869",
+        "BSB-991081984929707356" ;
+    bf:ShelfMark "4 Mus.th. 375" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:TKrPz99q,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb10527144/manifest> ;
+    wdt:P870 faam:NFAxdnVA ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb10527144> .
+

@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4TfTjHb7 a rdfs:Resource ;
+    rdfs:label "Nocturnes, Op. 9" ;
+    bf:PublisherNumber "16002371",
+        "4789740317279" ;
+    dc:creator faam:8EpC6dQ6 ;
+    dc:description "set of compositions for piano by Frédéric Chopin" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "3 Nocturnes, Op. 9",
+        "Nocturnes pour piano",
+        "Nocturnes, piano, B. 54",
+        "Nocturnes, piano, op. 9",
+        "Three Nocturnes, Op. 9" ;
+    wdt:P5202 faam:iGWTaGKR ;
+    wdt:P7937 faam:KdGKqPWR,
+        faam:YsZjAKhZ .
+

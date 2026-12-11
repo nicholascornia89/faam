@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Nrgt9UQz",
+      "label": "Ankara",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FHPqfVDg",
+      "label": "Harutyun Avgeryan",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DZNwWJie",
+      "label": "Turkey",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/Nrgt9UQz",
+      "target": "https://nicholascornia89.github.io/faam/entity/DZNwWJie",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/FHPqfVDg",
+      "target": "https://nicholascornia89.github.io/faam/entity/Nrgt9UQz",
+      "property": "place_of_birth"
+    }
+  ]
+}

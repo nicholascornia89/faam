@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8HRnipxL-NXAsD52LreHu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:N6C7uncS ;
+    rdf:predicate <> ;
+    rdf:subject faam:8HRnipxL ;
+    wdt:P131 faam:77FYikdp .
+
+faam:8HRnipxL-PBH7MDHGopRW a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:8HRnipxL .
+
+faam:8HRnipxL-esvJLzgud7qB a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:UJq8vYVd ;
+    rdf:predicate <> ;
+    rdf:subject faam:8HRnipxL .
+
+faam:8HRnipxL a rdfs:Resource ;
+    rdfs:label "Missa in honorem s. Luciae" ;
+    <> faam:DDH7fEFM,
+        faam:N6C7uncS,
+        faam:UJq8vYVd ;
+    bf:PublisherNumber "12258142609518",
+        "16002772",
+        "KCA-030902645412" ;
+    bf:ShelfMark "MM-KA-OLVKA-archief-1518" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:9tkKrhbM,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:HKyA3Qzz,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:c8jBELvt,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:HKyA3Qzz,
+        faam:Jx8FMpyt,
+        faam:iZiYk6VC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:LmDaVvmF,
+        faam:Rn2iLGJr,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:8cygiHEB,
+        faam:nJY8Xxwz ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:13045005/N> .
+

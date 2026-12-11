@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hDZWUwZz a rdfs:Resource ;
+    rdfs:label "Ferdinando Paer" ;
+    bf:PublisherNumber "15995626",
+        "76637216165099" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ferdinando Paër" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1771-06-01",
+        "1771-07-01" ;
+    schema:birthPlace faam:9TePw2GP ;
+    schema:deathDate "1839-05-03" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:5eUMkMxY,
+        faam:TDF2knmi ;
+    schema:nationality faam:kd7Eo5ct .
+

@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TLmRU2pg-AXmxJTNu2Gvt a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1841-11-28" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:TLmRU2pg ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:TLmRU2pg-HZy8dhSxgHQM a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:TLmRU2pg ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:TLmRU2pg-Z33q3pxZVfQo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:LLpPqfa8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:TLmRU2pg .
+
+faam:TLmRU2pg a rdfs:Resource ;
+    rdfs:label "Le Nozze di Figaro : komische opera in 4 bedrijven" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:LLpPqfa8 ;
+    bf:PublisherNumber "15992598",
+        "49515893744459",
+        "KCG-000359978" ;
+    bf:ShelfMark "II 2408" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:E3wVK8mM ;
+    ns1:editiorial_annotation faam:BCLeS5SR,
+        faam:XTCWoPBm ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:8N6k5W5i,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:K4TocMAK,
+        faam:QGRAMUu8,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:cmQGFaLi ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:hasPart "Aria N.6" ;
+    dcterms:subject faam:7AXGCpck ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000359978> .
+

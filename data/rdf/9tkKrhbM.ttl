@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9tkKrhbM a rdfs:Resource ;
+    rdfs:label "dolce" ;
+    bf:PublisherNumber "15424564351087",
+        "15992160" ;
+    ns1:musical_parameter faam:4AMPVsN8,
+        faam:4asnL3fC ;
+    dc:description "play sweetly" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:AcFWzeQH,
+        faam:YvQmwaaW ;
+    wdt:P279 faam:D6RjeTWv ;
+    wdt:P31 faam:Dy8pmS8i,
+        faam:fxtj72S3 .
+

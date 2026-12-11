@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YwdYGCWW a rdfs:Resource ;
+    rdfs:label "Muzio Clementi" ;
+    bf:PublisherNumber "15995820",
+        "60486015028828" ;
+    dc:description "Italian-born English composer, pianist, pedagogue, conductor, music publisher, editor, and piano manufacturer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Clementi",
+        "Muzio Filippo Vincenzo Francesco Saverio Clementi" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:PyGNLcfw,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:LabXUgsv ;
+    schema:birthDate "1752-01-23" ;
+    schema:birthPlace faam:D7zj8y2m ;
+    schema:deathDate "1832-03-10" ;
+    schema:deathPlace faam:HgVUuaP9 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:MwhmFC4w,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:6zGBQwwr .
+

@@ -1,0 +1,23 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XMU4WE3Z",
+      "label": "Ribnica",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/YnzhaJPS",
+      "label": "Jacobus Gallus",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/YnzhaJPS",
+      "target": "https://nicholascornia89.github.io/faam/entity/XMU4WE3Z",
+      "property": "place_of_birth"
+    }
+  ]
+}

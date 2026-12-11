@@ -1,0 +1,70 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dN53uMzn-8AQQsKdHncwK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1830" ;
+    rdf:object faam:iGWTaGKR ;
+    rdf:predicate <> ;
+    rdf:subject faam:dN53uMzn .
+
+faam:dN53uMzn-Nrrpmuemzfs8 a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:RLBjKxP5 ;
+    rdf:predicate <> ;
+    rdf:subject faam:dN53uMzn .
+
+faam:dN53uMzn-PAALnqVS7BMb a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:dN53uMzn ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:dN53uMzn-XqsKeoce8ogJ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:dN53uMzn ;
+    wdt:P131 faam:g9oYkZyL .
+
+faam:dN53uMzn a rdfs:Resource ;
+    rdfs:label "Morceau de Concert : Op. 14" ;
+    <> faam:DDH7fEFM,
+        faam:RLBjKxP5,
+        faam:X8CowJzi,
+        faam:iGWTaGKR ;
+    bf:PublisherNumber "15992648",
+        "69109166348717",
+        "KCG-000741173" ;
+    bf:ShelfMark "V-G-00386-RW" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:T9cZ3z5f ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:aAsRZoVk,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:mhohuJYG,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:L3JmRWH5,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000741173> .
+

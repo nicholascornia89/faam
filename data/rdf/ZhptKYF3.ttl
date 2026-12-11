@@ -1,0 +1,15 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:ZhptKYF3 a rdfs:Resource ;
+    rdfs:label "organist" ;
+    bf:PublisherNumber "15990881",
+        "61967592612859" ;
+    dc:description "musician who plays any type of organ" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "organ player" .
+

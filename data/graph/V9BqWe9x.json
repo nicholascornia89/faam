@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/V9BqWe9x",
+      "label": "archaeologist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/n3c9iRG3",
+      "label": "R. G. Collingwood",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eVhiNHAn",
+      "label": "Adolf Duclos",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/D6WGKygv",
+      "label": "Émile Travers",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/n3c9iRG3",
+      "target": "https://nicholascornia89.github.io/faam/entity/V9BqWe9x",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eVhiNHAn",
+      "target": "https://nicholascornia89.github.io/faam/entity/V9BqWe9x",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/D6WGKygv",
+      "target": "https://nicholascornia89.github.io/faam/entity/V9BqWe9x",
+      "property": "occupation"
+    }
+  ]
+}

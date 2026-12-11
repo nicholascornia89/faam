@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:AugX5h5U a rdfs:Resource ;
+    rdfs:label "Nikolay engineering school" ;
+    bf:PublisherNumber "16004753",
+        "17411469859925" ;
+    dc:description "school in Saint Petersburg, Russian Empire" ;
+    dcterms:type "Organization" ;
+    wdt:P131 faam:ZpwbPoZj ;
+    wdt:P17 faam:DEbEnXwM .
+

@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3HuQsR4z a rdfs:Resource ;
+    rdfs:label "Pierre Joseph D'Hollander" ;
+    bf:PublisherNumber "2500271878211" ;
+    dc:description "priest, theologian, professor and honorary canon (1804 - 1866)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Petrus D'Hollander" ;
+    wdt:P108 faam:neFktRRX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:KcPMsWh8 ;
+    schema:birthDate "1804-03-27" ;
+    schema:birthPlace faam:ddeq8a5g ;
+    schema:deathDate "1866-10-16" ;
+    schema:deathPlace faam:QRuTEdwa ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:44m57Ax2,
+        faam:eUa7qYMN,
+        faam:gPszdmNe .
+

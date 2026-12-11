@@ -1,0 +1,55 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eJhL3ZZ3-WQemfeytWZGv a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:g3BAmejW ;
+    rdf:predicate <> ;
+    rdf:subject faam:eJhL3ZZ3 .
+
+faam:eJhL3ZZ3-mGCBKcFZP5a7 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1871" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:eJhL3ZZ3 .
+
+faam:eJhL3ZZ3 a rdfs:Resource ;
+    rdfs:label "Premier Concerto : Pour le Piano avec Accompagnement d'Orchestre" ;
+    <> faam:DDH7fEFM,
+        faam:g3BAmejW ;
+    bf:PublisherNumber "15992624",
+        "70948709196853",
+        "KCG-000344414" ;
+    bf:ShelfMark "II 1516" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:UzH6nEhF ;
+    ns1:editiorial_annotation faam:amkJ6EBs,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:4bLsvwPs,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:LBfWd2va,
+        faam:TUdHPWU8,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:X8NxipyB,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw,
+        faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000344414> .
+

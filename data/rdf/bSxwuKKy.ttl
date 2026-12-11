@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:bSxwuKKy-Sq3uZHVf6UFx a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SfdhwsSz ;
+    rdf:predicate <> ;
+    rdf:subject faam:bSxwuKKy .
+
+faam:bSxwuKKy-eJPsdWXJQQpq a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Qpi4vWw7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:bSxwuKKy ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:bSxwuKKy a rdfs:Resource ;
+    rdfs:label "3 études caractéristiques pour violon avec accpt. de piano, op. 37" ;
+    <> faam:Qpi4vWw7,
+        faam:SfdhwsSz ;
+    bf:PublisherNumber "16004318",
+        "65367792349576",
+        "BNF-428466451" ;
+    bf:ShelfMark "VM8 C-30" ;
+    bf:heldBy faam:PRjsXYR5 ;
+    bf:instanceOf faam:f9aYGmvD ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:EqtAuzbH,
+        faam:GepDoTXn,
+        faam:UJ57Ew5y ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:Fs2ZbaMQ,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k11657713/manifest.json> ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <http://catalogue.bnf.fr/ark:/12148/cb428466451> .
+

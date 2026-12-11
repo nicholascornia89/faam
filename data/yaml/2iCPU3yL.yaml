@@ -1,0 +1,36 @@
+metadata:
+  id: 2iCPU3yL
+  uuid_num: 1378101307971
+  class: Annotation
+  label: sharp sign
+  aliases:
+    - dièse
+    - diesis
+    - ♯
+    - diese
+    - ♯-sign
+  description: musical sign (accidental) raising the pitch of a note by one chromatic semitone (factor 2^(1/12))
+  nodegoat_id: 16002352
+statements:
+  subclass_of:
+    - value: https://nicholascornia89.github.io/faam/entity/8N6k5W5i
+      label: accidental
+  instance_of:
+    - value: https://nicholascornia89.github.io/faam/entity/fxtj72S3
+      label: musical notation
+  musical_parameter:
+    - value: https://nicholascornia89.github.io/faam/entity/2kxvrpzm
+      label: pitch
+  used_by:
+    - value: https://nicholascornia89.github.io/faam/entity/YvQmwaaW
+      label: composer
+    - value: https://nicholascornia89.github.io/faam/entity/oMERLdSN
+      label: performer
+    - value: https://nicholascornia89.github.io/faam/entity/6UPEJgTQ
+      label: editor
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png
+  graph: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/graph/2iCPU3yL.json
+content: {}

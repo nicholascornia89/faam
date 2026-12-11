@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:283gAK79 a rdfs:Resource ;
+    rdfs:label "alto horn" ;
+    bf:PublisherNumber "15990831",
+        "206783040658" ;
+    dc:description "brass instrument in the saxhorn family usually pitched in E♭" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "Althorn",
+        "E-flat horn",
+        "E♭ horn",
+        "cavalry horn",
+        "tenor horn" ;
+    wdt:P279 faam:Ecx7xgeY ;
+    wdt:P31 faam:BnwWc34X .
+

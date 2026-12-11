@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kZcB8GoA",
+      "label": "open flutes with internal duct with fingerholes",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ktU2xaGm",
+      "label": "recorder",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CUtvwUDL",
+      "label": "flageolet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ktU2xaGm",
+      "target": "https://nicholascornia89.github.io/faam/entity/kZcB8GoA",
+      "property": "subclass_of"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/CUtvwUDL",
+      "target": "https://nicholascornia89.github.io/faam/entity/kZcB8GoA",
+      "property": "subclass_of"
+    }
+  ]
+}

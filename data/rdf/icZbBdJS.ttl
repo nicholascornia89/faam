@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:icZbBdJS a rdfs:Resource ;
+    rdfs:label "Giuseppe Tartini" ;
+    bf:PublisherNumber "15995895",
+        "79380981517374" ;
+    dc:description "Italian composer and violinist (1692-1770)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:6CsHj57Q ;
+    wdt:P737 faam:KHABNytv ;
+    schema:birthDate "1692-04-08" ;
+    schema:birthPlace faam:gKVyBatn ;
+    schema:deathDate "1770-02-26" ;
+    schema:deathPlace faam:bD59eiup,
+        faam:fdBRs3SB ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:HkbL2euD,
+        faam:L7DPWnnr ;
+    schema:nationality faam:eYiHyUu4 .
+

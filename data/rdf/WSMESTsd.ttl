@@ -1,0 +1,17 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WSMESTsd a rdfs:Resource ;
+    rdfs:label "Le domino noir" ;
+    bf:PublisherNumber "16000934",
+        "55571807893160" ;
+    dc:creator faam:Q9hzqiq3 ;
+    dc:description "opéra comique by Daniel-François-Esprit Auber" ;
+    dcterms:type "MusicComposition" ;
+    wdt:P5202 faam:PNsdjaKx ;
+    wdt:P7937 faam:7AXGCpck .
+

@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9XFqnKhV a rdfs:Resource ;
+    rdfs:label "Wind Quintet, Op.88 No.6" ;
+    bf:PublisherNumber "14687205757335",
+        "16005748" ;
+    dc:creator faam:SgJFWhdM ;
+    dcterms:type "MusicComposition" ;
+    wdt:P7937 faam:Mr4ByBuL,
+        faam:UM7y2NCo .
+

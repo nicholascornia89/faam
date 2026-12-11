@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hgyCbyUG a rdfs:Resource ;
+    rdfs:label "Friedrich August Roitzsch" ;
+    bf:PublisherNumber "15996009",
+        "77577472144694" ;
+    dc:description "born:1805|died:1889|; Roitzsch, F. A. (Friedrich August), 1805-1889; Roitzsch, F.A. (Ferdinand August), 1808-1889; Roitzsch, F.A.; Roitzsch, Ferdinand, 1805-1889; Roitzsch, Ferdinand" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "F. A. Roitzsch" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1805-12-10" ;
+    schema:deathDate "1889-02-04" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:c5ZKjhf7,
+        faam:jQjsdegi .
+

@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XwGbhihp a rdfs:Resource ;
+    rdfs:label "Alfred Wotquenne" ;
+    bf:PublisherNumber "15995775",
+        "58518518398381" ;
+    dc:description "Belgian music librarian (1867–1939)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    schema:birthDate "1867-01-25" ;
+    schema:birthPlace faam:6BzHQjSm ;
+    schema:deathDate "1939-09-25" ;
+    schema:deathPlace faam:7wUexPfj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:HiywuUEM,
+        faam:avB62pGy ;
+    schema:nationality faam:KgyiaBt3 .
+

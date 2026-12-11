@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BqciCWRq a rdfs:Resource ;
+    rdfs:label "Siegfried Wilhelm Dehn" ;
+    bf:PublisherNumber "19226892173678" ;
+    dc:description "German musicologist (1799–1858)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Samuel Dehn" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:Qh8asCFa,
+        faam:R3bzCURm ;
+    schema:birthDate "1799-02-24" ;
+    schema:birthPlace faam:bkXhkVyZ ;
+    schema:deathDate "1858-04-12" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:HkbL2euD,
+        faam:avB62pGy,
+        faam:bX2aWAhB ;
+    schema:nationality faam:TrVTMFdZ .
+

@@ -1,0 +1,25 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ctR5YVSR a rdfs:Resource ;
+    rdfs:label "Heinrich Christoph Koch" ;
+    bf:PublisherNumber "15995971",
+        "68195213361230" ;
+    dc:description "German musicologist and composer" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1749-10-10" ;
+    schema:birthPlace faam:RwoG5ATE ;
+    schema:deathDate "1816-03-12" ;
+    schema:deathPlace faam:RwoG5ATE ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp ;
+    schema:nationality faam:GKDHbTRJ .
+

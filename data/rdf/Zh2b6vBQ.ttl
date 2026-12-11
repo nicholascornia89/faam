@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Zh2b6vBQ a rdfs:Resource ;
+    rdfs:label "Gaetano Donizetti" ;
+    bf:PublisherNumber "15995919",
+        "61939732989982" ;
+    dc:description "Italian opera composer (1797–1848)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Domenico Gaetano Maria Donizetti",
+        "Donizetti" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:7aSYFGEc ;
+    wdt:P737 faam:2wKWtDR4,
+        faam:5GB5SfNe ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1797-11-29" ;
+    schema:birthPlace faam:gjVYGcEQ ;
+    schema:deathDate "1848-04-08" ;
+    schema:deathPlace faam:gjVYGcEQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:F6hZzuTT,
+        faam:fj46nffV .
+

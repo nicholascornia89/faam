@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ta5ni5cL a rdfs:Resource ;
+    rdfs:label "Peter Benoit" ;
+    bf:PublisherNumber "15996062",
+        "49972200601431" ;
+    dc:description "Flemish composer (1834-1901)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Peter Benoît",
+        "Peter Leonard Leopold Benoit" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:koReuX6g ;
+    schema:birthDate "1834-08-17" ;
+    schema:birthPlace faam:Xpc7uBEm ;
+    schema:deathDate "1901-03-08" ;
+    schema:deathPlace faam:bSzLPudk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:7gohDEi3,
+        faam:TDF2knmi ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hDX6cHLo",
+      "label": "castrato",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LVCVPN7D",
+      "label": "Marc'Antonio Sportonio",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PuGAQNHr",
+      "label": "Giovanni Antonio Riccieri",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LVCVPN7D",
+      "target": "https://nicholascornia89.github.io/faam/entity/hDX6cHLo",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PuGAQNHr",
+      "target": "https://nicholascornia89.github.io/faam/entity/hDX6cHLo",
+      "property": "occupation"
+    }
+  ]
+}

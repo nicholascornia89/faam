@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FgsvRPov-YT3SQ3ZDwYKN a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:D8BY5mjV ;
+    rdf:predicate <> ;
+    rdf:subject faam:FgsvRPov .
+
+faam:FgsvRPov a rdfs:Resource ;
+    rdfs:label "Album dédié à la Jeunesse" ;
+    <> faam:D8BY5mjV ;
+    bf:Note "Resource available on IMSLP: https://imslp.org/wiki/Notenbuch_f%C3%BCr_Klein_und_Gross%2C_Op.138_(Heller%2C_Stephen)" ;
+    bf:PublisherNumber "16005445",
+        "26746968560101",
+        "ORP-20143701p12" ;
+    bf:ShelfMark "KTS1 H.11.map.005" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22187> .
+

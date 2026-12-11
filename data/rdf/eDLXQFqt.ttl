@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eDLXQFqt a rdfs:Resource ;
+    rdfs:label "Domenico Cimarosa" ;
+    bf:PublisherNumber "15995890",
+        "70764711374954" ;
+    dc:description "Italian opera composer of the Neapolitan school" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:6Ra7T9UY ;
+    schema:birthDate "1749-12-17" ;
+    schema:birthPlace faam:Z2dxktag ;
+    schema:deathDate "1801-01-11" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:eYiHyUu4 .
+

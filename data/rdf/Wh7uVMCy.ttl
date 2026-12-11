@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wh7uVMCy-3wMuwAADM4UT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ZBYUC5fa ;
+    rdf:predicate <> ;
+    rdf:subject faam:Wh7uVMCy .
+
+faam:Wh7uVMCy-75nETVtEdL5x a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:8EpC6dQ6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Wh7uVMCy .
+
+faam:Wh7uVMCy-CP3pNRqjKkz4 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Wh7uVMCy ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:Wh7uVMCy a rdfs:Resource ;
+    rdfs:label "Notturno Op. 37, Nr. 1 : für Violine und Orchester" ;
+    <> faam:8EpC6dQ6,
+        faam:LQND7DE7,
+        faam:ZBYUC5fa ;
+    bf:PublisherNumber "16004127",
+        "56078243131018",
+        "KCA-030904862957" ;
+    bf:ShelfMark "MM-SV-CHOPI-noctu37-28" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:VPpfnfBz ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:DT4vQExr,
+        faam:E4rhHet3,
+        faam:TK9UAG2p,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:WiBZjkbR,
+        faam:YsZjAKhZ ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:G8tgNnWV,
+        faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6763535/N> .
+

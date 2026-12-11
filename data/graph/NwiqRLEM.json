@@ -1,0 +1,66 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NwiqRLEM",
+      "label": "lutenist",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/daYt6piq",
+      "label": "Walter Gerwig",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/NhNGr5zu",
+      "label": "Giovanni Picchi",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "label": "Julian Bream",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "label": "Robert Allen Spencer",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/daYt6piq",
+      "target": "https://nicholascornia89.github.io/faam/entity/NwiqRLEM",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/NhNGr5zu",
+      "target": "https://nicholascornia89.github.io/faam/entity/NwiqRLEM",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "target": "https://nicholascornia89.github.io/faam/entity/NwiqRLEM",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "target": "https://nicholascornia89.github.io/faam/entity/NwiqRLEM",
+      "property": "occupation"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "target": "https://nicholascornia89.github.io/faam/entity/daYt6piq",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nTmL95bR",
+      "target": "https://nicholascornia89.github.io/faam/entity/LQPfukMQ",
+      "property": "influenced_by"
+    }
+  ]
+}

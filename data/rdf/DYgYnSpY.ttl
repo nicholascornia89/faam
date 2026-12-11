@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:DYgYnSpY a rdfs:Resource ;
+    rdfs:label "Richard Wagner" ;
+    bf:PublisherNumber "15996064",
+        "22555955049909" ;
+    dc:description "German composer (1813–1883)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Wagner",
+        "Wilhelm Richard Wagner" ;
+    wdt:P108 faam:DRRhn6P7 ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8hu8F7Zd,
+        faam:9G4CjNNd,
+        faam:nUZcuEdf ;
+    wdt:P737 faam:U4mMJgcK ;
+    schema:birthDate "1813-05-22" ;
+    schema:birthPlace faam:4GU7NjmQ ;
+    schema:deathDate "1883-02-13" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:BPsUV5WT,
+        faam:ELKwPhtK,
+        faam:NdvmaeTr,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:Tj5k8Dah,
+        faam:TrcsWua6,
+        faam:YrCfZ8vh,
+        faam:fJEZmAGU,
+        faam:fKBqCJio ;
+    schema:nationality faam:Bwqn3dni,
+        faam:CTNhzr7a,
+        faam:KWjNoJvm,
+        faam:fj46nffV,
+        faam:oHTSDFRc .
+

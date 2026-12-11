@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:ThkYFbhy a rdfs:Resource ;
+    rdfs:label "Johann Baptist Singenberger" ;
+    bf:PublisherNumber "16005647",
+        "50235589035964" ;
+    dc:description "Swiss composer, music teacher, editor and publisher (1848-1924)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "J. Singenberger" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1848",
+        "1848-05-25" ;
+    schema:birthPlace faam:fiWxEeqn ;
+    schema:deathDate "1924",
+        "1924-05-29",
+        "1924-09-09" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:oHTSDFRc .
+

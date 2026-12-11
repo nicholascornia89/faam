@@ -1,0 +1,16 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:cy2NFhfp a rdfs:Resource ;
+    rdfs:label "Heugel" ;
+    bf:PublisherNumber "15996231",
+        "68353033023652" ;
+    dc:description "French music publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:7tdgMgre,
+        faam:Ceu6JRf8 .
+

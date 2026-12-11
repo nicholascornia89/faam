@@ -1,0 +1,41 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7rarkpJf-Xbm4QEVru8bn a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1891" ;
+    rdf:object faam:GBEySAxU ;
+    rdf:predicate <> ;
+    rdf:subject faam:7rarkpJf ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:7rarkpJf-hBGKK8p7eTpc a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GBEySAxU ;
+    rdf:predicate <> ;
+    rdf:subject faam:7rarkpJf .
+
+faam:7rarkpJf a rdfs:Resource ;
+    rdfs:label "Zur Wiederbelebung der Mozart'schen Clavier-Concerte: Ein Wort der Anregung an die clavierspielende Welt" ;
+    <> faam:GBEySAxU ;
+    bf:PublisherNumber "11440485696298",
+        "16005037",
+        "BSB-991082014769707356" ;
+    bf:ShelfMark "B.Sandb. 1486" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Mk25KX72,
+        faam:TKrPz99q ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11557274/manifest> ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11557274> .
+

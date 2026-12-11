@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HznvzWQP a rdfs:Resource ;
+    rdfs:label "Franz Xaver Haberl" ;
+    bf:PublisherNumber "15996152",
+        "31271097269454" ;
+    dc:description "German priest and musicologist (1840–1910)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:g4BVigYv ;
+    schema:birthDate "1840-04-12" ;
+    schema:birthPlace faam:aBrma3Zv,
+        faam:cV2zJEdw ;
+    schema:deathDate "1910-09-05" ;
+    schema:deathPlace faam:77FYikdp ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:YrCfZ8vh,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:ksU5GpVW .
+

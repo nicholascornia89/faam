@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:hefuk8wG a rdfs:Resource ;
+    rdfs:label "Adolf Ruthardt" ;
+    bf:PublisherNumber "16005734",
+        "77498483098286" ;
+    dc:description "German piano teacher, composer and music editor (1849-1934)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:PBdH8TpS ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:WtLFQZHs ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1849-02-09" ;
+    schema:birthPlace faam:VnsRap2q ;
+    schema:deathDate "1934-09-12" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:CTNhzr7a .
+

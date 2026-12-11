@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PoJBawN7-5y35bTLz2ab2 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:6Y4mMmBh ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoJBawN7 .
+
+faam:PoJBawN7-CifgFcGDLyTX a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1976" ;
+    rdf:object faam:6zMfY2ZT ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoJBawN7 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:PoJBawN7-dxTQLUaWQ6CK a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoJBawN7 .
+
+faam:PoJBawN7-gMRmaoAt7C8b a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:QYsgspze ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoJBawN7 .
+
+faam:PoJBawN7 a rdfs:Resource ;
+    rdfs:label "Variations sur les \"Folies d'Espagne\", op. 45" ;
+    <> faam:6Y4mMmBh,
+        faam:6zMfY2ZT,
+        faam:DDH7fEFM,
+        faam:QYsgspze ;
+    bf:PublisherNumber "15992527",
+        "42605915659697",
+        "KCA-030904176952" ;
+    bf:ShelfMark "UM-TGI-GIULI-varia45-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:EXzrp8XT,
+        faam:GepDoTXn,
+        faam:HHYqWvTC,
+        faam:TLaaNgbw,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:MR3kLpuM,
+        faam:eNyFmkHC,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:PJUnFxn4,
+        faam:WSAseG4G,
+        faam:gdZjhzFU ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:7RKddazD ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6714308/N> .
+

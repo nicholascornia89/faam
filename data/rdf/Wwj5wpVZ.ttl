@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Wwj5wpVZ a rdfs:Resource ;
+    rdfs:label "Alfred Lefébure-Wély" ;
+    bf:PublisherNumber "16002413",
+        "56579552522194" ;
+    dc:description "French composer and organist (1817–1869)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Lefebure-Wely",
+        "Lefébure-Wély",
+        "Louis J.A. Lefébure-Wely",
+        "Louis James Alfred Lefebure-Wely",
+        "Louis James Alfred Lefébure-Wély" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:C2HMXPaX,
+        faam:GrmBeLEJ ;
+    schema:birthDate "1817-11-13" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1869-12-31" ;
+    schema:deathPlace faam:SFiJwAPH ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:GSNsghRd,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:BJqUa5Kf .
+

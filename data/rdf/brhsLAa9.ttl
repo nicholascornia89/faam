@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:brhsLAa9 a rdfs:Resource ;
+    rdfs:label "Raymond Moulaert" ;
+    bf:PublisherNumber "16005639",
+        "66181833338890" ;
+    dc:description "Belgian pianist and musicologist (1875–1962)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei,
+        faam:iBQFDHMC ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:6JFxsUoR,
+        faam:BvwrSZ5s,
+        faam:MFYf8mDL,
+        faam:fTh7NUtj,
+        faam:gu6PFUDE ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1875-02-04" ;
+    schema:birthPlace faam:4g8XzGFP ;
+    schema:deathDate "1962-01-18" ;
+    schema:deathPlace faam:NWerpCFb ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:KgyiaBt3 .
+

@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Rb2G3eQy-32AJ2sdrYoXc a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:XqwGf95J ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rb2G3eQy .
+
+faam:Rb2G3eQy-XSrxXwdsaVPL a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rb2G3eQy .
+
+faam:Rb2G3eQy-XkhvsFhGGKqj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:Rb2G3eQy ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:Rb2G3eQy a rdfs:Resource ;
+    rdfs:label "Tramway. Galop Brillant. - Op. 37" ;
+    <> faam:DDH7fEFM,
+        faam:X8CowJzi,
+        faam:XqwGf95J ;
+    bf:PublisherNumber "16005399",
+        "46094573190136",
+        "ORP-20143702p17" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:editiorial_annotation faam:BF3ukx2D ;
+    ns1:handwritten_annotation faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

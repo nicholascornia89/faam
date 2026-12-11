@@ -1,0 +1,68 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:N3ryqoyK-4LRhFnWQWKor a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:N3ryqoyK .
+
+faam:N3ryqoyK-8mL2hmX76MeF a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:igKquX5h ;
+    rdf:predicate <> ;
+    rdf:subject faam:N3ryqoyK .
+
+faam:N3ryqoyK-9ffpFKFSJ6o6 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1903" ;
+    rdf:object faam:LQND7DE7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:N3ryqoyK ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:N3ryqoyK a rdfs:Resource ;
+    rdfs:label "Sinfonietta, op. 48" ;
+    <> faam:DDH7fEFM,
+        faam:LQND7DE7,
+        faam:igKquX5h ;
+    bf:PublisherNumber "15992512",
+        "39161716963328",
+        "KCA-030904487201" ;
+    bf:ShelfMark "UM-BKA-NOVAC-sinfo48-9" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:iksLgf6q ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:DawBtzdU,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:NRsZG792,
+        faam:PprjdkHE,
+        faam:QeqFpJLJ,
+        faam:SRaiiKJr,
+        faam:TLaaNgbw,
+        faam:aAsRZoVk,
+        faam:crUkNjhF,
+        faam:gb6MiJbD,
+        faam:hChNthvw,
+        faam:iyfjpyT2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:4tQBaATq,
+        faam:Mr4ByBuL ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:9t6BfJ2T,
+        faam:AdNoqEfD,
+        faam:HcmSE474,
+        faam:MVLRXXFR,
+        faam:SRXTUjuW ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6751968/N> .
+

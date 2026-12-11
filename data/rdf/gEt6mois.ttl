@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gEt6mois a rdfs:Resource ;
+    rdfs:label "Eugène Anthiome" ;
+    bf:PublisherNumber "16005283",
+        "74727797047009" ;
+    dc:description "French composer (1836-1916)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Eugene Anthiome" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:C2HMXPaX,
+        faam:LjTkQJnC,
+        faam:jHLdEc4N ;
+    schema:birthDate "1836-08-19" ;
+    schema:birthPlace faam:N7D2KQes ;
+    schema:deathDate "1916-07-24" ;
+    schema:deathPlace faam:Wd8DrrAo ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

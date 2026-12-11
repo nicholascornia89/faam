@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:H2Tef9me a rdfs:Resource ;
+    rdfs:label "Louis-Albert Bourgault-Ducoudra" ;
+    bf:PublisherNumber "16005328",
+        "29338891592727" ;
+    dc:description "French Breton composer (1840–1910)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louis-Albert Bourgault-Ducoudray" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:eYZMZVuw,
+        faam:mNynReve ;
+    wdt:P737 faam:2FcSBEuK ;
+    schema:birthDate "1840-02-02" ;
+    schema:birthPlace faam:m8HbBvBb ;
+    schema:deathDate "1910-07-04" ;
+    schema:deathPlace faam:Jsabwk9J ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

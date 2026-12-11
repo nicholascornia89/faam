@@ -1,0 +1,71 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/VVR9kvUc",
+      "label": "Piano Sextet, Op.58",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "label": "chamber music",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JrED8wWa",
+      "label": "Sextetto : pour le Piano Forte avec accompagnement de 2 violons, alto & violoncelle et contrebasse : Op: 58",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/FGEPRAzo",
+      "label": "Friedrich Kalkbrenner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/P6oPC63c",
+      "label": "sextet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VVR9kvUc",
+      "target": "https://nicholascornia89.github.io/faam/entity/P6oPC63c",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VVR9kvUc",
+      "target": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/VVR9kvUc",
+      "target": "https://nicholascornia89.github.io/faam/entity/FGEPRAzo",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JrED8wWa",
+      "target": "https://nicholascornia89.github.io/faam/entity/VVR9kvUc",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JrED8wWa",
+      "target": "https://nicholascornia89.github.io/faam/entity/P6oPC63c",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JrED8wWa",
+      "target": "https://nicholascornia89.github.io/faam/entity/UM7y2NCo",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JrED8wWa",
+      "target": "https://nicholascornia89.github.io/faam/entity/FGEPRAzo",
+      "property": "contributor"
+    }
+  ]
+}

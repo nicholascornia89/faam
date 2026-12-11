@@ -1,0 +1,50 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kHPs78Z3-P93Z5zY3C7FC a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5PuKvYa3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:kHPs78Z3 .
+
+faam:kHPs78Z3-ZUztoDPk2mHv a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:kHPs78Z3 .
+
+faam:kHPs78Z3-kfzgaFcb5GHw a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1892" ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:kHPs78Z3 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:kHPs78Z3 a rdfs:Resource ;
+    rdfs:label "Les lettres" ;
+    <> faam:5PuKvYa3,
+        faam:DDH7fEFM,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "15992275",
+        "82633295147314",
+        "KCA-030902498960" ;
+    bf:ShelfMark "MM-LEPP-MASSE-lettres-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:PaLvdYFT ;
+    ns1:handwritten_annotation faam:AB4X4hGP ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM,
+        faam:LmDaVvmF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12981663/N> .
+

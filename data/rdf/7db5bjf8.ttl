@@ -1,0 +1,47 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7db5bjf8-TgmkGP8hBn67 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:H2Tef9me ;
+    rdf:predicate <> ;
+    rdf:subject faam:7db5bjf8 .
+
+faam:7db5bjf8-df3H8drmfuGi a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1907-03-23" ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:7db5bjf8 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:7db5bjf8-n7mMfii8vBTx a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:9JZUardt ;
+    rdf:predicate <> ;
+    rdf:subject faam:7db5bjf8 ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:7db5bjf8 a rdfs:Resource ;
+    rdfs:label "Dans la Lande" ;
+    <> faam:9JZUardt,
+        faam:H2Tef9me ;
+    bf:Note "L'Illustration, N. 3343" ;
+    bf:PublisherNumber "10994756872257",
+        "16005577",
+        "ORP-20143988p74" ;
+    bf:ShelfMark "KTS1 H.11.map.008" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:6wpp746x ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
+

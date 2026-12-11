@@ -1,0 +1,61 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:jaKyd57t-FLpQagDAPDKL a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GDpGVns7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:jaKyd57t .
+
+faam:jaKyd57t-FxjpsHyjGPPR a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1930" ;
+    rdf:object faam:9z8RdMRP ;
+    rdf:predicate <> ;
+    rdf:subject faam:jaKyd57t .
+
+faam:jaKyd57t-gMmNtYXhVwTK a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1930" ;
+    rdf:object faam:CGy68nTi ;
+    rdf:predicate <> ;
+    rdf:subject faam:jaKyd57t .
+
+faam:jaKyd57t a rdfs:Resource ;
+    rdfs:label "Philippi de Monte. VIII Magnificat" ;
+    <> faam:9z8RdMRP,
+        faam:CGy68nTi,
+        faam:GDpGVns7 ;
+    bf:PublisherNumber "15996315",
+        "81259099369742",
+        "KCG-39.OP.OMdeMonte23" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:Egi8dQkt,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:MR3kLpuM,
+        faam:aAsRZoVk,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxUWNwiu,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gaLrAUbu,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz .
+

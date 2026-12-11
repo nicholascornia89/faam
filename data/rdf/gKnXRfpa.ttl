@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gKnXRfpa a rdfs:Resource ;
+    rdfs:label "Antonín Liehmann" ;
+    bf:PublisherNumber "74895929301410" ;
+    dc:description "Czech composer and organist (1808–1879)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:G8tgNnWV,
+        faam:MVLRXXFR,
+        faam:PyGNLcfw,
+        faam:SRXTUjuW ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1808-11-01" ;
+    schema:birthPlace faam:DVxDgUHo,
+        faam:cGrMP3QY ;
+    schema:deathDate "1879-01-22" ;
+    schema:deathPlace faam:UCpo9Sgj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:ZhptKYF3 .
+

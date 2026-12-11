@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:J6QmeNZJ a rdfs:Resource ;
+    rdfs:label "Horn Sonata, Op.17" ;
+    bf:PublisherNumber "16002504",
+        "31429243547092" ;
+    dc:creator faam:TZfafBBe ;
+    dc:description "composition for French horn and piano by Ludwig van Beethoven" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "Horn Sonata",
+        "Sonata for Horn and Piano in F Major, Op. 17" ;
+    wdt:P7937 faam:RtkoMT89 .
+

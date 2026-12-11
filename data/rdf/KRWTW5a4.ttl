@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KRWTW5a4 a rdfs:Resource ;
+    rdfs:label "Bartholf Senff" ;
+    bf:PublisherNumber "16004349",
+        "34039192145606" ;
+    dc:description "German music publisher" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1815-09-02" ;
+    schema:deathDate "1900-06-25" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:me4GX7oo .
+

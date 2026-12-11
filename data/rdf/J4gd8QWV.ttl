@@ -1,0 +1,102 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:J4gd8QWV-PGM4tMFjw3KV a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1864-06-26" ;
+    rdf:object faam:AaF6WQEA ;
+    rdf:predicate <> ;
+    rdf:subject faam:J4gd8QWV ;
+    wdt:P131 faam:PNeLQZnK .
+
+faam:J4gd8QWV-gcnQMXYbVANe a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:J4gd8QWV ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:J4gd8QWV-jNLZEYYrGQrK a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:PXYCpRXf ;
+    rdf:predicate <> ;
+    rdf:subject faam:J4gd8QWV .
+
+faam:J4gd8QWV-mh2xKtNCE2it a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:KzqrgycL ;
+    rdf:predicate <> ;
+    rdf:subject faam:J4gd8QWV .
+
+faam:J4gd8QWV a rdfs:Resource ;
+    rdfs:label "18 ausgewählte Klavierstücke" ;
+    <> faam:AaF6WQEA,
+        faam:KzqrgycL,
+        faam:PXYCpRXf,
+        faam:QE9UrJXo ;
+    bf:Note """<ul>
+<li>Suite II, No.1: Transposed from G to F minor.</li>
+<li>Suite II, No,2: No correspondence with K. catalogue.</li>
+<li>Suite III, No.3: No correspondence with K. catalogue.</li>
+</ul>""" ;
+    bf:PublisherNumber "15992667",
+        "31370187728046",
+        "KCA-TP74135" ;
+    bf:ShelfMark "TP74135" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:3r4BmVYC,
+        faam:4ANJyJ6E,
+        faam:5TRQBSWb,
+        faam:6mDZExMz,
+        faam:8VhdZmvQ,
+        faam:9L9RmaCx,
+        faam:EKYkshGz,
+        faam:Em6zN9bY,
+        faam:FpHM2oK7,
+        faam:KmgJHDdU,
+        faam:P6KNC7Pm,
+        faam:adqqNMmr,
+        faam:bighvtSj,
+        faam:c6PJKqJM,
+        faam:cFTRAQqf,
+        faam:dqTwfFzk,
+        faam:fr2hnQEu ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:GpNEm7nw,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:TUdHPWU8,
+        faam:UJ57Ew5y,
+        faam:ZnCCVfkb,
+        faam:eJhxFoas,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:7XBG3iZJ,
+        faam:8N6k5W5i,
+        faam:eNyFmkHC,
+        faam:m9rNaSAR,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:PPhziStg,
+        faam:QHAoKPG8,
+        faam:Qw4zjHnS,
+        faam:RtkoMT89,
+        faam:T9uNf9Ax,
+        faam:TnbLqDio,
+        faam:Y5VdxeTi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw .
+

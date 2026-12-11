@@ -1,0 +1,36 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MUYzJ4yk a rdfs:Resource ;
+    rdfs:label "Henry Purcell" ;
+    bf:PublisherNumber "16005055",
+        "38053404869670" ;
+    dc:description "English composer (1659–1695)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:ARCBiyhQ,
+        faam:Q8MBQBw7 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:HyZpWxUp ;
+    wdt:P737 faam:9JyELHrv,
+        faam:WEgPqx5q,
+        faam:X3xyZezw,
+        faam:o3dvxRnn ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1659-09-10" ;
+    schema:birthPlace faam:7jcLcbUX ;
+    schema:deathDate "1695-11-21" ;
+    schema:deathPlace faam:7jcLcbUX ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:ZhptKYF3,
+        faam:bUujp3hi ;
+    schema:nationality faam:cR66R5HF .
+

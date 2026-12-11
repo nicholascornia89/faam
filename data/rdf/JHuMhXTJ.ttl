@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JHuMhXTJ a rdfs:Resource ;
+    rdfs:label "Franz Lachner" ;
+    bf:PublisherNumber "15995918",
+        "31823700776938" ;
+    dc:description "German composer and conductor (1803-1890)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Franz Paul Lachner" ;
+    wdt:P108 faam:QUvMmoNX ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:HGEn5JDv,
+        faam:SC9Tasad ;
+    schema:birthDate "1803-04-02" ;
+    schema:birthPlace faam:HXBuTDzX ;
+    schema:deathDate "1890-01-20" ;
+    schema:deathPlace faam:ndwv66mQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi ;
+    schema:nationality faam:LKYcvgWo .
+

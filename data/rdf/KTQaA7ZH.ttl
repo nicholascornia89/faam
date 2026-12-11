@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KTQaA7ZH-3LbCEyZwiaay a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:KTQaA7ZH .
+
+faam:KTQaA7ZH-SFvujFQqxHVy a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:KTQaA7ZH .
+
+faam:KTQaA7ZH-bjf3yVija89e a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:KTQaA7ZH ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:KTQaA7ZH a rdfs:Resource ;
+    rdfs:label "Ballade" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:VHEan89z ;
+    bf:PublisherNumber "15992362",
+        "34104245082363",
+        "KCA-030902415188" ;
+    bf:ShelfMark "MM-TP-BENOI-conte2-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SLsmnpYr ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:8Au3ocED,
+        faam:D6RjeTWv,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:HKyA3Qzz,
+        faam:eNyFmkHC,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """[h=1]2me Suite[/h]
+<ol>
+<li> Ballade </li>
+<li> Conte </li>
+<li> Ballade </li>
+</ol>""" ;
+    dcterms:subject faam:6wpp746x,
+        faam:KdGKqPWR,
+        faam:kfpMKnYN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12917235/N> .
+

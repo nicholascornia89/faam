@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RmPLFSc4 a rdfs:Resource ;
+    rdfs:label "Joseph Salmon" ;
+    bf:PublisherNumber "16004368",
+        "46450217603786" ;
+    dc:description "French cellist" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1864-04-05" ;
+    schema:birthPlace faam:GEHEKxzR ;
+    schema:deathDate "1943",
+        "1943-10-31" ;
+    schema:deathPlace faam:NhmHi6CQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:JJEmNCK7 .
+

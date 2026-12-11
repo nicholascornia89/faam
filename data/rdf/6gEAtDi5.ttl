@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6gEAtDi5 a rdfs:Resource ;
+    rdfs:label "Felice Giardini" ;
+    bf:PublisherNumber "15995873",
+        "9130169018598" ;
+    dc:description "Italian composer and violinist" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Felice de Giardini" ;
+    wdt:P1303 faam:G8tgNnWV ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:hw5QKdfV ;
+    schema:birthDate "1716-04-12" ;
+    schema:birthPlace faam:B2uxVJLf ;
+    schema:deathDate "1796-06-08" ;
+    schema:deathPlace faam:diUttN86 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo .
+

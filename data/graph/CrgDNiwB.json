@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CrgDNiwB",
+      "label": "Duchy of Anhalt",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/AUMMWhZm",
+      "label": "Wilhelm Rust",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kjYoQose",
+      "label": "Albrecht Agthe",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DVfZGTfW",
+      "label": "Friedrich Grützmacher",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/AUMMWhZm",
+      "target": "https://nicholascornia89.github.io/faam/entity/CrgDNiwB",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kjYoQose",
+      "target": "https://nicholascornia89.github.io/faam/entity/CrgDNiwB",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DVfZGTfW",
+      "target": "https://nicholascornia89.github.io/faam/entity/CrgDNiwB",
+      "property": "nationality"
+    }
+  ]
+}

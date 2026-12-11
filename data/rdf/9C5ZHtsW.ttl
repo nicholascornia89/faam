@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9C5ZHtsW a rdfs:Resource ;
+    rdfs:label "Girolamo Abos" ;
+    bf:PublisherNumber "14029382180209" ;
+    dc:description "Maltese-Italian composer (1715–1760)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:2fnhcxRM ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:E5Gsrug8 ;
+    wdt:P737 faam:ZZJDssmU,
+        faam:kMPwaVZk,
+        faam:mQyL4vmZ ;
+    schema:birthDate "1715-11-15",
+        "1715-11-16" ;
+    schema:birthPlace faam:MiAQkxaw ;
+    schema:deathDate "1760-10-01" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:dp466v75,
+        faam:ipAp8YUV .
+

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:M6KEUnk9 a rdfs:Resource ;
+    rdfs:label "Johann Baptist Cramer" ;
+    bf:PublisherNumber "16005270",
+        "37290598557019" ;
+    dc:description "British musician (1771-1858)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:YwdYGCWW ;
+    schema:birthDate "1771-02-24" ;
+    schema:birthPlace faam:nVd92sv3 ;
+    schema:deathDate "1858-04-16" ;
+    schema:deathPlace faam:96rVh94r,
+        faam:Ly6uBhyd ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:X9WM3du9,
+        faam:me4GX7oo ;
+    schema:nationality faam:6zGBQwwr .
+

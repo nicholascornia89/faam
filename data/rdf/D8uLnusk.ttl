@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D8uLnusk a rdfs:Resource ;
+    rdfs:label "Brussels metropolitan area" ;
+    bf:PublisherNumber "21740535728568" ;
+    dc:description "metropolitan area of Brussels, in Belgium" ;
+    dcterms:type "Location" ;
+    skos:altLabel "Brussels",
+        "Greater Brussels",
+        "urban area of Brussels" ;
+    wdt:P17 faam:KgyiaBt3 .
+

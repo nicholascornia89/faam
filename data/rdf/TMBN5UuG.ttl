@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TMBN5UuG-WWYJR8PRD5G3 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Va5KisRw ;
+    rdf:predicate <> ;
+    rdf:subject faam:TMBN5UuG .
+
+faam:TMBN5UuG a rdfs:Resource ;
+    rdfs:label "Wien bleibt Wien!" ;
+    <> faam:Va5KisRw ;
+    bf:Note """Score available at IMSLP:
+https://imslp.org/wiki/Wien_bleibt_Wien!_%28Schrammel%2C_Johann%29""" ;
+    bf:PublisherNumber "16005376",
+        "49529696819063",
+        "ORP-20143703p17" ;
+    bf:ShelfMark "KTS1 H.11.map.003" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
+

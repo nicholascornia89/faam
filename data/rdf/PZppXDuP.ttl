@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:PZppXDuP a rdfs:Resource ;
+    rdfs:label "Isidore de Lara" ;
+    bf:PublisherNumber "16005359",
+        "42144206041704" ;
+    dc:description "English composer and singer (1858–1935)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:LymYwjCa ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:Bt83smaN ;
+    schema:birthDate "1858-08-09" ;
+    schema:birthPlace faam:96rVh94r ;
+    schema:deathDate "1935-09-02" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:6zGBQwwr,
+        faam:KmPGztnu .
+

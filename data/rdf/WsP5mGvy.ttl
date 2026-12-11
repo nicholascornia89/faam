@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:WsP5mGvy-G4S9foVLoHWC a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:EorjjYHP ;
+    rdf:predicate <> ;
+    rdf:subject faam:WsP5mGvy .
+
+faam:WsP5mGvy-KM6w5ufD7Bot a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:eDQjLE57 ;
+    rdf:predicate <> ;
+    rdf:subject faam:WsP5mGvy .
+
+faam:WsP5mGvy-RciFTygYtNsg a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:RP2pjFsQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:WsP5mGvy ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:WsP5mGvy a rdfs:Resource ;
+    rdfs:label "Crois-moi! : romance" ;
+    <> faam:EorjjYHP,
+        faam:RP2pjFsQ,
+        faam:eDQjLE57 ;
+    bf:PublisherNumber "15992779",
+        "56430330937609",
+        "KCG-000356107" ;
+    bf:ShelfMark "A1461 (4)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:GUeUbtV5 ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:m9rNaSAR ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000356107> .
+

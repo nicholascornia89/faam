@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:g3FMFoiZ a rdfs:Resource ;
+    rdfs:label "voice type" ;
+    bf:PublisherNumber "74328426305368" ;
+    dc:description "group of voices with similar vocal ranges" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "category of vocal",
+        "category of voice",
+        "type of vocal",
+        "type of voice",
+        "vocal category",
+        "vocal type",
+        "voice category" .
+

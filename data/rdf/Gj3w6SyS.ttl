@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Gj3w6SyS a rdfs:Resource ;
+    rdfs:label "Maurice Ravel" ;
+    bf:PublisherNumber "15996101",
+        "28775881223928" ;
+    dc:description "French composer (1875-1937)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Maurice Joseph Ravel" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:2f832VwN,
+        faam:6fNCgBTJ,
+        faam:GsCCwH8o,
+        faam:Mj6zznNc,
+        faam:VfHXUrdP,
+        faam:WUZ8VDyK,
+        faam:btwYwVv8,
+        faam:gEt6mois ;
+    schema:birthDate "1875-03-07" ;
+    schema:birthPlace faam:7rzJP42T ;
+    schema:deathDate "1937-12-28" ;
+    schema:deathPlace faam:LpahSk8R,
+        faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

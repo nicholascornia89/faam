@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Pi4MYEds-CmofwKzg66Cg a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1869" ;
+    rdf:object faam:UVT9Scs8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pi4MYEds .
+
+faam:Pi4MYEds-d7qFfowxB4i6 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    dcterms:date "1722" ;
+    rdf:object faam:hEdrUvf9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pi4MYEds ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:Pi4MYEds-fk9mTENWEZSb a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1869" ;
+    rdf:object faam:B7BWZfyU ;
+    rdf:predicate <> ;
+    rdf:subject faam:Pi4MYEds .
+
+faam:Pi4MYEds a rdfs:Resource ;
+    rdfs:label "Couperin's Werke. 1,1: Clavierstücke : livre I" ;
+    <> faam:B7BWZfyU,
+        faam:UVT9Scs8,
+        faam:hEdrUvf9 ;
+    bf:PublisherNumber "15992796",
+        "42426114791968",
+        "BSB-991076926199707356" ;
+    bf:ShelfMark "4 Mus.pr. 20745-1" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:c3xhJ6iT ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:93GDD9ND ;
+    ns1:handwritten_annotation faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:NkfcVjHM,
+        faam:QHAoKPG8,
+        faam:Qw4zjHnS,
+        faam:T9uNf9Ax ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11146362/manifest> ;
+    wdt:P870 faam:Q8MBQBw7 ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11146362> .
+

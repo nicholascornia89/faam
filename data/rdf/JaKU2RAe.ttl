@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JaKU2RAe a rdfs:Resource ;
+    rdfs:label "Darius Milhaud" ;
+    bf:PublisherNumber "15996095",
+        "32386349499270" ;
+    dc:description "French composer (1892–1974)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:LvevRK7u,
+        faam:mNynReve ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:2fGCSgNP,
+        faam:BiMpVQUM,
+        faam:WUZ8VDyK ;
+    schema:birthDate "1892-09-04" ;
+    schema:birthPlace faam:Qbg9wtnb,
+        faam:m2fLiMsU ;
+    schema:deathDate "1974-06-22" ;
+    schema:deathPlace faam:eJe565fW ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:BQe6uNXU,
+        faam:ELKwPhtK,
+        faam:L7DPWnnr,
+        faam:LB2kuRZu,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM,
+        faam:TDF2knmi,
+        faam:Tj5k8Dah ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:VZ8JKXfY a rdfs:Resource ;
+    rdfs:label "Charles-Édouard Lefebvre" ;
+    bf:PublisherNumber "15996086",
+        "53849204473929" ;
+    dc:description "French composer (1843–1917)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Charles-Edouard Lefebvre" ;
+    wdt:P108 faam:mNynReve ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:2FcSBEuK,
+        faam:myeBxemb ;
+    schema:birthDate "1843-06-19" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1917-09-08" ;
+    schema:deathPlace faam:R5Z3mHWk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:XWcaJQty ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:SR94UjDN a rdfs:Resource ;
+    rdfs:label "Margherita Salicola" ;
+    bf:PublisherNumber "15995840",
+        "47710596028634" ;
+    dc:description "Italian singer and opera singer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Margarita Salicola" ;
+    wdt:P1303 faam:NFAxdnVA ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1660" ;
+    schema:birthPlace faam:MxnLw4ay ;
+    schema:deathDate "1717" ;
+    schema:gender faam:KsQFUkWz ;
+    schema:hasOccupation faam:9giCtFiy .
+

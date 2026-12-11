@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "label": "Quentin Durward",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TMrEQMjJ",
+      "label": "Récit et arioso: chanté par madame Huyghe-Bosman et intercalé dans l'opéra Quentin Durward",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/G4Rzkiwq",
+      "label": "Récit et arioso: chanté par madame Huyghe-Bosman et intercalé dans l'opéra Quentin Durward",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "label": "François-Auguste Gevaert",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/9yzt9yRS",
+      "label": "dramatico-musical work",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/DiiR33LB",
+      "label": "Quentin Durward : opéra comique en 3 actes : trio chanté par MM. Jourdan, Faure et Barrielle",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "target": "https://nicholascornia89.github.io/faam/entity/9yzt9yRS",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "target": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TMrEQMjJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G4Rzkiwq",
+      "target": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DiiR33LB",
+      "target": "https://nicholascornia89.github.io/faam/entity/o8oZL9Vx",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TMrEQMjJ",
+      "target": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/G4Rzkiwq",
+      "target": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/DiiR33LB",
+      "target": "https://nicholascornia89.github.io/faam/entity/bDTxxMMK",
+      "property": "contributor"
+    }
+  ]
+}

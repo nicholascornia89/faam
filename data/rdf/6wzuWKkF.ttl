@@ -1,0 +1,83 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:6wzuWKkF-BsLTZ3AmmdnA a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:hgyCbyUG ;
+    rdf:predicate <> ;
+    rdf:subject faam:6wzuWKkF .
+
+faam:6wzuWKkF-WGqzUELaaRgv a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:QE9UrJXo ;
+    rdf:predicate <> ;
+    rdf:subject faam:6wzuWKkF ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:6wzuWKkF-gMM8RXEbND9Y a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:6wzuWKkF .
+
+faam:6wzuWKkF-h2Nh9QsBPWQr a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:Yikf6B8p ;
+    rdf:predicate <> ;
+    rdf:subject faam:6wzuWKkF .
+
+faam:6wzuWKkF-htGzdCkkzQiu a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:jm4QpjVW ;
+    rdf:predicate <> ;
+    rdf:subject faam:6wzuWKkF .
+
+faam:6wzuWKkF-jus66sGVpcAV a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:6wzuWKkF .
+
+faam:6wzuWKkF a rdfs:Resource ;
+    rdfs:label "Inventionen: Inventios 2 et 3 voix = Inventions in 2 & 3 parts" ;
+    <> faam:DDH7fEFM,
+        faam:GecAsFfL,
+        faam:QE9UrJXo,
+        faam:Yikf6B8p,
+        faam:hgyCbyUG,
+        faam:jm4QpjVW ;
+    bf:PublisherNumber "15992664",
+        "9671540031256",
+        "KCA-030901096443" ;
+    bf:ShelfMark "TP 50404" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:nPUFzXPm ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:EqtAuzbH,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC,
+        faam:eSzqVmee ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:4Vi2FEPi,
+        faam:EqtAuzbH,
+        faam:Jx8FMpyt,
+        faam:NRsZG792,
+        faam:aAsRZoVk,
+        faam:cbi3YyeP,
+        faam:eNyFmkHC,
+        faam:gaLrAUbu,
+        faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:bwTDuKBF ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6811529/N> .
+

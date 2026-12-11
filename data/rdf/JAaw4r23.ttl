@@ -1,0 +1,33 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JAaw4r23 a rdfs:Resource ;
+    rdfs:label "Francisco Tárrega" ;
+    bf:PublisherNumber "31572545609296" ;
+    dc:description "Spanish composer and classical guitarist (1852-1909)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Francisco Tarrega",
+        "Francisco de Asís Tárrega y Eixea" ;
+    wdt:P1303 faam:7RKddazD,
+        faam:QE66HesX ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:4qkTmvrk ;
+    wdt:P737 faam:eLxUK2wE,
+        faam:js5GGkcJ ;
+    schema:birthDate "1852-11-21" ;
+    schema:birthPlace faam:kNa9W8vR ;
+    schema:deathDate "1909-12-15" ;
+    schema:deathPlace faam:jvFHbkUT ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4rgowLtK,
+        faam:5aTYuVxp,
+        faam:LdnPvsKv,
+        faam:T6nAVeGM ;
+    schema:nationality faam:FLkzgv4J .
+

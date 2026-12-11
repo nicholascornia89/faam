@@ -1,0 +1,46 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:KvqygJch-K3T4GR4XSoLp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Mqyssbcs ;
+    rdf:predicate <> ;
+    rdf:subject faam:KvqygJch .
+
+faam:KvqygJch-T3B3Y3gWTreb a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1947" ;
+    rdf:object faam:fcb7732q ;
+    rdf:predicate <> ;
+    rdf:subject faam:KvqygJch .
+
+faam:KvqygJch-cqcQvXQFCqVd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1948" ;
+    rdf:object faam:ehQeovHi ;
+    rdf:predicate <> ;
+    rdf:subject faam:KvqygJch ;
+    wdt:P131 faam:nSKgHevT .
+
+faam:KvqygJch a rdfs:Resource ;
+    rdfs:label "Messe Notre-Dame a quatre voix de Giullaume de Machault" ;
+    <> faam:Mqyssbcs,
+        faam:ehQeovHi,
+        faam:fcb7732q ;
+    bf:PublisherNumber "15992709",
+        "35045539839258",
+        "KCA-030901356052" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:FfVbS6CB ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:Jx8FMpyt,
+        faam:hJoKsjEm ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:type "NotatedMusic" .
+

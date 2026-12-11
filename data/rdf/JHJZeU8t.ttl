@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JHJZeU8t-P3krekgLrTcd a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:PNsdjaKx ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHJZeU8t ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:JHJZeU8t-aHGKD3gVPu9r a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:5Ze3Bk9Z ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHJZeU8t .
+
+faam:JHJZeU8t-b5A7Vr9CeJcf a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nu6Thpo8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:JHJZeU8t .
+
+faam:JHJZeU8t a rdfs:Resource ;
+    rdfs:label "Air Varie : pour la flûte, avec accompagnement de piano, sur un motif favori de l'opéra Le mauvais oeil:" ;
+    <> faam:5Ze3Bk9Z,
+        faam:PNsdjaKx,
+        faam:nu6Thpo8 ;
+    bf:PublisherNumber "16003994",
+        "31802767660580",
+        "KCG-000344649" ;
+    bf:ShelfMark "A-1461 (21), A-1461 (BIS8)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:4Zg3E8qp,
+        faam:Fy72RCta ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:QGRAMUu8,
+        faam:QfLRrJ2B,
+        faam:QyAptNqX,
+        faam:atGzytDR,
+        faam:eJvA3GyF,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mMrUGL4h,
+        faam:mkCY9LDD,
+        faam:nTx2RkTQ ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:PJUnFxn4,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000344649> .
+

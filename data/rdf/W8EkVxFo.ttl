@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:W8EkVxFo a rdfs:Resource ;
+    rdfs:label "Édouard Fournier" ;
+    bf:PublisherNumber "16004276",
+        "54950577326067" ;
+    dc:description "French historian, writer, bibliographer and librarian (1819-1880)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:eBGrzZAP ;
+    schema:birthDate "1819-06-15" ;
+    schema:birthPlace faam:9UtMCEkJ ;
+    schema:deathDate "1880-05-10" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oKtB5xy,
+        faam:YrCfZ8vh,
+        faam:nrDVDBKf ;
+    schema:nationality faam:BJqUa5Kf .
+

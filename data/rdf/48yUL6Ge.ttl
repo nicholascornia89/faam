@@ -1,0 +1,51 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:48yUL6Ge a rdfs:Resource ;
+    rdfs:label "Paul Hindemith" ;
+    bf:PublisherNumber "15996106",
+        "4148944536345" ;
+    dc:description "German composer (1895–1963)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:89jLoa5o,
+        faam:FrC8mHfX,
+        faam:HVonixyH,
+        faam:KCuuJYaL,
+        faam:PPPEugp4,
+        faam:iYVs3nZm ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:oUawCngd ;
+    wdt:P737 faam:PjmNW6zi,
+        faam:WqiSzZBk,
+        faam:ipXEPSuV ;
+    schema:birthDate "1895-11-16" ;
+    schema:birthPlace faam:7qymy8cZ ;
+    schema:deathDate "1963-12-28" ;
+    schema:deathPlace faam:RiB7qUPm ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:AxAVvEqV,
+        faam:BPsUV5WT,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:QBx3kSJW,
+        faam:RZGiFfU2,
+        faam:TDF2knmi,
+        faam:XWcaJQty,
+        faam:Z3zCJvmg,
+        faam:aB6ga3Wq,
+        faam:nuEgp7qK ;
+    schema:nationality faam:CCZUVnPJ,
+        faam:CTNhzr7a,
+        faam:fiWxEeqn .
+

@@ -1,0 +1,57 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Ntrb34h5-8dwegyViLmRQ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SfdhwsSz ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ntrb34h5 .
+
+faam:Ntrb34h5-NPtwvTsZXXsR a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ntrb34h5 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Ntrb34h5-YD3df6FsaVF4 a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ntrb34h5 ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:Ntrb34h5 a rdfs:Resource ;
+    rdfs:label "CONCERTO N°8 in D uitgave voor Violin en piano" ;
+    <> faam:DDH7fEFM,
+        faam:KW3RZcDp,
+        faam:SfdhwsSz ;
+    bf:Note "Orchestral parts only, solo missing." ;
+    bf:PublisherNumber "15992603",
+        "40842001986996",
+        "KCG-000334484" ;
+    bf:ShelfMark "II 1611" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:DT4vQExr,
+        faam:E4rhHet3,
+        faam:HohjWQAt,
+        faam:TK9UAG2p ;
+    ns1:handwritten_annotation faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:gb6MiJbD,
+        faam:mhohuJYG ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:4Jjg5FwX,
+        faam:X8NxipyB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000334484> .
+

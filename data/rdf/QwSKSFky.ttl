@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QwSKSFky a rdfs:Resource ;
+    rdfs:label "Ferdinand Hérold" ;
+    bf:PublisherNumber "15995963",
+        "44840081105146" ;
+    dc:description "French composer (1791–1833)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Ferdinand Herold",
+        "Louis Joseph F. Herold",
+        "Louis Joseph Ferdinand Herold",
+        "Louis Joseph Ferdinand Hérold" ;
+    wdt:P108 faam:ds7atesc,
+        faam:fbExihQ2,
+        faam:msg4Ys3v ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:koReuX6g ;
+    schema:birthDate "1791-01-28" ;
+    schema:birthPlace faam:dtkJhYLf,
+        faam:fJWmWr3M ;
+    schema:deathDate "1833-01-19" ;
+    schema:deathPlace faam:FzyWhUYQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:FCFjyCRp,
+        faam:QMuvx5h8,
+        faam:T6nAVeGM,
+        faam:kTo2uTWZ ;
+    schema:nationality faam:BJqUa5Kf .
+

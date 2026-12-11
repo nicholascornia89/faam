@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HHFWHpwD a rdfs:Resource ;
+    rdfs:label "Adolph Friedrich Hesse" ;
+    bf:PublisherNumber "29846029601780" ;
+    dc:description "German organist and composer (1809-1863)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adolf Friedrich Hesse" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:ARCBiyhQ ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:iqQKEw9R ;
+    schema:birthDate "1809-08-30" ;
+    schema:birthPlace faam:ghRTkNHk ;
+    schema:deathDate "1863-08-05" ;
+    schema:deathPlace faam:ghRTkNHk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:ZhptKYF3 ;
+    schema:nationality faam:WN5PAeAx .
+

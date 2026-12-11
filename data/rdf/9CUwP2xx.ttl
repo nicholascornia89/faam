@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9CUwP2xx a rdfs:Resource ;
+    rdfs:label "Wojciech Żywny" ;
+    bf:PublisherNumber "14043454278561" ;
+    dc:description "Polish pianist, composer of Czech origin; Frédéric Chopin's piano teacher" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Adalbert Żywny",
+        "Vojtěch Živný",
+        "Wojciech Zywny" ;
+    wdt:P1303 faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:oBuqf8Ur ;
+    schema:birthDate "1756-05-13",
+        "1757-08-02" ;
+    schema:birthPlace faam:9T3QtrPs ;
+    schema:deathDate "1842-02-21" ;
+    schema:deathPlace faam:44272D3z ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:YtnmjeUH ;
+    schema:nationality faam:DEbEnXwM,
+        faam:hxSVng2V .
+

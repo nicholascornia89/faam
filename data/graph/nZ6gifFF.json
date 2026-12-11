@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nZ6gifFF",
+      "label": "Marsalforn",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/2MU3eQVp",
+      "label": "Malta",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/eDQjLE57",
+      "label": "Francesco Masini",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/nZ6gifFF",
+      "target": "https://nicholascornia89.github.io/faam/entity/2MU3eQVp",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eDQjLE57",
+      "target": "https://nicholascornia89.github.io/faam/entity/nZ6gifFF",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/eDQjLE57",
+      "target": "https://nicholascornia89.github.io/faam/entity/2MU3eQVp",
+      "property": "nationality"
+    }
+  ]
+}

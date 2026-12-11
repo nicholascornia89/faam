@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CzyC8FNQ a rdfs:Resource ;
+    rdfs:label "Pietro Alfieri" ;
+    bf:PublisherNumber "15996222",
+        "21502775755576" ;
+    dc:description "Italian composer, musicologist and Roman Catholic priest (1801–1863)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1801-06-29" ;
+    schema:birthPlace faam:D7zj8y2m ;
+    schema:deathDate "1863-06-12" ;
+    schema:deathPlace faam:D7zj8y2m ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:4oKtB5xy,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:gzPnADRY ;
+    schema:nationality faam:Fkfrx6rD .
+

@@ -1,0 +1,37 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:9pjEsA6m a rdfs:Resource ;
+    rdfs:label "Giacomo Meyerbeer" ;
+    bf:PublisherNumber "15286724172874",
+        "15995914" ;
+    dc:description "German-French composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jakob Liebmann Beer",
+        "Jakob Meyer Beer",
+        "Meyer Beer",
+        "Meyerbeer" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:8sYLWB2A,
+        faam:MaUbEzxG,
+        faam:YwdYGCWW,
+        faam:nmvHNzAd ;
+    schema:birthDate "1791-09-05" ;
+    schema:birthPlace faam:3KcFHwNg,
+        faam:NiZuYFoa,
+        faam:PNeLQZnK ;
+    schema:deathDate "1864-05-02" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:FicTBGBH,
+        faam:TDF2knmi,
+        faam:Tj5k8Dah ;
+    schema:nationality faam:WN5PAeAx .
+

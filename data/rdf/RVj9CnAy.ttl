@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RVj9CnAy-5ebnrgCRWbRb a rdf:Statement ;
+    bf:Role faam:eBGrzZAP ;
+    rdf:object faam:JuC9KczB ;
+    rdf:predicate <> ;
+    rdf:subject faam:RVj9CnAy .
+
+faam:RVj9CnAy-KyFoFCjAmECo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:agWvDDr6 ;
+    rdf:predicate <> ;
+    rdf:subject faam:RVj9CnAy .
+
+faam:RVj9CnAy-LpCZmbZeX4FM a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:J2JS4FwU ;
+    rdf:predicate <> ;
+    rdf:subject faam:RVj9CnAy .
+
+faam:RVj9CnAy-euhcvNunP3t8 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1926" ;
+    rdf:object faam:cy2NFhfp ;
+    rdf:predicate <> ;
+    rdf:subject faam:RVj9CnAy ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:RVj9CnAy a rdfs:Resource ;
+    rdfs:label "Le retour d'Ulysse" ;
+    <> faam:J2JS4FwU,
+        faam:JuC9KczB,
+        faam:agWvDDr6,
+        faam:cy2NFhfp ;
+    bf:PublisherNumber "15992782",
+        "45913391680903",
+        "KCA-030901294238" ;
+    bf:ShelfMark "UM-ZP-MONTE-ritorno-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:FxEcZ7bq ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:AB4X4hGP,
+        faam:HKyA3Qzz,
+        faam:LtW88Gtx,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:UMravioT,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:Gx3B7DJH,
+        faam:LmDaVvmF,
+        faam:WiBZjkbR,
+        faam:hcHHQVk6,
+        faam:ioTVtkmN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6743311/N> .
+

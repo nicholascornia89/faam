@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:i2w6M7XJ a rdfs:Resource ;
+    rdfs:label "Gabriele D'Annunzio" ;
+    bf:PublisherNumber "16002576",
+        "78227835167326" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:eBGrzZAP ;
+    schema:hasOccupation faam:BPsUV5WT,
+        faam:YrCfZ8vh,
+        faam:fKBqCJio ;
+    schema:nationality faam:fj46nffV .
+

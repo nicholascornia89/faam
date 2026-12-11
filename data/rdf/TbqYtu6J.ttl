@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TbqYtu6J-HESaCtfAGcFh a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    rdf:object faam:2FvLLrVs ;
+    rdf:predicate <> ;
+    rdf:subject faam:TbqYtu6J ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:TbqYtu6J-mqmsBr7g8D58 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:TbqYtu6J .
+
+faam:TbqYtu6J-n3bXeFpVN6jJ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:VHEan89z ;
+    rdf:predicate <> ;
+    rdf:subject faam:TbqYtu6J ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:TbqYtu6J a rdfs:Resource ;
+    rdfs:label "4e Suite" ;
+    <> faam:2FvLLrVs,
+        faam:Ta5ni5cL,
+        faam:VHEan89z ;
+    bf:Note "N.2 is missing." ;
+    bf:PublisherNumber "15992367",
+        "50032825721344",
+        "KCA-030902565446" ;
+    bf:ShelfMark "MM-TP-BENOI-conte4-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:SLsmnpYr ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:HKyA3Qzz,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:UJ57Ew5y,
+        faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:hasPart """[h=1]4me Suite[/h]
+<ol>
+<li> Ballade </li>
+<li> Conte </li>
+<li> Ballade </li>
+</ol>""" ;
+    dcterms:subject faam:KdGKqPWR,
+        faam:kfpMKnYN ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:12916996/N> .
+

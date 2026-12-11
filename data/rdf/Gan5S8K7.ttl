@@ -1,0 +1,31 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Gan5S8K7-3tBSAMMa8t4P a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:FxU5NEib ;
+    rdf:predicate <> ;
+    rdf:subject faam:Gan5S8K7 .
+
+faam:Gan5S8K7 a rdfs:Resource ;
+    rdfs:label "La Hache d'Eustache. Chanson" ;
+    <> faam:FxU5NEib ;
+    bf:PublisherNumber "16005397",
+        "28492561800281",
+        "ORP-20143702p15" ;
+    bf:ShelfMark "KTS1 H.11.map.004" ;
+    bf:heldBy faam:U7DY6oXy ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:8eHc2EdM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:PyGNLcfw ;
+    schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
+

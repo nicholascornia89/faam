@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/7QdL4W3z",
+      "label": "Liechtenstein",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SZPVNBar",
+      "label": "Josef Rheinberger",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/HTGMNJGB",
+      "label": "Vaduz",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SZPVNBar",
+      "target": "https://nicholascornia89.github.io/faam/entity/7QdL4W3z",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/HTGMNJGB",
+      "target": "https://nicholascornia89.github.io/faam/entity/7QdL4W3z",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SZPVNBar",
+      "target": "https://nicholascornia89.github.io/faam/entity/HTGMNJGB",
+      "property": "place_of_birth"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:U4mMJgcK a rdfs:Resource ;
+    rdfs:label "Christian Theodor Weinlig" ;
+    bf:PublisherNumber "50922004128491" ;
+    dc:description "German composer and conductor" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5GB5SfNe,
+        faam:VkTguo7J ;
+    schema:birthDate "1780-07-25" ;
+    schema:birthPlace faam:mRsCycJu ;
+    schema:deathDate "1842-03-07" ;
+    schema:deathPlace faam:4GU7NjmQ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:R7KKRvQ6,
+        faam:TDF2knmi,
+        faam:cuxAGzGF ;
+    schema:nationality faam:Bwqn3dni .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7T2ecLxQ a rdfs:Resource ;
+    rdfs:label "Maurice Kufferath" ;
+    bf:PublisherNumber "10632285021370",
+        "16002803" ;
+    dc:description "Belgian conductor, musicologist, music critic and librettist (1852-1919)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1852-01-08" ;
+    schema:birthPlace faam:4g8XzGFP,
+        faam:MyvdCftm ;
+    schema:deathDate "1919-12-08" ;
+    schema:deathPlace faam:4g8XzGFP ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:TDF2knmi ;
+    schema:nationality faam:KgyiaBt3 .
+

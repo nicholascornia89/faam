@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Nutu4Wfn-6QBicqQVoXLV a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:Nutu4Wfn .
+
+faam:Nutu4Wfn-6QoLE3C56iWT a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1853" ;
+    rdf:object faam:PiHf7TsH ;
+    rdf:predicate <> ;
+    rdf:subject faam:Nutu4Wfn .
+
+faam:Nutu4Wfn-PmPzzG3JRJH9 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1853" ;
+    rdf:object faam:QsyS369D ;
+    rdf:predicate <> ;
+    rdf:subject faam:Nutu4Wfn ;
+    wdt:P131 faam:G8KijfkK .
+
+faam:Nutu4Wfn a rdfs:Resource ;
+    rdfs:label "Palestrina's Messe für die Verstorbenen (Missa requiem) : nebst d. Responsorium Libera me. In d. heutigen Schreibweise hrsg. u. mit e. erklärenden Einl. vers." ;
+    <> faam:PiHf7TsH,
+        faam:QsyS369D,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992775",
+        "40877692095971",
+        "BSB-991078131189707356" ;
+    bf:ShelfMark "4 Mus.pr. 391" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:NbioSzsg ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:HKyA3Qzz,
+        faam:JXYgRRuc,
+        faam:JwqBvu9Z,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:atGzytDR,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:YVdQHjKd,
+        faam:ZMpsLcpT ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11139757/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11139757> .
+

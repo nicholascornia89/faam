@@ -1,0 +1,114 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dvhNVzZ2-4pm5X2oGhJd6 a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:74hb67jd ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-6pVG586dTbHT a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:K79S8mEL ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-Fo4on9r2HkGm a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    dcterms:date "1855" ;
+    rdf:object faam:g4BVigYv ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-HUwbUT64bkSh a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:dcmzqUy7 ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-VGSYFKp7niWt a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ZpAqTJvQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-VaJCrqSicphg a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:7Vk5oKWH ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-Z9Lo26VLQisr a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:dBZogFno ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-aKi2t8QbbvFq a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:nHfR4BAi ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-c7zG9cf5HBJn a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    dcterms:date "1855" ;
+    rdf:object faam:g4BVigYv ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2-joiH6H3BdmFR a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kkHrN3TP ;
+    rdf:predicate <> ;
+    rdf:subject faam:dvhNVzZ2 .
+
+faam:dvhNVzZ2 a rdfs:Resource ;
+    rdfs:label "Liber motettorum. 3: Nr. XVII - XXIV" ;
+    <> faam:74hb67jd,
+        faam:7Vk5oKWH,
+        faam:K79S8mEL,
+        faam:ZpAqTJvQ,
+        faam:dBZogFno,
+        faam:dcmzqUy7,
+        faam:g4BVigYv,
+        faam:kkHrN3TP,
+        faam:nHfR4BAi ;
+    bf:PublisherNumber "15992786",
+        "70228509812868",
+        "BSB-991099188989707356" ;
+    bf:ShelfMark "999/4Art.761b(2,1/3" ;
+    bf:heldBy faam:KkB2M6Gx ;
+    bf:instanceOf faam:2LcGZ4ct,
+        faam:LRzYjepa,
+        faam:P7UxZTTv,
+        faam:Tk8r8exg,
+        faam:Z2mUCWjU,
+        faam:ZBdQ3kxn,
+        faam:gGyVbMBY,
+        faam:kzhBXzz4 ;
+    ns1:editiorial_annotation faam:2mb4qe86,
+        faam:6fQyHcwz,
+        faam:8N6k5W5i,
+        faam:JXYgRRuc,
+        faam:UJ57Ew5y ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:BdJHjaCE,
+        faam:Jz7WgRXa,
+        faam:WiBZjkbR,
+        faam:YJViDXyp,
+        faam:ZMpsLcpT,
+        faam:ik3NwdWW ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11060087/manifest> ;
+    wdt:P870 faam:NFAxdnVA,
+        faam:nJY8Xxwz ;
+    schema:url <https://mdz-nbn-resolving.de/details:bsb11060087> .
+

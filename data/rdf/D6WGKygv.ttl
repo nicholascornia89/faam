@@ -1,0 +1,24 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:D6WGKygv a rdfs:Resource ;
+    rdfs:label "Émile Travers" ;
+    bf:PublisherNumber "15996059",
+        "21658056704923" ;
+    dc:description "French historian" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:aJiYRqN2 ;
+    schema:birthDate "1840-07-09" ;
+    schema:birthPlace faam:aP4sN24C ;
+    schema:deathDate "1913-11-28" ;
+    schema:deathPlace faam:aP4sN24C ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:V9BqWe9x ;
+    schema:nationality faam:BJqUa5Kf .
+

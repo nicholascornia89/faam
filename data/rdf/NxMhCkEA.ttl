@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NxMhCkEA-4wgzChUxxboQ a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ZrRdbQvg ;
+    rdf:predicate <> ;
+    rdf:subject faam:NxMhCkEA .
+
+faam:NxMhCkEA-EVBFVUyWivMD a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GwzqZPkq ;
+    rdf:predicate <> ;
+    rdf:subject faam:NxMhCkEA .
+
+faam:NxMhCkEA-f6ZR6dxC8pGu a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:25bLvjC3 ;
+    rdf:predicate <> ;
+    rdf:subject faam:NxMhCkEA ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:NxMhCkEA a rdfs:Resource ;
+    rdfs:label "Le réveil du jour : valse chantée" ;
+    <> faam:25bLvjC3,
+        faam:GwzqZPkq,
+        faam:ZrRdbQvg ;
+    bf:PublisherNumber "16002615",
+        "40961803837508",
+        "KCA-030904385611" ;
+    bf:ShelfMark "MM-TP-RAMEA-reveild-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:editiorial_annotation faam:7WfWytMV,
+        faam:GpNEm7nw,
+        faam:LQE77nqs,
+        faam:eNyFmkHC ;
+    ns1:handwritten_annotation faam:8N6k5W5i,
+        faam:NRsZG792,
+        faam:gaLrAUbu ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:PAqAtC7A,
+        faam:QHAoKPG8,
+        faam:Qw4zjHnS ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15170141/N> .
+

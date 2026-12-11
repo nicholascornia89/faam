@@ -1,0 +1,50 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/PaLvdYFT",
+      "label": "La lettre",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "label": "song cycle",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kHPs78Z3",
+      "label": "Les lettres",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/5PuKvYa3",
+      "label": "Jules Massenet",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PaLvdYFT",
+      "target": "https://nicholascornia89.github.io/faam/entity/nhyHiCdi",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/PaLvdYFT",
+      "target": "https://nicholascornia89.github.io/faam/entity/5PuKvYa3",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kHPs78Z3",
+      "target": "https://nicholascornia89.github.io/faam/entity/PaLvdYFT",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/kHPs78Z3",
+      "target": "https://nicholascornia89.github.io/faam/entity/5PuKvYa3",
+      "property": "contributor"
+    }
+  ]
+}

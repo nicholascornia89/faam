@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TK3XJWDj a rdfs:Resource ;
+    rdfs:label "clarion" ;
+    bf:PublisherNumber "15990850",
+        "49456387803872" ;
+    dc:description "common name for a trumpet in the Middle Ages and the Renaissance; the upper register of the standard trumpet" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "Clarion_(instrument)",
+        "bugle" ;
+    wdt:P279 faam:SgMXDiCj ;
+    wdt:P31 faam:BnwWc34X .
+

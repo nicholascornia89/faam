@@ -1,0 +1,54 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:YM8k9nyE-4kNkd6AAnfVE a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:8cEGTiq9 ;
+    rdf:predicate <> ;
+    rdf:subject faam:YM8k9nyE ;
+    wdt:P131 faam:UvT8FR5N .
+
+faam:YM8k9nyE-7JRn2fEx9Vdp a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Zh2b6vBQ ;
+    rdf:predicate <> ;
+    rdf:subject faam:YM8k9nyE .
+
+faam:YM8k9nyE-EtAJxBmdiMUz a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:aovZZUxK ;
+    rdf:predicate <> ;
+    rdf:subject faam:YM8k9nyE .
+
+faam:YM8k9nyE a rdfs:Resource ;
+    rdfs:label "DER JUNGE OPERNFREUND" ;
+    <> faam:8cEGTiq9,
+        faam:Zh2b6vBQ,
+        faam:aovZZUxK ;
+    bf:PublisherNumber "15992752",
+        "59302612240359",
+        "KCG-000350901" ;
+    bf:ShelfMark "A1461 (5);A1461 (BIS19)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:HBHobTC5,
+        faam:HU73MUnK ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:NkfcVjHM,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR,
+        faam:YjEwcJzP,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000350901> .
+

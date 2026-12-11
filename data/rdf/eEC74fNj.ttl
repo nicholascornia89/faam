@@ -1,0 +1,87 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:eEC74fNj-Jfv2PeCh8b3c a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:LLpPqfa8 ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj .
+
+faam:eEC74fNj-NG4H2ganTdQj a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:eEC74fNj-S7LdzRyNhZ8R a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Mj6zznNc ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj .
+
+faam:eEC74fNj-bapLewkxS2Gd a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:SfdhwsSz ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj .
+
+faam:eEC74fNj a rdfs:Resource ;
+    rdfs:label "Souvenirs Dramatiques : Arrangés en Quatuors pour Piano, 2 Violons et Violoncelle : 18e La Flûte enchantée" ;
+    <> faam:LLpPqfa8,
+        faam:Mj6zznNc,
+        faam:SfdhwsSz,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "16003987",
+        "70793937314291",
+        "KCG-000750767" ;
+    bf:ShelfMark "DS-4338" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:YDUFYBeT,
+        faam:h2REmxTx ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:7WfWytMV,
+        faam:7XBG3iZJ,
+        faam:9tkKrhbM,
+        faam:Cbxx8HUs,
+        faam:D6RjeTWv,
+        faam:DT4vQExr,
+        faam:EgkVbUEo,
+        faam:EqtAuzbH,
+        faam:GpNEm7nw,
+        faam:HKyA3Qzz,
+        faam:LQE77nqs,
+        faam:SRaiiKJr,
+        faam:TK9UAG2p,
+        faam:eJhxFoas,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:H9peVKU2 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:hasPart """<ul>
+<li> N.1 </li>
+<li> N.2 </li>
+<li> N.3 </li>
+<li> N.4 </li>
+<li> N.5 </li>
+<li> N.6 </li>
+</ul>""" ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000750767> .
+

@@ -1,0 +1,22 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:4Z2Q29EE a rdfs:Resource ;
+    rdfs:label "echo" ;
+    bf:PublisherNumber "15992155",
+        "4973217106566" ;
+    ns1:musical_parameter faam:4AMPVsN8,
+        faam:4asnL3fC ;
+    dc:description "reflection of sound that arrives at the listener with a delay after the direct sound" ;
+    dcterms:type "Annotation" ;
+    wdt:P1535 faam:oMERLdSN ;
+    wdt:P279 faam:G57AFsLJ,
+        faam:cbyFHdDB ;
+    wdt:P31 faam:6m3ZbnrF,
+        faam:QAugiyuY .
+

@@ -1,0 +1,20 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:GEHEKxzR a rdfs:Resource ;
+    rdfs:label "Den Haag" ;
+    bf:PublisherNumber "27789277651499",
+        "85926" ;
+    dc:description "city and municipality in the Netherlands, seat of the Dutch government" ;
+    dcterms:type "Location" ;
+    skos:altLabel "'s-Gravenhage",
+        "Haag",
+        "Hague",
+        "The Hague" ;
+    wdt:P17 faam:BWX2VNz4 .
+

@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kFR6f2UY a rdfs:Resource ;
+    rdfs:label "Beniamino Cesi" ;
+    bf:PublisherNumber "16005148",
+        "82565436523311" ;
+    dc:description "Italian musician (1845-1907)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:5vPvVrHJ ;
+    ns1:role faam:6UPEJgTQ ;
+    schema:birthDate "1845-11-06" ;
+    schema:birthPlace faam:mSVELu4H ;
+    schema:deathDate "1907-01-19" ;
+    schema:deathPlace faam:mSVELu4H ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM ;
+    schema:nationality faam:Fkfrx6rD .
+

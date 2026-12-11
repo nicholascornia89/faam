@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:MFYf8mDL a rdfs:Resource ;
+    rdfs:label "Arthur De Greef" ;
+    bf:PublisherNumber "37607348770161" ;
+    dc:description "Belgian musician (1862-1940)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:K4cyR6ei ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:K4cyR6ei ;
+    wdt:P737 faam:6iVvX3mY,
+        faam:9KaZaaso,
+        faam:DaYLi8Qk,
+        faam:bDTxxMMK ;
+    schema:birthDate "1862-10-10" ;
+    schema:birthPlace faam:TGmpR7GK ;
+    schema:deathDate "1940-08-29" ;
+    schema:deathPlace faam:D8uLnusk ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM ;
+    schema:nationality faam:KgyiaBt3 .
+

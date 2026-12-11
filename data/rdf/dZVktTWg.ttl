@@ -1,0 +1,39 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:dZVktTWg a rdfs:Resource ;
+    rdfs:label "Carl Philipp Emanuel Bach" ;
+    bf:PublisherNumber "69501300506564" ;
+    dc:description "German composer (1714–1788)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "C. P. E. Bach",
+        "Philipp Emanuel Bach" ;
+    wdt:P1303 faam:8cygiHEB,
+        faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:8hu8F7Zd,
+        faam:9G4CjNNd,
+        faam:irJHKwbj ;
+    wdt:P737 faam:GecAsFfL ;
+    schema:birthDate "1714-03-08" ;
+    schema:birthPlace faam:XknFGbRv ;
+    schema:deathDate "1788-12-14" ;
+    schema:deathPlace faam:TrVTMFdZ ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:BwAFxFGB,
+        faam:HkbL2euD,
+        faam:QBx3kSJW,
+        faam:T6nAVeGM,
+        faam:ZhptKYF3,
+        faam:dve6FwYg,
+        faam:hMYL5Z9b ;
+    schema:nationality faam:CTNhzr7a .
+

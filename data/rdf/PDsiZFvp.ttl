@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:PDsiZFvp a rdfs:Resource ;
+    rdfs:label "music for the Requiem Mass" ;
+    bf:PublisherNumber "15990673",
+        "41460019213855" ;
+    dc:description "musical setting of the Requiem Mass" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "funeral mass",
+        "mass for the dead",
+        "mass of the dead",
+        "missa defunctorum",
+        "missa pro defunctis",
+        "missa pro mortuis",
+        "requiem",
+        "requiem mass",
+        "requiem setting" .
+

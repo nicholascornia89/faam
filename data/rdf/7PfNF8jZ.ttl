@@ -1,0 +1,23 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:7PfNF8jZ a rdfs:Resource ;
+    rdfs:label "Michele Saladino" ;
+    bf:PublisherNumber "10517189013694" ;
+    dc:description "Italian composer (1835-1912)" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:Bt83smaN ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1835-10-31" ;
+    schema:birthPlace faam:ccLL7z6z ;
+    schema:deathDate "1912-07-12",
+        "1912-08-12" ;
+    schema:deathPlace faam:TjMPcoBr ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp .
+

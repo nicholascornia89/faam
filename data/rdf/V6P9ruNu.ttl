@@ -1,0 +1,64 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:V6P9ruNu-AmDKLaAk9r6J a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:d6k8Jy2L ;
+    rdf:predicate <> ;
+    rdf:subject faam:V6P9ruNu .
+
+faam:V6P9ruNu-FVRSyhj4JSiY a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:kv4NyzvW ;
+    rdf:predicate <> ;
+    rdf:subject faam:V6P9ruNu .
+
+faam:V6P9ruNu-h2fRoDWXyrQG a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:66pdprvL ;
+    rdf:predicate <> ;
+    rdf:subject faam:V6P9ruNu ;
+    wdt:P131 faam:AkFJMLpt .
+
+faam:V6P9ruNu a rdfs:Resource ;
+    rdfs:label "Variations Concertantes et Faciles : pour piano et [violon]: op. 18/ par J. Ghys" ;
+    <> faam:66pdprvL,
+        faam:d6k8Jy2L,
+        faam:kv4NyzvW ;
+    bf:PublisherNumber "16003981",
+        "52932136586565",
+        "KCG-000353033" ;
+    bf:ShelfMark "A-1461 (16), A-1461 (BIS 4B)" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:2FkhZAqS,
+        faam:EDypzUCA ;
+    ns1:editiorial_annotation faam:93GDD9ND,
+        faam:D6RjeTWv,
+        faam:EgkVbUEo,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:QGRAMUu8,
+        faam:QyAptNqX,
+        faam:amkJ6EBs,
+        faam:eSzqVmee,
+        faam:hJoKsjEm,
+        faam:j3tnVzW5,
+        faam:mMrUGL4h,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN,
+        faam:guXbuHaq ;
+    dcterms:subject faam:7AXGCpck,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000346307> .
+

@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:UtCQwJAp a rdfs:Resource ;
+    rdfs:label "Jacques Ibert" ;
+    bf:PublisherNumber "52548416205775" ;
+    dc:description "French composer" ;
+    dcterms:type "Agent" ;
+    wdt:P108 faam:Ks2CbLJs ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:6fNCgBTJ,
+        faam:Ucu6hfrE,
+        faam:WUZ8VDyK,
+        faam:nCmayBbg ;
+    schema:birthDate "1890-08-15",
+        "1890-09-15" ;
+    schema:birthPlace faam:dtkJhYLf ;
+    schema:deathDate "1962-02-05" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:LB2kuRZu,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:RruLS8iV a rdfs:Resource ;
+    rdfs:label "Eduard Franck" ;
+    bf:PublisherNumber "46639752580749" ;
+    dc:description "German composer (1817-1893)" ;
+    dcterms:type "Agent" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:KCuuJYaL ;
+    wdt:P737 faam:RwASXqd6,
+        faam:h7iqGs87 ;
+    schema:birthDate "1817-10-05" ;
+    schema:birthPlace faam:ghRTkNHk ;
+    schema:deathDate "1893-12-01" ;
+    schema:deathPlace faam:PNeLQZnK ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM,
+        faam:XWcaJQty ;
+    schema:nationality faam:WN5PAeAx .
+

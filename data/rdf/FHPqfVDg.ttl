@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:FHPqfVDg a rdfs:Resource ;
+    rdfs:label "Harutyun Avgeryan" ;
+    bf:PublisherNumber "25941252726017" ;
+    dc:description "(1774-1854)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Aucher, Pasquale P.",
+        "Avgeryan, Harutyun" ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1774",
+        "1774-06" ;
+    schema:birthPlace faam:Nrgt9UQz ;
+    schema:deathDate "1854-11-24" ;
+    schema:deathPlace faam:CgZzMq22 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:4oKtB5xy,
+        faam:QXjRD4uh,
+        faam:WKmJLMCL ;
+    schema:nationality faam:RzihJYL5 .
+

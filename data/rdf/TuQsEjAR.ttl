@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:TuQsEjAR a rdfs:Resource ;
+    rdfs:label "Jean-Henri Levasseur" ;
+    bf:PublisherNumber "50635312964831" ;
+    dc:description "French cellist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean Henry Levasseur" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:RMfXur2u,
+        faam:XGwXMqpM ;
+    schema:birthDate "1764-05-29" ;
+    schema:birthPlace faam:H7RVuJ8i,
+        faam:dtkJhYLf ;
+    schema:deathDate "1826",
+        "1826-05-06" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:JJEmNCK7 ;
+    schema:nationality faam:BJqUa5Kf .
+

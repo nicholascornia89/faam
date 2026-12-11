@@ -1,0 +1,40 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:2MedQ7S4 a rdfs:Resource ;
+    rdfs:label "Charles Villiers Stanford" ;
+    bf:PublisherNumber "673666963679" ;
+    dc:description "Irish composer, music teacher, and conductor (1852–1924)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Karel Drofnatski",
+        "Sir Charles Villiers Stanford" ;
+    wdt:P108 faam:L5BeZMkD,
+        faam:mg5miPgR ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:D78c6VTN,
+        faam:XGH3sNKk ;
+    wdt:P737 faam:7aDqcqbB,
+        faam:CiVptBga,
+        faam:gUaPLK8V ;
+    schema:birthDate "1852",
+        "1852-09-30" ;
+    schema:birthPlace faam:Wp8uNnxw ;
+    schema:deathDate "1924",
+        "1924-03-29" ;
+    schema:deathPlace faam:96rVh94r ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:L7DPWnnr,
+        faam:XWcaJQty,
+        faam:aB6ga3Wq ;
+    schema:nationality faam:6zGBQwwr,
+        faam:9zXKNESX,
+        faam:KmPGztnu .
+

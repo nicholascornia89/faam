@@ -1,0 +1,150 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "label": "Chopin University of Music",
+      "class": "Organization",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/organisation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "label": "Poland",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "label": "Warsaw",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ANygk75M",
+      "label": "Wanda Landowska",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/ChZT6NPF",
+      "label": "Józef Elsner",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/JHkVzjNY",
+      "label": "Wilhelm Würfel",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/jeeeKFQ8",
+      "label": "Stanisław Moniuszko",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8EpC6dQ6",
+      "label": "Frédéric Chopin",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/hmD8cQGZ",
+      "label": "Elisabeth Chojnacka",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "target": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "property": "place"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ANygk75M",
+      "target": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ChZT6NPF",
+      "target": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/JHkVzjNY",
+      "target": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jeeeKFQ8",
+      "target": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "property": "employer"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8EpC6dQ6",
+      "target": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hmD8cQGZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/23RU8kQt",
+      "property": "educated_at"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ANygk75M",
+      "target": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "property": "place_of_birth"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/ChZT6NPF",
+      "target": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jeeeKFQ8",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/jeeeKFQ8",
+      "target": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "property": "place_of_death"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8EpC6dQ6",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8EpC6dQ6",
+      "target": "https://nicholascornia89.github.io/faam/entity/ChZT6NPF",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8EpC6dQ6",
+      "target": "https://nicholascornia89.github.io/faam/entity/JHkVzjNY",
+      "property": "influenced_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hmD8cQGZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/CGf6bUWt",
+      "property": "nationality"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/hmD8cQGZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/44272D3z",
+      "property": "place_of_birth"
+    }
+  ]
+}

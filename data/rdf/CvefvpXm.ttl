@@ -1,0 +1,65 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:CvefvpXm-3fDh2o4hXCaL a rdf:Statement ;
+    bf:Role faam:oMERLdSN ;
+    dcterms:date "1848-12-17" ;
+    rdf:object faam:TtGGECSj ;
+    rdf:predicate <> ;
+    rdf:subject faam:CvefvpXm ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:CvefvpXm-LG3FDrJSYQmo a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:WmRXBH5x ;
+    rdf:predicate <> ;
+    rdf:subject faam:CvefvpXm .
+
+faam:CvefvpXm-TjYyU8usjfQR a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jnXsRCEa ;
+    rdf:predicate <> ;
+    rdf:subject faam:CvefvpXm ;
+    wdt:P131 faam:dtkJhYLf .
+
+faam:CvefvpXm-Z7VMs96kLnUb a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    rdf:object faam:KW3RZcDp ;
+    rdf:predicate <> ;
+    rdf:subject faam:CvefvpXm ;
+    wdt:P131 faam:AYShtw7v .
+
+faam:CvefvpXm a rdfs:Resource ;
+    rdfs:label "5 Concertos : pour Le Piano. avec Acct. d'Orchestre ad libitum : N° 3 : Piano seul" ;
+    <> faam:KW3RZcDp,
+        faam:TtGGECSj,
+        faam:WmRXBH5x,
+        faam:jnXsRCEa ;
+    bf:PublisherNumber "15992608",
+        "21354451456153",
+        "KCG-000359470" ;
+    bf:ShelfMark "II9785" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:GSGDAzGy ;
+    ns1:editiorial_annotation faam:D6RjeTWv,
+        faam:DEL3dtgx,
+        faam:E4rhHet3,
+        faam:EqtAuzbH,
+        faam:eSzqVmee,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR ;
+    ns1:handwritten_annotation faam:eNyFmkHC ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:X8NxipyB,
+        faam:iHeydB2F ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000359470> .
+

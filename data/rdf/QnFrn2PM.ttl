@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:QnFrn2PM a rdfs:Resource ;
+    rdfs:label "Henri Casadesus" ;
+    bf:PublisherNumber "15995832",
+        "44525125363699" ;
+    dc:description "violist, viola d'amore player, composer, and music publisher (1879-1947)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Henri-Gustave Casadesus" ;
+    wdt:P108 faam:Rxmzu83f,
+        faam:e7YSeXiR ;
+    wdt:P1303 faam:K9mQeF4d,
+        faam:SLzwbqqw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:2ZPtzYvZ,
+        faam:S8cQ5LB8 ;
+    schema:birthDate "1879-09-30" ;
+    schema:birthPlace faam:af9tXzuo ;
+    schema:deathDate "1947-05-31" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:TDF2knmi,
+        faam:Z3zCJvmg,
+        faam:nuEgp7qK ;
+    schema:nationality faam:BJqUa5Kf .
+

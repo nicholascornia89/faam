@@ -1,0 +1,27 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:j2o7VZsd a rdfs:Resource ;
+    rdfs:label "Daniel Steibelt" ;
+    bf:PublisherNumber "15996092",
+        "80177931247241" ;
+    dc:description "German pianist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Daniel Gottlieb Steibelt" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    schema:birthDate "1765-10-22" ;
+    schema:birthPlace faam:PNeLQZnK ;
+    schema:deathDate "1823-10-02" ;
+    schema:deathPlace faam:ZpwbPoZj ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:T6nAVeGM ;
+    schema:nationality faam:WN5PAeAx .
+

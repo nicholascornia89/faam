@@ -1,0 +1,30 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:XC8Yynik a rdfs:Resource ;
+    rdfs:label "Edmond Audran" ;
+    bf:PublisherNumber "16002461",
+        "57038928938352" ;
+    dc:description "French composer (1840–1901)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Achille Edmond Audran" ;
+    wdt:P1303 faam:8cygiHEB ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:VZD5QpBx ;
+    wdt:P737 faam:NjFENZnt ;
+    ns1:role faam:YvQmwaaW ;
+    schema:birthDate "1840-04-12" ;
+    schema:birthPlace faam:bbhvKkZo ;
+    schema:deathDate "1901-08-17" ;
+    schema:deathPlace faam:cpU3CLq9 ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp ;
+    schema:nationality faam:BJqUa5Kf .
+

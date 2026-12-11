@@ -1,0 +1,67 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:k5278NpL-4hYFJKXbLjfZ a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:WVr2FMMj ;
+    rdf:predicate <> ;
+    rdf:subject faam:k5278NpL .
+
+faam:k5278NpL-87PLBeQc5mdi a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:GecAsFfL ;
+    rdf:predicate <> ;
+    rdf:subject faam:k5278NpL .
+
+faam:k5278NpL-R5XWYYzCj4E4 a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:jvUzFRTr ;
+    rdf:predicate <> ;
+    rdf:subject faam:k5278NpL ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:k5278NpL-XvaArsoUEJKT a rdf:Statement ;
+    bf:Role faam:6UPEJgTQ ;
+    rdf:object faam:k8bR5tuM ;
+    rdf:predicate <> ;
+    rdf:subject faam:k5278NpL .
+
+faam:k5278NpL a rdfs:Resource ;
+    rdfs:label "Suite pour luth : Transcrite pour clavecin" ;
+    <> faam:GecAsFfL,
+        faam:WVr2FMMj,
+        faam:jvUzFRTr,
+        faam:k8bR5tuM ;
+    bf:PublisherNumber "15992684",
+        "82208638014636",
+        "KCG-000332208" ;
+    bf:ShelfMark "DS-1478" ;
+    bf:heldBy faam:7jH33jwQ ;
+    ns1:editiorial_annotation faam:2qoBxv5j,
+        faam:6fQyHcwz,
+        faam:7XBG3iZJ,
+        faam:93GDD9ND,
+        faam:EgkVbUEo,
+        faam:EqtAuzbH,
+        faam:HHYqWvTC,
+        faam:HKyA3Qzz,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:kxAqh9HR,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:ZQLNVHnN ;
+    dcterms:subject faam:Gx3B7DJH,
+        faam:Qw4zjHnS,
+        faam:Y5VdxeTi ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:Q8MBQBw7 ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000332208> .
+

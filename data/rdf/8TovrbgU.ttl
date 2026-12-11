@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:8TovrbgU a rdfs:Resource ;
+    rdfs:label "Alfred Bruneau" ;
+    bf:PublisherNumber "12614430193673",
+        "16005307" ;
+    dc:description "French composer (1857-1934)" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Louis Charles Bonaventure Alfred Bruneau",
+        "Louis-Charles-Bonaventure-Alfred Brunea" ;
+    wdt:P1303 faam:2nFJpnZ8 ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:mNynReve ;
+    wdt:P737 faam:iX5H3tTM ;
+    schema:birthDate "1857-03-03" ;
+    schema:birthPlace faam:8Ps8YtTw ;
+    schema:deathDate "1934-06-15" ;
+    schema:deathPlace faam:dtkJhYLf ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:ELKwPhtK,
+        faam:TDF2knmi ;
+    schema:nationality faam:BJqUa5Kf .
+

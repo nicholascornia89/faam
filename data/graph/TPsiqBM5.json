@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "label": "Missa Hodie Christus natus est",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/WWYhpBVq",
+      "label": "parody mass",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "label": "mass",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "label": "Giovanni Pierluigi da Palestrina",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/UJq8vYVd",
+      "label": "Franz Xaver Witt",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/j8t5rSPg",
+      "label": "Hodie Christus natus est",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6mZbsYMZ",
+      "label": "Missa Hodie Christus natus est : octo vocibus concinenda",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "target": "https://nicholascornia89.github.io/faam/entity/kNneakGU",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "target": "https://nicholascornia89.github.io/faam/entity/WWYhpBVq",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "target": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "target": "https://nicholascornia89.github.io/faam/entity/UJq8vYVd",
+      "property": "adapted_by"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "target": "https://nicholascornia89.github.io/faam/entity/j8t5rSPg",
+      "property": "based_on"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6mZbsYMZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/TPsiqBM5",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6mZbsYMZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/nHfR4BAi",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/6mZbsYMZ",
+      "target": "https://nicholascornia89.github.io/faam/entity/UJq8vYVd",
+      "property": "contributor"
+    }
+  ]
+}

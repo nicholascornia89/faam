@@ -1,0 +1,34 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/8h2wQ4YR",
+      "label": "Helsingborg",
+      "class": "Location",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/city.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/BtEgXN5y",
+      "label": "Dietrich Buxtehude",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/3Ho9ctKq",
+      "label": "Sweden",
+      "class": "Place",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/country.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/8h2wQ4YR",
+      "target": "https://nicholascornia89.github.io/faam/entity/3Ho9ctKq",
+      "property": "country"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/BtEgXN5y",
+      "target": "https://nicholascornia89.github.io/faam/entity/8h2wQ4YR",
+      "property": "place_of_birth"
+    }
+  ]
+}

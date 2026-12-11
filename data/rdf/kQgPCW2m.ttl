@@ -1,0 +1,58 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:kQgPCW2m-6xPLV3qk8EnP a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:Ref2o4JJ ;
+    rdf:predicate <> ;
+    rdf:subject faam:kQgPCW2m ;
+    wdt:P131 faam:4GU7NjmQ .
+
+faam:kQgPCW2m-7Z6sQtZaHK4L a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:ebFxib3Q ;
+    rdf:predicate <> ;
+    rdf:subject faam:kQgPCW2m .
+
+faam:kQgPCW2m a rdfs:Resource ;
+    rdfs:label "Fantaisie : pour le Violon avec Accompagnement de grand Orchestre ou Quatuor ou Pianforte sur des motifs favoris de l'Opéra La Muette de Portici : Oeuvre 62" ;
+    <> faam:Ref2o4JJ,
+        faam:ebFxib3Q ;
+    bf:Note "Dedicated to Charles Möser." ;
+    bf:PublisherNumber "15992660",
+        "82883304470716",
+        "KCG-000735234" ;
+    bf:ShelfMark "DS-1048" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:5hPSWEcM ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:93GDD9ND,
+        faam:GepDoTXn,
+        faam:QyAptNqX,
+        faam:SRaiiKJr,
+        faam:UJ57Ew5y,
+        faam:amkJ6EBs,
+        faam:eNyFmkHC,
+        faam:eSzqVmee,
+        faam:iyfjpyT2,
+        faam:mMrUGL4h,
+        faam:nTx2RkTQ ;
+    ns1:handwritten_annotation faam:gb6MiJbD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:guXbuHaq ;
+    dcterms:subject faam:DQwB3wUJ,
+        faam:QHAoKPG8,
+        faam:UM7y2NCo,
+        faam:WiBZjkbR ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:2nFJpnZ8,
+        faam:G8tgNnWV,
+        faam:K9mQeF4d ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000735234> .
+

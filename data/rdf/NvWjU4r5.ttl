@@ -1,0 +1,28 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:NvWjU4r5 a rdfs:Resource ;
+    rdfs:label "Victor-Charles Mahillon" ;
+    bf:PublisherNumber "16004254",
+        "40898650118700" ;
+    dc:description "Belgian musician and writer on musical topics (1841-1924)" ;
+    dcterms:type "Agent" ;
+    wdt:P31 faam:HmGw8E8i,
+        faam:aJeJBesD ;
+    ns1:role faam:7tdgMgre ;
+    schema:birthDate "1841-03-10" ;
+    schema:birthPlace faam:D8uLnusk ;
+    schema:deathDate "1924-06-17" ;
+    schema:deathPlace faam:6zKQTCnr ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:MwhmFC4w,
+        faam:VQYpXFhd ;
+    schema:nationality faam:KgyiaBt3 .
+

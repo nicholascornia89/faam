@@ -1,0 +1,63 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:HcoagAVJ-jEYsvA4PXqYe a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1890" ;
+    rdf:object faam:DDH7fEFM ;
+    rdf:predicate <> ;
+    rdf:subject faam:HcoagAVJ .
+
+faam:HcoagAVJ-m4oo9vdcGVmJ a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:HcoagAVJ ;
+    wdt:P131 faam:4g8XzGFP .
+
+faam:HcoagAVJ-oFgcx2irVasE a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:Ta5ni5cL ;
+    rdf:predicate <> ;
+    rdf:subject faam:HcoagAVJ .
+
+faam:HcoagAVJ a rdfs:Resource ;
+    rdfs:label "Charlotte Corday: drame: ouverture" ;
+    <> faam:DDH7fEFM,
+        faam:Ta5ni5cL,
+        faam:X8CowJzi ;
+    bf:PublisherNumber "15992315",
+        "30516962603839",
+        "KCA-030901609500" ;
+    bf:ShelfMark "MM-OO-BENOI-charlot-1" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:QnXpBz6u ;
+    ns1:editiorial_annotation faam:48ukXYmB,
+        faam:7WfWytMV,
+        faam:D6RjeTWv,
+        faam:EqtAuzbH,
+        faam:gb6MiJbD,
+        faam:mkCY9LDD ;
+    ns1:handwritten_annotation faam:7qCCArxX,
+        faam:8N6k5W5i,
+        faam:DT4vQExr,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:RkZNQ7Ju,
+        faam:gaLrAUbu,
+        faam:hChNthvw ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:XKwx4gZW,
+        faam:eZ6Y2bh8 ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6785134/N> .
+

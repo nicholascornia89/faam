@@ -1,0 +1,19 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:LC9cCP45 a rdfs:Resource ;
+    rdfs:label "University College, Oxford" ;
+    bf:PublisherNumber "16004792",
+        "35535692018673" ;
+    dc:description "Constituent College of Oxford University" ;
+    dcterms:type "Organization" ;
+    skos:altLabel "The Master and Fellows of the College of the Great Hall of the University of Oxford",
+        "Univ" ;
+    wdt:P131 faam:G55Yyhx6 ;
+    wdt:P17 faam:KmPGztnu .
+

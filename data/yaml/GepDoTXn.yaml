@@ -1,0 +1,32 @@
+metadata:
+  id: GepDoTXn
+  uuid_num: 28631039372906
+  class: Annotation
+  label: string number (sul X)
+  aliases:
+    - instrument string
+    - instrument wire
+    - musical string
+    - musical wire
+    - string
+  description: string or wire that vibrates in a string instrument to produce a musical tone
+  nodegoat_id: 16002457
+statements:
+  subclass_of:
+    - value: https://nicholascornia89.github.io/faam/entity/dcpEysXL
+      label: musical instrument part
+  instance_of:
+    - value: https://nicholascornia89.github.io/faam/entity/fxtj72S3
+      label: musical notation
+  musical_parameter:
+    - value: https://nicholascornia89.github.io/faam/entity/4AMPVsN8
+      label: timbre
+  used_by:
+    - value: https://nicholascornia89.github.io/faam/entity/oMERLdSN
+      label: performer
+assets:
+  iiif:
+  bibtex: ""
+  image: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/annotation.png
+  graph: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/graph/GepDoTXn.json
+content: {}

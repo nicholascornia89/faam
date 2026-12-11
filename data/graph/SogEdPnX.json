@@ -1,0 +1,92 @@
+{
+  "nodes": [
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/SogEdPnX",
+      "label": "Milenka",
+      "class": "MusicComposition",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/music_composition.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/XtjRJ6FC",
+      "label": "Sérénade de Milenka: pour ténor: (ton original)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "label": "Jan Blockx",
+      "class": "Agent",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/agent.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/6bssUuuV",
+      "label": "pantomime",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/Th5WvPTu",
+      "label": "ballet",
+      "class": "Concept",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/concept.png"
+    },
+    {
+      "id": "https://nicholascornia89.github.io/faam/entity/MBjKg4X7",
+      "label": "Sérénade de Milenka: pour ténor: (ton original)",
+      "class": "NotatedMusic",
+      "image": "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/icons/manifestation.png"
+    }
+  ],
+  "links": [
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SogEdPnX",
+      "target": "https://nicholascornia89.github.io/faam/entity/6bssUuuV",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SogEdPnX",
+      "target": "https://nicholascornia89.github.io/faam/entity/Th5WvPTu",
+      "property": "form_of_creative_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/SogEdPnX",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "creator"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XtjRJ6FC",
+      "target": "https://nicholascornia89.github.io/faam/entity/SogEdPnX",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MBjKg4X7",
+      "target": "https://nicholascornia89.github.io/faam/entity/SogEdPnX",
+      "property": "musical_work"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XtjRJ6FC",
+      "target": "https://nicholascornia89.github.io/faam/entity/6bssUuuV",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/XtjRJ6FC",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "contributor"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MBjKg4X7",
+      "target": "https://nicholascornia89.github.io/faam/entity/Th5WvPTu",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MBjKg4X7",
+      "target": "https://nicholascornia89.github.io/faam/entity/6bssUuuV",
+      "property": "subject"
+    },
+    {
+      "source": "https://nicholascornia89.github.io/faam/entity/MBjKg4X7",
+      "target": "https://nicholascornia89.github.io/faam/entity/6UrJ5gwo",
+      "property": "contributor"
+    }
+  ]
+}

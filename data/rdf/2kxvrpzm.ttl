@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+faam:2kxvrpzm a rdfs:Resource ;
+    rdfs:label "pitch" ;
+    bf:PublisherNumber "1473500109541",
+        "16002391" ;
+    dc:description "perceptual property in music ordering sounds from low to high" ;
+    dcterms:type "Concept" ;
+    skos:altLabel "musical pitch",
+        "pitch in music",
+        "pitch of a note",
+        "pitch of a tone" .
+

@@ -1,0 +1,71 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:iFYfBsMq-8GMSHaaE2Rni a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:JR6gFKtX ;
+    rdf:predicate <> ;
+    rdf:subject faam:iFYfBsMq .
+
+faam:iFYfBsMq-ccgGk5SJkPQi a rdf:Statement ;
+    bf:Role faam:7tdgMgre ;
+    rdf:object faam:X8CowJzi ;
+    rdf:predicate <> ;
+    rdf:subject faam:iFYfBsMq ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:iFYfBsMq-gwzDzRS2pFrP a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:YWvFQ75E ;
+    rdf:predicate <> ;
+    rdf:subject faam:iFYfBsMq .
+
+faam:iFYfBsMq a rdfs:Resource ;
+    rdfs:label "seizième Potpourri : pour Piano et Flute ou Violon" ;
+    <> faam:JR6gFKtX,
+        faam:X8CowJzi,
+        faam:YWvFQ75E ;
+    bf:PublisherNumber "16004001",
+        "78660196702772",
+        "KCG-000750008" ;
+    bf:ShelfMark "V-B-00439 (10)-HA" ;
+    bf:heldBy faam:7jH33jwQ ;
+    bf:instanceOf faam:fYMphfsh,
+        faam:mmxBtMLz ;
+    ns1:editiorial_annotation faam:6fQyHcwz,
+        faam:8Au3ocED,
+        faam:93GDD9ND,
+        faam:9tkKrhbM,
+        faam:Cbxx8HUs,
+        faam:D6RjeTWv,
+        faam:DEL3dtgx,
+        faam:E4rhHet3,
+        faam:HKyA3Qzz,
+        faam:JwqBvu9Z,
+        faam:LBfWd2va,
+        faam:SRaiiKJr,
+        faam:c8jBELvt,
+        faam:eSzqVmee,
+        faam:ieqEGEHo,
+        faam:j3tnVzW5,
+        faam:kxAqh9HR,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR ;
+    dcterms:subject faam:7AXGCpck,
+        faam:PJUnFxn4,
+        faam:WiBZjkbR,
+        faam:mGvrzsgB ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:AdNoqEfD,
+        faam:G8tgNnWV,
+        faam:PyGNLcfw ;
+    schema:url <https://catalogus.hogent.be/catalog/hog01:000750008> .
+

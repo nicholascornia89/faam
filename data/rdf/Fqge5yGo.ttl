@@ -1,0 +1,66 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:Fqge5yGo-R2RRdHoBHnUF a rdf:Statement ;
+    bf:Role faam:9QaFAsRL ;
+    dcterms:date "1929-02-20" ;
+    rdf:object faam:GK7UXWTC ;
+    rdf:predicate <> ;
+    rdf:subject faam:Fqge5yGo ;
+    wdt:P131 faam:bSzLPudk .
+
+faam:Fqge5yGo-X9SdXbGYkEeH a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:JanKyaSj ;
+    rdf:predicate <> ;
+    rdf:subject faam:Fqge5yGo .
+
+faam:Fqge5yGo-fSfnBxEVy5Af a rdf:Statement ;
+    bf:Role faam:AcFWzeQH ;
+    dcterms:date "1929-02-20" ;
+    rdf:object faam:X9GjfsUf ;
+    rdf:predicate <> ;
+    rdf:subject faam:Fqge5yGo .
+
+faam:Fqge5yGo a rdfs:Resource ;
+    rdfs:label "2e symphonie : en do min, op. 17" ;
+    <> faam:GK7UXWTC,
+        faam:JanKyaSj,
+        faam:X9GjfsUf ;
+    bf:PublisherNumber "15992328",
+        "27048845481531",
+        "KCA-030904478887" ;
+    bf:ShelfMark "MM-OO-TSJAI-symf2-46" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    bf:instanceOf faam:FrMtEQzF ;
+    ns1:handwritten_annotation faam:2niWvJiL,
+        faam:2qoBxv5j,
+        faam:7qCCArxX,
+        faam:8N6k5W5i,
+        faam:E4rhHet3,
+        faam:H9peVKU2,
+        faam:HKyA3Qzz,
+        faam:Jx8FMpyt,
+        faam:MR3kLpuM,
+        faam:TLaaNgbw,
+        faam:c8jBELvt,
+        faam:gaLrAUbu,
+        faam:hChNthvw,
+        faam:jP8px5zn,
+        faam:m9rNaSAR,
+        faam:mkCY9LDD ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:XyayZhMR,
+        faam:guXbuHaq ;
+    dcterms:subject faam:4tQBaATq,
+        faam:Zgsxtx6S ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:fTDkNCW3 ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:15188642/N> .
+

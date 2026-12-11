@@ -1,0 +1,35 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:3KJ4atqX a rdfs:Resource ;
+    rdfs:label "Giovanni Battista Martini" ;
+    bf:PublisherNumber "15995808",
+        "2547591372674" ;
+    dc:description "Italian composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Giovanni Battista" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P737 faam:6PsM6xGh,
+        faam:EPRWE7g3,
+        faam:PuGAQNHr,
+        faam:iShDsebY ;
+    schema:birthDate "1706-04-24" ;
+    schema:birthPlace faam:MxnLw4ay ;
+    schema:deathDate "1784-08-03" ;
+    schema:deathPlace faam:MxnLw4ay ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:49CMncTw,
+        faam:5aTYuVxp,
+        faam:HkbL2euD,
+        faam:L7DPWnnr,
+        faam:T6nAVeGM,
+        faam:eUa7qYMN,
+        faam:nrDVDBKf .
+

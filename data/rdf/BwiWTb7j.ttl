@@ -1,0 +1,26 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:BwiWTb7j a rdfs:Resource ;
+    rdfs:label "Jean Ancot junior" ;
+    bf:PublisherNumber "15996088",
+        "19436157130610" ;
+    dc:description "Belgian violinist and composer" ;
+    dcterms:type "Agent" ;
+    skos:altLabel "Jean Ancot" ;
+    wdt:P1303 faam:PyGNLcfw ;
+    wdt:P31 faam:aJeJBesD ;
+    wdt:P69 faam:XED8Jehz ;
+    schema:birthDate "1799-07-06" ;
+    schema:deathDate "1829-06-05" ;
+    schema:gender faam:ku2dT5kg ;
+    schema:hasOccupation faam:5aTYuVxp,
+        faam:9CVVGZdo,
+        faam:T6nAVeGM .
+

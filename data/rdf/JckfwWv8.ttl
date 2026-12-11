@@ -1,0 +1,18 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:JckfwWv8 a rdfs:Resource ;
+    rdfs:label "Harpsichord Concerto No.1 in D minor, BWV 1052" ;
+    bf:PublisherNumber "16002120",
+        "32470110645156" ;
+    dc:description "composition by Johann Sebastian Bach" ;
+    dcterms:type "MusicComposition" ;
+    skos:altLabel "BWV 1052",
+        "Harpsichord Concerto in D minor, BWV 1052" ;
+    wdt:P7937 faam:9dvigNyn .
+

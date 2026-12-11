@@ -1,0 +1,32 @@
+@prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix wdt: <http://www.wikidata.org/entity/> .
+
+faam:gqk5YWT2-9uQAcdyk6s8o a rdf:Statement ;
+    bf:Role faam:YvQmwaaW ;
+    rdf:object faam:J7tFf9fG ;
+    rdf:predicate <> ;
+    rdf:subject faam:gqk5YWT2 .
+
+faam:gqk5YWT2 a rdfs:Resource ;
+    rdfs:label "Cours complet d'harmonie" ;
+    <> faam:J7tFf9fG ;
+    bf:PublisherNumber "16004300",
+        "75923346144621",
+        "KCA-030902962303" ;
+    bf:ShelfMark "MM-TH-DEBON-coursco-1/2" ;
+    bf:heldBy faam:2C9Fy8H6 ;
+    ns1:score_complexity faam:WJHHh56W ;
+    ns1:score_format faam:FYtu6ya8 ;
+    dcterms:subject faam:Evd6kiWw,
+        faam:Mk25KX72,
+        faam:NkfcVjHM ;
+    dcterms:type "NotatedMusic" ;
+    wdt:P870 faam:L9szjsBt ;
+    schema:url <https://anet.be/record/opacdkvc/c:lvd:6728499/N> .
+
