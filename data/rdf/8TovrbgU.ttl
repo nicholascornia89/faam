@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,18 +15,18 @@ faam:8TovrbgU a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Louis Charles Bonaventure Alfred Bruneau",
         "Louis-Charles-Bonaventure-Alfred Brunea" ;
-    wdt:P1303 faam:2nFJpnZ8 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:iX5H3tTM ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/iX5H3tTM> ;
     schema:birthDate "1857-03-03" ;
-    schema:birthPlace faam:8Ps8YtTw ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/8Ps8YtTw> ;
     schema:deathDate "1934-06-15" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:ELKwPhtK,
-        faam:TDF2knmi ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ELKwPhtK>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,19 +11,19 @@ faam:Co2QwDri a rdfs:Resource ;
     rdfs:label "Henri Desmarets" ;
     bf:PublisherNumber "16005060",
         "21092557143901" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "French composer (1661-1741)" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:9JBj5YHs,
-        faam:GQdzFiB9,
-        faam:YXDkqYqP ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/9JBj5YHs>,
+        <https://nicholascornia89.github.io/faam/entity/GQdzFiB9>,
+        <https://nicholascornia89.github.io/faam/entity/YXDkqYqP> ;
     schema:birthDate "1661-02-01" ;
-    schema:birthPlace faam:dtkJhYLf ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
     schema:deathDate "1741-09-07" ;
-    schema:deathPlace faam:fVkLFh9e ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:kTo2uTWZ ;
-    schema:nationality faam:SGUpZ6gd .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/fVkLFh9e> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/kTo2uTWZ> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/SGUpZ6gd> .
 

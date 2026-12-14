@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,16 +12,16 @@ faam:Mv447n3U a rdfs:Resource ;
     rdfs:label "Henry-George d'Hoedt" ;
     bf:PublisherNumber "16002353",
         "38927693192735" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Belgian conductor (1885-1936)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Henry George D'Hoedt",
         "Henry Georges D'Hoedt" ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1885-06-28" ;
-    schema:birthPlace faam:AYShtw7v ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/AYShtw7v> ;
     schema:deathDate "1936-05-14" ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:KgyiaBt3 .
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

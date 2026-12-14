@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,6 +12,7 @@ faam:DyTsrwPC a rdfs:Resource ;
     rdfs:label "Nikolai Rimsky-Korsakov" ;
     bf:PublisherNumber "16002583",
         "23405745631960" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Russian composer (1844–1908)" ;
     dcterms:type "Agent" ;
     skos:altLabel "N. Rimsky‐Korsakoff",
@@ -23,20 +24,19 @@ faam:DyTsrwPC a rdfs:Resource ;
         "Rimsky-Korsakoff",
         "Rimsky-Korsakov",
         "Rimsky‐Korsakow" ;
-    wdt:P108 faam:VwZmF2Uv ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:ASGoypux ;
-    wdt:P737 faam:G4nFfHhY ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/VwZmF2Uv> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/ASGoypux> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/G4nFfHhY> ;
     schema:birthDate "1844-03-06" ;
-    schema:birthPlace faam:QTnY36vY ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/QTnY36vY> ;
     schema:deathDate "1908-06-20" ;
-    schema:deathPlace faam:C47ucAZB ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:GSNsghRd,
-        faam:L7DPWnnr ;
-    schema:nationality faam:3iEGZFo6,
-        faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/C47ucAZB> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/GSNsghRd>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3iEGZFo6>,
+        <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

@@ -1,58 +1,58 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:irKkNfSS-GmgHGzorL3MR a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:5MMa69Kf ;
+faam:irKkNfSS-BzxbkhDT89XA a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5MMa69Kf> ;
     rdf:predicate <> ;
     rdf:subject faam:irKkNfSS .
 
-faam:irKkNfSS-JMYshiANkpgE a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
-    rdf:predicate <> ;
-    rdf:subject faam:irKkNfSS ;
-    wdt:P131 faam:AYShtw7v .
-
-faam:irKkNfSS-SxhyRpMs2SJk a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
+faam:irKkNfSS-LkWonV5ooyyV a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     dcterms:date "1841-11-28" ;
-    rdf:object faam:KW3RZcDp ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:irKkNfSS ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:irKkNfSS-arvKLMRmbEdo a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:hefuk8wG ;
+faam:irKkNfSS-Nb8fSKUbSiBc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:irKkNfSS ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:irKkNfSS-dwqpeTypAoJj a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/hefuk8wG> ;
     rdf:predicate <> ;
     rdf:subject faam:irKkNfSS .
 
 faam:irKkNfSS a rdfs:Resource ;
     rdfs:label "Concerto in a : voor piano enOrchestra : Opus 85" ;
-    <> faam:5MMa69Kf,
-        faam:DDH7fEFM,
-        faam:KW3RZcDp,
-        faam:hefuk8wG ;
+    <> <https://nicholascornia89.github.io/faam/entity/5MMa69Kf>,
+        <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/KW3RZcDp>,
+        <https://nicholascornia89.github.io/faam/entity/hefuk8wG> ;
     bf:PublisherNumber "15992636",
         "79852805138148",
         "KCG-000350241" ;
     bf:ShelfMark "II9369" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:RGtc8wVZ ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:GpNEm7nw,
-        faam:LQE77nqs ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:X8NxipyB ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/RGtc8wVZ> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000350241> .
 

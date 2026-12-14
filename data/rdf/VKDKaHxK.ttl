@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,10 +10,10 @@ faam:VKDKaHxK a rdfs:Resource ;
     rdfs:label "Wer Dank opfert, der preiset mich, BWV 17" ;
     bf:PublisherNumber "16004340",
         "53372075962094" ;
-    dc:creator faam:GecAsFfL ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     dc:description "church cantata by Johann Sebastian Bach" ;
     dcterms:type "MusicComposition" ;
     skos:altLabel "BWV 17" ;
-    wdt:P5202 faam:T4UPmCxj ;
-    wdt:P7937 faam:QELJUJBf .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/T4UPmCxj> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/QELJUJBf> .
 

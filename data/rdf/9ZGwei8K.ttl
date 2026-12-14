@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,20 +13,20 @@ faam:9ZGwei8K a rdfs:Resource ;
     dc:description "Italian composer (1784-1841)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Francesco Giuseppe Baldassare Morlacchi" ;
-    wdt:P1303 faam:8cygiHEB,
-        faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:7aSYFGEc ;
-    wdt:P737 faam:5GB5SfNe,
-        faam:ixCUViLR ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/7aSYFGEc> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/5GB5SfNe>,
+        <https://nicholascornia89.github.io/faam/entity/ixCUViLR> ;
     schema:birthDate "1784-06-14" ;
-    schema:birthPlace faam:CDnj3iYS ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/CDnj3iYS> ;
     schema:deathDate "1841-10-28" ;
-    schema:deathPlace faam:mNX9KHMn ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:ZhptKYF3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/mNX9KHMn> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3> .
 

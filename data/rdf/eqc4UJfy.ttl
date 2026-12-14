@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,22 +12,22 @@ faam:eqc4UJfy a rdfs:Resource ;
     rdfs:label "Modest Petrovich Mussorgsky" ;
     bf:PublisherNumber "16002580",
         "72008726286757" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Russian composer (1839–1881)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Modest Petrovich Moussorgski",
         "Mussorgsky" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:84sdmiWW,
-        faam:S49pP2jV ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/84sdmiWW>,
+        <https://nicholascornia89.github.io/faam/entity/S49pP2jV> ;
     schema:birthDate "1839-03-09" ;
-    schema:birthPlace faam:AJ9DsBeF,
-        faam:e4bM5vcc ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/AJ9DsBeF>,
+        <https://nicholascornia89.github.io/faam/entity/e4bM5vcc> ;
     schema:deathDate "1881-03-16" ;
-    schema:deathPlace faam:ZpwbPoZj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:3iEGZFo6,
-        faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3iEGZFo6>,
+        <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

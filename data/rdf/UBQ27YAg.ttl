@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,12 +14,12 @@ faam:UBQ27YAg a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Sebastian Wescott",
         "Sebastian Westcote" ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:2xzpsXF4 ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2xzpsXF4> ;
     schema:birthDate "1524-01-01" ;
     schema:deathDate "1583-01-01" ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:cR66R5HF .
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/cR66R5HF> .
 

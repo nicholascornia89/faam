@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,22 +12,22 @@ faam:Lvp6G9Z3 a rdfs:Resource ;
     rdfs:label "Joseph Hollman" ;
     bf:PublisherNumber "16002409",
         "36999292810261" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "French-Dutch composer and cellist (1852–1926)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Joseph Corneille Hubert Hollman" ;
-    wdt:P1303 faam:2nFJpnZ8 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:K4cyR6ei,
-        faam:mNynReve ;
-    wdt:P737 faam:2yWyDYJy ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei>,
+        <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2yWyDYJy> ;
     schema:birthDate "1852-10-26" ;
-    schema:birthPlace faam:hoMFZs5A ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/hoMFZs5A> ;
     schema:deathDate "1926-12-31" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:JJEmNCK7 ;
-    schema:nationality faam:BJqUa5Kf,
-        faam:UjV2U7Sh .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/JJEmNCK7> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/UjV2U7Sh> .
 

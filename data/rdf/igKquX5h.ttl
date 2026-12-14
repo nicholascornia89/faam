@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,26 +12,26 @@ faam:igKquX5h a rdfs:Resource ;
     rdfs:label "Rudolf Nováček" ;
     bf:PublisherNumber "16004174",
         "79509899159472" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Czech conductor, violinist and composer (1860–1929)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Rudolf Novacek",
         "Rudolf Novácek" ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1860-04-07" ;
-    schema:birthPlace faam:bMa6DKWh ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/bMa6DKWh> ;
     schema:deathDate "1929-08-11",
         "1929-08-12" ;
-    schema:deathPlace faam:iR3nZ9nb ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:5eUMkMxY,
-        faam:9CVVGZdo,
-        faam:QBx3kSJW,
-        faam:TDF2knmi,
-        faam:VVp4w8zT,
-        faam:bX2aWAhB ;
-    schema:nationality faam:3zhLxJ8g .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/iR3nZ9nb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/5eUMkMxY>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/QBx3kSJW>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/VVp4w8zT>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3zhLxJ8g> .
 

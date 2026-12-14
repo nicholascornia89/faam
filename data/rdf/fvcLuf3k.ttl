@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,16 +13,16 @@ faam:fvcLuf3k a rdfs:Resource ;
     dc:description "Austrian-Hungarian orchestral and operatic conductor (1843-1916)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Johann Baptist Isidor Richter" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:DRRhn6P7 ;
-    wdt:P737 faam:oTgRCA3V ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/DRRhn6P7> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/oTgRCA3V> ;
     schema:birthDate "1843-04-04" ;
-    schema:birthPlace faam:c7mRFMfo ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/c7mRFMfo> ;
     schema:deathDate "1916-12-05" ;
-    schema:deathPlace faam:FugMPbQk ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:TDF2knmi ;
-    schema:nationality faam:3U7ywGMJ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/FugMPbQk> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3U7ywGMJ> .
 

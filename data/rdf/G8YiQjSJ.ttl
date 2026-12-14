@@ -1,59 +1,59 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:G8YiQjSJ-5Tveb59TnXG5 a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:csnuFiRq ;
+faam:G8YiQjSJ-Deg4X7VpcbNx a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/csnuFiRq> ;
     rdf:predicate <> ;
     rdf:subject faam:G8YiQjSJ .
 
-faam:G8YiQjSJ-GgB6p7YkaVZ6 a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    rdf:object faam:DDH7fEFM ;
-    rdf:predicate <> ;
-    rdf:subject faam:G8YiQjSJ .
-
-faam:G8YiQjSJ-LcnNVe67XcJA a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:UKFh22Sf ;
-    rdf:predicate <> ;
-    rdf:subject faam:G8YiQjSJ ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:G8YiQjSJ-hsTSqDAXxSdz a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
+faam:G8YiQjSJ-NrEdjqFTsxiR a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1905-03" ;
-    rdf:object faam:YycKSZBw ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/YycKSZBw> ;
     rdf:predicate <> ;
     rdf:subject faam:G8YiQjSJ ;
-    wdt:P131 faam:dtkJhYLf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:G8YiQjSJ-ZeUNn2Ttz3VP a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/UKFh22Sf> ;
+    rdf:predicate <> ;
+    rdf:subject faam:G8YiQjSJ ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:G8YiQjSJ-ksgNUQxG9VYM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:G8YiQjSJ .
 
 faam:G8YiQjSJ a rdfs:Resource ;
     rdfs:label "Album Musica N. 30" ;
-    <> faam:DDH7fEFM,
-        faam:UKFh22Sf,
-        faam:YycKSZBw,
-        faam:csnuFiRq ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/UKFh22Sf>,
+        <https://nicholascornia89.github.io/faam/entity/YycKSZBw>,
+        <https://nicholascornia89.github.io/faam/entity/csnuFiRq> ;
     bf:PublisherNumber "16005369",
         "27592820798785",
         "ORP-20143703p10" ;
     bf:ShelfMark "KTS1 H.11.map.003" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:editiorial_annotation faam:EqtAuzbH,
-        faam:SRaiiKJr,
-        faam:eSzqVmee,
-        faam:kxAqh9HR,
-        faam:m9rNaSAR,
-        faam:mkCY9LDD ;
-    ns1:handwritten_annotation faam:7qCCArxX ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
+        <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:hasPart """<ul>
 <li>Berceuse - W.Junker</li>
 <li>Daria - Georges Marty</li>
@@ -65,7 +65,7 @@ faam:G8YiQjSJ a rdfs:Resource ;
 <li>Valse des Graces - G.-E. Peiffer</li>
 </ul>""" ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
 

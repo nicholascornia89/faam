@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,19 +14,19 @@ faam:jzuVKd9W a rdfs:Resource ;
     dc:description "Italian composer and music educator (1801-1861)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Paolo Giuseppe Gioacchino Concone" ;
-    wdt:P1303 faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1801-09-12",
         "1810" ;
-    schema:birthPlace faam:B2uxVJLf ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/B2uxVJLf> ;
     schema:deathDate "1861",
         "1861-06",
         "1861-06-01",
         "1861-06-06" ;
-    schema:deathPlace faam:B2uxVJLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:QBx3kSJW ;
-    schema:nationality faam:Fkfrx6rD .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/B2uxVJLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/QBx3kSJW> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Fkfrx6rD> .
 

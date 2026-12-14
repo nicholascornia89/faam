@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,19 +12,19 @@ faam:Xt8m8K6L a rdfs:Resource ;
         "58410914892069" ;
     dc:description "French composer, flute teacher, player and instrument maker" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:mNynReve ;
-    wdt:P1303 faam:AdNoqEfD ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:idqENLhq ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/idqENLhq> ;
     schema:birthDate "1786-09-12" ;
-    schema:birthPlace faam:dtkJhYLf ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
     schema:deathDate "1865-07-23" ;
-    schema:deathPlace faam:m8HbBvBb ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:QBx3kSJW,
-        faam:mgEAcxt4 ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/m8HbBvBb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/QBx3kSJW>,
+        <https://nicholascornia89.github.io/faam/entity/mgEAcxt4> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

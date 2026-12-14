@@ -1,44 +1,44 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:joN6ABQg-5QiZpcNH4Txq a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:cSSAWxvC ;
+faam:joN6ABQg-8qt8YcYVBYuY a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/UJq8vYVd> ;
     rdf:predicate <> ;
     rdf:subject faam:joN6ABQg .
 
-faam:joN6ABQg-PZ8v6T5raNzW a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:UJq8vYVd ;
+faam:joN6ABQg-QZprPCE4frSV a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/cSSAWxvC> ;
     rdf:predicate <> ;
     rdf:subject faam:joN6ABQg .
 
 faam:joN6ABQg a rdfs:Resource ;
     rdfs:label "3 missae et quatuordecim motetta : ad 4, 5 et 8 voces composita ; op. 1-4. [2]. Missa Non est inventus : 4 v. ; mit Responsorium Ecce sacerdos magnus ; 4 v. ; op. 2. - 32 S." ;
-    <> faam:UJq8vYVd,
-        faam:cSSAWxvC ;
+    <> <https://nicholascornia89.github.io/faam/entity/UJq8vYVd>,
+        <https://nicholascornia89.github.io/faam/entity/cSSAWxvC> ;
     bf:PublisherNumber "16005031",
         "81706214924339",
         "BSB-991078961849707356" ;
     bf:ShelfMark "4 Mus.pr. 485-1/4" ;
-    bf:heldBy faam:KkB2M6Gx ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:EHXeMNgG,
-        faam:Gx3B7DJH,
-        faam:Rn2iLGJr,
-        faam:YVdQHjKd,
-        faam:ZMpsLcpT,
-        faam:kNneakGU ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/KkB2M6Gx> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/EHXeMNgG>,
+        <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/Rn2iLGJr>,
+        <https://nicholascornia89.github.io/faam/entity/YVdQHjKd>,
+        <https://nicholascornia89.github.io/faam/entity/ZMpsLcpT>,
+        <https://nicholascornia89.github.io/faam/entity/kNneakGU> ;
     dcterms:type "NotatedMusic" ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11139859/manifest> ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:nJY8Xxwz ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/nJY8Xxwz> ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb11139859> .
 

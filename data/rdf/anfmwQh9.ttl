@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,18 +12,18 @@ faam:anfmwQh9 a rdfs:Resource ;
     rdfs:label "Léon Escudier" ;
     bf:PublisherNumber "16004117",
         "64088489864221" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dc:description "French journalist and music publisher (1821–1881)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Leon Escudier" ;
-    wdt:P31 faam:HmGw8E8i,
-        faam:aJeJBesD ;
-    ns1:role faam:7tdgMgre ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/HmGw8E8i>,
+        <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1821-09-17" ;
-    schema:birthPlace faam:BP7yhFqi ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/BP7yhFqi> ;
     schema:deathDate "1881-06-22" ;
-    schema:deathPlace faam:Wzzvuu5T ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:MwhmFC4w ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/Wzzvuu5T> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/MwhmFC4w> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

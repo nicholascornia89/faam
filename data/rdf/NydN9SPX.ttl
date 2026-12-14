@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,15 +12,15 @@ faam:NydN9SPX a rdfs:Resource ;
         "41005526180123" ;
     dc:description "Italian musician" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:Q8MBQBw7 ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/Q8MBQBw7> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1737-10-22" ;
-    schema:birthPlace faam:E8cXiLzD ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/E8cXiLzD> ;
     schema:deathDate "1799-08-16" ;
-    schema:deathPlace faam:ZpwbPoZj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:HkbL2euD,
-        faam:hMYL5Z9b .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/HkbL2euD>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b> .
 

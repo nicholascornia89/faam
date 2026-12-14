@@ -1,47 +1,47 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:H62ZBpd3-HkUY6QZsD3x2 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:GsCCwH8o ;
+faam:H62ZBpd3-E5jKURSkZRGZ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    dcterms:date "1905-07-01" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:H62ZBpd3 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:H62ZBpd3-RJQh3Lkvv24P a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GsCCwH8o> ;
     rdf:predicate <> ;
     rdf:subject faam:H62ZBpd3 .
 
-faam:H62ZBpd3-YvDPRhhwyoTK a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:9JZUardt ;
+faam:H62ZBpd3-SsEswib2UQuQ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:H62ZBpd3 ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:H62ZBpd3-kTqphbDe6qFv a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    dcterms:date "1905-07-01" ;
-    rdf:object faam:9JZUardt ;
-    rdf:predicate <> ;
-    rdf:subject faam:H62ZBpd3 ;
-    wdt:P131 faam:dtkJhYLf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:H62ZBpd3 a rdfs:Resource ;
     rdfs:label "Pièce Brève" ;
-    <> faam:9JZUardt,
-        faam:GsCCwH8o ;
+    <> <https://nicholascornia89.github.io/faam/entity/9JZUardt>,
+        <https://nicholascornia89.github.io/faam/entity/GsCCwH8o> ;
     bf:Note "L'Illustration, N. 3253" ;
     bf:PublisherNumber "16005551",
         "29460977241109",
         "ORP-20143988p48" ;
     bf:ShelfMark "KTS1 H.11.map.008" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:KdGKqPWR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/KdGKqPWR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
 

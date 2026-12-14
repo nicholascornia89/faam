@@ -1,59 +1,59 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Js8pCRJz-AC6ZfnZdbg2G a rdf:Statement ;
-    bf:Role faam:AcFWzeQH ;
-    rdf:object faam:DDH7fEFM ;
+faam:Js8pCRJz-CpLF9qAgr763 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:Js8pCRJz ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:Js8pCRJz-bjFGMJsARZUJ a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:8EpC6dQ6 ;
+faam:Js8pCRJz-iCqCAXNo8hSE a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/8EpC6dQ6> ;
     rdf:predicate <> ;
     rdf:subject faam:Js8pCRJz .
 
-faam:Js8pCRJz-e5ZXXSMxoYxf a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
+faam:Js8pCRJz-oKEzxtnQYAL8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     dcterms:date "1871-09-08" ;
-    rdf:object faam:KW3RZcDp ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:Js8pCRJz ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
 faam:Js8pCRJz a rdfs:Resource ;
     rdfs:label "Concerto N° 1 in e : voor piano enOrchestra : Opus 11." ;
-    <> faam:8EpC6dQ6,
-        faam:DDH7fEFM,
-        faam:KW3RZcDp ;
+    <> <https://nicholascornia89.github.io/faam/entity/8EpC6dQ6>,
+        <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     bf:PublisherNumber "15992623",
         "32962983462302",
         "KCG-000339398" ;
     bf:ShelfMark "II456" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:STmQ9ouS ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:H9peVKU2,
-        faam:HKyA3Qzz,
-        faam:mhohuJYG ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:guXbuHaq ;
-    dcterms:subject faam:X8NxipyB,
-        faam:iHeydB2F ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/STmQ9ouS> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/X8NxipyB>,
+        <https://nicholascornia89.github.io/faam/entity/iHeydB2F> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:2nFJpnZ8,
-        faam:9t6BfJ2T,
-        faam:AdNoqEfD,
-        faam:G8tgNnWV,
-        faam:K9mQeF4d,
-        faam:MVLRXXFR,
-        faam:i6ZUL4z4 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/9t6BfJ2T>,
+        <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/K9mQeF4d>,
+        <https://nicholascornia89.github.io/faam/entity/MVLRXXFR>,
+        <https://nicholascornia89.github.io/faam/entity/i6ZUL4z4> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000339398> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,11 +9,11 @@ faam:gczqKVc6 a rdfs:Resource ;
     rdfs:label "Diffusa est gratia" ;
     bf:PublisherNumber "16002680",
         "75486378072985" ;
-    dc:creator faam:AHLXh73G ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/AHLXh73G> ;
     dcterms:type "MusicComposition" ;
-    wdt:P5202 faam:S5MqiAs8,
-        faam:Y37RQzq9,
-        faam:jZ5Za9W2,
-        faam:mK2saWSr ;
-    wdt:P7937 faam:ik3NwdWW .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/S5MqiAs8>,
+        <https://nicholascornia89.github.io/faam/entity/Y37RQzq9>,
+        <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2>,
+        <https://nicholascornia89.github.io/faam/entity/mK2saWSr> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/ik3NwdWW> .
 

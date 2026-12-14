@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,24 +11,24 @@ faam:BhzTmsge a rdfs:Resource ;
     rdfs:label "Franz Wüllner" ;
     bf:PublisherNumber "16005011",
         "18965605661367" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ>,
+        <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "German composer and conductor (1832–1902)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:EYwyMZ7c,
-        faam:L8H9Ajyr ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:oPXgGhcD ;
-    ns1:role faam:6UPEJgTQ,
-        faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/EYwyMZ7c>,
+        <https://nicholascornia89.github.io/faam/entity/L8H9Ajyr> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/oPXgGhcD> ;
     schema:birthDate "1832-01-28" ;
-    schema:birthPlace faam:iS4kQz4H ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/iS4kQz4H> ;
     schema:deathDate "1902-09-07" ;
-    schema:deathPlace faam:BbwDzW2q ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:XWcaJQty ;
-    schema:nationality faam:WN5PAeAx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/BbwDzW2q> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/WN5PAeAx> .
 

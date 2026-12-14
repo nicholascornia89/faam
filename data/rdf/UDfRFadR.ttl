@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,7 +9,7 @@ faam:UDfRFadR a rdfs:Resource ;
     rdfs:label "The Orphan" ;
     bf:PublisherNumber "16002584",
         "51227103650384" ;
-    dc:creator faam:eqc4UJfy ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/eqc4UJfy> ;
     dcterms:type "MusicComposition" ;
-    wdt:P7937 faam:nhyHiCdi .
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/nhyHiCdi> .
 

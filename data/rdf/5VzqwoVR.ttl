@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,11 +10,11 @@ faam:5VzqwoVR a rdfs:Resource ;
     rdfs:label "Louis Oesterle" ;
     bf:PublisherNumber "16005150",
         "6824897405537" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:6UPEJgTQ ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1854-01-01" ;
     schema:deathDate "1932-01-01",
         "1932-11-21" ;
-    schema:gender faam:ku2dT5kg .
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> .
 

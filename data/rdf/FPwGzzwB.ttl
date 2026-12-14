@@ -1,41 +1,41 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:FPwGzzwB-DYKiP8R9zgRn a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:eKs65urh ;
+faam:FPwGzzwB-5WSyBuGxccec a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/eKs65urh> ;
     rdf:predicate <> ;
     rdf:subject faam:FPwGzzwB ;
-    wdt:P131 faam:dtkJhYLf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:FPwGzzwB-fKAiHigzXoSn a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:F8KZBxxj ;
+faam:FPwGzzwB-Lxb5YgyAuZUB a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/F8KZBxxj> ;
     rdf:predicate <> ;
     rdf:subject faam:FPwGzzwB .
 
 faam:FPwGzzwB a rdfs:Resource ;
     rdfs:label "Recueil d'Exercices pour la vocalisation musicale avec un discours préliminaire par Jérôme Crescentini" ;
-    <> faam:F8KZBxxj,
-        faam:eKs65urh ;
+    <> <https://nicholascornia89.github.io/faam/entity/F8KZBxxj>,
+        <https://nicholascornia89.github.io/faam/entity/eKs65urh> ;
     bf:PublisherNumber "16005721",
         "26165940822555",
         "BNF-14784000j" ;
     bf:ShelfMark "VM8 A-79" ;
-    bf:heldBy faam:PRjsXYR5 ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:FYtu6ya8 ;
-    dcterms:subject faam:NkfcVjHM,
-        faam:ZS9h3s2q ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
+        <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;
     wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/btv1b100712663/manifest.json> ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb14784000j> .
 

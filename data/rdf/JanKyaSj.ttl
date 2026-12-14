@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,6 +12,7 @@ faam:JanKyaSj a rdfs:Resource ;
     rdfs:label "Pyotr Ilyich Tchaikovsky" ;
     bf:PublisherNumber "16002450",
         "32402510396573" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Russian composer (1840–1893)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Chaikovsky",
@@ -25,19 +26,18 @@ faam:JanKyaSj a rdfs:Resource ;
         "Tchaikovsky",
         "Tschaikowski",
         "Tschaikowsky" ;
-    wdt:P108 faam:GjurMHUq ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:VwZmF2Uv ;
-    wdt:P737 faam:2jg6ozJX,
-        faam:VjdWmWeW ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/GjurMHUq> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/VwZmF2Uv> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2jg6ozJX>,
+        <https://nicholascornia89.github.io/faam/entity/VjdWmWeW> ;
     schema:birthDate "1840-04-25" ;
-    schema:birthPlace faam:J3nRMGnQ ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/J3nRMGnQ> ;
     schema:deathDate "1893-10-25" ;
-    schema:deathPlace faam:ZpwbPoZj,
-        faam:kf3nZG2b ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj>,
+        <https://nicholascornia89.github.io/faam/entity/kf3nZG2b> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

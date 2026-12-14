@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,27 +11,27 @@ faam:2LiJbewP a rdfs:Resource ;
     rdfs:label "Ferdinand David" ;
     bf:PublisherNumber "15995955",
         "641578860153" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ>,
+        <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dc:description "German musician (1810-1873)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:PBdH8TpS ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aF2g3cRF,
-        faam:aJeJBesD ;
-    wdt:P737 faam:9kMfPxdg,
-        faam:FRvAKw75 ;
-    ns1:role faam:6UPEJgTQ,
-        faam:oMERLdSN ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/PBdH8TpS> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aF2g3cRF>,
+        <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/9kMfPxdg>,
+        <https://nicholascornia89.github.io/faam/entity/FRvAKw75> ;
     schema:birthDate "1810-06-19" ;
-    schema:birthPlace faam:TrVTMFdZ ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/TrVTMFdZ> ;
     schema:deathDate "1873-07-18" ;
-    schema:deathPlace faam:Su8RABWY ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:9CVVGZdo,
-        faam:AxAVvEqV,
-        faam:L7DPWnnr,
-        faam:TDF2knmi,
-        faam:XWcaJQty,
-        faam:aB6ga3Wq ;
-    schema:nationality faam:TrVTMFdZ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/Su8RABWY> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/AxAVvEqV>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/aB6ga3Wq> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/TrVTMFdZ> .
 

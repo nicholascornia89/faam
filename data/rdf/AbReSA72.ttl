@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,20 +11,20 @@ faam:AbReSA72 a rdfs:Resource ;
     rdfs:label "Gustavo Carulli" ;
     bf:PublisherNumber "15995620",
         "16785186109017" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Italian-French musician 1801-76" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:KW3RZcDp ;
-    wdt:P1303 faam:QE66HesX ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/QE66HesX> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1801-06-15" ;
-    schema:birthPlace faam:kW5V4cox ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/kW5V4cox> ;
     schema:deathDate "1876-10-27" ;
-    schema:deathPlace faam:Cmnnao2v ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr ;
-    schema:nationality faam:BJqUa5Kf,
-        faam:KgyiaBt3,
-        faam:fj46nffV .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/Cmnnao2v> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/KgyiaBt3>,
+        <https://nicholascornia89.github.io/faam/entity/fj46nffV> .
 

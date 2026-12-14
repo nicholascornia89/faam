@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,30 +15,30 @@ faam:jq6qS77b a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Eugene Arnold Dolmetsch",
         "Eugène Arnold Dolmetsch" ;
-    wdt:P1303 faam:9tZzpwmB,
-        faam:FtcQuVXN,
-        faam:G8tgNnWV,
-        faam:dNidfqfQ,
-        faam:ktU2xaGm ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:K4cyR6ei,
-        faam:L5BeZMkD ;
-    wdt:P737 faam:EF7znGqJ,
-        faam:VaVtojpJ,
-        faam:dQpy5hbT ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/9tZzpwmB>,
+        <https://nicholascornia89.github.io/faam/entity/FtcQuVXN>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/dNidfqfQ>,
+        <https://nicholascornia89.github.io/faam/entity/ktU2xaGm> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei>,
+        <https://nicholascornia89.github.io/faam/entity/L5BeZMkD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/EF7znGqJ>,
+        <https://nicholascornia89.github.io/faam/entity/VaVtojpJ>,
+        <https://nicholascornia89.github.io/faam/entity/dQpy5hbT> ;
     schema:birthDate "1858-02-24" ;
-    schema:birthPlace faam:dC3fbRyD ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dC3fbRyD> ;
     schema:deathDate "1940-02-28" ;
-    schema:deathPlace faam:MUopfDHD ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:9CVVGZdo,
-        faam:HkbL2euD,
-        faam:V7qxTCqC,
-        faam:VQYpXFhd,
-        faam:bX2aWAhB,
-        faam:hMYL5Z9b ;
-    schema:nationality faam:BJqUa5Kf,
-        faam:KmPGztnu,
-        faam:oHTSDFRc .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/MUopfDHD> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/HkbL2euD>,
+        <https://nicholascornia89.github.io/faam/entity/V7qxTCqC>,
+        <https://nicholascornia89.github.io/faam/entity/VQYpXFhd>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu>,
+        <https://nicholascornia89.github.io/faam/entity/oHTSDFRc> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,24 +14,24 @@ faam:Vup4ZmHU a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Vasily Ilyich Safonov",
         "Wassily Safonoff" ;
-    wdt:P108 faam:GjurMHUq ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:2hnWXN4U,
-        faam:UEvwnbkz,
-        faam:VwZmF2Uv ;
-    wdt:P737 faam:2jg6ozJX,
-        faam:9KaZaaso,
-        faam:fFoWvPUh ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/GjurMHUq> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/2hnWXN4U>,
+        <https://nicholascornia89.github.io/faam/entity/UEvwnbkz>,
+        <https://nicholascornia89.github.io/faam/entity/VwZmF2Uv> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2jg6ozJX>,
+        <https://nicholascornia89.github.io/faam/entity/9KaZaaso>,
+        <https://nicholascornia89.github.io/faam/entity/fFoWvPUh> ;
     schema:birthDate "1852-01-25" ;
-    schema:birthPlace faam:hEcx5kVB ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/hEcx5kVB> ;
     schema:deathDate "1918-02-27" ;
-    schema:deathPlace faam:2AvU6t2f ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:AKfEoRof,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:bSHypyYG ;
-    schema:nationality faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/2AvU6t2f> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/AKfEoRof>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

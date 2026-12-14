@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,18 +15,18 @@ faam:3Gyxa6gM a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Benjamin de Laborde",
         "Jean-Benjamin François de la Borde" ;
-    wdt:P108 faam:RFNnzUS7 ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/RFNnzUS7> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1734-09-05" ;
-    schema:birthPlace faam:dtkJhYLf ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
     schema:deathDate "1794-07-22" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:BPsUV5WT,
-        faam:kKY7zLoa,
-        faam:kTo2uTWZ,
-        faam:mj3GuaPr ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/BPsUV5WT>,
+        <https://nicholascornia89.github.io/faam/entity/kKY7zLoa>,
+        <https://nicholascornia89.github.io/faam/entity/kTo2uTWZ>,
+        <https://nicholascornia89.github.io/faam/entity/mj3GuaPr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

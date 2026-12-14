@@ -1,40 +1,40 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:To6UCKjG-6a8RVNZ4bMDa a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:JDmGtCKG ;
+faam:To6UCKjG-N3NQ7HyLTNtV a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    dcterms:date "1857-01" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Asu9TycB> ;
+    rdf:predicate <> ;
+    rdf:subject faam:To6UCKjG ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:To6UCKjG-fnZaw6frHjgm a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/JDmGtCKG> ;
     rdf:predicate <> ;
     rdf:subject faam:To6UCKjG .
 
-faam:To6UCKjG-byvsPsh6srje a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    dcterms:date "1857-01" ;
-    rdf:object faam:Asu9TycB ;
-    rdf:predicate <> ;
-    rdf:subject faam:To6UCKjG ;
-    wdt:P131 faam:dtkJhYLf .
-
 faam:To6UCKjG a rdfs:Resource ;
     rdfs:label "Histoire d'une Fleur" ;
-    <> faam:Asu9TycB,
-        faam:JDmGtCKG ;
+    <> <https://nicholascornia89.github.io/faam/entity/Asu9TycB>,
+        <https://nicholascornia89.github.io/faam/entity/JDmGtCKG> ;
     bf:PublisherNumber "16005402",
         "50418460589798",
         "ORP-20143702p20" ;
     bf:ShelfMark "KTS1 H.11.map.004" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:8eHc2EdM ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/8eHc2EdM> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw,
-        faam:TicDHwYM ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw>,
+        <https://nicholascornia89.github.io/faam/entity/TicDHwYM> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22186> .
 

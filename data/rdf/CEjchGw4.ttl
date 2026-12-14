@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,16 +11,16 @@ faam:CEjchGw4 a rdfs:Resource ;
     rdfs:label "Maria Anfossi" ;
     bf:PublisherNumber "16004163",
         "19985567848325" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre>,
+        <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Italian singer and music teacher" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:7tdgMgre,
-        faam:YvQmwaaW ;
-    schema:gender faam:KsQFUkWz ;
-    schema:hasOccupation faam:L7DPWnnr,
-        faam:oJ9qmRVq ;
-    schema:nationality faam:6zGBQwwr,
-        faam:KmPGztnu,
-        faam:fj46nffV .
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/KsQFUkWz> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/6zGBQwwr>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu>,
+        <https://nicholascornia89.github.io/faam/entity/fj46nffV> .
 

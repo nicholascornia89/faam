@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,20 +12,20 @@ faam:mGE5sZ7a a rdfs:Resource ;
     rdfs:label "Hanno Blaszke" ;
     bf:PublisherNumber "16004293",
         "84548003616965" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     dc:description "German singer (1927–2017)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Hanno Blaschke" ;
-    wdt:P108 faam:BeHvaLZh ;
-    wdt:P1303 faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:9QaFAsRL ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/BeHvaLZh> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1927-04-22" ;
-    schema:birthPlace faam:W3j5hTH9 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/W3j5hTH9> ;
     schema:deathDate "2017-11-18" ;
-    schema:deathPlace faam:ndwv66mQ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:XWcaJQty,
-        faam:oJ9qmRVq ;
-    schema:nationality faam:CGf6bUWt,
-        faam:CTNhzr7a .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ndwv66mQ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CGf6bUWt>,
+        <https://nicholascornia89.github.io/faam/entity/CTNhzr7a> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,11 +12,11 @@ faam:k8bR5tuM a rdfs:Resource ;
         "82331572744459" ;
     dc:description "librarian (1864-1934)" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1864-11-13" ;
-    schema:birthPlace faam:nSKgHevT ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/nSKgHevT> ;
     schema:deathDate "1934-12-14" ;
-    schema:deathPlace faam:NWerpCFb ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:avB62pGy .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/NWerpCFb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/avB62pGy> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -30,7 +30,7 @@ faam:57nJD8mo a rdfs:Resource ;
         "Ḥāfiz",
         "Ḥāfiẓ",
         "Ḥāfiẓ Shīrāzī" ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     wdt:P737 wdt:Q11356,
         wdt:Q1148049,
         wdt:Q172862,
@@ -39,13 +39,13 @@ faam:57nJD8mo a rdfs:Resource ;
         wdt:Q368862,
         wdt:Q46420 ;
     schema:birthDate "1326-01-01" ;
-    schema:birthPlace faam:bymqBWsd ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/bymqBWsd> ;
     schema:deathDate "1389" ;
-    schema:deathPlace faam:bymqBWsd ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:GdmSRzGv,
-        faam:YrCfZ8vh,
-        faam:fKBqCJio ;
-    schema:nationality faam:27yevJkC,
-        faam:9hPUH2pK .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/bymqBWsd> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/GdmSRzGv>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/fKBqCJio> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/27yevJkC>,
+        <https://nicholascornia89.github.io/faam/entity/9hPUH2pK> .
 

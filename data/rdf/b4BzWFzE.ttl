@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,16 +14,16 @@ faam:b4BzWFzE a rdfs:Resource ;
     dc:description "English composer and pianist (b.1882)" ;
     dcterms:type "Agent" ;
     skos:altLabel "George Benjamin Johnston Aitken" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:EVBcTsBB ;
-    wdt:P737 faam:Vk44zu9x,
-        faam:mxQFtBVF,
-        faam:nYekuDLk ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/EVBcTsBB> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/Vk44zu9x>,
+        <https://nicholascornia89.github.io/faam/entity/mxQFtBVF>,
+        <https://nicholascornia89.github.io/faam/entity/nYekuDLk> ;
     schema:birthDate "1882-01-01" ;
-    schema:birthPlace faam:96rVh94r ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/96rVh94r> ;
     schema:deathDate "1901-01-01" ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:T6nAVeGM .
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> .
 

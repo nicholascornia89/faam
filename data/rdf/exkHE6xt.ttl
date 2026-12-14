@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,17 +15,17 @@ faam:exkHE6xt a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Auguste Massacrié-Durand",
         "Marie-Auguste Massacrié-Durand" ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1830-07-19" ;
-    schema:birthPlace faam:dtkJhYLf ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
     schema:deathDate "1909-05-31" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:ELKwPhtK,
-        faam:MwhmFC4w,
-        faam:ZhptKYF3,
-        faam:me4GX7oo ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ELKwPhtK>,
+        <https://nicholascornia89.github.io/faam/entity/MwhmFC4w>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/me4GX7oo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

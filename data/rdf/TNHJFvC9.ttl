@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,23 +14,23 @@ faam:TNHJFvC9 a rdfs:Resource ;
     dc:description "French composer and pianist (1857-1944)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Cécile Louise Stéphanie Chaminade" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:3AhNRhiw,
-        faam:CvHB5TxP,
-        faam:GweHCSvZ,
-        faam:HAYcLchV,
-        faam:mqpTBfp2 ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/3AhNRhiw>,
+        <https://nicholascornia89.github.io/faam/entity/CvHB5TxP>,
+        <https://nicholascornia89.github.io/faam/entity/GweHCSvZ>,
+        <https://nicholascornia89.github.io/faam/entity/HAYcLchV>,
+        <https://nicholascornia89.github.io/faam/entity/mqpTBfp2> ;
     schema:birthDate "1857-08-08" ;
-    schema:birthPlace faam:YEUtoF36,
-        faam:dtkJhYLf ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/YEUtoF36>,
+        <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
     schema:deathDate "1944-04-13",
         "1944-04-18" ;
-    schema:deathPlace faam:8ZjT3cFP ;
-    schema:gender faam:KsQFUkWz ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:RVTQxuie,
-        faam:T6nAVeGM ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/8ZjT3cFP> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/KsQFUkWz> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/RVTQxuie>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

@@ -1,6 +1,6 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
@@ -12,13 +12,12 @@ faam:QNcGpNSe a rdfs:Resource ;
         "43714287694440",
         "BNF-431326762" ;
     bf:ShelfMark "Fol-Vm7-7670 (1)" ;
-    bf:heldBy faam:PRjsXYR5 ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:FYtu6ya8 ;
-    dcterms:subject faam:Gx3B7DJH ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k8873839/manifest.json> ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb431326762> .
 

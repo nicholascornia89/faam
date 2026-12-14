@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,18 +15,18 @@ faam:gYfwFLCa a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Jean Jules Aimable Roger-Ducasse",
         "Jean Jules Amable Roger-Ducasse" ;
-    wdt:P108 faam:mNynReve ;
-    wdt:P1303 faam:ARCBiyhQ,
-        faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:GsCCwH8o ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/GsCCwH8o> ;
     schema:birthDate "1873-04-18" ;
-    schema:birthPlace faam:8id9Fcsj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/8id9Fcsj> ;
     schema:deathDate "1954-07-19" ;
-    schema:deathPlace faam:h5oVzrqP ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:QBx3kSJW ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/h5oVzrqP> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/QBx3kSJW> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

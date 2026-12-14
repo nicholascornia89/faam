@@ -1,51 +1,51 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:b3G9FpyA-4TWdXKFqkjfR a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:92ZT6J2a ;
+faam:b3G9FpyA-8KHx9wvD62QA a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/92ZT6J2a> ;
     rdf:predicate <> ;
     rdf:subject faam:b3G9FpyA ;
-    wdt:P131 faam:bSzLPudk .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
 
-faam:b3G9FpyA-PQKEunDkHcfF a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:9dCiGXXo ;
+faam:b3G9FpyA-CivVTjC9VQhL a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9dCiGXXo> ;
     rdf:predicate <> ;
     rdf:subject faam:b3G9FpyA .
 
-faam:b3G9FpyA-RNfQAqzyx2nW a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
+faam:b3G9FpyA-krmZbXL4zFM8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:b3G9FpyA .
 
 faam:b3G9FpyA a rdfs:Resource ;
     rdfs:label "Fantasia: piano-forte" ;
-    <> faam:92ZT6J2a,
-        faam:9dCiGXXo,
-        faam:DDH7fEFM ;
+    <> <https://nicholascornia89.github.io/faam/entity/92ZT6J2a>,
+        <https://nicholascornia89.github.io/faam/entity/9dCiGXXo>,
+        <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     bf:PublisherNumber "15992374",
         "64554413863529",
         "KCA-030901514759" ;
     bf:ShelfMark "MM-TP-CANDA-fanta-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    ns1:editiorial_annotation faam:2qoBxv5j,
-        faam:D6RjeTWv,
-        faam:EqtAuzbH,
-        faam:mkCY9LDD ;
-    ns1:handwritten_annotation faam:eNyFmkHC ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:DQwB3wUJ,
-        faam:fCPKhUxw ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/DQwB3wUJ>,
+        <https://nicholascornia89.github.io/faam/entity/fCPKhUxw> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:6712527/N> .
 

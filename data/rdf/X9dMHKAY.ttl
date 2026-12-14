@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,15 +10,15 @@ faam:X9dMHKAY a rdfs:Resource ;
     rdfs:label "Anna Lankow" ;
     bf:PublisherNumber "16005026",
         "56953365052968" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1850" ;
-    schema:birthPlace faam:G8KijfkK ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/G8KijfkK> ;
     schema:deathDate "1908" ;
-    schema:deathPlace faam:G8KijfkK ;
-    schema:gender faam:KsQFUkWz ;
-    schema:hasOccupation faam:bSHypyYG,
-        faam:c5ZKjhf7,
-        faam:oJ9qmRVq .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/G8KijfkK> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/KsQFUkWz> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/c5ZKjhf7>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> .
 

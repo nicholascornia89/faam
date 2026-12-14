@@ -1,47 +1,47 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:6HL8ZmWM-FBmTzGMwKEuJ a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:2nKq5CkL ;
+faam:6HL8ZmWM-FbAdhJn9iVJn a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    dcterms:date "1903-12-05" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:6HL8ZmWM ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:6HL8ZmWM-eVq2Jp6KNQDh a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:6HL8ZmWM ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:6HL8ZmWM-k4T4vUPiyDT8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2nKq5CkL> ;
     rdf:predicate <> ;
     rdf:subject faam:6HL8ZmWM .
 
-faam:6HL8ZmWM-FiKtvszXFq7E a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    dcterms:date "1903-12-05" ;
-    rdf:object faam:9JZUardt ;
-    rdf:predicate <> ;
-    rdf:subject faam:6HL8ZmWM ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:6HL8ZmWM-Tjz3VMrfxcSb a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:9JZUardt ;
-    rdf:predicate <> ;
-    rdf:subject faam:6HL8ZmWM ;
-    wdt:P131 faam:dtkJhYLf .
-
 faam:6HL8ZmWM a rdfs:Resource ;
     rdfs:label "Barchetta. Op. 21 N. 3" ;
-    <> faam:2nKq5CkL,
-        faam:9JZUardt ;
+    <> <https://nicholascornia89.github.io/faam/entity/2nKq5CkL>,
+        <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     bf:Note "L'Illustration, N. 3171" ;
     bf:PublisherNumber "16005501",
         "8344936356844",
         "ORP-20143700p52" ;
     bf:ShelfMark "KTS1 H.11.map.006" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:KdGKqPWR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/KdGKqPWR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22188> .
 

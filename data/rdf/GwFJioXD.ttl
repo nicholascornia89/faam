@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,16 +16,16 @@ faam:GwFJioXD a rdfs:Resource ;
     skos:altLabel "Jules Auguste Demersseman",
         "Jules Auguste Édouard Demersseman",
         "Jules-Auguste Demersseman" ;
-    wdt:P1303 faam:AdNoqEfD ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:Xt8m8K6L ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
     schema:birthDate "1833-01-09" ;
-    schema:birthPlace faam:7XA3iAcG ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/7XA3iAcG> ;
     schema:deathDate "1866-12-01" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:RVTQxuie ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/RVTQxuie> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

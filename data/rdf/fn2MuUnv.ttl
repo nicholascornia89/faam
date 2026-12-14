@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,6 +12,7 @@ faam:fn2MuUnv a rdfs:Resource ;
     rdfs:label "George Gershwin" ;
     bf:PublisherNumber "16004247",
         "73840461022993" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "American composer and pianist (1898–1937)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Dzhordzh Gershvin",
@@ -20,27 +21,26 @@ faam:fn2MuUnv a rdfs:Resource ;
         "Jacob Bruskin Gershowitz",
         "Jacob Gershvin",
         "Jacob Gershwine" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:2GBdnqZh,
-        faam:2k3TwB7u,
-        faam:a7VLGgQh,
-        faam:kNyhurbb,
-        faam:nCmayBbg ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2GBdnqZh>,
+        <https://nicholascornia89.github.io/faam/entity/2k3TwB7u>,
+        <https://nicholascornia89.github.io/faam/entity/a7VLGgQh>,
+        <https://nicholascornia89.github.io/faam/entity/kNyhurbb>,
+        <https://nicholascornia89.github.io/faam/entity/nCmayBbg> ;
     schema:birthDate "1898-09-26" ;
-    schema:birthPlace faam:asgxwSBA,
-        faam:j3uWLALG ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/asgxwSBA>,
+        <https://nicholascornia89.github.io/faam/entity/j3uWLALG> ;
     schema:deathDate "1937-07-11" ;
-    schema:deathPlace faam:awD7F2dQ,
-        faam:mMvimh8v ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:C3Lh4mMX,
-        faam:LB2kuRZu,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:YznTcR3V,
-        faam:mGWMWMfo ;
-    schema:nationality faam:fiWxEeqn .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/awD7F2dQ>,
+        <https://nicholascornia89.github.io/faam/entity/mMvimh8v> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/C3Lh4mMX>,
+        <https://nicholascornia89.github.io/faam/entity/LB2kuRZu>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/YznTcR3V>,
+        <https://nicholascornia89.github.io/faam/entity/mGWMWMfo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/fiWxEeqn> .
 

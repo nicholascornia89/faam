@@ -1,51 +1,51 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:ALFv8zHy-AA3mT9FNJ5Wy a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    dcterms:date "1899" ;
-    rdf:object faam:NmUZYjP7 ;
-    rdf:predicate <> ;
-    rdf:subject faam:ALFv8zHy ;
-    wdt:P131 faam:j3uWLALG .
-
-faam:ALFv8zHy-QK7xZZmh5a94 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:aSEajUXE ;
+faam:ALFv8zHy-E5LjAa3EWUpR a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/aSEajUXE> ;
     rdf:predicate <> ;
     rdf:subject faam:ALFv8zHy .
 
+faam:ALFv8zHy-e3jnWwZWs3AY a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    dcterms:date "1899" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/NmUZYjP7> ;
+    rdf:predicate <> ;
+    rdf:subject faam:ALFv8zHy ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/j3uWLALG> .
+
 faam:ALFv8zHy a rdfs:Resource ;
     rdfs:label "Twenty elementary and progressive vocalises : op. 15bis : with Italian words : for the medium of the voice, the same transposed for alto" ;
-    <> faam:NmUZYjP7,
-        faam:aSEajUXE ;
+    <> <https://nicholascornia89.github.io/faam/entity/NmUZYjP7>,
+        <https://nicholascornia89.github.io/faam/entity/aSEajUXE> ;
     bf:PublisherNumber "16004260",
         "16264888198831",
         "UTL-31763973" ;
     bf:ShelfMark "MT885 .M324 op.15 1899" ;
-    bf:heldBy faam:DwfPL64F ;
-    ns1:editiorial_annotation faam:2qoBxv5j,
-        faam:3TH8dCwg,
-        faam:93GDD9ND,
-        faam:EXzrp8XT,
-        faam:SRaiiKJr,
-        faam:aAsRZoVk,
-        faam:eSzqVmee,
-        faam:kxAqh9HR,
-        faam:m9rNaSAR ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:FYtu6ya8 ;
-    dcterms:subject faam:Mk25KX72,
-        faam:NkfcVjHM,
-        faam:ZS9h3s2q ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/DwfPL64F> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/3TH8dCwg>,
+        <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
+        <https://nicholascornia89.github.io/faam/entity/EXzrp8XT>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/aAsRZoVk>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
+        <https://nicholascornia89.github.io/faam/entity/m9rNaSAR> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Mk25KX72>,
+        <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
+        <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://librarysearch.library.utoronto.ca/permalink/01UTORONTO_INST/14bjeso/alma991106262900806196> .
 

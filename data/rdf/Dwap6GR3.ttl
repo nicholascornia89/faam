@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,20 +15,20 @@ faam:Dwap6GR3 a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Antoni Stanisław Bolesławowicz",
         "Leopold Anthony Stokowski" ;
-    wdt:P108 faam:FGdRr8b2 ;
-    wdt:P1303 faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:L5BeZMkD ;
-    wdt:P737 faam:2MedQ7S4,
-        faam:ZqNc4R6J ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/FGdRr8b2> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/L5BeZMkD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2MedQ7S4>,
+        <https://nicholascornia89.github.io/faam/entity/ZqNc4R6J> ;
     schema:birthDate "1882-04-18" ;
-    schema:birthPlace faam:96rVh94r ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/96rVh94r> ;
     schema:deathDate "1977-09-13" ;
-    schema:deathPlace faam:fYDgaXWA ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:TDF2knmi,
-        faam:ZhptKYF3 ;
-    schema:nationality faam:6zGBQwwr,
-        faam:KmPGztnu .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/fYDgaXWA> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/6zGBQwwr>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu> .
 

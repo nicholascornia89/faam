@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,23 +11,23 @@ faam:fSBXq2xs a rdfs:Resource ;
     rdfs:label "Alphonse Leduc" ;
     bf:PublisherNumber "16003988",
         "73160052041857" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dc:description "French musician and publisher" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:AdNoqEfD ;
-    wdt:P31 faam:HmGw8E8i,
-        faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:SgJFWhdM,
-        faam:jjZYuf95 ;
-    ns1:role faam:7tdgMgre ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/HmGw8E8i>,
+        <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/SgJFWhdM>,
+        <https://nicholascornia89.github.io/faam/entity/jjZYuf95> ;
     schema:birthDate "1804-03-09" ;
-    schema:birthPlace faam:dtkJhYLf,
-        faam:m8HbBvBb ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf>,
+        <https://nicholascornia89.github.io/faam/entity/m8HbBvBb> ;
     schema:deathDate "1868-06-17" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:MwhmFC4w,
-        faam:bX2aWAhB ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/MwhmFC4w>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

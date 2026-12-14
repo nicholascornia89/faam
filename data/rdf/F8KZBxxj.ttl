@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,23 +12,23 @@ faam:F8KZBxxj a rdfs:Resource ;
     rdfs:label "Girolamo Crescentini" ;
     bf:PublisherNumber "16005713",
         "25630003941305" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Italian singer castrato" ;
     dcterms:type "Agent" ;
     skos:altLabel "Jerôme Crescentini" ;
-    wdt:P1303 faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:XH8d5ayu ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/XH8d5ayu> ;
     schema:birthDate "1762-02-02",
         "1766-02-02" ;
-    schema:birthPlace faam:5oWixN3u ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/5oWixN3u> ;
     schema:deathDate "1846-04-24" ;
-    schema:deathPlace faam:mSVELu4H ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:9giCtFiy,
-        faam:HrJb4zkG,
-        faam:L7DPWnnr,
-        faam:hXHpzrob,
-        faam:oJ9qmRVq .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/mSVELu4H> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9giCtFiy>,
+        <https://nicholascornia89.github.io/faam/entity/HrJb4zkG>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/hXHpzrob>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> .
 

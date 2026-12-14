@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,16 +11,16 @@ faam:LQSbaCfU a rdfs:Resource ;
     bf:PublisherNumber "35957471635154" ;
     dc:description "German composer and conductor (1753-1823)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:F6268aFg ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/F6268aFg> ;
     schema:birthDate "1753-09-29" ;
-    schema:birthPlace faam:RcS5aAEc ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/RcS5aAEc> ;
     schema:deathDate "1823-02-16" ;
-    schema:deathPlace faam:4GU7NjmQ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:R7KKRvQ6,
-        faam:TDF2knmi ;
-    schema:nationality faam:Bwqn3dni .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/R7KKRvQ6>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Bwqn3dni> .
 

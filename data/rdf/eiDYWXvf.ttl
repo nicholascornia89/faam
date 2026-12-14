@@ -1,57 +1,57 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:eiDYWXvf-JsFtzbXsAjMf a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:EwnBWtPa ;
+faam:eiDYWXvf-HTyNwLF7rHnC a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/EwnBWtPa> ;
     rdf:predicate <> ;
     rdf:subject faam:eiDYWXvf .
 
-faam:eiDYWXvf-hQsp4bpBvDVq a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:8Qa3rC7h ;
+faam:eiDYWXvf-S9WCqryS8YV5 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/8Qa3rC7h> ;
     rdf:predicate <> ;
     rdf:subject faam:eiDYWXvf ;
-    wdt:P131 faam:dtkJhYLf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:eiDYWXvf a rdfs:Resource ;
     rdfs:label "Échos du temps passé." ;
-    <> faam:8Qa3rC7h,
-        faam:EwnBWtPa ;
+    <> <https://nicholascornia89.github.io/faam/entity/8Qa3rC7h>,
+        <https://nicholascornia89.github.io/faam/entity/EwnBWtPa> ;
     bf:PublisherNumber "16004258",
         "71755108220191",
         "UTL-978130914" ;
     bf:ShelfMark "M1730 .W42 E2" ;
-    bf:heldBy faam:DwfPL64F ;
-    ns1:editiorial_annotation faam:6fQyHcwz,
-        faam:8N6k5W5i,
-        faam:93GDD9ND,
-        faam:EqtAuzbH,
-        faam:HHYqWvTC,
-        faam:HKyA3Qzz,
-        faam:ZGsPMhbm,
-        faam:eSzqVmee,
-        faam:j3tnVzW5,
-        faam:m9rNaSAR,
-        faam:mkCY9LDD ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:FYtu6ya8 ;
-    dcterms:subject faam:8rovk6Ag,
-        faam:Gx3B7DJH,
-        faam:LmDaVvmF,
-        faam:dRksXP4F,
-        faam:gKMU7J89,
-        faam:jbiyognV,
-        faam:jvLF4xd6 ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/DwfPL64F> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
+        <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/HHYqWvTC>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/ZGsPMhbm>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
+        <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/8rovk6Ag>,
+        <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
+        <https://nicholascornia89.github.io/faam/entity/dRksXP4F>,
+        <https://nicholascornia89.github.io/faam/entity/gKMU7J89>,
+        <https://nicholascornia89.github.io/faam/entity/jbiyognV>,
+        <https://nicholascornia89.github.io/faam/entity/jvLF4xd6> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw,
-        faam:nJY8Xxwz ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw>,
+        <https://nicholascornia89.github.io/faam/entity/nJY8Xxwz> ;
     schema:url <https://librarysearch.library.utoronto.ca/permalink/01UTORONTO_INST/14bjeso/alma991106164959906196> .
 

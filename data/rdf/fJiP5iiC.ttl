@@ -1,47 +1,47 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:fJiP5iiC-KXFLH7hanTC8 a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:9JZUardt ;
+faam:fJiP5iiC-MCVJ3u388HpF a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:fJiP5iiC ;
-    wdt:P131 faam:dtkJhYLf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:fJiP5iiC-RSsNYEnf96yv a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:8TovrbgU ;
+faam:fJiP5iiC-Q3Nw5hybJM5C a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    dcterms:date "1904-10-08" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:fJiP5iiC ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:fJiP5iiC-S5tyEQubLYMj a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/8TovrbgU> ;
     rdf:predicate <> ;
     rdf:subject faam:fJiP5iiC .
 
-faam:fJiP5iiC-TR24MEWe5EWa a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    dcterms:date "1904-10-08" ;
-    rdf:object faam:9JZUardt ;
-    rdf:predicate <> ;
-    rdf:subject faam:fJiP5iiC ;
-    wdt:P131 faam:dtkJhYLf .
-
 faam:fJiP5iiC a rdfs:Resource ;
     rdfs:label "Les Amants fidèles ou Le Cierge dans le paradis" ;
-    <> faam:8TovrbgU,
-        faam:9JZUardt ;
+    <> <https://nicholascornia89.github.io/faam/entity/8TovrbgU>,
+        <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     bf:Note "L'Illustration, N. 3215" ;
     bf:PublisherNumber "16005536",
         "72904240450255",
         "ORP-20143988p33" ;
     bf:ShelfMark "KTS1 H.11.map.008" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
 

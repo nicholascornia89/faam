@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,19 +11,19 @@ faam:YycKSZBw a rdfs:Resource ;
     rdfs:label "Pierre Lafitte" ;
     bf:PublisherNumber "16005608",
         "60553870922357" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dc:description "French journalist and publisher (1872-1938)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:iHL4BiFE,
-        faam:kcEUSSEg,
-        faam:nfB2afwi ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:7tdgMgre ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/iHL4BiFE>,
+        <https://nicholascornia89.github.io/faam/entity/kcEUSSEg>,
+        <https://nicholascornia89.github.io/faam/entity/nfB2afwi> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1872-05-03" ;
-    schema:birthPlace faam:8id9Fcsj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/8id9Fcsj> ;
     schema:deathDate "1938-12-13" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:3Kncf32R,
-        faam:me4GX7oo ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/3Kncf32R>,
+        <https://nicholascornia89.github.io/faam/entity/me4GX7oo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

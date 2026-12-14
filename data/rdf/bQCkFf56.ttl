@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,8 +9,8 @@ faam:bQCkFf56 a rdfs:Resource ;
     rdfs:label "In te Domine speravi" ;
     bf:PublisherNumber "16004043",
         "65272601915356" ;
-    dc:creator faam:GUoz686r ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/GUoz686r> ;
     dcterms:type "MusicComposition" ;
-    wdt:P5202 faam:jZ5Za9W2 ;
-    wdt:P7937 faam:ik3NwdWW .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/ik3NwdWW> .
 

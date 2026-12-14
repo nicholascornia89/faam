@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -15,6 +15,6 @@ faam:BeHvaLZh a rdfs:Resource ;
     skos:altLabel "Hochschule für Musik und Theater München",
         "Richard Strauss Conservatory",
         "University of Music and Performing Arts Munich" ;
-    wdt:P131 faam:ndwv66mQ ;
-    wdt:P17 faam:CTNhzr7a .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/ndwv66mQ> ;
+    wdt:P17 <https://nicholascornia89.github.io/faam/entity/CTNhzr7a> .
 

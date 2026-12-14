@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,16 +14,16 @@ faam:FTz4No8B a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Gustave Lefevre",
         "Victor Gustave Lefèvre" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:AnuyMmYL,
-        faam:LjTkQJnC,
-        faam:aSUzkyiR ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/AnuyMmYL>,
+        <https://nicholascornia89.github.io/faam/entity/LjTkQJnC>,
+        <https://nicholascornia89.github.io/faam/entity/aSUzkyiR> ;
     schema:birthDate "1831-06-02" ;
-    schema:birthPlace faam:YQ5AKxXL ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/YQ5AKxXL> ;
     schema:deathDate "1910-03-17" ;
-    schema:deathPlace faam:cUWLRRms ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/cUWLRRms> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

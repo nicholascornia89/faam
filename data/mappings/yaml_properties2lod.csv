@@ -14,7 +14,7 @@ CPDL ID,identifier,dcterms,identifier,http://purl.org/dc/terms/identifier,URIRef
 date of birth,date_of_birth,schema,birthDate,https://schema.org/birthDate,String,,statements
 date of death,date_of_death,schema,deathDate,https://schema.org/deathDate,String,,statements
 instance of,instance_of,wdt,instance of,http://www.wikidata.org/entity/P31,Entity,P31,statements
-role,role,faam,role,https://nicholascornia89.github.io/faam/property/role,Entity,,statements
+role,role,faam,role,http://nicholascornia89.github.io/faam/property/role,Entity,,statements
 related to,related_to,edm,isRelatedTo,http://www.europeana.eu/schemas/edm/isRelatedTo,Entity,P3342,statements
 occupation,occupation,schema,hasOccupation,https://schema.org/hasOccupation,Entity,P106,statements
 sex or gender,gender,schema,gender,https://schema.org/gender,Entity,P21,statements
@@ -60,4 +60,4 @@ copyright,copyright,dcterms,rightsHolder,http://purl.org/dc/terms/rightsHolder,S
 place,place,wdt,located in the administrative territorial entity,http://www.wikidata.org/entity/P131,Entity,P131,statements
 ,IIIF_manifest,wdt,IIIF manifest URL,http://www.wikidata.org/entity/P6108,URIRef,P6108,statements
 ,local_asset_path,,,,String,,assets
-,thumbnail,edm,preview,http://www.europeana.eu/schemas/edm/preview,String,,assets
+,thumbnails,edm,preview,http://www.europeana.eu/schemas/edm/preview,String,,assets

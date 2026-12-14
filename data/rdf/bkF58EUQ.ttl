@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,17 +15,17 @@ faam:bkF58EUQ a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Baldassarre, detto il Buranello Galuppi",
         "Buranello" ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:SnTwYr4w,
-        faam:kGtx9MnB ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/SnTwYr4w>,
+        <https://nicholascornia89.github.io/faam/entity/kGtx9MnB> ;
     schema:birthDate "1706-10-18" ;
-    schema:birthPlace faam:4gRyjpMr ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/4gRyjpMr> ;
     schema:deathDate "1785-01-03" ;
-    schema:deathPlace faam:CgZzMq22 ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:TDF2knmi,
-        faam:ZhptKYF3 ;
-    schema:nationality faam:eYiHyUu4 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/CgZzMq22> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/eYiHyUu4> .
 

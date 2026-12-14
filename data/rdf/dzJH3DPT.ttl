@@ -1,61 +1,61 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:dzJH3DPT-KRDfgMjruMqQ a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:2TucE7F9 ;
+faam:dzJH3DPT-5EoGz9XawEUg a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    dcterms:date "1865" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:dzJH3DPT ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:dzJH3DPT-nNMw9G7J6QLn a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2TucE7F9> ;
     rdf:predicate <> ;
     rdf:subject faam:dzJH3DPT .
 
-faam:dzJH3DPT-nZHCbqgr2dVT a rdf:Statement ;
-    bf:Role faam:AcFWzeQH ;
-    dcterms:date "1865" ;
-    rdf:object faam:DDH7fEFM ;
-    rdf:predicate <> ;
-    rdf:subject faam:dzJH3DPT ;
-    wdt:P131 faam:AYShtw7v .
-
 faam:dzJH3DPT a rdfs:Resource ;
     rdfs:label "Les Bohémiens Op. 29 N° 3 : Drei Gedichte" ;
-    <> faam:2TucE7F9,
-        faam:DDH7fEFM ;
+    <> <https://nicholascornia89.github.io/faam/entity/2TucE7F9>,
+        <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     bf:PublisherNumber "15992646",
         "70351798942780",
         "KCG-000346180" ;
     bf:ShelfMark "II-1217" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:3GQpbk6F ;
-    ns1:handwritten_annotation faam:8N6k5W5i,
-        faam:E4rhHet3,
-        faam:H9peVKU2,
-        faam:HKyA3Qzz,
-        faam:TK9UAG2p,
-        faam:TUdHPWU8,
-        faam:UMravioT,
-        faam:aAsRZoVk,
-        faam:gaLrAUbu,
-        faam:hChNthvw,
-        faam:mhohuJYG,
-        faam:mkCY9LDD,
-        faam:nYFUSbbz ;
-    ns1:score_complexity faam:WJHHh56W,
-        faam:cmQGFaLi ;
-    ns1:score_format faam:XyayZhMR,
-        faam:guXbuHaq ;
-    dcterms:subject faam:YVdQHjKd ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/3GQpbk6F> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
+        <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/TK9UAG2p>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/UMravioT>,
+        <https://nicholascornia89.github.io/faam/entity/aAsRZoVk>,
+        <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
+        <https://nicholascornia89.github.io/faam/entity/hChNthvw>,
+        <https://nicholascornia89.github.io/faam/entity/mhohuJYG>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
+        <https://nicholascornia89.github.io/faam/entity/nYFUSbbz> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W>,
+        <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+        <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/YVdQHjKd> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:2nFJpnZ8,
-        faam:AdNoqEfD,
-        faam:G8tgNnWV,
-        faam:HcmSE474,
-        faam:K9mQeF4d,
-        faam:i6ZUL4z4,
-        faam:nJY8Xxwz ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/HcmSE474>,
+        <https://nicholascornia89.github.io/faam/entity/K9mQeF4d>,
+        <https://nicholascornia89.github.io/faam/entity/i6ZUL4z4>,
+        <https://nicholascornia89.github.io/faam/entity/nJY8Xxwz> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000346180> .
 

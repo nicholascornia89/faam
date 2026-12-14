@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,21 +11,21 @@ faam:9UFKY99S a rdfs:Resource ;
     rdfs:label "Berthold Tours" ;
     bf:PublisherNumber "14583997108539",
         "16002415" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Dutch composer (1838-1897)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:8cygiHEB,
-        faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:K4cyR6ei,
-        faam:PBdH8TpS ;
-    wdt:P737 faam:bsgJz3jr,
-        faam:koReuX6g ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei>,
+        <https://nicholascornia89.github.io/faam/entity/PBdH8TpS> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/bsgJz3jr>,
+        <https://nicholascornia89.github.io/faam/entity/koReuX6g> ;
     schema:birthDate "1838-12-17" ;
-    schema:birthPlace faam:AkFJMLpt ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/AkFJMLpt> ;
     schema:deathDate "1897-03-11" ;
-    schema:deathPlace faam:bvQMRZej ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:UjV2U7Sh .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/bvQMRZej> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/UjV2U7Sh> .
 

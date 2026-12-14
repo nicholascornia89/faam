@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -17,18 +17,18 @@ faam:UnPqhMAn a rdfs:Resource ;
         "Lamindo Pritanio",
         "Leucoto Gateate",
         "Lodovico Antonio Muratori" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:TiUDoKFe ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/TiUDoKFe> ;
     schema:birthDate "1672-10-21" ;
-    schema:birthPlace faam:AaECfyZk ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/AaECfyZk> ;
     schema:deathDate "1750-01-23" ;
-    schema:deathPlace faam:iU2pomC5 ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:6pfzESag,
-        faam:YrCfZ8vh,
-        faam:avB62pGy,
-        faam:eUa7qYMN,
-        faam:fDqtTBeV,
-        faam:mxFoYAeg,
-        faam:nrDVDBKf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/iU2pomC5> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/6pfzESag>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/avB62pGy>,
+        <https://nicholascornia89.github.io/faam/entity/eUa7qYMN>,
+        <https://nicholascornia89.github.io/faam/entity/fDqtTBeV>,
+        <https://nicholascornia89.github.io/faam/entity/mxFoYAeg>,
+        <https://nicholascornia89.github.io/faam/entity/nrDVDBKf> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,18 +15,18 @@ faam:PXYCpRXf a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "D. Scarlatti",
         "Scarlatti" ;
-    wdt:P1303 faam:Q8MBQBw7 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:5rjASM2J ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/Q8MBQBw7> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/5rjASM2J> ;
     schema:birthDate "1685-10-26" ;
-    schema:birthPlace faam:hxSVng2V,
-        faam:mSVELu4H ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/hxSVng2V>,
+        <https://nicholascornia89.github.io/faam/entity/mSVELu4H> ;
     schema:deathDate "1757-07-23" ;
-    schema:deathPlace faam:kaDD9e3a ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:ZhptKYF3,
-        faam:hMYL5Z9b ;
-    schema:nationality faam:N9NLaYXd,
-        faam:ZxQvWKbx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/kaDD9e3a> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/N9NLaYXd>,
+        <https://nicholascornia89.github.io/faam/entity/ZxQvWKbx> .
 

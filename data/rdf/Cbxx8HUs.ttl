@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,12 +10,12 @@ faam:Cbxx8HUs a rdfs:Resource ;
     rdfs:label "cantabile" ;
     bf:PublisherNumber "16002505",
         "20713820247703" ;
-    ns1:musical_parameter faam:4AMPVsN8 ;
+    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8> ;
     dc:description "musical expression" ;
     dcterms:type "Annotation" ;
-    wdt:P1535 faam:6UPEJgTQ,
-        faam:YvQmwaaW ;
-    wdt:P279 faam:D6RjeTWv,
-        faam:UJ57Ew5y ;
-    wdt:P31 faam:fxtj72S3 .
+    wdt:P1535 <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ>,
+        <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    wdt:P279 <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/fxtj72S3> .
 

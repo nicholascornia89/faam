@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,6 +11,6 @@ faam:XfMboKRk a rdfs:Resource ;
     bf:PublisherNumber "57972784738197" ;
     dc:description "Belgian composer and conductor (1880-1966)" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    schema:gender faam:ku2dT5kg .
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> .
 

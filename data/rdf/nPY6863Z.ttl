@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,17 +12,17 @@ faam:nPY6863Z a rdfs:Resource ;
         "86753809202677" ;
     dc:description "Flemish organist, composer and music pedagogue (1903–1986)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:2wh72T2v,
-        faam:SGA8i9nK ;
-    wdt:P1303 faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/2wh72T2v>,
+        <https://nicholascornia89.github.io/faam/entity/SGA8i9nK> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1903-07-04" ;
-    schema:birthPlace faam:bSzLPudk ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/bSzLPudk> ;
     schema:deathDate "1986-07-04" ;
-    schema:deathPlace faam:bSzLPudk ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:XWcaJQty ;
-    schema:nationality faam:KgyiaBt3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/bSzLPudk> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

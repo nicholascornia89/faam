@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,18 +15,18 @@ faam:MYtfBLe2 a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Attilio Malachia Ariosti",
         "Attilius Ariosti" ;
-    wdt:P1303 faam:SLzwbqqw ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/SLzwbqqw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1666-11-05" ;
-    schema:birthPlace faam:MxnLw4ay ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/MxnLw4ay> ;
     schema:deathDate "1729-01-01" ;
-    schema:deathPlace faam:96rVh94r ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:YrCfZ8vh,
-        faam:Z3zCJvmg,
-        faam:ZhptKYF3,
-        faam:d2E4PSjN,
-        faam:hMYL5Z9b,
-        faam:oJ9qmRVq .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/96rVh94r> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/Z3zCJvmg>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/d2E4PSjN>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> .
 

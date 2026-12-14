@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -14,7 +14,7 @@ faam:HcTKrVvo a rdfs:Resource ;
     dcterms:type "Organization" ;
     skos:altLabel "Conservatório Nacional de Cinema",
         "Escola Superior de Teatro e Cinema" ;
-    wdt:P131 faam:She6hnVt,
-        faam:YKgWfkbb ;
-    wdt:P17 faam:9n8LTSuY .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/She6hnVt>,
+        <https://nicholascornia89.github.io/faam/entity/YKgWfkbb> ;
+    wdt:P17 <https://nicholascornia89.github.io/faam/entity/9n8LTSuY> .
 

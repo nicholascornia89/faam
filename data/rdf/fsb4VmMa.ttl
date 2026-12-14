@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,19 +13,19 @@ faam:fsb4VmMa a rdfs:Resource ;
     dc:description "Austrian music educator, composer and organist" ;
     dcterms:type "Agent" ;
     skos:altLabel "Johann George Albrechtsberger" ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:BhNduccY ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/BhNduccY> ;
     schema:birthDate "1736-02-03" ;
-    schema:birthPlace faam:KMZknZpn ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/KMZknZpn> ;
     schema:deathDate "1809-03-07" ;
-    schema:deathPlace faam:UvT8FR5N ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:HkbL2euD,
-        faam:L7DPWnnr,
-        faam:ZhptKYF3,
-        faam:bSHypyYG,
-        faam:bX2aWAhB .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/HkbL2euD>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> .
 

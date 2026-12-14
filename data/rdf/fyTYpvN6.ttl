@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,19 +13,19 @@ faam:fyTYpvN6 a rdfs:Resource ;
     dc:description "Austrian composer (1785–1831)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Josef Černý" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1785-06-14" ;
-    schema:birthPlace faam:ezzopp4V ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/ezzopp4V> ;
     schema:deathDate "1831-09-22",
         "1842-01-07" ;
-    schema:deathPlace faam:UvT8FR5N ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:MwhmFC4w,
-        faam:T6nAVeGM,
-        faam:bSHypyYG,
-        faam:me4GX7oo ;
-    schema:nationality faam:PYaeFADo .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/MwhmFC4w>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/me4GX7oo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/PYaeFADo> .
 

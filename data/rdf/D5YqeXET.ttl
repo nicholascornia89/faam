@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,15 +16,15 @@ faam:D5YqeXET a rdfs:Resource ;
     skos:altLabel "Ernest T. Ferand",
         "Ernest Thomas Ferand",
         "Ernst Thomas Ferand" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:NCABARog,
-        faam:T3wMSaR4 ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/NCABARog>,
+        <https://nicholascornia89.github.io/faam/entity/T3wMSaR4> ;
     schema:birthDate "1887-03-05" ;
-    schema:birthPlace faam:Q8KpiYwX ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Q8KpiYwX> ;
     schema:deathDate "1972-05-29" ;
-    schema:deathPlace faam:5FxHYswx ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:L7DPWnnr ;
-    schema:nationality faam:3U7ywGMJ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/5FxHYswx> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3U7ywGMJ> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,17 +15,17 @@ faam:Ta5ni5cL a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Peter Benoît",
         "Peter Leonard Leopold Benoit" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:K4cyR6ei ;
-    wdt:P737 faam:koReuX6g ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/koReuX6g> ;
     schema:birthDate "1834-08-17" ;
-    schema:birthPlace faam:Xpc7uBEm ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Xpc7uBEm> ;
     schema:deathDate "1901-03-08" ;
-    schema:deathPlace faam:bSzLPudk ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:7gohDEi3,
-        faam:TDF2knmi ;
-    schema:nationality faam:KgyiaBt3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/bSzLPudk> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/7gohDEi3>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

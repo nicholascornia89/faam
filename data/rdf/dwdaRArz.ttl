@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,7 +10,7 @@ faam:dwdaRArz a rdfs:Resource ;
     rdfs:label "The Well-Tempered Clavier" ;
     bf:PublisherNumber "16002118",
         "70260525268202" ;
-    dc:creator faam:GecAsFfL ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     dc:description "collection of solo keyboard music by J.S. Bach" ;
     dcterms:type "MusicComposition" ;
     skos:altLabel "BWV 846-893",
@@ -19,12 +19,12 @@ faam:dwdaRArz a rdfs:Resource ;
         "Das Wohltemperirte Clavier",
         "The Well-Tempered Klavier",
         "Well-Tempered Clavier" ;
-    wdt:P5202 faam:2vdPrW4J,
-        faam:4ad55yoD,
-        faam:4bJXjG2F,
-        faam:8ALmZPzx,
-        faam:Ne3VPM3y,
-        faam:jm4QpjVW ;
-    wdt:P7937 faam:T9uNf9Ax,
-        faam:YLBjfZTJ .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/2vdPrW4J>,
+        <https://nicholascornia89.github.io/faam/entity/4ad55yoD>,
+        <https://nicholascornia89.github.io/faam/entity/4bJXjG2F>,
+        <https://nicholascornia89.github.io/faam/entity/8ALmZPzx>,
+        <https://nicholascornia89.github.io/faam/entity/Ne3VPM3y>,
+        <https://nicholascornia89.github.io/faam/entity/jm4QpjVW> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/T9uNf9Ax>,
+        <https://nicholascornia89.github.io/faam/entity/YLBjfZTJ> .
 

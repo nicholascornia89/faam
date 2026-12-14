@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,8 +9,8 @@ faam:k43s3aUM a rdfs:Resource ;
     rdfs:label "Der Golem" ;
     bf:PublisherNumber "16004255",
         "82175406835372" ;
-    dc:creator faam:Xqd8kuF3 ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/Xqd8kuF3> ;
     dc:description "opera by Eugen d'Albert" ;
     dcterms:type "MusicComposition" ;
-    wdt:P7937 faam:7AXGCpck .
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/7AXGCpck> .
 

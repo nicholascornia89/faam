@@ -1,71 +1,71 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:G6fDRy98-2iLQjA4unCr5 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:GecAsFfL ;
+faam:G6fDRy98-E5HC8UTGtyiR a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/8cEGTiq9> ;
+    rdf:predicate <> ;
+    rdf:subject faam:G6fDRy98 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> .
+
+faam:G6fDRy98-J5tQXQCKMCXk a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/6iVvX3mY> ;
     rdf:predicate <> ;
     rdf:subject faam:G6fDRy98 .
 
-faam:G6fDRy98-J5mVUVffhP5x a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:HyU2Z63V ;
+faam:G6fDRy98-XxHecVhmbnpB a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/HyU2Z63V> ;
     rdf:predicate <> ;
     rdf:subject faam:G6fDRy98 ;
-    wdt:P131 faam:PNeLQZnK .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/PNeLQZnK> .
 
-faam:G6fDRy98-k86HVjXpGdGm a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:6iVvX3mY ;
+faam:G6fDRy98-f78mi5AHsUrC a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     rdf:predicate <> ;
     rdf:subject faam:G6fDRy98 .
-
-faam:G6fDRy98-mPxSBAftH7fW a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:8cEGTiq9 ;
-    rdf:predicate <> ;
-    rdf:subject faam:G6fDRy98 ;
-    wdt:P131 faam:UvT8FR5N .
 
 faam:G6fDRy98 a rdfs:Resource ;
     rdfs:label "Fantasia chromatica" ;
-    <> faam:6iVvX3mY,
-        faam:8cEGTiq9,
-        faam:GecAsFfL,
-        faam:HyU2Z63V ;
+    <> <https://nicholascornia89.github.io/faam/entity/6iVvX3mY>,
+        <https://nicholascornia89.github.io/faam/entity/8cEGTiq9>,
+        <https://nicholascornia89.github.io/faam/entity/GecAsFfL>,
+        <https://nicholascornia89.github.io/faam/entity/HyU2Z63V> ;
     bf:Note "This piece is part of \"Anthologie classique tirée des oeuvres de Bach, Scarlatti, Händel, Mozart etc. : pour le piano seul ; No. 32\"" ;
     bf:PublisherNumber "16004025",
         "27528133854357",
         "BSB-991076574139707356" ;
     bf:ShelfMark "2 Mus.pr. 8594" ;
-    bf:heldBy faam:KkB2M6Gx ;
-    bf:instanceOf faam:MHKmHYhH ;
-    ns1:editiorial_annotation faam:7XBG3iZJ,
-        faam:93GDD9ND,
-        faam:D6RjeTWv,
-        faam:HKyA3Qzz,
-        faam:JwqBvu9Z,
-        faam:SRaiiKJr,
-        faam:UJ57Ew5y,
-        faam:eNyFmkHC,
-        faam:eSzqVmee,
-        faam:j3tnVzW5,
-        faam:k6GNqQ5D,
-        faam:m9rNaSAR,
-        faam:mkCY9LDD,
-        faam:nTx2RkTQ ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:YLBjfZTJ ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/KkB2M6Gx> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/MHKmHYhH> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+        <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
+        <https://nicholascornia89.github.io/faam/entity/k6GNqQ5D>,
+        <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
+        <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/YLBjfZTJ> ;
     dcterms:type "NotatedMusic" ;
     wdt:P6108 <https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb00133716/manifest> ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://mdz-nbn-resolving.de/details:bsb00133716> .
 

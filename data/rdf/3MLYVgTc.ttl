@@ -1,38 +1,38 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:3MLYVgTc-KQo8Zr4bHSXV a rdf:Statement ;
-    bf:Role faam:AcFWzeQH ;
-    rdf:object faam:MjskrVov ;
+faam:3MLYVgTc-NjRjM37bs8us a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MjskrVov> ;
     rdf:predicate <> ;
     rdf:subject faam:3MLYVgTc .
 
-faam:3MLYVgTc-eEs82LSXJb7N a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:QwGYdnmk ;
+faam:3MLYVgTc-bLT4hkKLdEpm a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QwGYdnmk> ;
     rdf:predicate <> ;
     rdf:subject faam:3MLYVgTc .
 
 faam:3MLYVgTc a rdfs:Resource ;
     rdfs:label "Achte Symphonie (Part I)" ;
-    <> faam:MjskrVov,
-        faam:QwGYdnmk ;
+    <> <https://nicholascornia89.github.io/faam/entity/MjskrVov>,
+        <https://nicholascornia89.github.io/faam/entity/QwGYdnmk> ;
     bf:PublisherNumber "16003977",
         "2617682253112",
         "WML-768118" ;
     bf:ShelfMark "uu_mckay_asc" ;
-    bf:heldBy faam:Wdj3hQU8 ;
-    bf:instanceOf faam:ef2jYwzS ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:Zgsxtx6S ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/Wdj3hQU8> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/ef2jYwzS> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Zgsxtx6S> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:fTDkNCW3 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/fTDkNCW3> ;
     schema:url <https://collections.lib.utah.edu/ark:/87278/s6tn07mg> .
 

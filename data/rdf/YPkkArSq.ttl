@@ -1,66 +1,66 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:YPkkArSq-H5ASdBTFDJeW a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:APcZWn33 ;
+faam:YPkkArSq-2V4Fhr4hq3Na a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/EBrPia5v> ;
     rdf:predicate <> ;
     rdf:subject faam:YPkkArSq .
 
-faam:YPkkArSq-KxNRhd5dNuA5 a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:EBrPia5v ;
+faam:YPkkArSq-NqQW3EjzPaTc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
     rdf:predicate <> ;
     rdf:subject faam:YPkkArSq .
 
-faam:YPkkArSq-LecWZDhrofp9 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:TZfafBBe ;
+faam:YPkkArSq-RqqZz8WUdqjZ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/APcZWn33> ;
     rdf:predicate <> ;
     rdf:subject faam:YPkkArSq .
 
 faam:YPkkArSq a rdfs:Resource ;
     rdfs:label "Sonate : für Pianoforte und Horn, oder Violine oder Violoncell, op. 17" ;
-    <> faam:APcZWn33,
-        faam:EBrPia5v,
-        faam:TZfafBBe ;
+    <> <https://nicholascornia89.github.io/faam/entity/APcZWn33>,
+        <https://nicholascornia89.github.io/faam/entity/EBrPia5v>,
+        <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
     bf:PublisherNumber "15992742",
         "59392866245366",
         "KCA-030904770184" ;
     bf:ShelfMark "MM-BH-BEETH-sonat17-2" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:J6QmeNZJ ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:48ukXYmB,
-        faam:6fQyHcwz,
-        faam:7XBG3iZJ,
-        faam:7qCCArxX,
-        faam:9FjoYgjm,
-        faam:E4rhHet3,
-        faam:H9peVKU2,
-        faam:HKyA3Qzz,
-        faam:HohjWQAt,
-        faam:NRsZG792,
-        faam:SRaiiKJr,
-        faam:TLaaNgbw,
-        faam:bTYqbr5b,
-        faam:eNyFmkHC,
-        faam:eSzqVmee,
-        faam:gaLrAUbu,
-        faam:kxAqh9HR ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR,
-        faam:guXbuHaq ;
-    dcterms:subject faam:RtkoMT89,
-        faam:UM7y2NCo ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/J6QmeNZJ> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+        <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+        <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
+        <https://nicholascornia89.github.io/faam/entity/9FjoYgjm>,
+        <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/HohjWQAt>,
+        <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/TLaaNgbw>,
+        <https://nicholascornia89.github.io/faam/entity/bTYqbr5b>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+        <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/RtkoMT89>,
+        <https://nicholascornia89.github.io/faam/entity/UM7y2NCo> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw,
-        faam:SRXTUjuW ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw>,
+        <https://nicholascornia89.github.io/faam/entity/SRXTUjuW> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:6758653/N> .
 

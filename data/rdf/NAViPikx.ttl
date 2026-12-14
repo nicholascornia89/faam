@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,14 +11,14 @@ faam:NAViPikx a rdfs:Resource ;
     bf:PublisherNumber "39388993388892" ;
     dc:description "French composer" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:G3jggNhP ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/G3jggNhP> ;
     schema:birthDate "1767-02" ;
-    schema:birthPlace faam:JnZTActS ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/JnZTActS> ;
     schema:deathDate "1827-06-29" ;
-    schema:deathPlace faam:m8HbBvBb ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/m8HbBvBb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

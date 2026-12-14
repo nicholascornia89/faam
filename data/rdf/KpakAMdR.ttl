@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,23 +12,23 @@ faam:KpakAMdR a rdfs:Resource ;
     rdfs:label "Gustav Holst" ;
     bf:PublisherNumber "16002573",
         "34830593000894" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "British composer" ;
     dcterms:type "Agent" ;
     skos:altLabel "Gustav Theodore Holst",
         "Gustavus Theodore von Holst" ;
-    wdt:P1303 faam:WfkJpufF ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:L5BeZMkD,
-        faam:XvS7XX6c,
-        faam:d2zcosWT ;
-    wdt:P737 faam:2MedQ7S4 ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/WfkJpufF> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/L5BeZMkD>,
+        <https://nicholascornia89.github.io/faam/entity/XvS7XX6c>,
+        <https://nicholascornia89.github.io/faam/entity/d2zcosWT> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2MedQ7S4> ;
     schema:birthDate "1874-09-21" ;
-    schema:birthPlace faam:cUEwJR9e ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/cUEwJR9e> ;
     schema:deathDate "1934-05-25" ;
-    schema:deathPlace faam:96rVh94r ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:6zGBQwwr,
-        faam:KmPGztnu .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/96rVh94r> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/6zGBQwwr>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu> .
 

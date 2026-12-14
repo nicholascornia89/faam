@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,11 +11,11 @@ faam:YZXcaKsg a rdfs:Resource ;
     rdfs:label "Alfeo Buya" ;
     bf:PublisherNumber "16004298",
         "59727928618436" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Italian violinist and music educator" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:9CVVGZdo,
-        faam:c5ZKjhf7 .
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/c5ZKjhf7> .
 

@@ -1,57 +1,57 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:8gpNYzW2-2B5mAtk85HxL a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:Xt8m8K6L ;
+faam:8gpNYzW2-2iBVHKyjXd92 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:8gpNYzW2 .
 
-faam:8gpNYzW2-DJdLJzxNH7Wg a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:Q9hzqiq3 ;
+faam:8gpNYzW2-UBPHoF6XtmAh a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Q9hzqiq3> ;
     rdf:predicate <> ;
     rdf:subject faam:8gpNYzW2 .
 
-faam:8gpNYzW2-gRuELtquTnFX a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
+faam:8gpNYzW2-i2RX9fjJZNu3 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
     rdf:predicate <> ;
     rdf:subject faam:8gpNYzW2 .
 
 faam:8gpNYzW2 a rdfs:Resource ;
     rdfs:label "La Muette de Portici : Fantaisie : voor fluit met begeleiding van piano : Opus ?" ;
-    <> faam:DDH7fEFM,
-        faam:Q9hzqiq3,
-        faam:Xt8m8K6L ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/Q9hzqiq3>,
+        <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
     bf:PublisherNumber "13060544648592",
         "15992735",
         "KCG-000370141" ;
     bf:ShelfMark "DS4645" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:i9Tg828C ;
-    ns1:editiorial_annotation faam:93GDD9ND,
-        faam:D6RjeTWv,
-        faam:GKShCHKk,
-        faam:mkCY9LDD,
-        faam:nTx2RkTQ ;
-    ns1:handwritten_annotation faam:QyAptNqX ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:7AXGCpck,
-        faam:DQwB3wUJ,
-        faam:UM7y2NCo,
-        faam:WiBZjkbR,
-        faam:YjEwcJzP,
-        faam:mGvrzsgB ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/i9Tg828C> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/GKShCHKk>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
+        <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/QyAptNqX> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/DQwB3wUJ>,
+        <https://nicholascornia89.github.io/faam/entity/UM7y2NCo>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/YjEwcJzP>,
+        <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:AdNoqEfD,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000370141> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,7 +10,7 @@ faam:E3wVK8mM a rdfs:Resource ;
     rdfs:label "The Marriage of Figaro" ;
     bf:PublisherNumber "16001806",
         "23525244226858" ;
-    dc:creator faam:LLpPqfa8 ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
     dc:description "opera by Wolfgang Amadeus Mozart" ;
     dcterms:type "MusicComposition" ;
     skos:altLabel "K 492",
@@ -18,6 +18,6 @@ faam:E3wVK8mM a rdfs:Resource ;
         "Le nozze di Figaro",
         "Le nozze di Figaro, ossia la folle giornata",
         "Marriage of Figaro" ;
-    wdt:P144 faam:RNpyZec5 ;
-    wdt:P7937 faam:7AXGCpck .
+    wdt:P144 <https://nicholascornia89.github.io/faam/entity/RNpyZec5> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/7AXGCpck> .
 

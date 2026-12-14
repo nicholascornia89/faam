@@ -1,50 +1,50 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Q9My2FwW-5VXbR7MKK95z a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:EzW7C9iv ;
+faam:Q9My2FwW-DC8QBtj4mL7i a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/EzW7C9iv> ;
     rdf:predicate <> ;
     rdf:subject faam:Q9My2FwW .
 
-faam:Q9My2FwW-nYjuLUBoLy4J a rdf:Statement ;
-    bf:Role faam:eBGrzZAP ;
-    rdf:object faam:3VXUQ7ER ;
+faam:Q9My2FwW-hvNHcqjCp4qw a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/3VXUQ7ER> ;
     rdf:predicate <> ;
     rdf:subject faam:Q9My2FwW .
 
-faam:Q9My2FwW-o7X7gFSh7UZm a rdf:Statement ;
-    bf:Role faam:eBGrzZAP ;
-    rdf:object faam:i2w6M7XJ ;
+faam:Q9My2FwW-mPoYUEpwGgcu a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/i2w6M7XJ> ;
     rdf:predicate <> ;
     rdf:subject faam:Q9My2FwW .
 
 faam:Q9My2FwW a rdfs:Resource ;
     rdfs:label "Le martyre de Saint Sébastien : mystère en cinq actes" ;
-    <> faam:3VXUQ7ER,
-        faam:EzW7C9iv,
-        faam:i2w6M7XJ ;
+    <> <https://nicholascornia89.github.io/faam/entity/3VXUQ7ER>,
+        <https://nicholascornia89.github.io/faam/entity/EzW7C9iv>,
+        <https://nicholascornia89.github.io/faam/entity/i2w6M7XJ> ;
     bf:PublisherNumber "15992274",
         "43259832755413",
         "KCA-030902681235" ;
     bf:ShelfMark "MM-LEPP-DEBUS-martyre-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:5aNkY9Wj ;
-    ns1:handwritten_annotation faam:AB4X4hGP,
-        faam:UMravioT,
-        faam:aAsRZoVk ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:LmDaVvmF,
-        faam:WiBZjkbR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/5aNkY9Wj> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP>,
+        <https://nicholascornia89.github.io/faam/entity/UMravioT>,
+        <https://nicholascornia89.github.io/faam/entity/aAsRZoVk> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:13130720/N> .
 

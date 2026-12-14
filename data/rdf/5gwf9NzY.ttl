@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,18 +9,18 @@ faam:5gwf9NzY a rdfs:Resource ;
     rdfs:label "12 Mélodies italiennes" ;
     bf:PublisherNumber "16002531",
         "7200239090652" ;
-    dc:creator faam:SfdhwsSz ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
     dcterms:type "MusicComposition" ;
-    wdt:P144 faam:2Avwqfqe,
-        faam:9rzui2Ct,
-        faam:9vMpSp9k,
-        faam:F69MQNq8,
-        faam:Hfyn8Tia,
-        faam:JERFk87X,
-        faam:MFcqchRM,
-        faam:aRdb9uEH,
-        faam:edGGSjxp,
-        faam:h2REmxTx,
-        faam:kJrvt2dT ;
-    wdt:P7937 faam:eyBy9fJP .
+    wdt:P144 <https://nicholascornia89.github.io/faam/entity/2Avwqfqe>,
+        <https://nicholascornia89.github.io/faam/entity/9rzui2Ct>,
+        <https://nicholascornia89.github.io/faam/entity/9vMpSp9k>,
+        <https://nicholascornia89.github.io/faam/entity/F69MQNq8>,
+        <https://nicholascornia89.github.io/faam/entity/Hfyn8Tia>,
+        <https://nicholascornia89.github.io/faam/entity/JERFk87X>,
+        <https://nicholascornia89.github.io/faam/entity/MFcqchRM>,
+        <https://nicholascornia89.github.io/faam/entity/aRdb9uEH>,
+        <https://nicholascornia89.github.io/faam/entity/edGGSjxp>,
+        <https://nicholascornia89.github.io/faam/entity/h2REmxTx>,
+        <https://nicholascornia89.github.io/faam/entity/kJrvt2dT> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/eyBy9fJP> .
 

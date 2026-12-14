@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,13 +12,13 @@ faam:EtcgEowC a rdfs:Resource ;
         "25194453310294" ;
     dc:description "Swiss composer and conductor (1866-1943)" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1866-09-20" ;
-    schema:birthPlace faam:Bxzts6ip ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Bxzts6ip> ;
     schema:deathDate "1943-04-19" ;
-    schema:deathPlace faam:GSD2sZS2 ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:TDF2knmi ;
-    schema:nationality faam:oHTSDFRc .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/GSD2sZS2> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/oHTSDFRc> .
 

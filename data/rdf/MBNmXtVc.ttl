@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,22 +12,22 @@ faam:MBNmXtVc a rdfs:Resource ;
     rdfs:label "Pablo de Sarasate" ;
     bf:PublisherNumber "16002779",
         "37464213679711" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Spanish violinist and composer (1844–1908)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Martin Meliton Sarasate",
         "Pablo Martin Meliton de Sarasate y Navascues",
         "Pablo Martín Melitón Sarasate y Navascuéz" ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:m7KgLG5o ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/m7KgLG5o> ;
     schema:birthDate "1844-03-10" ;
-    schema:birthPlace faam:cEMe8RPA ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/cEMe8RPA> ;
     schema:deathDate "1908-09-20" ;
-    schema:deathPlace faam:ENoVhPcd ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:9CVVGZdo ;
-    schema:nationality faam:FLkzgv4J .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ENoVhPcd> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/FLkzgv4J> .
 

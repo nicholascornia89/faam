@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -20,21 +20,21 @@ faam:SRWiu6xt a rdfs:Resource ;
         "Manuel María de los Dolores Falla Matheu",
         "Manuel de Falla y Matheu",
         "Manueru de Farya" ;
-    wdt:P1303 faam:8cygiHEB,
-        faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:4qkTmvrk ;
-    wdt:P737 faam:PDGPZL68,
-        faam:SN5baita,
-        faam:kXNArq5N,
-        faam:oFku4NNZ ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/4qkTmvrk> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/PDGPZL68>,
+        <https://nicholascornia89.github.io/faam/entity/SN5baita>,
+        <https://nicholascornia89.github.io/faam/entity/kXNArq5N>,
+        <https://nicholascornia89.github.io/faam/entity/oFku4NNZ> ;
     schema:birthDate "1876-11-23" ;
-    schema:birthPlace faam:NXDYdjm8 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/NXDYdjm8> ;
     schema:deathDate "1946-11-14" ;
-    schema:deathPlace faam:mfA9JDV2 ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:T6nAVeGM,
-        faam:fKBqCJio ;
-    schema:nationality faam:FLkzgv4J .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/mfA9JDV2> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/fKBqCJio> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/FLkzgv4J> .
 

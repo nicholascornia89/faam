@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,15 +11,15 @@ faam:fBAyTHso a rdfs:Resource ;
     bf:PublisherNumber "72645274071291" ;
     dc:description "French opera singer, pianist and music educator" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1780-11-20" ;
-    schema:birthPlace faam:M5RyJnDy ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/M5RyJnDy> ;
     schema:deathDate "1866-04-11" ;
-    schema:deathPlace faam:M5RyJnDy ;
-    schema:gender faam:KsQFUkWz ;
-    schema:hasOccupation faam:9giCtFiy,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/M5RyJnDy> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/KsQFUkWz> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/9giCtFiy>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

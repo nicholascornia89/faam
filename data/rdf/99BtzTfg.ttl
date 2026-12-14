@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,17 +11,17 @@ faam:99BtzTfg a rdfs:Resource ;
     bf:PublisherNumber "13930311065837" ;
     dc:description "German literary historian (1882–1963)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:8hu8F7Zd,
-        faam:9KNMApSR,
-        faam:eRfp9gon ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:WA5RLxHp ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/8hu8F7Zd>,
+        <https://nicholascornia89.github.io/faam/entity/9KNMApSR>,
+        <https://nicholascornia89.github.io/faam/entity/eRfp9gon> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/WA5RLxHp> ;
     schema:birthDate "1882-04-03" ;
-    schema:birthPlace faam:HbLDHjBx ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/HbLDHjBx> ;
     schema:deathDate "1963-07-11" ;
-    schema:deathPlace faam:4GU7NjmQ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:XWcaJQty,
-        faam:YCGymSDw ;
-    schema:nationality faam:juaA5CtZ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/YCGymSDw> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/juaA5CtZ> .
 

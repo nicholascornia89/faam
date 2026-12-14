@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,19 +12,19 @@ faam:bP49uHni a rdfs:Resource ;
         "65233129439845" ;
     dc:description "German composer (1850-1907)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:oUawCngd ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:6iVvX3mY,
-        faam:YaMUxDWu,
-        faam:YrXoha7y ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/oUawCngd> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/6iVvX3mY>,
+        <https://nicholascornia89.github.io/faam/entity/YaMUxDWu>,
+        <https://nicholascornia89.github.io/faam/entity/YrXoha7y> ;
     schema:birthDate "1850-02-17" ;
-    schema:birthPlace faam:RiB7qUPm ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/RiB7qUPm> ;
     schema:deathDate "1907-01-11" ;
-    schema:deathPlace faam:RiB7qUPm ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM ;
-    schema:nationality faam:WN5PAeAx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/RiB7qUPm> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/WN5PAeAx> .
 

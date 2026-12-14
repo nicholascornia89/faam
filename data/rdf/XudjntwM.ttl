@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,17 +13,17 @@ faam:XudjntwM a rdfs:Resource ;
     dc:description "Italian composer and organist" ;
     dcterms:type "Agent" ;
     skos:altLabel "Luzzaschi" ;
-    wdt:P1303 faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:Fo83UCTe,
-        faam:ZgBzKVCr ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/Fo83UCTe>,
+        <https://nicholascornia89.github.io/faam/entity/ZgBzKVCr> ;
     schema:birthDate "1545-01-01" ;
-    schema:birthPlace faam:8fY2Pnyj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/8fY2Pnyj> ;
     schema:deathDate "1607-09-10" ;
-    schema:deathPlace faam:8fY2Pnyj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:ZhptKYF3,
-        faam:bSHypyYG,
-        faam:hMYL5Z9b .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/8fY2Pnyj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b> .
 

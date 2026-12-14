@@ -1,55 +1,55 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:QKa8jdiX-WkLwwfvDYW3j a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
+faam:QKa8jdiX-5zBuxhcZer3o a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:date "1919" ;
-    rdf:object faam:Gj3w6SyS ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Gj3w6SyS> ;
     rdf:predicate <> ;
     rdf:subject faam:QKa8jdiX .
 
-faam:QKa8jdiX-fHnJZ2Q2SS4J a rdf:Statement ;
-    bf:Role faam:AcFWzeQH ;
-    rdf:object faam:DDH7fEFM ;
+faam:QKa8jdiX-jmYK3YAXgT3L a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:QKa8jdiX .
 
 faam:QKa8jdiX a rdfs:Resource ;
     rdfs:label "La valse: poème choréographique" ;
-    <> faam:DDH7fEFM,
-        faam:Gj3w6SyS ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/Gj3w6SyS> ;
     bf:PublisherNumber "15992325",
         "43610109644246",
         "KCA-030901302353" ;
     bf:ShelfMark "MM-OO-RAVEL-valse-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:SbKGQiGw ;
-    ns1:handwritten_annotation faam:3TH8dCwg,
-        faam:48ukXYmB,
-        faam:6fQyHcwz,
-        faam:E4rhHet3,
-        faam:EqtAuzbH,
-        faam:HKyA3Qzz,
-        faam:Jx8FMpyt,
-        faam:MR3kLpuM,
-        faam:NRsZG792,
-        faam:PprjdkHE,
-        faam:RkZNQ7Ju,
-        faam:crUkNjhF,
-        faam:jP8px5zn,
-        faam:kxAqh9HR ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:6wpp746x,
-        faam:Qw4zjHnS,
-        faam:Th5WvPTu ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/SbKGQiGw> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/3TH8dCwg>,
+        <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+        <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/Jx8FMpyt>,
+        <https://nicholascornia89.github.io/faam/entity/MR3kLpuM>,
+        <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
+        <https://nicholascornia89.github.io/faam/entity/PprjdkHE>,
+        <https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju>,
+        <https://nicholascornia89.github.io/faam/entity/crUkNjhF>,
+        <https://nicholascornia89.github.io/faam/entity/jP8px5zn>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/6wpp746x>,
+        <https://nicholascornia89.github.io/faam/entity/Qw4zjHnS>,
+        <https://nicholascornia89.github.io/faam/entity/Th5WvPTu> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:fTDkNCW3 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/fTDkNCW3> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:6915801/N> .
 

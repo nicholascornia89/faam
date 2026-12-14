@@ -1,5 +1,11 @@
-document.addEventListener("DOMContentLoaded", async function() {
-    console.debug("Explore: DOMContentLoaded - starting script");
+// Run now if the page is already loaded (MkDocs Material instant navigation never fires DOMContentLoaded again)
+function onReady(fn) {
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fn);
+    else fn();
+}
+
+onReady(async function() {
+    console.debug("Explore: starting script");
     const resultsGrid = document.getElementById('search-results');
     if (!resultsGrid) {
         console.warn("Explore: #search-results not found - aborting script");
@@ -10,6 +16,61 @@ document.addEventListener("DOMContentLoaded", async function() {
 
     const indexUrl = `https://raw.githubusercontent.com/${reponame}/main/data/advanced_search_index.json`;
     const classCsvUrl = `https://raw.githubusercontent.com/${reponame}/main/data/mappings/yaml_classes2lod.csv`;
+
+    const rawBase = `https://raw.githubusercontent.com/${reponame}/main/`;
+    const FALLBACK_ICON = `${rawBase}data/faam/assets/icons/concept.png`;
+
+    // Card title: maximum number of characters shown (the full title stays in the tooltip)
+    const MAX_TITLE_LENGTH = 70;
+
+    // ---- helpers (card rendering) ----
+    function escapeHtml(s) {
+        return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    // Text of a value that can be a string, {label|value}, or a list of those (first non-empty wins)
+    function textOf(v) {
+        if (v === null || v === undefined) return '';
+        if (typeof v === 'string') return v.trim();
+        if (typeof v === 'number') return String(v);
+        if (Array.isArray(v)) {
+            for (const x of v) { const t = textOf(x); if (t) return t; }
+            return '';
+        }
+        if (typeof v === 'object') return textOf(v.label || v.value || v.url);
+        return '';
+    }
+
+    // URL of an image value: string, {value|url}, or a list of those (first non-empty wins)
+    function urlOf(v) {
+        if (v === null || v === undefined) return '';
+        if (typeof v === 'string') return v.trim();
+        if (Array.isArray(v)) {
+            for (const x of v) { const u = urlOf(x); if (u) return u; }
+            return '';
+        }
+        if (typeof v === 'object') return urlOf(v.value || v.url);
+        return '';
+    }
+
+    // Repairs 'https:/host/...' (single slash) and turns repository paths ('data/faam/...') into raw URLs
+    function normaliseImageUrl(u) {
+        if (!u) return '';
+        u = u.replace(/^(https?):\/+/i, '$1://');
+        if (/^(https?:)?\/\//i.test(u)) return u;
+        const p = u.replace(/^(\.\/)+/, '');
+        if (/^(data|faam)\//.test(p)) return rawBase + p;
+        return u;
+    }
+
+    function truncate(text, max) {
+        const chars = Array.from(text);           // count characters, not UTF-16 units
+        if (chars.length <= max) return text;
+        const cut = chars.slice(0, max - 1).join('');
+        const sp = cut.lastIndexOf(' ');
+        return (sp > max * 0.6 ? cut.slice(0, sp) : cut).trimEnd() + '…';
+    }
 
     // Preview constants
     const PREVIEW_COUNT = 30;
@@ -72,7 +133,24 @@ document.addEventListener("DOMContentLoaded", async function() {
 
         console.debug("Explore: loaded searchData entries:", searchData.length);
 
-        // Helper: parse class CSV to get class options
+        // Helper: class CSV -> class options (yaml_class column, as stored in the entities) and default images
+        function parseCsvLine(line) {
+            const out = []; let cur = ''; let inQ = false;
+            for (let i = 0; i < line.length; i++) {
+                const ch = line[i];
+                if (inQ) {
+                    if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
+                    else if (ch === '"') inQ = false;
+                    else cur += ch;
+                } else if (ch === '"') inQ = true;
+                else if (ch === ',') { out.push(cur); cur = ''; }
+                else cur += ch;
+            }
+            out.push(cur);
+            return out.map(s => s.trim());
+        }
+
+        const classDefaultImage = {};      // yaml_class -> default icon URL
         async function fetchClassOptions() {
             try {
                 const res = await fetchWithTimeout(classCsvUrl, 8000);
@@ -80,18 +158,23 @@ document.addEventListener("DOMContentLoaded", async function() {
                     console.warn("Explore: class CSV fetch returned", res.status);
                     return [];
                 }
-                const txt = await res.text();
-                const lines = txt.split(/\r?\n/).filter(Boolean);
-                if (lines.length === 0) return [];
-                const headerParts = lines[0].split(',');
-                let dataLines = lines;
-                if (headerParts.some(p => /yaml|class/i.test(p))) {
-                    dataLines = lines.slice(1);
+                const lines = (await res.text()).replace(/^\uFEFF/, '').split(/\r?\n/).filter(Boolean);
+                if (lines.length < 2) return [];
+                const header = parseCsvLine(lines[0]);
+                const iClass = header.indexOf('yaml_class');
+                const iImg = header.indexOf('default_image');
+                if (iClass < 0) {
+                    console.warn("Explore: column 'yaml_class' not found in class CSV:", header);
+                    return [];
                 }
-                const classes = dataLines.map(line => {
-                    const parts = line.split(',');
-                    return parts[0] ? parts[0].trim().replace(/^"(.+)"$/, '$1') : null;
-                }).filter(Boolean);
+                const classes = [];
+                lines.slice(1).forEach(line => {
+                    const parts = parseCsvLine(line);
+                    const c = parts[iClass];
+                    if (!c) return;
+                    classes.push(c);
+                    if (iImg >= 0 && parts[iImg] && !classDefaultImage[c]) classDefaultImage[c] = parts[iImg];
+                });
                 const unique = Array.from(new Set(classes)).sort((a, b) => a.localeCompare(b));
                 console.debug("Explore: fetched class options count:", unique.length);
                 return unique;
@@ -342,56 +425,51 @@ document.addEventListener("DOMContentLoaded", async function() {
             }
 
             const html = resultsToShow.map(doc => {
-                // Title extraction
-                let title = "Untitled";
-                if (doc.properties) {
-                    const lab = doc.properties.label;
-                    if (Array.isArray(lab) && lab.length > 0) {
-                        const f = lab[0];
-                        if (f !== null && f !== undefined && typeof f === 'object') {
-                            title = f.label || f.value || JSON.stringify(f);
-                        } else if (f !== null && f !== undefined) {
-                            title = String(f);
-                        }
-                    } else if (lab && typeof lab === 'object') {
-                        title = lab.label || lab.value || JSON.stringify(lab);
-                    } else if (typeof lab === 'string') {
-                        title = lab;
-                    }
-                }
+                const props = doc.properties || {};
 
-                // Image extraction
-                let imgSrc = "../assets/icons/concept.png";
-                if (doc.properties) {
-                    const img = doc.properties.image;
-                    if (Array.isArray(img) && img.length > 0) {
-                        const f = img[0];
-                        if (f !== null && f !== undefined && typeof f === 'object') {
-                            imgSrc = f.value || f.url || JSON.stringify(f);
-                        } else if (f !== null && f !== undefined) {
-                            imgSrc = String(f);
-                        }
-                    } else if (img && typeof img === 'object') {
-                        imgSrc = img.value || img.url || JSON.stringify(img);
-                    } else if (typeof img === 'string') {
-                        imgSrc = img;
-                    }
-                }
+                // Title (shortened for the card, full text in the tooltip)
+                const fullTitle = textOf(props.label) || "Untitled";
+                const title = truncate(fullTitle, MAX_TITLE_LENGTH);
+
+                // Image: entity image -> thumbnail -> default icon of its class -> generic icon
+                const cls = textOf(props.class);
+                const defaultIcon = normaliseImageUrl(classDefaultImage[cls]) || FALLBACK_ICON;
+                const ownImage = normaliseImageUrl(urlOf(props.image) || urlOf(props.thumbnails));
+                const imgSrc = ownImage || defaultIcon;
+                const isIcon = !ownImage;
+                const imgStyle = isIcon
+                    ? "width:100%; height:100%; object-fit:contain; padding:28px; box-sizing:border-box;"
+                    : "width:100%; height:100%; object-fit:cover;";
 
                 return `
-                <a href="..${doc.location}/" class="card-link">
+                <a href="..${escapeHtml(doc.location)}/" class="card-link" title="${escapeHtml(fullTitle)}">
                     <div class="card" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px; overflow: hidden; height: 100%;">
                         <div style="height: 180px; background: #eee;">
-                            <img src="${imgSrc}" style="width:100%; height:100%; object-fit:cover;" loading="lazy" alt="${title}">
+                            <img src="${escapeHtml(imgSrc)}" data-fallback="${escapeHtml(defaultIcon)}"
+                                 style="${imgStyle}" loading="lazy" alt="${escapeHtml(fullTitle)}">
                         </div>
-                        <div style="padding: 10px; text-align: center;">
-                            <strong style="font-family: 'Crimson Pro', serif;">${title}</strong>
+                        <div style="padding: 10px; text-align: center; min-height: 4.2em;">
+                            <strong style="font-family: 'Crimson Pro', serif; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere;">${escapeHtml(title)}</strong>
                         </div>
                     </div>
                 </a>`;
             }).join('') || '<p>No entities found.</p>';
 
             resultsGrid.innerHTML = prefixNote + html;
+
+            // A missing/broken image (e.g. a thumbnail that is not on GitHub) falls back to the class icon
+            resultsGrid.querySelectorAll('img[data-fallback]').forEach(img => {
+                const useFallback = () => {
+                    if (img.dataset.failed) return;                 // avoid loops if the fallback fails too
+                    img.dataset.failed = "1";
+                    img.src = img.dataset.fallback;
+                    img.style.objectFit = "contain";
+                    img.style.padding = "28px";
+                    img.style.boxSizing = "border-box";
+                };
+                img.addEventListener('error', useFallback);
+                if (img.complete && img.naturalWidth === 0 && img.currentSrc) useFallback();
+            });
         }
 
         // Wire UI event listeners

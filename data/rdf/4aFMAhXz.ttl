@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,14 +12,14 @@ faam:4aFMAhXz a rdfs:Resource ;
     rdfs:label "Albert Bernhard Bach" ;
     bf:PublisherNumber "16004167",
         "5015305469078" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "German singing teacher" ;
     dcterms:type "Agent" ;
     skos:altLabel "Albert B. Bach" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:Rsi49MkN ;
-    ns1:role faam:YvQmwaaW ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:L7DPWnnr,
-        faam:oJ9qmRVq ;
-    schema:nationality faam:6zGBQwwr .
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/Rsi49MkN> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/6zGBQwwr> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,13 +10,13 @@ faam:YV5uQqno a rdfs:Resource ;
     rdfs:label "Keyboard Sonata in B-flat major, K.202" ;
     bf:PublisherNumber "16003594",
         "59575276533237" ;
-    dc:creator faam:PXYCpRXf ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
     dc:description "sonata by Domenico Scarlatti" ;
     dcterms:type "MusicComposition" ;
     skos:altLabel "Keyboard Sonata in B-flat major, L.498",
         "Sonata K. 202" ;
-    wdt:P5202 faam:5gAsc3pE,
-        faam:jm4QpjVW,
-        faam:kYgchVZr ;
-    wdt:P7937 faam:RtkoMT89 .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/5gAsc3pE>,
+        <https://nicholascornia89.github.io/faam/entity/jm4QpjVW>,
+        <https://nicholascornia89.github.io/faam/entity/kYgchVZr> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/RtkoMT89> .
 

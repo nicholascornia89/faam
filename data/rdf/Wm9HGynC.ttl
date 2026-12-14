@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,19 +12,19 @@ faam:Wm9HGynC a rdfs:Resource ;
         "56216249999440" ;
     dc:description "Italian composer of the 20th century (1882-1973)" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:7aSYFGEc,
-        faam:DRRhn6P7,
-        faam:FzWHjxg5 ;
-    wdt:P737 faam:3FddhNGM ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/7aSYFGEc>,
+        <https://nicholascornia89.github.io/faam/entity/DRRhn6P7>,
+        <https://nicholascornia89.github.io/faam/entity/FzWHjxg5> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/3FddhNGM> ;
     schema:birthDate "1882-03-18" ;
-    schema:birthPlace faam:CgZzMq22 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/CgZzMq22> ;
     schema:deathDate "1973-08-01" ;
-    schema:deathPlace faam:heKvsUAi ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:Tiv96JGs ;
-    schema:nationality faam:Fkfrx6rD,
-        faam:fj46nffV .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/heKvsUAi> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/Tiv96JGs> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Fkfrx6rD>,
+        <https://nicholascornia89.github.io/faam/entity/fj46nffV> .
 

@@ -1,91 +1,91 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:FEppMQbX-5SqXXvhnbzao a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:bQY8ZNZS ;
+faam:FEppMQbX-64Q4nG9ZZ8bd a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/hbk7HPJh> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
-faam:FEppMQbX-AdPoUJHMi6Qv a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:MUYzJ4yk ;
+faam:FEppMQbX-D5GnK9fP3znD a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/7aDqcqbB> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
-faam:FEppMQbX-SEf5WJKiNYz6 a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:7aDqcqbB ;
+faam:FEppMQbX-GagW7hxQjGCk a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/WEgPqx5q> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
-faam:FEppMQbX-XMQ6K9tHMFJ4 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:5dnsPezu ;
+faam:FEppMQbX-JYP9KXEb43Hy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MUYzJ4yk> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
-faam:FEppMQbX-YUZFgLd4F8z5 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:7caZ55Y9 ;
+faam:FEppMQbX-VMNpivgZnJbZ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/bQY8ZNZS> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
-faam:FEppMQbX-YxZJsfrWg7Lo a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
+faam:FEppMQbX-e8UuCJ9tVoBy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1879" ;
-    rdf:object faam:7xXPQtWA ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/7xXPQtWA> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX ;
-    wdt:P131 faam:96rVh94r .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/96rVh94r> .
 
-faam:FEppMQbX-ZA3Zota2PFBh a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:WEgPqx5q ;
+faam:FEppMQbX-gD4npoc6FWhx a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/7caZ55Y9> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
-faam:FEppMQbX-coJH5d8xsYyU a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:hbk7HPJh ;
+faam:FEppMQbX-hTYS3hqrWkvh a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5dnsPezu> ;
     rdf:predicate <> ;
     rdf:subject faam:FEppMQbX .
 
 faam:FEppMQbX a rdfs:Resource ;
     rdfs:label "Old English composers for the virginals & harpsichord : a collection of preludes, galliards, pavanes, grounds, chaconnes, suites, overtures, sonatas, etc. selected from the works of / William Byrde, John Bull, Orlando Gibbons, John Blow, Henry Purcell and Thomas Augustine Arne ; revised & edited by E. Pauer ; with biographical notices by W. A. Barrett." ;
-    <> faam:5dnsPezu,
-        faam:7aDqcqbB,
-        faam:7caZ55Y9,
-        faam:7xXPQtWA,
-        faam:MUYzJ4yk,
-        faam:WEgPqx5q,
-        faam:bQY8ZNZS,
-        faam:hbk7HPJh ;
+    <> <https://nicholascornia89.github.io/faam/entity/5dnsPezu>,
+        <https://nicholascornia89.github.io/faam/entity/7aDqcqbB>,
+        <https://nicholascornia89.github.io/faam/entity/7caZ55Y9>,
+        <https://nicholascornia89.github.io/faam/entity/7xXPQtWA>,
+        <https://nicholascornia89.github.io/faam/entity/MUYzJ4yk>,
+        <https://nicholascornia89.github.io/faam/entity/WEgPqx5q>,
+        <https://nicholascornia89.github.io/faam/entity/bQY8ZNZS>,
+        <https://nicholascornia89.github.io/faam/entity/hbk7HPJh> ;
     bf:PublisherNumber "16005049",
         "25853391781220",
         "SML-18937" ;
     bf:ShelfMark "M21 .O3996" ;
-    bf:heldBy faam:SzVumnmW ;
-    ns1:editiorial_annotation faam:2qoBxv5j,
-        faam:7WfWytMV,
-        faam:DEL3dtgx,
-        faam:EqtAuzbH,
-        faam:HKyA3Qzz,
-        faam:SRaiiKJr,
-        faam:eSzqVmee,
-        faam:mkCY9LDD,
-        faam:nTx2RkTQ ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:WiBZjkbR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/SzVumnmW> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/DEL3dtgx>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
+        <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://rochester.primo.exlibrisgroup.com/permalink/01ROCH_INST/300o2r/alma9912235713405216> .
 

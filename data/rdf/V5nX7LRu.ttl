@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,12 +10,12 @@ faam:V5nX7LRu a rdfs:Resource ;
     rdfs:label "M. Ch. Houin" ;
     bf:PublisherNumber "16004235",
         "52911903218304" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:KW3RZcDp ;
-    ns1:role faam:oMERLdSN ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:9CVVGZdo ;
-    schema:nationality faam:KgyiaBt3 .
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/9CVVGZdo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

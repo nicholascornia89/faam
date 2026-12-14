@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,21 +11,21 @@ faam:kYgchVZr a rdfs:Resource ;
     rdfs:label "Louis Köhler" ;
     bf:PublisherNumber "16005142",
         "83157818645841" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     dc:description "German composer and conductor (1820-1886)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:6UPEJgTQ ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1820-09-05" ;
-    schema:birthPlace faam:KBtiJzBc ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/KBtiJzBc> ;
     schema:deathDate "1886-02-16" ;
-    schema:deathPlace faam:karjSL3s ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:YrCfZ8vh ;
-    schema:nationality faam:CTNhzr7a .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/karjSL3s> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a> .
 

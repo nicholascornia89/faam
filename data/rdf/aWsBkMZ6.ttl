@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,25 +15,25 @@ faam:aWsBkMZ6 a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Count Johann Nikolaus de la Fontaine und d'Harnoncourt-Unverzagt",
         "Johann Nikolaus Harnoncourt" ;
-    wdt:P108 faam:dTgzuywN ;
-    wdt:P1303 faam:2nFJpnZ8,
-        faam:FtcQuVXN ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:DRRhn6P7 ;
-    wdt:P737 faam:83TCj66i,
-        faam:B37kcT5B ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/dTgzuywN> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/FtcQuVXN> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/DRRhn6P7> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/83TCj66i>,
+        <https://nicholascornia89.github.io/faam/entity/B37kcT5B> ;
     schema:birthDate "1929-12-06" ;
-    schema:birthPlace faam:PNeLQZnK ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/PNeLQZnK> ;
     schema:deathDate "2016-03-05" ;
-    schema:deathPlace faam:YhU9fwhw ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:DxGATHZF,
-        faam:F6jyWvcL,
-        faam:JJEmNCK7,
-        faam:L7DPWnnr,
-        faam:R7KKRvQ6,
-        faam:TDF2knmi ;
-    schema:nationality faam:KWjNoJvm .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/YhU9fwhw> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/DxGATHZF>,
+        <https://nicholascornia89.github.io/faam/entity/F6jyWvcL>,
+        <https://nicholascornia89.github.io/faam/entity/JJEmNCK7>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/R7KKRvQ6>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KWjNoJvm> .
 

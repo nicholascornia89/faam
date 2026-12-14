@@ -1,47 +1,47 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:MJR7wXx7-QYuUUPzGnqkg a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:LQND7DE7 ;
+faam:MJR7wXx7-53sHmyGqtRPe a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LQND7DE7> ;
     rdf:predicate <> ;
     rdf:subject faam:MJR7wXx7 .
 
-faam:MJR7wXx7-jHiLkGjRPhvG a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:Xt8m8K6L ;
+faam:MJR7wXx7-fRyLNrfSnJ4n a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
     rdf:predicate <> ;
     rdf:subject faam:MJR7wXx7 .
 
 faam:MJR7wXx7 a rdfs:Resource ;
     rdfs:label "Le Lac des Fées : Fantaisie : pour La Flute Avec Accompagnement de piano ou de deux Violons, Alto, Basse, Hautbois, Clarinettes, Cors, Bassons, Trompettes, Trombones et Timbales : Opera : 80." ;
-    <> faam:LQND7DE7,
-        faam:Xt8m8K6L ;
+    <> <https://nicholascornia89.github.io/faam/entity/LQND7DE7>,
+        <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
     bf:PublisherNumber "15992801",
         "37705697136500",
         "KCG-000331423" ;
     bf:ShelfMark "DS4645" ;
-    bf:heldBy faam:7jH33jwQ ;
-    ns1:editiorial_annotation faam:E4rhHet3,
-        faam:EqtAuzbH,
-        faam:amkJ6EBs,
-        faam:mkCY9LDD ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:DQwB3wUJ,
-        faam:LmDaVvmF,
-        faam:NdA6Fzv9,
-        faam:NmYTHh3u,
-        faam:PJUnFxn4,
-        faam:PNUCXvjA ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/amkJ6EBs>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/DQwB3wUJ>,
+        <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
+        <https://nicholascornia89.github.io/faam/entity/NdA6Fzv9>,
+        <https://nicholascornia89.github.io/faam/entity/NmYTHh3u>,
+        <https://nicholascornia89.github.io/faam/entity/PJUnFxn4>,
+        <https://nicholascornia89.github.io/faam/entity/PNUCXvjA> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:AdNoqEfD,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000331423> .
 

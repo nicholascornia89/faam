@@ -1,46 +1,46 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Hefc4dEz-MBtcNyVcr56o a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    rdf:object faam:n2KyzS34 ;
+faam:Hefc4dEz-RAPSTRYE9oA2 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     rdf:predicate <> ;
     rdf:subject faam:Hefc4dEz ;
-    wdt:P131 faam:CgZzMq22 .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/CgZzMq22> .
 
-faam:Hefc4dEz-ZTRJSQrRT99S a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:GSqAPxLN ;
+faam:Hefc4dEz-ik7GhvKjMj4j a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GSqAPxLN> ;
     rdf:predicate <> ;
     rdf:subject faam:Hefc4dEz .
 
 faam:Hefc4dEz a rdfs:Resource ;
     rdfs:label "24. | Concerto | a Viol. conc., 2 Viol., Viola, Violoncello e Basso | del Sig. Vivaldi." ;
-    <> faam:GSqAPxLN,
-        faam:n2KyzS34 ;
+    <> <https://nicholascornia89.github.io/faam/entity/GSqAPxLN>,
+        <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     bf:Note "Performance practice comments in German." ;
     bf:PublisherNumber "15992721",
         "30580756493843",
         "CBM-TORRMsA15" ;
     bf:ShelfMark "TORR. Ms.A.15" ;
-    bf:heldBy faam:FqJJaJb7 ;
-    bf:instanceOf faam:njMhPb36 ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:93GDD9ND,
-        faam:gb6MiJbD ;
-    ns1:score_complexity faam:KxvTqqX5 ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:TRs5bffo,
-        faam:X8NxipyB ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/FqJJaJb7> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/njMhPb36> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
+        <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/TRs5bffo>,
+        <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:2nFJpnZ8,
-        faam:G8tgNnWV,
-        faam:K9mQeF4d,
-        faam:k59fQ7su .
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/K9mQeF4d>,
+        <https://nicholascornia89.github.io/faam/entity/k59fQ7su> .
 

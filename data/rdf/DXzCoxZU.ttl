@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,14 +14,14 @@ faam:DXzCoxZU a rdfs:Resource ;
     dc:description "Italian Dominican friar, philosopher and mathematician (1548–1600)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Filippo Bruno" ;
-    wdt:P108 faam:6ofJp6ht,
-        faam:M5vog5yS,
-        faam:X3H7fQfB,
-        faam:dFR5v6yY,
-        faam:fXUQkDkR,
-        faam:iMu832U5 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:hutLKFB5 ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/6ofJp6ht>,
+        <https://nicholascornia89.github.io/faam/entity/M5vog5yS>,
+        <https://nicholascornia89.github.io/faam/entity/X3H7fQfB>,
+        <https://nicholascornia89.github.io/faam/entity/dFR5v6yY>,
+        <https://nicholascornia89.github.io/faam/entity/fXUQkDkR>,
+        <https://nicholascornia89.github.io/faam/entity/iMu832U5> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/hutLKFB5> ;
     wdt:P737 wdt:Q154751,
         wdt:Q192374,
         wdt:Q193660,
@@ -29,17 +29,17 @@ faam:DXzCoxZU a rdfs:Resource ;
         wdt:Q47154,
         wdt:Q619 ;
     schema:birthDate "1548-01-01" ;
-    schema:birthPlace faam:Avdx8mhj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Avdx8mhj> ;
     schema:deathDate "1600-02-17" ;
-    schema:deathPlace faam:D7zj8y2m ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:6pfzESag,
-        faam:7KWSTbms,
-        faam:8dXsYNvZ,
-        faam:HpeKzcJG,
-        faam:XWcaJQty,
-        faam:YrCfZ8vh,
-        faam:ZMWtK7uE,
-        faam:fKBqCJio ;
-    schema:nationality faam:ZxQvWKbx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/D7zj8y2m> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/6pfzESag>,
+        <https://nicholascornia89.github.io/faam/entity/7KWSTbms>,
+        <https://nicholascornia89.github.io/faam/entity/8dXsYNvZ>,
+        <https://nicholascornia89.github.io/faam/entity/HpeKzcJG>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/ZMWtK7uE>,
+        <https://nicholascornia89.github.io/faam/entity/fKBqCJio> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/ZxQvWKbx> .
 

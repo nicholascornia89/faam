@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,19 +11,19 @@ faam:biGnSXZs a rdfs:Resource ;
     bf:PublisherNumber "65892367858840" ;
     dc:description "Italian composer" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:Q8MBQBw7 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:XSgXAZRT,
-        faam:ZpFhVj9c,
-        faam:ae2syuzC ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/Q8MBQBw7> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/XSgXAZRT>,
+        <https://nicholascornia89.github.io/faam/entity/ZpFhVj9c>,
+        <https://nicholascornia89.github.io/faam/entity/ae2syuzC> ;
     schema:birthDate "1776-02-21" ;
-    schema:birthPlace faam:VUaK3uKe ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/VUaK3uKe> ;
     schema:deathDate "1836-09-14" ;
-    schema:deathPlace faam:CBAqGowo ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:hMYL5Z9b ;
-    schema:nationality faam:F6hZzuTT,
-        faam:ZxQvWKbx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/CBAqGowo> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/F6hZzuTT>,
+        <https://nicholascornia89.github.io/faam/entity/ZxQvWKbx> .
 

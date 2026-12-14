@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,20 +14,20 @@ faam:Qj6RwzVa a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Aimee Van de Wiele",
         "Aimee Wiele" ;
-    wdt:P108 faam:mNynReve ;
-    wdt:P1303 faam:Q8MBQBw7 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:K4cyR6ei ;
-    wdt:P737 faam:ANygk75M,
-        faam:DDbKfxqu ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/Q8MBQBw7> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/ANygk75M>,
+        <https://nicholascornia89.github.io/faam/entity/DDbKfxqu> ;
     schema:birthDate "1904-03-08" ;
-    schema:birthPlace faam:e9E3AbWh ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/e9E3AbWh> ;
     schema:deathDate "1991-11-02" ;
-    schema:deathPlace faam:NWerpCFb ;
-    schema:gender faam:KsQFUkWz ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:hMYL5Z9b ;
-    schema:nationality faam:KgyiaBt3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/NWerpCFb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/KsQFUkWz> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

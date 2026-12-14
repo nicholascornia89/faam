@@ -1,45 +1,45 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:WJoMSgs5-6ngUQPMauDoK a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:Xt8m8K6L ;
+faam:WJoMSgs5-7N3e2ttq4NWZ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jtE66RbA> ;
+    rdf:predicate <> ;
+    rdf:subject faam:WJoMSgs5 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/G8KijfkK> .
+
+faam:WJoMSgs5-E7L53dHMVTCr a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
     rdf:predicate <> ;
     rdf:subject faam:WJoMSgs5 .
 
-faam:WJoMSgs5-ZqYA35bhjRDw a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:jtE66RbA ;
-    rdf:predicate <> ;
-    rdf:subject faam:WJoMSgs5 ;
-    wdt:P131 faam:G8KijfkK .
-
 faam:WJoMSgs5 a rdfs:Resource ;
     rdfs:label "L'Angelus : Fantaisie : pour La Flûte avec Accompagnement de deux Violons, Alto, Basse, deux Clarinettes, deux Cors obligés et deux Bassons, (ou du Piano Forte) : Op. 46." ;
-    <> faam:Xt8m8K6L,
-        faam:jtE66RbA ;
+    <> <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L>,
+        <https://nicholascornia89.github.io/faam/entity/jtE66RbA> ;
     bf:PublisherNumber "15992781",
         "55313154242862",
         "KCG-000370115" ;
     bf:ShelfMark "DS4645" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:LQkGBRer ;
-    ns1:editiorial_annotation faam:amkJ6EBs,
-        faam:hJoKsjEm ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:DQwB3wUJ,
-        faam:MbASmHy9,
-        faam:NdA6Fzv9,
-        faam:QHAoKPG8 ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/LQkGBRer> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/amkJ6EBs>,
+        <https://nicholascornia89.github.io/faam/entity/hJoKsjEm> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/DQwB3wUJ>,
+        <https://nicholascornia89.github.io/faam/entity/MbASmHy9>,
+        <https://nicholascornia89.github.io/faam/entity/NdA6Fzv9>,
+        <https://nicholascornia89.github.io/faam/entity/QHAoKPG8> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:AdNoqEfD,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000370115> .
 

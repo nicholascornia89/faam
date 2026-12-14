@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,20 +14,20 @@ faam:JAaw4r23 a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Francisco Tarrega",
         "Francisco de Asís Tárrega y Eixea" ;
-    wdt:P1303 faam:7RKddazD,
-        faam:QE66HesX ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:4qkTmvrk ;
-    wdt:P737 faam:eLxUK2wE,
-        faam:js5GGkcJ ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/7RKddazD>,
+        <https://nicholascornia89.github.io/faam/entity/QE66HesX> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/4qkTmvrk> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/eLxUK2wE>,
+        <https://nicholascornia89.github.io/faam/entity/js5GGkcJ> ;
     schema:birthDate "1852-11-21" ;
-    schema:birthPlace faam:kNa9W8vR ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/kNa9W8vR> ;
     schema:deathDate "1909-12-15" ;
-    schema:deathPlace faam:jvFHbkUT ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:4rgowLtK,
-        faam:5aTYuVxp,
-        faam:LdnPvsKv,
-        faam:T6nAVeGM ;
-    schema:nationality faam:FLkzgv4J .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/jvFHbkUT> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/4rgowLtK>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/LdnPvsKv>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/FLkzgv4J> .
 

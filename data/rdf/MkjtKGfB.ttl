@@ -1,71 +1,71 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:MkjtKGfB-DESUU8u3U9Em a rdf:Statement ;
-    bf:Role faam:AcFWzeQH ;
+faam:MkjtKGfB-2ejkkwfU8wVb a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     dcterms:date "1839-01-27" ;
-    rdf:object faam:DDH7fEFM ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:MkjtKGfB ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:MkjtKGfB-ZUBMSyiLNApG a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    dcterms:date "1849-01-14" ;
-    rdf:object faam:V5nX7LRu ;
-    rdf:predicate <> ;
-    rdf:subject faam:MkjtKGfB ;
-    wdt:P131 faam:AYShtw7v .
-
-faam:MkjtKGfB-aeL8gUK45jNJ a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:SfdhwsSz ;
+faam:MkjtKGfB-LZigY3xJv9uE a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
     rdf:predicate <> ;
     rdf:subject faam:MkjtKGfB .
 
-faam:MkjtKGfB-hz4nD85qnLiZ a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    rdf:object faam:KW3RZcDp ;
+faam:MkjtKGfB-LrW3jLjhE3kL a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:MkjtKGfB ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:MkjtKGfB-TpHxk3PXXvVp a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    dcterms:date "1849-01-14" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/V5nX7LRu> ;
+    rdf:predicate <> ;
+    rdf:subject faam:MkjtKGfB ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
 faam:MkjtKGfB a rdfs:Resource ;
     rdfs:label "6me Concert : [pour violon : Opus 70]" ;
-    <> faam:DDH7fEFM,
-        faam:KW3RZcDp,
-        faam:SfdhwsSz,
-        faam:V5nX7LRu ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/KW3RZcDp>,
+        <https://nicholascornia89.github.io/faam/entity/SfdhwsSz>,
+        <https://nicholascornia89.github.io/faam/entity/V5nX7LRu> ;
     bf:Note "Violin solo: M. Ch. Houin (14/01/1849)" ;
     bf:PublisherNumber "15992602",
         "38608703525397",
         "KCG-000334477" ;
     bf:ShelfMark "II-1556" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:TmyEBmC5 ;
-    ns1:editiorial_annotation faam:DT4vQExr,
-        faam:TK9UAG2p,
-        faam:iyfjpyT2 ;
-    ns1:handwritten_annotation faam:E4rhHet3,
-        faam:JwqBvu9Z,
-        faam:TUdHPWU8,
-        faam:gaLrAUbu,
-        faam:gb6MiJbD,
-        faam:mhohuJYG ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:guXbuHaq ;
-    dcterms:subject faam:4Jjg5FwX,
-        faam:X8NxipyB ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/TmyEBmC5> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/DT4vQExr>,
+        <https://nicholascornia89.github.io/faam/entity/TK9UAG2p>,
+        <https://nicholascornia89.github.io/faam/entity/iyfjpyT2> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
+        <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
+        <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/4Jjg5FwX>,
+        <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:2nFJpnZ8,
-        faam:G8tgNnWV,
-        faam:K9mQeF4d,
-        faam:i6ZUL4z4 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/K9mQeF4d>,
+        <https://nicholascornia89.github.io/faam/entity/i6ZUL4z4> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000334477> .
 

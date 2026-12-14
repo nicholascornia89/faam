@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,25 +16,25 @@ faam:5MMa69Kf a rdfs:Resource ;
     skos:altLabel "J. N. Hummel",
         "Jan Nepomuk Hummel",
         "Johann Hummel" ;
-    wdt:P1303 faam:PyGNLcfw,
-        faam:QE66HesX ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:DRRhn6P7 ;
-    wdt:P737 faam:JffacEhS,
-        faam:LLpPqfa8,
-        faam:VQ9LnFAH,
-        faam:YwdYGCWW,
-        faam:fsb4VmMa,
-        faam:jihjgQpH ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw>,
+        <https://nicholascornia89.github.io/faam/entity/QE66HesX> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/DRRhn6P7> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/JffacEhS>,
+        <https://nicholascornia89.github.io/faam/entity/LLpPqfa8>,
+        <https://nicholascornia89.github.io/faam/entity/VQ9LnFAH>,
+        <https://nicholascornia89.github.io/faam/entity/YwdYGCWW>,
+        <https://nicholascornia89.github.io/faam/entity/fsb4VmMa>,
+        <https://nicholascornia89.github.io/faam/entity/jihjgQpH> ;
     schema:birthDate "1778-11-14" ;
-    schema:birthPlace faam:eKiujosP ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/eKiujosP> ;
     schema:deathDate "1837-10-17" ;
-    schema:deathPlace faam:XknFGbRv ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:AxAVvEqV,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi ;
-    schema:nationality faam:KWjNoJvm .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/XknFGbRv> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/AxAVvEqV>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KWjNoJvm> .
 

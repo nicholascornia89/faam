@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,17 +16,17 @@ faam:4eNWFRfx a rdfs:Resource ;
     skos:altLabel "Emile Paladihle",
         "Emile Paladilhe",
         "Paladilhe" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:55e2GrNr,
-        faam:C2HMXPaX,
-        faam:NPPV2XtG ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/55e2GrNr>,
+        <https://nicholascornia89.github.io/faam/entity/C2HMXPaX>,
+        <https://nicholascornia89.github.io/faam/entity/NPPV2XtG> ;
     schema:birthDate "1844",
         "1844-06-03" ;
-    schema:birthPlace faam:nSBiXUi9 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/nSBiXUi9> ;
     schema:deathDate "1926-01-06" ;
-    schema:deathPlace faam:NZ6iszyj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/NZ6iszyj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,40 +12,40 @@ faam:48yUL6Ge a rdfs:Resource ;
         "4148944536345" ;
     dc:description "German composer (1895–1963)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:89jLoa5o,
-        faam:FrC8mHfX,
-        faam:HVonixyH,
-        faam:KCuuJYaL,
-        faam:PPPEugp4,
-        faam:iYVs3nZm ;
-    wdt:P1303 faam:8cygiHEB,
-        faam:G8tgNnWV,
-        faam:K9mQeF4d ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:oUawCngd ;
-    wdt:P737 faam:PjmNW6zi,
-        faam:WqiSzZBk,
-        faam:ipXEPSuV ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/89jLoa5o>,
+        <https://nicholascornia89.github.io/faam/entity/FrC8mHfX>,
+        <https://nicholascornia89.github.io/faam/entity/HVonixyH>,
+        <https://nicholascornia89.github.io/faam/entity/KCuuJYaL>,
+        <https://nicholascornia89.github.io/faam/entity/PPPEugp4>,
+        <https://nicholascornia89.github.io/faam/entity/iYVs3nZm> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/K9mQeF4d> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/oUawCngd> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/PjmNW6zi>,
+        <https://nicholascornia89.github.io/faam/entity/WqiSzZBk>,
+        <https://nicholascornia89.github.io/faam/entity/ipXEPSuV> ;
     schema:birthDate "1895-11-16" ;
-    schema:birthPlace faam:7qymy8cZ ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/7qymy8cZ> ;
     schema:deathDate "1963-12-28" ;
-    schema:deathPlace faam:RiB7qUPm ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:9CVVGZdo,
-        faam:AxAVvEqV,
-        faam:BPsUV5WT,
-        faam:HkbL2euD,
-        faam:L7DPWnnr,
-        faam:QBx3kSJW,
-        faam:RZGiFfU2,
-        faam:TDF2knmi,
-        faam:XWcaJQty,
-        faam:Z3zCJvmg,
-        faam:aB6ga3Wq,
-        faam:nuEgp7qK ;
-    schema:nationality faam:CCZUVnPJ,
-        faam:CTNhzr7a,
-        faam:fiWxEeqn .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/RiB7qUPm> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/AxAVvEqV>,
+        <https://nicholascornia89.github.io/faam/entity/BPsUV5WT>,
+        <https://nicholascornia89.github.io/faam/entity/HkbL2euD>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/QBx3kSJW>,
+        <https://nicholascornia89.github.io/faam/entity/RZGiFfU2>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/Z3zCJvmg>,
+        <https://nicholascornia89.github.io/faam/entity/aB6ga3Wq>,
+        <https://nicholascornia89.github.io/faam/entity/nuEgp7qK> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CCZUVnPJ>,
+        <https://nicholascornia89.github.io/faam/entity/CTNhzr7a>,
+        <https://nicholascornia89.github.io/faam/entity/fiWxEeqn> .
 

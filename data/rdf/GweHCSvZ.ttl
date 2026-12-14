@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,19 +15,19 @@ faam:GweHCSvZ a rdfs:Resource ;
     skos:altLabel "Alexis Emmanuel Chabrier",
         "Alexis-Emmanuel Chabrier",
         "Emmanuel Claude Alexis Chabrier" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:asaGcMEt ;
-    wdt:P737 faam:J2PfJAAL,
-        faam:o5XzuabA ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/asaGcMEt> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/J2PfJAAL>,
+        <https://nicholascornia89.github.io/faam/entity/o5XzuabA> ;
     schema:birthDate "1835",
         "1841-01-18" ;
-    schema:birthPlace faam:HgHE5b7Z ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/HgHE5b7Z> ;
     schema:deathDate "1894",
         "1894-09-13" ;
-    schema:deathPlace faam:D4xdfGtX ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:T6nAVeGM ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/D4xdfGtX> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

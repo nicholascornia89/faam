@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,24 +15,24 @@ faam:ZqNc4R6J a rdfs:Resource ;
     skos:altLabel "H. Walford Davies",
         "Henry Walford Davies",
         "Sir Henry Walford Davies" ;
-    wdt:P108 faam:idDHKrCv ;
-    wdt:P1303 faam:8cygiHEB,
-        faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:L5BeZMkD,
-        faam:RUL9uZV5,
-        faam:gMya8N6J ;
-    wdt:P737 faam:2MedQ7S4,
-        faam:2XCSCQ5e,
-        faam:5RMqe6BR ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/idDHKrCv> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,
+        <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/L5BeZMkD>,
+        <https://nicholascornia89.github.io/faam/entity/RUL9uZV5>,
+        <https://nicholascornia89.github.io/faam/entity/gMya8N6J> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2MedQ7S4>,
+        <https://nicholascornia89.github.io/faam/entity/2XCSCQ5e>,
+        <https://nicholascornia89.github.io/faam/entity/5RMqe6BR> ;
     schema:birthDate "1869-09-06" ;
-    schema:birthPlace faam:Gc47GUPe ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Gc47GUPe> ;
     schema:deathDate "1941-03-11" ;
-    schema:deathPlace faam:W7WDRWAC ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:XWcaJQty,
-        faam:ZhptKYF3 ;
-    schema:nationality faam:6zGBQwwr,
-        faam:KmPGztnu .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/W7WDRWAC> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/6zGBQwwr>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu> .
 

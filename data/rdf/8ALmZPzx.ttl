@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -18,30 +18,30 @@ faam:8ALmZPzx a rdfs:Resource ;
         "Bela Bartok",
         "Bela Viktor Janos Bartok",
         "Béla Viktor János Bartók" ;
-    wdt:P108 faam:NCABARog,
-        faam:REWXMG6Q ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:NCABARog ;
-    wdt:P737 faam:5mXYqyLd,
-        faam:K8BPKbk5,
-        faam:jEedCePC ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/NCABARog>,
+        <https://nicholascornia89.github.io/faam/entity/REWXMG6Q> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/NCABARog> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/5mXYqyLd>,
+        <https://nicholascornia89.github.io/faam/entity/K8BPKbk5>,
+        <https://nicholascornia89.github.io/faam/entity/jEedCePC> ;
     schema:birthDate "1881-03-25" ;
-    schema:birthPlace faam:DpNySsgB ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/DpNySsgB> ;
     schema:deathDate "1945-09-26" ;
-    schema:deathPlace faam:j3uWLALG ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:7gohDEi3,
-        faam:AKfEoRof,
-        faam:FhqPpUk3,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:UFZTaLmy,
-        faam:XWcaJQty,
-        faam:bX2aWAhB,
-        faam:kTo2uTWZ ;
-    schema:nationality faam:3U7ywGMJ,
-        faam:fiWxEeqn .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/j3uWLALG> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/7gohDEi3>,
+        <https://nicholascornia89.github.io/faam/entity/AKfEoRof>,
+        <https://nicholascornia89.github.io/faam/entity/FhqPpUk3>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/UFZTaLmy>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB>,
+        <https://nicholascornia89.github.io/faam/entity/kTo2uTWZ> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3U7ywGMJ>,
+        <https://nicholascornia89.github.io/faam/entity/fiWxEeqn> .
 

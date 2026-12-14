@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -21,10 +21,10 @@ faam:Q2RWCMd8 a rdfs:Resource ;
         "Umberto Ecco",
         "Umberto Eccounstino",
         "Umberto Eko" ;
-    wdt:P108 faam:C9KemtRC,
-        faam:NzskaK6T ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:CpLMi4in ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/C9KemtRC>,
+        <https://nicholascornia89.github.io/faam/entity/NzskaK6T> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/CpLMi4in> ;
     wdt:P737 wdt:Q187520,
         wdt:Q35610,
         wdt:Q6882,
@@ -32,23 +32,23 @@ faam:Q2RWCMd8 a rdfs:Resource ;
         wdt:Q9312,
         wdt:Q9438 ;
     schema:birthDate "1932-01-05" ;
-    schema:birthPlace faam:YKkfPuHC ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/YKkfPuHC> ;
     schema:deathDate "2016-02-19" ;
-    schema:deathPlace faam:CBAqGowo ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:4oKtB5xy,
-        faam:6pfzESag,
-        faam:K6kyECJ7,
-        faam:KHLuLrh2,
-        faam:NdvmaeTr,
-        faam:XWcaJQty,
-        faam:YrCfZ8vh,
-        faam:Z82mUmvc,
-        faam:ZRPRu8Sj,
-        faam:aC8eXrrE,
-        faam:bSHypyYG,
-        faam:mT6Jf8WQ,
-        faam:nrDVDBKf ;
-    schema:nationality faam:Fkfrx6rD,
-        faam:fj46nffV .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/CBAqGowo> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/4oKtB5xy>,
+        <https://nicholascornia89.github.io/faam/entity/6pfzESag>,
+        <https://nicholascornia89.github.io/faam/entity/K6kyECJ7>,
+        <https://nicholascornia89.github.io/faam/entity/KHLuLrh2>,
+        <https://nicholascornia89.github.io/faam/entity/NdvmaeTr>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/Z82mUmvc>,
+        <https://nicholascornia89.github.io/faam/entity/ZRPRu8Sj>,
+        <https://nicholascornia89.github.io/faam/entity/aC8eXrrE>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/mT6Jf8WQ>,
+        <https://nicholascornia89.github.io/faam/entity/nrDVDBKf> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Fkfrx6rD>,
+        <https://nicholascornia89.github.io/faam/entity/fj46nffV> .
 

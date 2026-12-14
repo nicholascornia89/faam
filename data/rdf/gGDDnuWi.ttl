@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,18 +12,18 @@ faam:gGDDnuWi a rdfs:Resource ;
     rdfs:label "Alfred Moffat" ;
     bf:PublisherNumber "16002404",
         "74772998047285" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Scottish musician and composer" ;
     dcterms:type "Agent" ;
     skos:altLabel "Alfred Edward Moffat" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:GS7s34A5 ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/GS7s34A5> ;
     schema:birthDate "1863-12-04" ;
-    schema:birthPlace faam:neyfxrfu ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/neyfxrfu> ;
     schema:deathDate "1950-06-06" ;
-    schema:deathPlace faam:aSj2yDYD ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:6zGBQwwr,
-        faam:KmPGztnu .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/aSj2yDYD> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/6zGBQwwr>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,16 +11,16 @@ faam:bB93wRkn a rdfs:Resource ;
     bf:PublisherNumber "64824517593404" ;
     dc:description "Italian composer (1715-1779)" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:E5Gsrug8 ;
-    wdt:P737 faam:YhdECY6i,
-        faam:f6SUUPFd ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/E5Gsrug8> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/YhdECY6i>,
+        <https://nicholascornia89.github.io/faam/entity/f6SUUPFd> ;
     schema:birthDate "1715-12-12" ;
-    schema:birthPlace faam:mSVELu4H ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/mSVELu4H> ;
     schema:deathDate "1779-12-28" ;
-    schema:deathPlace faam:mSVELu4H ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:bSHypyYG ;
-    schema:nationality faam:ZxQvWKbx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/mSVELu4H> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/ZxQvWKbx> .
 

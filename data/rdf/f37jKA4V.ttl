@@ -1,59 +1,58 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:f37jKA4V-JwU6pBzaDtGt a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:agWvDDr6 ;
+faam:f37jKA4V-6D8twc23RVDx a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
     rdf:predicate <> ;
     rdf:subject faam:f37jKA4V .
 
-faam:f37jKA4V-bW4oHC9swcjQ a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:MpcFo7ct ;
+faam:f37jKA4V-XMUiVAG4ZQvF a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    dcterms:date "1730" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
+    rdf:predicate <> ;
+    rdf:subject faam:f37jKA4V .
+
+faam:f37jKA4V-Ztz4HAuDQn9e a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MpcFo7ct> ;
     rdf:predicate <> ;
     rdf:subject faam:f37jKA4V ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:f37jKA4V-kq2qDxT6uV58 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    dcterms:date "1730" ;
-    rdf:object faam:PXYCpRXf ;
-    rdf:predicate <> ;
-    rdf:subject faam:f37jKA4V .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:f37jKA4V a rdfs:Resource ;
     rdfs:label "Sonate n° 48 [i.e. 434] : courante / Domenico Scarlatti... ; révision par Vincent d'Indy" ;
-    <> faam:MpcFo7ct,
-        faam:PXYCpRXf,
-        faam:agWvDDr6 ;
+    <> <https://nicholascornia89.github.io/faam/entity/MpcFo7ct>,
+        <https://nicholascornia89.github.io/faam/entity/PXYCpRXf>,
+        <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
     bf:PublisherNumber "16004022",
         "72368948126130",
         "BNF-43257951b" ;
     bf:ShelfMark "FOL-VM-1 (9)" ;
-    bf:heldBy faam:PRjsXYR5 ;
-    bf:instanceOf faam:P6KNC7Pm ;
-    ns1:editiorial_annotation faam:6fQyHcwz,
-        faam:7WfWytMV,
-        faam:HKyA3Qzz,
-        faam:K4TocMAK,
-        faam:LBfWd2va,
-        faam:SRaiiKJr,
-        faam:UJ57Ew5y,
-        faam:eSzqVmee,
-        faam:j3tnVzW5,
-        faam:mkCY9LDD ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:RtkoMT89 ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/P6KNC7Pm> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/K4TocMAK>,
+        <https://nicholascornia89.github.io/faam/entity/LBfWd2va>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/RtkoMT89> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3288705/manifest.json> ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb43257951b> .
 

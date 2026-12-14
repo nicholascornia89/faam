@@ -1,53 +1,53 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:XG63Jdar-fLadoq5GWJRs a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:jzuVKd9W ;
+faam:XG63Jdar-2iFFcWBraYaQ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jzuVKd9W> ;
     rdf:predicate <> ;
     rdf:subject faam:XG63Jdar .
 
-faam:XG63Jdar-oXfkDxAwqcLY a rdf:Statement ;
-    bf:Role faam:eBGrzZAP ;
-    rdf:object faam:KkjWWRKk ;
+faam:XG63Jdar-ZyVkkeNCFFYg a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KkjWWRKk> ;
     rdf:predicate <> ;
     rdf:subject faam:XG63Jdar .
 
 faam:XG63Jdar a rdfs:Resource ;
     rdfs:label "Ivanhoe: N.7 Romance de Rebecca: Pour Mezzo Soprano: (Longtempts brisé)" ;
-    <> faam:KkjWWRKk,
-        faam:jzuVKd9W ;
+    <> <https://nicholascornia89.github.io/faam/entity/KkjWWRKk>,
+        <https://nicholascornia89.github.io/faam/entity/jzuVKd9W> ;
     bf:PublisherNumber "15992657",
         "57174597966987",
         "KCG-000322330" ;
     bf:ShelfMark "II 12542" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:a6Jz8RDd ;
-    ns1:editiorial_annotation faam:6fQyHcwz,
-        faam:7WfWytMV,
-        faam:8Au3ocED,
-        faam:9tkKrhbM,
-        faam:D6RjeTWv,
-        faam:EqtAuzbH,
-        faam:JwqBvu9Z,
-        faam:TUdHPWU8,
-        faam:UJ57Ew5y,
-        faam:kxAqh9HR ;
-    ns1:handwritten_annotation faam:gb6MiJbD ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:7AXGCpck,
-        faam:jvLF4xd6,
-        faam:nhyHiCdi ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/a6Jz8RDd> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/8Au3ocED>,
+        <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/jvLF4xd6>,
+        <https://nicholascornia89.github.io/faam/entity/nhyHiCdi> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw,
-        faam:WAgLcNUe ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw>,
+        <https://nicholascornia89.github.io/faam/entity/WAgLcNUe> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000322330> .
 

@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,21 +12,21 @@ faam:JfXbfmPa a rdfs:Resource ;
     rdfs:label "Theobald I of Navarre" ;
     bf:PublisherNumber "16004275",
         "32565132850064" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "King of Navarre from 1234 to 1253" ;
     dcterms:type "Agent" ;
     skos:altLabel "Theobald I",
         "Thibault De Champagne",
         "Thibault IV, Roi De Navarre",
         "Thibaut IV-I, King of Navarre" ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1201-05-30" ;
-    schema:birthPlace faam:B7gtmRUk ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/B7gtmRUk> ;
     schema:deathDate "1253-07-08" ;
-    schema:deathPlace faam:cEMe8RPA ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:fKBqCJio ;
-    schema:nationality faam:SGUpZ6gd,
-        faam:dhKBgXQP .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/cEMe8RPA> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/fKBqCJio> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/SGUpZ6gd>,
+        <https://nicholascornia89.github.io/faam/entity/dhKBgXQP> .
 

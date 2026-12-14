@@ -1,58 +1,58 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Uk6fZ4bd-4aJgasP34fy6 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:QwGYdnmk ;
-    rdf:predicate <> ;
-    rdf:subject faam:Uk6fZ4bd .
-
-faam:Uk6fZ4bd-PpcBtYKsZbhe a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:JboPBZot ;
-    rdf:predicate <> ;
-    rdf:subject faam:Uk6fZ4bd .
-
-faam:Uk6fZ4bd-ZKEh6EmcUM94 a rdf:Statement ;
-    bf:Role faam:AcFWzeQH ;
+faam:Uk6fZ4bd-CYWMwVcAweYg a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     dcterms:date "1960" ;
-    rdf:object faam:MjskrVov ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MjskrVov> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Uk6fZ4bd .
+
+faam:Uk6fZ4bd-WUaMZRFpjAK4 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QwGYdnmk> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Uk6fZ4bd .
+
+faam:Uk6fZ4bd-dwATw2sUdNWo a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/JboPBZot> ;
     rdf:predicate <> ;
     rdf:subject faam:Uk6fZ4bd .
 
 faam:Uk6fZ4bd a rdfs:Resource ;
     rdfs:label "Symphony No. 2, Movement I" ;
-    <> faam:JboPBZot,
-        faam:MjskrVov,
-        faam:QwGYdnmk ;
+    <> <https://nicholascornia89.github.io/faam/entity/JboPBZot>,
+        <https://nicholascornia89.github.io/faam/entity/MjskrVov>,
+        <https://nicholascornia89.github.io/faam/entity/QwGYdnmk> ;
     bf:PublisherNumber "16002385",
         "52270588697138",
         "WML-768272" ;
     bf:ShelfMark "uu_mckay_asc" ;
-    bf:heldBy faam:Wdj3hQU8 ;
-    bf:instanceOf faam:BwECHhnv ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:7WfWytMV,
-        faam:7qCCArxX,
-        faam:E4rhHet3,
-        faam:EqtAuzbH,
-        faam:HKyA3Qzz,
-        faam:MR3kLpuM,
-        faam:NRsZG792,
-        faam:QeqFpJLJ,
-        faam:RkZNQ7Ju,
-        faam:c8jBELvt,
-        faam:cbi3YyeP ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:Zgsxtx6S ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/Wdj3hQU8> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/BwECHhnv> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
+        <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/MR3kLpuM>,
+        <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
+        <https://nicholascornia89.github.io/faam/entity/QeqFpJLJ>,
+        <https://nicholascornia89.github.io/faam/entity/RkZNQ7Ju>,
+        <https://nicholascornia89.github.io/faam/entity/c8jBELvt>,
+        <https://nicholascornia89.github.io/faam/entity/cbi3YyeP> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Zgsxtx6S> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:fTDkNCW3 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/fTDkNCW3> ;
     schema:url <https://collections.lib.utah.edu/ark:/87278/s6xd3z4j> .
 

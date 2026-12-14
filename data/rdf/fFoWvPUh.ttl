@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,31 +11,31 @@ faam:fFoWvPUh a rdfs:Resource ;
     rdfs:label "Theodor Leschetizky" ;
     bf:PublisherNumber "16005149",
         "72804442472757" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     dc:description "Polish composer and pianist (1830–1915)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:VwZmF2Uv ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:DRRhn6P7 ;
-    wdt:P737 faam:JVRdqvpd,
-        faam:SC9Tasad,
-        faam:jm4QpjVW ;
-    ns1:role faam:6UPEJgTQ ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/VwZmF2Uv> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/DRRhn6P7> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/JVRdqvpd>,
+        <https://nicholascornia89.github.io/faam/entity/SC9Tasad>,
+        <https://nicholascornia89.github.io/faam/entity/jm4QpjVW> ;
     schema:birthDate "1830",
         "1830-06-22",
         "1831" ;
-    schema:birthPlace faam:UxptXrBC,
-        faam:n6U73ZoR ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/UxptXrBC>,
+        <https://nicholascornia89.github.io/faam/entity/n6U73ZoR> ;
     schema:deathDate "1915-11-14",
         "1915-11-17" ;
-    schema:deathPlace faam:UvT8FR5N,
-        faam:mRsCycJu ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:XWcaJQty ;
-    schema:nationality faam:CGf6bUWt,
-        faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/UvT8FR5N>,
+        <https://nicholascornia89.github.io/faam/entity/mRsCycJu> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CGf6bUWt>,
+        <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

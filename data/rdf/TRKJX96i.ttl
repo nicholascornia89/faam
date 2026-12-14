@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,11 +10,11 @@ faam:TRKJX96i a rdfs:Resource ;
     rdfs:label "Nymphes des bois / Requiem, NJE 29.18" ;
     bf:PublisherNumber "16004066",
         "49671658671145" ;
-    dc:creator faam:7ahVeGBq ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/7ahVeGBq> ;
     dc:description "lament composed by Josquin des Prez on the occasion of the death of his predecessor Johannes Ockeghem in February 1497" ;
     dcterms:type "MusicComposition" ;
     skos:altLabel "La Déploration de Johannes Ockeghem",
         "Nymphes des bois" ;
-    wdt:P5202 faam:jZ5Za9W2 ;
-    wdt:P7937 faam:ik3NwdWW .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/ik3NwdWW> .
 

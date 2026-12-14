@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,9 +9,9 @@ faam:jWn8ui68 a rdfs:Resource ;
     rdfs:label "Le temps peut bien, LV 162" ;
     bf:PublisherNumber "16004073",
         "81137645105436" ;
-    dc:creator faam:kkHrN3TP ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/kkHrN3TP> ;
     dcterms:type "MusicComposition" ;
-    wdt:P5202 faam:jZ5Za9W2 ;
-    wdt:P7937 faam:Jz7WgRXa,
-        faam:SD6SqrRC .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/Jz7WgRXa>,
+        <https://nicholascornia89.github.io/faam/entity/SD6SqrRC> .
 

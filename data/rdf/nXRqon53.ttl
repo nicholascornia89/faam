@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,24 +14,24 @@ faam:nXRqon53 a rdfs:Resource ;
     dc:description "German musicologist (1849-1919)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Karl Wilhelm Julius Hugo Riemann" ;
-    wdt:P108 faam:8hu8F7Zd ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:7pnGH4i6,
-        faam:PBdH8TpS,
-        faam:auG86feK ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/8hu8F7Zd> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/7pnGH4i6>,
+        <https://nicholascornia89.github.io/faam/entity/PBdH8TpS>,
+        <https://nicholascornia89.github.io/faam/entity/auG86feK> ;
     schema:birthDate "1849-07-18" ;
-    schema:birthPlace faam:dQKr7Ehk ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dQKr7Ehk> ;
     schema:deathDate "1919-07-10" ;
-    schema:deathPlace faam:4GU7NjmQ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:HkbL2euD,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:XWcaJQty,
-        faam:YrCfZ8vh ;
-    schema:nationality faam:CTNhzr7a .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/HkbL2euD>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a> .
 

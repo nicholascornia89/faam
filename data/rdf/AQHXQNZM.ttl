@@ -1,57 +1,57 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:AQHXQNZM-6GjdVJ6UBfGe a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:AsPJ6dfX ;
+faam:AQHXQNZM-92CsypuP6yuv a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    dcterms:date "1871-08-08" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
+    rdf:predicate <> ;
+    rdf:subject faam:AQHXQNZM ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:AQHXQNZM-GSbw3v9nkwKV a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/AsPJ6dfX> ;
     rdf:predicate <> ;
     rdf:subject faam:AQHXQNZM .
 
-faam:AQHXQNZM-8rbLUf7dtGy8 a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    dcterms:date "1871-08-08" ;
-    rdf:object faam:KW3RZcDp ;
+faam:AQHXQNZM-SJ6Yp8h5m2hM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:AQHXQNZM ;
-    wdt:P131 faam:AYShtw7v .
-
-faam:AQHXQNZM-mURsmC6Pyuyk a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
-    rdf:predicate <> ;
-    rdf:subject faam:AQHXQNZM ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
 faam:AQHXQNZM a rdfs:Resource ;
     rdfs:label "Quatrième Solo Pour le Cor : avec Accompt d'Orchestre ou de Piano : OEuvre IIe" ;
-    <> faam:AsPJ6dfX,
-        faam:DDH7fEFM,
-        faam:KW3RZcDp ;
+    <> <https://nicholascornia89.github.io/faam/entity/AsPJ6dfX>,
+        <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     bf:Note "The original instrument oboe has been substituted." ;
     bf:PublisherNumber "15992627",
         "16403037430918",
         "KCG-000345310" ;
     bf:ShelfMark "II412" ;
-    bf:heldBy faam:7jH33jwQ ;
-    ns1:handwritten_annotation faam:2niWvJiL,
-        faam:mhohuJYG ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:guXbuHaq ;
-    dcterms:subject faam:QHAoKPG8,
-        faam:UM7y2NCo ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2niWvJiL>,
+        <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/QHAoKPG8>,
+        <https://nicholascornia89.github.io/faam/entity/UM7y2NCo> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:2nFJpnZ8,
-        faam:AdNoqEfD,
-        faam:G8tgNnWV,
-        faam:K9mQeF4d,
-        faam:MVLRXXFR,
-        faam:SRXTUjuW,
-        faam:i6ZUL4z4 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/K9mQeF4d>,
+        <https://nicholascornia89.github.io/faam/entity/MVLRXXFR>,
+        <https://nicholascornia89.github.io/faam/entity/SRXTUjuW>,
+        <https://nicholascornia89.github.io/faam/entity/i6ZUL4z4> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000345310> .
 

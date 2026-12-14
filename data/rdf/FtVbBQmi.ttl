@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -20,36 +20,36 @@ faam:FtVbBQmi a rdfs:Resource ;
         "Theodor Wiesengrund Adorno",
         "Theodor Wiesengrund-Adorno",
         "Theodore W. Adorno" ;
-    wdt:P108 faam:9KNMApSR ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:9KNMApSR,
-        faam:N8neJZHT ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/9KNMApSR> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/9KNMApSR>,
+        <https://nicholascornia89.github.io/faam/entity/N8neJZHT> ;
     wdt:P737 wdt:Q61078,
         wdt:Q76826,
         wdt:Q9061,
         wdt:Q9235,
         wdt:Q9358 ;
     schema:birthDate "1903-09-11" ;
-    schema:birthPlace faam:RiB7qUPm ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/RiB7qUPm> ;
     schema:deathDate "1969-08-06" ;
-    schema:deathPlace faam:DJxsF4LE ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:2QMV3tUK,
-        faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:6pfzESag,
-        faam:7gB5KWyy,
-        faam:ELKwPhtK,
-        faam:T6nAVeGM,
-        faam:XWcaJQty,
-        faam:XyUL654N,
-        faam:YrCfZ8vh,
-        faam:ZRPRu8Sj,
-        faam:ndVT7GD6 ;
-    schema:nationality faam:CTNhzr7a,
-        faam:KWjNoJvm,
-        faam:RLM4EQQP,
-        faam:fiWxEeqn,
-        faam:oHTSDFRc .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/DJxsF4LE> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/2QMV3tUK>,
+        <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/6pfzESag>,
+        <https://nicholascornia89.github.io/faam/entity/7gB5KWyy>,
+        <https://nicholascornia89.github.io/faam/entity/ELKwPhtK>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/XyUL654N>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/ZRPRu8Sj>,
+        <https://nicholascornia89.github.io/faam/entity/ndVT7GD6> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a>,
+        <https://nicholascornia89.github.io/faam/entity/KWjNoJvm>,
+        <https://nicholascornia89.github.io/faam/entity/RLM4EQQP>,
+        <https://nicholascornia89.github.io/faam/entity/fiWxEeqn>,
+        <https://nicholascornia89.github.io/faam/entity/oHTSDFRc> .
 

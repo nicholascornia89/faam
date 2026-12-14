@@ -1,41 +1,41 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:TUC6xBkR-7mctQAVj84PG a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
+faam:TUC6xBkR-5w8VVYec78VB a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:date "1916" ;
-    rdf:object faam:2yHpmJQV ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
     rdf:predicate <> ;
     rdf:subject faam:TUC6xBkR .
 
 faam:TUC6xBkR a rdfs:Resource ;
     rdfs:label "Missa ave Maria: ad duas voces aequales organo comitante" ;
-    <> faam:2yHpmJQV ;
+    <> <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
     bf:PublisherNumber "15992272",
         "49770214134953",
         "KCA-030902404505" ;
     bf:ShelfMark "MM-KM-DEJON-avemari-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:7WfWytMV,
-        faam:H9peVKU2,
-        faam:HKyA3Qzz,
-        faam:TLaaNgbw,
-        faam:TUdHPWU8,
-        faam:UMravioT,
-        faam:gaLrAUbu ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:Vjk8Ra9n,
-        faam:kNneakGU ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/TLaaNgbw>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/UMravioT>,
+        <https://nicholascornia89.github.io/faam/entity/gaLrAUbu> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/Vjk8Ra9n>,
+        <https://nicholascornia89.github.io/faam/entity/kNneakGU> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:12868532/N> .
 

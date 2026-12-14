@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,10 +9,10 @@ faam:LPqkQpTY a rdfs:Resource ;
     rdfs:label "Singet dem Herrn ein neues Lied, SWV 35" ;
     bf:PublisherNumber "16005070",
         "35937107373579" ;
-    dc:creator faam:Ztsjgg35 ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/Ztsjgg35> ;
     dcterms:type "MusicComposition" ;
-    wdt:P5202 faam:BhzTmsge ;
-    wdt:P7937 faam:J9FXU5XV,
-        faam:RV2os4Ug,
-        faam:ik3NwdWW .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/BhzTmsge> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/J9FXU5XV>,
+        <https://nicholascornia89.github.io/faam/entity/RV2os4Ug>,
+        <https://nicholascornia89.github.io/faam/entity/ik3NwdWW> .
 

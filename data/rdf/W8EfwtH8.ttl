@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,11 +12,11 @@ faam:W8EfwtH8 a rdfs:Resource ;
     rdfs:label "Steingräber Verlag" ;
     bf:PublisherNumber "16004200",
         "54950529348159" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dc:description "German publishing company" ;
     dcterms:type "Agent" ;
     skos:altLabel "Edition Steingräber,Steingraeber-Edition" ;
-    wdt:P31 faam:HmGw8E8i ;
-    ns1:role faam:7tdgMgre ;
-    schema:birthPlace faam:4GU7NjmQ ;
-    schema:nationality faam:CTNhzr7a .
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/HmGw8E8i> ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a> .
 

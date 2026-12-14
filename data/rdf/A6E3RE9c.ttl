@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,14 +16,14 @@ faam:A6E3RE9c a rdfs:Resource ;
     skos:altLabel "Guillaume Popp",
         "Henry Alberti",
         "Wilhelm Albrecht Otto Popp" ;
-    wdt:P1303 faam:AdNoqEfD ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/AdNoqEfD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1828-04-29" ;
-    schema:birthPlace faam:NMBgXeGD ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/NMBgXeGD> ;
     schema:deathDate "1903-06-25" ;
-    schema:deathPlace faam:TrVTMFdZ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:RVTQxuie ;
-    schema:nationality faam:EQNMwrL9 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/TrVTMFdZ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/RVTQxuie> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/EQNMwrL9> .
 

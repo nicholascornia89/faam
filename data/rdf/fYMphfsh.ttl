@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,11 +9,11 @@ faam:fYMphfsh a rdfs:Resource ;
     rdfs:label "Sizième Potpurri pour Piano et Flûte ou Violon, Op. 213" ;
     bf:PublisherNumber "16004000",
         "73372025736312" ;
-    dc:creator faam:JR6gFKtX ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/JR6gFKtX> ;
     dcterms:type "MusicComposition" ;
-    wdt:P144 faam:mmxBtMLz ;
-    wdt:P7937 faam:7AXGCpck,
-        faam:PJUnFxn4,
-        faam:WiBZjkbR,
-        faam:mGvrzsgB .
+    wdt:P144 <https://nicholascornia89.github.io/faam/entity/mmxBtMLz> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/PJUnFxn4>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> .
 

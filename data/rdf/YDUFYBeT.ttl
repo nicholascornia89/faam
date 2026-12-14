@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,10 +9,10 @@ faam:YDUFYBeT a rdfs:Resource ;
     rdfs:label "Souvenirs Dramatiques, Op. 86" ;
     bf:PublisherNumber "16003982",
         "59039972524132" ;
-    dc:creator faam:SfdhwsSz ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
     dcterms:type "MusicComposition" ;
-    wdt:P144 faam:SW6dnY4F ;
-    wdt:P7937 faam:7AXGCpck,
-        faam:WiBZjkbR,
-        faam:mGvrzsgB .
+    wdt:P144 <https://nicholascornia89.github.io/faam/entity/SW6dnY4F> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> .
 

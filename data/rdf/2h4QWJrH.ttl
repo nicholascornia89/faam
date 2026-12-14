@@ -1,54 +1,54 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:2h4QWJrH-6tt69K8t8ULr a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:TZfafBBe ;
+faam:2h4QWJrH-hKLcU77GEp9p a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
     rdf:predicate <> ;
     rdf:subject faam:2h4QWJrH .
 
-faam:2h4QWJrH-feWUZKWX5nRj a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:GBEySAxU ;
+faam:2h4QWJrH-kk348PK8hEvG a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GBEySAxU> ;
     rdf:predicate <> ;
     rdf:subject faam:2h4QWJrH .
 
 faam:2h4QWJrH a rdfs:Resource ;
     rdfs:label "Sonates pour piano et violon / L. van Beethoven ; nouvelle édition complète par Carl Reinecke ; la partie de violon arrangée par Friedrich Hermann" ;
-    <> faam:DDH7fEFM,
-        faam:GBEySAxU,
-        faam:M5pEm9dz,
-        faam:TZfafBBe,
-        faam:bksidguC ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/GBEySAxU>,
+        <https://nicholascornia89.github.io/faam/entity/M5pEm9dz>,
+        <https://nicholascornia89.github.io/faam/entity/TZfafBBe>,
+        <https://nicholascornia89.github.io/faam/entity/bksidguC> ;
     bf:PublisherNumber "1339002298986",
         "16005040",
         "BNF-42599226w" ;
     bf:ShelfMark "G-12512 (1)" ;
-    bf:heldBy faam:PRjsXYR5 ;
-    bf:instanceOf faam:DtjNd2Fd,
-        faam:GiP4KoyR,
-        faam:ST5ykkwz,
-        faam:hAkZNFYE ;
-    ns1:editiorial_annotation faam:6fQyHcwz,
-        faam:H9peVKU2,
-        faam:SRaiiKJr,
-        faam:UJ57Ew5y,
-        faam:eNyFmkHC,
-        faam:eSzqVmee,
-        faam:hJoKsjEm,
-        faam:nTx2RkTQ ;
-    ns1:score_complexity faam:WJHHh56W ;
-    dcterms:subject faam:RtkoMT89,
-        faam:csV8qECp ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/DtjNd2Fd>,
+        <https://nicholascornia89.github.io/faam/entity/GiP4KoyR>,
+        <https://nicholascornia89.github.io/faam/entity/ST5ykkwz>,
+        <https://nicholascornia89.github.io/faam/entity/hAkZNFYE> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/hJoKsjEm>,
+        <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/RtkoMT89>,
+        <https://nicholascornia89.github.io/faam/entity/csV8qECp> ;
     dcterms:type "NotatedMusic" ;
     wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/btv1b52500167b/manifest.json> ;
-    wdt:P870 faam:G8tgNnWV,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb42599226w> .
 

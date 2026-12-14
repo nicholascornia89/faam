@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,21 +11,21 @@ faam:HX9a7CfC a rdfs:Resource ;
     rdfs:label "Friedrich von Flotow" ;
     bf:PublisherNumber "16002551",
         "30322609965121" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "German composer (1812–1883)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:eZWvvz4a ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:SgJFWhdM,
-        faam:fPqfRdZW ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/eZWvvz4a> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/SgJFWhdM>,
+        <https://nicholascornia89.github.io/faam/entity/fPqfRdZW> ;
     schema:birthDate "1812-04-27" ;
-    schema:birthPlace faam:GJPs2Prs,
-        faam:M8hA3LmY ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/GJPs2Prs>,
+        <https://nicholascornia89.github.io/faam/entity/M8hA3LmY> ;
     schema:deathDate "1883-01-24" ;
-    schema:deathPlace faam:aiHspLU2 ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:CTNhzr7a,
-        faam:Pcu5hWGJ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/aiHspLU2> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a>,
+        <https://nicholascornia89.github.io/faam/entity/Pcu5hWGJ> .
 

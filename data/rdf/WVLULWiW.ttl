@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,16 +11,16 @@ faam:WVLULWiW a rdfs:Resource ;
     bf:PublisherNumber "55674242224933" ;
     dc:description "German musician (1806–1887)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:oX8hC5bT ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/oX8hC5bT> ;
     schema:birthDate "1806-07-23" ;
-    schema:birthPlace faam:kiL6uaCq ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/kiL6uaCq> ;
     schema:deathDate "1887-11-18" ;
-    schema:deathPlace faam:bkXhkVyZ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM ;
-    schema:nationality faam:TrVTMFdZ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/bkXhkVyZ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/TrVTMFdZ> .
 

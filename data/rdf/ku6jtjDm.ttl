@@ -1,6 +1,6 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,15 +12,15 @@ faam:ku6jtjDm a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "H. Geul",
         "Heinrich Geul" ;
-    wdt:P1303 faam:2nFJpnZ8,
-        faam:WVAicT8o,
-        faam:hnX8hYwi ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/WVAicT8o>,
+        <https://nicholascornia89.github.io/faam/entity/hnX8hYwi> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1829-10-17" ;
-    schema:birthPlace faam:5ierSewz ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/5ierSewz> ;
     schema:deathDate "1895-04-28" ;
-    schema:deathPlace faam:NFoQc6qk ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:JJEmNCK7,
-        faam:bX2aWAhB .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/NFoQc6qk> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/JJEmNCK7>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> .
 

@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,25 +12,25 @@ faam:jZ54gutD a rdfs:Resource ;
     rdfs:label "Mikhail Glinka" ;
     bf:PublisherNumber "16002806",
         "81215820479699" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Russian composer" ;
     dcterms:type "Agent" ;
     skos:altLabel "Michael Glinka",
         "Mikhail Ivanovich Glinka" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:KhD9q6LS ;
-    wdt:P737 faam:BqciCWRq,
-        faam:Dp6ZykXE,
-        faam:FWUq3YE9,
-        faam:eCb8HyWC ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/KhD9q6LS> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/BqciCWRq>,
+        <https://nicholascornia89.github.io/faam/entity/Dp6ZykXE>,
+        <https://nicholascornia89.github.io/faam/entity/FWUq3YE9>,
+        <https://nicholascornia89.github.io/faam/entity/eCb8HyWC> ;
     schema:birthDate "1804-05-20" ;
-    schema:birthPlace faam:8S4Aou9U,
-        faam:cPw73oYR ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/8S4Aou9U>,
+        <https://nicholascornia89.github.io/faam/entity/cPw73oYR> ;
     schema:deathDate "1857-02-03" ;
-    schema:deathPlace faam:PNeLQZnK,
-        faam:ZpwbPoZj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:3iEGZFo6,
-        faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/PNeLQZnK>,
+        <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3iEGZFo6>,
+        <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

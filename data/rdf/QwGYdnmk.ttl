@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,23 +12,23 @@ faam:QwGYdnmk a rdfs:Resource ;
     rdfs:label "Gustav Mahler" ;
     bf:PublisherNumber "16002378",
         "44834203550475" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Austrian late-Romantic composer (1860–1911)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Mahler" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:DRRhn6P7,
-        faam:LKYUjWFc ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/DRRhn6P7>,
+        <https://nicholascornia89.github.io/faam/entity/LKYUjWFc> ;
     schema:birthDate "1860-07-07" ;
-    schema:birthPlace faam:TF3dVVaX,
-        faam:esDwjdAF ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/TF3dVVaX>,
+        <https://nicholascornia89.github.io/faam/entity/esDwjdAF> ;
     schema:deathDate "1911-05-18" ;
-    schema:deathPlace faam:UvT8FR5N ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:TDF2knmi ;
-    schema:nationality faam:CTNhzr7a,
-        faam:KWjNoJvm,
-        faam:PYaeFADo,
-        faam:WXHANYCp .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a>,
+        <https://nicholascornia89.github.io/faam/entity/KWjNoJvm>,
+        <https://nicholascornia89.github.io/faam/entity/PYaeFADo>,
+        <https://nicholascornia89.github.io/faam/entity/WXHANYCp> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,13 +16,13 @@ faam:QsyS369D a rdfs:Resource ;
     skos:altLabel "J. M. Heberle",
         "J.M. Heberle",
         "Johann M. Heberle" ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1775-01-17" ;
-    schema:birthPlace faam:ZjrPRoq6 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/ZjrPRoq6> ;
     schema:deathDate "1840-03-08" ;
-    schema:deathPlace faam:cFR6nVXh ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:KCMZA47c,
-        faam:fX6EnxVC ;
-    schema:nationality faam:WN5PAeAx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/cFR6nVXh> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/KCMZA47c>,
+        <https://nicholascornia89.github.io/faam/entity/fX6EnxVC> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/WN5PAeAx> .
 

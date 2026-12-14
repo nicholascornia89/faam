@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,23 +11,23 @@ faam:bQY8ZNZS a rdfs:Resource ;
     rdfs:label "John Bull" ;
     bf:PublisherNumber "16005053",
         "65284259020317" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "English composer, musician and organ builder" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:dccWmHRA ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:M5vog5yS ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/dccWmHRA> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/M5vog5yS> ;
     schema:birthDate "1562-01-01" ;
-    schema:birthPlace faam:LPPjLsLK ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/LPPjLsLK> ;
     schema:deathDate "1628-03-12",
         "1628-03-13" ;
-    schema:deathPlace faam:bSzLPudk ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:ZhptKYF3,
-        faam:hMYL5Z9b,
-        faam:hnyh7RvW ;
-    schema:nationality faam:KmPGztnu,
-        faam:cR66R5HF .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/bSzLPudk> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/hMYL5Z9b>,
+        <https://nicholascornia89.github.io/faam/entity/hnyh7RvW> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KmPGztnu>,
+        <https://nicholascornia89.github.io/faam/entity/cR66R5HF> .
 

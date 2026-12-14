@@ -1,47 +1,47 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:NJMTq5va-LwwJyv46o7ee a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:9JZUardt ;
-    rdf:predicate <> ;
-    rdf:subject faam:NJMTq5va ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:NJMTq5va-VfzEQT4QV6Gr a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
+faam:NJMTq5va-HdLx6xfspWy7 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-08-27" ;
-    rdf:object faam:9JZUardt ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:NJMTq5va ;
-    wdt:P131 faam:dtkJhYLf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:NJMTq5va-dyQtYNoQpT4D a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:WUZ8VDyK ;
+faam:NJMTq5va-YPETFTWu5FPZ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/WUZ8VDyK> ;
     rdf:predicate <> ;
     rdf:subject faam:NJMTq5va .
 
+faam:NJMTq5va-kJzGFz8drWbm a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:NJMTq5va ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
 faam:NJMTq5va a rdfs:Resource ;
     rdfs:label "Ma Bien-Aimée" ;
-    <> faam:9JZUardt,
-        faam:WUZ8VDyK ;
+    <> <https://nicholascornia89.github.io/faam/entity/9JZUardt>,
+        <https://nicholascornia89.github.io/faam/entity/WUZ8VDyK> ;
     bf:Note "L'Illustration, N. 3209" ;
     bf:PublisherNumber "16005531",
         "39658397785766",
         "ORP-20143988p28" ;
     bf:ShelfMark "KTS1 H.11.map.008" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .
 

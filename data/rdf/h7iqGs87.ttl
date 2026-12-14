@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -18,31 +18,31 @@ faam:h7iqGs87 a rdfs:Resource ;
         "Jakob Ludwig Felix Mendelssohn Bartholdy",
         "Mendelssohn",
         "Mendelssohn-Bartholdy" ;
-    wdt:P108 faam:PBdH8TpS ;
-    wdt:P1303 faam:8cygiHEB,
-        faam:G8tgNnWV,
-        faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:YqhiCoLK ;
-    wdt:P737 faam:BYQnQdSz,
-        faam:MaUbEzxG,
-        faam:SHxocKpW,
-        faam:WmRXBH5x,
-        faam:fqtj7Nqz,
-        faam:nmvHNzAd ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/PBdH8TpS> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/YqhiCoLK> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/BYQnQdSz>,
+        <https://nicholascornia89.github.io/faam/entity/MaUbEzxG>,
+        <https://nicholascornia89.github.io/faam/entity/SHxocKpW>,
+        <https://nicholascornia89.github.io/faam/entity/WmRXBH5x>,
+        <https://nicholascornia89.github.io/faam/entity/fqtj7Nqz>,
+        <https://nicholascornia89.github.io/faam/entity/nmvHNzAd> ;
     schema:birthDate "1809-02-03" ;
-    schema:birthPlace faam:TrVTMFdZ ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/TrVTMFdZ> ;
     schema:deathDate "1847-11-04" ;
-    schema:deathPlace faam:4GU7NjmQ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:XWcaJQty,
-        faam:YrCfZ8vh,
-        faam:ZhptKYF3,
-        faam:mGWMWMfo ;
-    schema:nationality faam:Bwqn3dni .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/mGWMWMfo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Bwqn3dni> .
 

@@ -1,73 +1,73 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:eEC74fNj-Jfv2PeCh8b3c a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:LLpPqfa8 ;
-    rdf:predicate <> ;
-    rdf:subject faam:eEC74fNj .
-
-faam:eEC74fNj-NG4H2ganTdQj a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:X8CowJzi ;
+faam:eEC74fNj-LaSHhGXoVfB7 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:eEC74fNj ;
-    wdt:P131 faam:4g8XzGFP .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
-faam:eEC74fNj-S7LdzRyNhZ8R a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:Mj6zznNc ;
+faam:eEC74fNj-fJQ8AUKMUBvy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
     rdf:predicate <> ;
     rdf:subject faam:eEC74fNj .
 
-faam:eEC74fNj-bapLewkxS2Gd a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:SfdhwsSz ;
+faam:eEC74fNj-i2bG5jRX5yDG a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj .
+
+faam:eEC74fNj-kVzdXVbN3Qus a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Mj6zznNc> ;
     rdf:predicate <> ;
     rdf:subject faam:eEC74fNj .
 
 faam:eEC74fNj a rdfs:Resource ;
     rdfs:label "Souvenirs Dramatiques : Arrangés en Quatuors pour Piano, 2 Violons et Violoncelle : 18e La Flûte enchantée" ;
-    <> faam:LLpPqfa8,
-        faam:Mj6zznNc,
-        faam:SfdhwsSz,
-        faam:X8CowJzi ;
+    <> <https://nicholascornia89.github.io/faam/entity/LLpPqfa8>,
+        <https://nicholascornia89.github.io/faam/entity/Mj6zznNc>,
+        <https://nicholascornia89.github.io/faam/entity/SfdhwsSz>,
+        <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     bf:PublisherNumber "16003987",
         "70793937314291",
         "KCG-000750767" ;
     bf:ShelfMark "DS-4338" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:YDUFYBeT,
-        faam:h2REmxTx ;
-    ns1:editiorial_annotation faam:6fQyHcwz,
-        faam:7WfWytMV,
-        faam:7XBG3iZJ,
-        faam:9tkKrhbM,
-        faam:Cbxx8HUs,
-        faam:D6RjeTWv,
-        faam:DT4vQExr,
-        faam:EgkVbUEo,
-        faam:EqtAuzbH,
-        faam:GpNEm7nw,
-        faam:HKyA3Qzz,
-        faam:LQE77nqs,
-        faam:SRaiiKJr,
-        faam:TK9UAG2p,
-        faam:eJhxFoas,
-        faam:eSzqVmee,
-        faam:j3tnVzW5,
-        faam:kxAqh9HR,
-        faam:mkCY9LDD ;
-    ns1:handwritten_annotation faam:H9peVKU2 ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR,
-        faam:guXbuHaq ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/YDUFYBeT>,
+        <https://nicholascornia89.github.io/faam/entity/h2REmxTx> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+        <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
+        <https://nicholascornia89.github.io/faam/entity/Cbxx8HUs>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/DT4vQExr>,
+        <https://nicholascornia89.github.io/faam/entity/EgkVbUEo>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/TK9UAG2p>,
+        <https://nicholascornia89.github.io/faam/entity/eJhxFoas>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/H9peVKU2> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+        <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:hasPart """<ul>
 <li> N.1 </li>
 <li> N.2 </li>
@@ -76,12 +76,12 @@ faam:eEC74fNj a rdfs:Resource ;
 <li> N.5 </li>
 <li> N.6 </li>
 </ul>""" ;
-    dcterms:subject faam:7AXGCpck,
-        faam:WiBZjkbR,
-        faam:mGvrzsgB ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:2nFJpnZ8,
-        faam:G8tgNnWV,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000750767> .
 

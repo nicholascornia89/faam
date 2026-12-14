@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -17,6 +17,6 @@ faam:mu52kCuH a rdfs:Resource ;
         "Université de Montpellier",
         "Université de Montpellier (2015-2021)",
         "Université de Montpellier (2022-....)" ;
-    wdt:P131 faam:nSBiXUi9 ;
-    wdt:P17 faam:BJqUa5Kf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/nSBiXUi9> ;
+    wdt:P17 <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

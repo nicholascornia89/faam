@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,15 +12,15 @@ faam:jqZT8vAB a rdfs:Resource ;
         "81781647875979" ;
     dc:description "Knosp, Gaston, 1874-1942" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1874",
         "1874-05-29" ;
-    schema:birthPlace faam:CBAqGowo ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/CBAqGowo> ;
     schema:deathDate "1942",
         "1942-02-06" ;
-    schema:deathPlace faam:4g8XzGFP ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:bX2aWAhB ;
-    schema:nationality faam:BJqUa5Kf,
-        faam:KgyiaBt3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

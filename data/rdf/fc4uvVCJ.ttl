@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,18 +14,18 @@ faam:fc4uvVCJ a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Louis Pierre Martin Norblin",
         "Louis Pierre Martin Norblin de la Gourdaine" ;
-    wdt:P108 faam:mNynReve ;
-    wdt:P1303 faam:2nFJpnZ8 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:DXj7pzxv,
-        faam:NnHKaK9g ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/DXj7pzxv>,
+        <https://nicholascornia89.github.io/faam/entity/NnHKaK9g> ;
     schema:birthDate "1781-12-02" ;
-    schema:birthPlace faam:44272D3z ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/44272D3z> ;
     schema:deathDate "1854-07-14" ;
-    schema:deathPlace faam:hVvudGum ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:JJEmNCK7 ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/hVvudGum> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/JJEmNCK7> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

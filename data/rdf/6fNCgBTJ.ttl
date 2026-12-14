@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,24 +12,24 @@ faam:6fNCgBTJ a rdfs:Resource ;
     rdfs:label "Emile Pessard" ;
     bf:PublisherNumber "15996090",
         "9100704990151" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "French composer" ;
     dcterms:type "Agent" ;
     skos:altLabel "Emile Louis Fortune Pessard",
         "Émile Louis Fortuné Pessard" ;
-    wdt:P108 faam:mNynReve ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:C2HMXPaX,
-        faam:DCNt8Rng,
-        faam:LjTkQJnC ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/C2HMXPaX>,
+        <https://nicholascornia89.github.io/faam/entity/DCNt8Rng>,
+        <https://nicholascornia89.github.io/faam/entity/LjTkQJnC> ;
     schema:birthDate "1843-05-29" ;
-    schema:birthPlace faam:dtkJhYLf,
-        faam:nnGHhiXS ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf>,
+        <https://nicholascornia89.github.io/faam/entity/nnGHhiXS> ;
     schema:deathDate "1917-02-10" ;
-    schema:deathPlace faam:cUF9twPC,
-        faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/cUF9twPC>,
+        <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

@@ -6,6 +6,8 @@ import yaml, os
 from pathlib import Path
 import re
 from typing import Any, List, Dict
+import math
+from urllib.parse import quote
 
 ### DIRECTORIES AND CONFIGURATION FILES
 
@@ -367,108 +369,161 @@ def retrieve_inception_date(
     print(f"Added {counter} inception dates to entities.")
 
 
-## CUSTOM VERSION OF THE FUNCTION, SPECIFIC FOR FAAM CASE
+def strip_dot_slash(path) -> str:
+    """'./data/x' -> 'data/x'. Unlike str.lstrip("./") it only removes leading './' and never eats
+    the leading dots of '../x' or '.hidden'."""
+    p = str(path).strip().replace("\\", "/")
+    while p.startswith("./"):
+        p = p[2:]
+    return p
+
+
+def join_url(base: str, path: str) -> str:
+    """Join a base URL and a repository-relative path.
+    - keeps the '//' of 'https://' (the old .replace('//', '/') turned it into 'https:/');
+    - does not repeat path segments the base already ends with, so it works whether vault_url is
+      '.../main' or '.../main/data/faam' for a path like 'data/faam/assets/thumbs/X.gif'.
+    """
+    base = str(base).rstrip("/")
+    segs = [s for s in strip_dot_slash(path).split("/") if s]
+    base_segs = base.split("/")
+    for n in range(min(len(base_segs), len(segs)), 0, -1):
+        if base_segs[-n:] == segs[:n]:
+            segs = segs[n:]
+            break
+    return "/".join([base] + [quote(s) for s in segs])
+
+
+def as_image_url(value, vault_base_url: str) -> str:
+    """Normalize an image value to one absolute URL, or an empty string."""
+    if value is None or (isinstance(value, float) and math.isnan(value)):
+        return ""
+    if isinstance(value, list):
+        for item in value:
+            url = as_image_url(item, vault_base_url)
+            if url:
+                return url
+        return ""
+    if isinstance(value, dict):
+        return as_image_url(value.get("value") or value.get("url"), vault_base_url)
+
+    url = str(value).strip()
+    if not url:
+        return ""
+    if url.lower().startswith(("http:/", "https:/")):
+        return re.sub(r"^(https?):/+", r"\1://", url, flags=re.I)
+    return join_url(vault_base_url, url)
+
+
+def resolve_local(rel_path, search_roots):
+    """First existing location of a repository-relative path, trying each root in turn."""
+    rel = strip_dot_slash(rel_path)
+    for root in search_roots:
+        candidate = Path(root) / rel
+        if candidate.exists():
+            return candidate
+    return Path(rel)
+
+
+# --- replacement for extract_assets_from_local_paths() -------------------------------------------------
 def extract_assets_from_local_paths(
     yaml_dir: str | Path,
     vault_base_url: str,
     IIIF_manifest_path="IIIF_manifest",
     assets_path="local_asset_path",
+    search_roots=(".", ".."),
+    require_thumbnail_file=False,
 ):
     """
-    Crawls local directories and appends filenames (grouped by extension)
-    and IIIF manifest URLs to the entity's assets dictionary.
+    Crawls local directories and appends filenames (grouped by extension), IIIF manifest URLs and
+    images to the entity's assets dictionary.
+
+    assets/image always ends up as a list of {"value": absolute_url} (or "" if there is no image):
+      * the thumbnail (assets/thumbnails) comes first, as <vault_base_url>/<path>;
+      * images already present (e.g. Wikimedia Commons) are kept after it.
+
+    search_roots: folders where repository-relative paths such as 'data/faam/assets/scores/<ID>' are
+        looked for; ('.', '..') covers running the script from the repository root or from data/.
+    require_thumbnail_file: if True, a thumbnail whose file is not found on disk is not used, so that
+        add_default_image() can put the class icon instead of a broken link.
     """
     yaml_dir = Path(yaml_dir)
+    missing_thumbs = 0
 
     for f in yaml_dir.glob("*.y*ml"):
         entity = utilities.yaml2dict(f)
         if not entity:
             continue
 
-        # FIX 1: Defensive initialization of categories
-        # Prevents TypeError if 'assets' or 'statements' are 'null' in YAML
+        # Defensive initialization of categories (they can be 'null' in the YAML)
         if entity.get("statements") is None:
             entity["statements"] = {}
         if entity.get("assets") is None:
             entity["assets"] = {}
 
-        # 1. Collect all IIIF_manifests from statements
-        IIIF_keys = IIIF_manifest_path.split("/")
-        IIIF_value = None
-
-        # 1. Extract IIIF_manifest from nested statements (only depth 2 is allowed)
+        # 1. Extract IIIF_manifest from statements (path of depth 1 or 2)
         IIIF_keys = IIIF_manifest_path.split("/")
         IIIF_value = None
         try:
-            if len(IIIF_keys) == 0:
-                pass
-            elif len(IIIF_keys) == 1:
-                # extract IIIF value directly
+            if len(IIIF_keys) == 1:
                 IIIF_value = entity["statements"].get(IIIF_keys[0])
             elif len(IIIF_keys) == 2:
-                # nested case
-                # check if we have a list or dict structure
-                if isinstance(entity["statements"][IIIF_keys[0]], list):
-                    IIIF_value = []
-                    for elem in entity["statements"][IIIF_keys[0]]:
-                        if IIIF_keys[1] in elem.keys():
-                            IIIF_value.append(elem[IIIF_keys[1]])
+                node = entity["statements"][IIIF_keys[0]]
+                if isinstance(node, list):
+                    IIIF_value = [
+                        e[IIIF_keys[1]]
+                        for e in node
+                        if isinstance(e, dict) and e.get(IIIF_keys[1])
+                    ]
                 else:
-                    IIIF_value = [entity["statements"][IIIF_keys[0]].get(IIIF_keys[1])]
-            else:
-                # ignore more nested values
-                pass
-        except Exception as e:
+                    IIIF_value = [v for v in [node.get(IIIF_keys[1])] if v]
+        except Exception:
             pass
-
         entity["assets"]["iiif"] = IIIF_value
 
-        # 2. Collect local files from vault based on extension
+        # 2. Collect local files from the vault based on extension
         local_rel_path = entity["assets"].get(assets_path)
-
         if local_rel_path:
             try:
-                # Clean path
-                clean_rel_path = str(local_rel_path).lstrip("./")
-                assets_dir = Path(clean_rel_path)
-
+                assets_dir = resolve_local(local_rel_path, search_roots)
                 if assets_dir.exists() and assets_dir.is_dir():
-                    # Clear existing extension lists to avoid duplicates on re-runs
-                    # but keep the 'local_asset_path' and 'IIIF_manifest'
-                    keys_to_keep = [assets_path, "IIIF_manifest", "image"]
+                    # clear the extension lists of previous runs; keep everything else we need
+                    keys_to_keep = {
+                        assets_path,
+                        "iiif",
+                        "IIIF_manifest",
+                        "image",
+                        "thumbnails",
+                        "local_asset_path",
+                    }
                     entity["assets"] = {
                         k: v for k, v in entity["assets"].items() if k in keys_to_keep
                     }
-
                     for entry in sorted(assets_dir.iterdir(), key=lambda x: x.name):
                         if entry.is_file():
-                            # Normalize extension (e.g., 'jpg', 'xml', 'tei')
                             ext = entry.suffix.lstrip(".").lower()
-
-                            if ext not in entity["assets"]:
-                                entity["assets"][ext] = []
-
-                            entity["assets"][ext].append(entry.name)
+                            entity["assets"].setdefault(ext, []).append(entry.name)
             except Exception as e:
                 print(f"❌ Error processing assets for {f.name}: {e}")
 
-        # TRANSFORM LOCAL PATHS TO URLS
-        image_data = entity["assets"].get("image")
+        # 3. Use one image URL: prefer the thumbnail, then an existing image.
+        image_url = as_image_url(entity["assets"].get("image"), vault_base_url)
+        thumb = entity["assets"].get("thumbnails")
+        if thumb:
+            on_disk = resolve_local(thumb, search_roots).is_file()
+            if not on_disk:
+                missing_thumbs += 1
+            if on_disk or not require_thumbnail_file:
+                image_url = as_image_url(thumb, vault_base_url) or image_url
 
-        # CHECK: Ensure image_data is not NaN before processing
-        is_nan = isinstance(image_data, float) and math.isnan(image_data)
+        entity["assets"]["image"] = image_url
 
-        if image_data and not is_nan and isinstance(image_data, str):
-            if not image_data.startswith("http"):
-                img_path = image_data.lstrip("./")
-                full_url = f"{vault_base_url}/{img_path}".replace("//", "/")
-                entity["assets"]["image"] = [{"value": full_url}]
-        else:
-            # If it is NaN or missing, set it to an empty list to avoid D3 errors
-            entity["assets"]["image"] = ""
-
-        # Save the updated nested structure back to YAML
         utilities.dict2yaml(entity, f)
+
+    if missing_thumbs:
+        print(
+            f"⚠️  {missing_thumbs} thumbnails not found on disk (looked in {list(search_roots)})"
+        )
 
 
 ### CODE

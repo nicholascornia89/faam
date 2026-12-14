@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,13 +12,13 @@ faam:kFuM9vEH a rdfs:Resource ;
     rdfs:label "L. Corret" ;
     bf:PublisherNumber "16002609",
         "82582436853267" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "French composer, horn player and music arranger" ;
     dcterms:type "Agent" ;
     skos:altLabel "L. Corret aîné, L. Corret the Elder" ;
-    wdt:P1303 faam:SRXTUjuW ;
-    wdt:P31 faam:aJeJBesD ;
-    ns1:role faam:YvQmwaaW ;
-    schema:hasOccupation faam:4oDTHpMV,
-        faam:5aTYuVxp,
-        faam:GSNsghRd .
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/SRXTUjuW> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/4oDTHpMV>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/GSNsghRd> .
 

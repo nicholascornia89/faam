@@ -1,6 +1,6 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,8 +9,8 @@ faam:Gp5SCNZR a rdfs:Resource ;
     bf:PublisherNumber "15992120",
         "28948261817051" ;
     dcterms:type "Annotation" ;
-    wdt:P1535 faam:6UPEJgTQ,
-        faam:oMERLdSN ;
-    wdt:P279 faam:QeqFpJLJ ;
-    wdt:P31 faam:DidEqfmX .
+    wdt:P1535 <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ>,
+        <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    wdt:P279 <https://nicholascornia89.github.io/faam/entity/QeqFpJLJ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/DidEqfmX> .
 

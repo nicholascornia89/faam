@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,15 +12,15 @@ faam:Va5KisRw a rdfs:Resource ;
         "53881710724652" ;
     dc:description "Austrian composer (1850-1893)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:WVAicT8o ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/WVAicT8o> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1850-05-22" ;
-    schema:birthPlace faam:UvT8FR5N ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> ;
     schema:deathDate "1893-06-17" ;
-    schema:deathPlace faam:UvT8FR5N ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:SdTsrosX ;
-    schema:nationality faam:PYaeFADo,
-        faam:WaVFWWCZ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/SdTsrosX> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/PYaeFADo>,
+        <https://nicholascornia89.github.io/faam/entity/WaVFWWCZ> .
 

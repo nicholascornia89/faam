@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,7 +12,7 @@ faam:QEoYjgrW a rdfs:Resource ;
     dc:description "epic Italian poem by Ludovico Ariosto" ;
     dcterms:type "MusicComposition" ;
     skos:altLabel "Orlando furioso" ;
-    wdt:P144 faam:P5L5QHfS,
-        faam:o7nk6Uyh ;
-    wdt:P7937 faam:cgtepzqb .
+    wdt:P144 <https://nicholascornia89.github.io/faam/entity/P5L5QHfS>,
+        <https://nicholascornia89.github.io/faam/entity/o7nk6Uyh> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/cgtepzqb> .
 

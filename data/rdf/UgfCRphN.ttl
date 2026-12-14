@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,14 +13,14 @@ faam:UgfCRphN a rdfs:Resource ;
     dc:description "French opera singer (1825–1893)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Jean-Vital Ismaël Jammes" ;
-    wdt:P108 faam:XED8Jehz ;
-    wdt:P1303 faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/XED8Jehz> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1825-04-28" ;
-    schema:birthPlace faam:9VZfV9hd ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/9VZfV9hd> ;
     schema:deathDate "1893-06-13" ;
-    schema:deathPlace faam:Qbg9wtnb ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:9giCtFiy ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/Qbg9wtnb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/9giCtFiy> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

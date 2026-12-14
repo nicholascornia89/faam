@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -17,16 +17,16 @@ faam:U7R3c65e a rdfs:Resource ;
         "Andres Segovia Torres",
         "Andrés Segovia",
         "Andrés Segovia Torres, 1st Marquis of Salobreña" ;
-    wdt:P1303 faam:7RKddazD ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:deJ56hKz ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/7RKddazD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/deJ56hKz> ;
     schema:birthDate "1893-02-21" ;
-    schema:birthPlace faam:QxhBm7SM ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/QxhBm7SM> ;
     schema:deathDate "1987-06-02" ;
-    schema:deathPlace faam:kaDD9e3a ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:4rgowLtK,
-        faam:5aTYuVxp,
-        faam:L7DPWnnr ;
-    schema:nationality faam:FLkzgv4J .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/kaDD9e3a> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/4rgowLtK>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/FLkzgv4J> .
 

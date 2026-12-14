@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -16,20 +16,20 @@ faam:kXNArq5N a rdfs:Resource ;
         "Felipe Pedrell",
         "Felipe Pedrell Sabate",
         "Felipe Pedrell Sabaté" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:Q2SRZB6x,
-        faam:jhHqv86b ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/Q2SRZB6x>,
+        <https://nicholascornia89.github.io/faam/entity/jhHqv86b> ;
     schema:birthDate "1841-01-01",
         "1841-02-19" ;
-    schema:birthPlace faam:fjWSFqSh ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/fjWSFqSh> ;
     schema:deathDate "1922-01-01",
         "1922-08-19" ;
-    schema:deathPlace faam:Lanb7pQB,
-        faam:jvFHbkUT ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:ELKwPhtK,
-        faam:L7DPWnnr ;
-    schema:nationality faam:FLkzgv4J .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/Lanb7pQB>,
+        <https://nicholascornia89.github.io/faam/entity/jvFHbkUT> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ELKwPhtK>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/FLkzgv4J> .
 

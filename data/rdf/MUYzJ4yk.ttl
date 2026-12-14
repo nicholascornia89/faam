@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,26 +11,26 @@ faam:MUYzJ4yk a rdfs:Resource ;
     rdfs:label "Henry Purcell" ;
     bf:PublisherNumber "16005055",
         "38053404869670" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "English composer (1659–1695)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:ARCBiyhQ,
-        faam:Q8MBQBw7 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:HyZpWxUp ;
-    wdt:P737 faam:9JyELHrv,
-        faam:WEgPqx5q,
-        faam:X3xyZezw,
-        faam:o3dvxRnn ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ>,
+        <https://nicholascornia89.github.io/faam/entity/Q8MBQBw7> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/HyZpWxUp> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/9JyELHrv>,
+        <https://nicholascornia89.github.io/faam/entity/WEgPqx5q>,
+        <https://nicholascornia89.github.io/faam/entity/X3xyZezw>,
+        <https://nicholascornia89.github.io/faam/entity/o3dvxRnn> ;
     schema:birthDate "1659-09-10" ;
-    schema:birthPlace faam:7jcLcbUX ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/7jcLcbUX> ;
     schema:deathDate "1695-11-21" ;
-    schema:deathPlace faam:7jcLcbUX ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:5aTYuVxp,
-        faam:HkbL2euD,
-        faam:ZhptKYF3,
-        faam:bUujp3hi ;
-    schema:nationality faam:cR66R5HF .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/7jcLcbUX> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/HkbL2euD>,
+        <https://nicholascornia89.github.io/faam/entity/ZhptKYF3>,
+        <https://nicholascornia89.github.io/faam/entity/bUujp3hi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/cR66R5HF> .
 

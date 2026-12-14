@@ -1,76 +1,76 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:gW6tSWx3-FYX8Lr5YosW6 a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:cFRPbHXZ ;
+faam:gW6tSWx3-3ZytUjRDwGv8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/XSsy2sVu> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gW6tSWx3 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:gW6tSWx3-EhQqv5hKxxdw a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/cFRPbHXZ> ;
     rdf:predicate <> ;
     rdf:subject faam:gW6tSWx3 .
 
-faam:gW6tSWx3-NGFFWznNwKgL a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:XSsy2sVu ;
-    rdf:predicate <> ;
-    rdf:subject faam:gW6tSWx3 ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:gW6tSWx3-PWu5jnURitPN a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    rdf:object faam:KW3RZcDp ;
-    rdf:predicate <> ;
-    rdf:subject faam:gW6tSWx3 ;
-    wdt:P131 faam:AYShtw7v .
-
-faam:gW6tSWx3-ZTG49ZwzVgEL a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:9pjEsA6m ;
+faam:gW6tSWx3-FWaKfeQf6Ddh a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9pjEsA6m> ;
     rdf:predicate <> ;
     rdf:subject faam:gW6tSWx3 .
+
+faam:gW6tSWx3-bfoK4ik9vUBM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gW6tSWx3 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
 faam:gW6tSWx3 a rdfs:Resource ;
     rdfs:label "ROBERT LE DIABLE : Opéra en cinq actes : N° 3. Romance \"Va! va! va, dit-elle\"" ;
-    <> faam:9pjEsA6m,
-        faam:KW3RZcDp,
-        faam:XSsy2sVu,
-        faam:cFRPbHXZ ;
+    <> <https://nicholascornia89.github.io/faam/entity/9pjEsA6m>,
+        <https://nicholascornia89.github.io/faam/entity/KW3RZcDp>,
+        <https://nicholascornia89.github.io/faam/entity/XSsy2sVu>,
+        <https://nicholascornia89.github.io/faam/entity/cFRPbHXZ> ;
     bf:PublisherNumber "15992643",
         "75249344371267",
         "KCG-000122150" ;
     bf:ShelfMark "II651" ;
-    bf:heldBy faam:7jH33jwQ ;
-    bf:instanceOf faam:ehrsLmbA ;
-    ns1:editiorial_annotation faam:D6RjeTWv,
-        faam:E4rhHet3,
-        faam:amkJ6EBs,
-        faam:eJhxFoas,
-        faam:eSzqVmee,
-        faam:j3tnVzW5 ;
-    ns1:handwritten_annotation faam:7qCCArxX,
-        faam:DawBtzdU,
-        faam:HKyA3Qzz,
-        faam:JwqBvu9Z,
-        faam:SRaiiKJr,
-        faam:TUdHPWU8,
-        faam:UMravioT,
-        faam:aAsRZoVk,
-        faam:eSzqVmee,
-        faam:gb6MiJbD,
-        faam:ieqEGEHo ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:7AXGCpck,
-        faam:LmDaVvmF,
-        faam:WiBZjkbR,
-        faam:cRkwexHH,
-        faam:mGvrzsgB ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/ehrsLmbA> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+        <https://nicholascornia89.github.io/faam/entity/amkJ6EBs>,
+        <https://nicholascornia89.github.io/faam/entity/eJhxFoas>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/j3tnVzW5> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
+        <https://nicholascornia89.github.io/faam/entity/DawBtzdU>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z>,
+        <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/UMravioT>,
+        <https://nicholascornia89.github.io/faam/entity/aAsRZoVk>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
+        <https://nicholascornia89.github.io/faam/entity/ieqEGEHo> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/cRkwexHH>,
+        <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000122150> .
 

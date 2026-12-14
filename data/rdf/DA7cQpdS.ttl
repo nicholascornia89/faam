@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -11,6 +11,6 @@ faam:DA7cQpdS a rdfs:Resource ;
         "21781615593153" ;
     dc:description "library in Paris" ;
     dcterms:type "Organization" ;
-    wdt:P131 faam:7iF9WV6d ;
-    wdt:P17 faam:BJqUa5Kf .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/7iF9WV6d> ;
+    wdt:P17 <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

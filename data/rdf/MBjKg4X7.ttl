@@ -1,57 +1,57 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:MBjKg4X7-3m7RGPmj3ZCN a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
+faam:MBjKg4X7-6UfxyATZTZ79 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
+    rdf:predicate <> ;
+    rdf:subject faam:MBjKg4X7 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:MBjKg4X7-Gq8T68gKWCon a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/6UrJ5gwo> ;
     rdf:predicate <> ;
     rdf:subject faam:MBjKg4X7 .
 
-faam:MBjKg4X7-Ei5i9kerdGfC a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:cy2NFhfp ;
-    rdf:predicate <> ;
-    rdf:subject faam:MBjKg4X7 ;
-    wdt:P131 faam:dtkJhYLf .
-
-faam:MBjKg4X7-kkdM4nbHUCct a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:6UrJ5gwo ;
+faam:MBjKg4X7-RwLsSQymyKFa a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:MBjKg4X7 .
 
 faam:MBjKg4X7 a rdfs:Resource ;
     rdfs:label "Sérénade de Milenka: pour ténor: (ton original)" ;
-    <> faam:6UrJ5gwo,
-        faam:DDH7fEFM,
-        faam:cy2NFhfp ;
+    <> <https://nicholascornia89.github.io/faam/entity/6UrJ5gwo>,
+        <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
     bf:PublisherNumber "15992445",
         "37476576267752",
         "KCA-030902357919" ;
     bf:ShelfMark "MM-ZL-BLOCK-serenad-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:SogEdPnX ;
-    ns1:editiorial_annotation faam:48ukXYmB,
-        faam:6fQyHcwz,
-        faam:EqtAuzbH,
-        faam:GpNEm7nw,
-        faam:LQE77nqs,
-        faam:UJ57Ew5y ;
-    ns1:handwritten_annotation faam:AB4X4hGP,
-        faam:gb6MiJbD ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:6bssUuuV,
-        faam:8eHc2EdM,
-        faam:Th5WvPTu ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/SogEdPnX> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+        <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP>,
+        <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/6bssUuuV>,
+        <https://nicholascornia89.github.io/faam/entity/8eHc2EdM>,
+        <https://nicholascornia89.github.io/faam/entity/Th5WvPTu> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:12939634/N> .
 

@@ -1,6 +1,6 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -9,10 +9,10 @@ faam:kxAqh9HR a rdfs:Resource ;
     rdfs:label "tempo primo" ;
     bf:PublisherNumber "15992223",
         "83963019780203" ;
-    ns1:musical_parameter faam:R9hADWGS ;
+    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dcterms:type "Annotation" ;
-    wdt:P1535 faam:AcFWzeQH,
-        faam:YvQmwaaW ;
-    wdt:P279 faam:mkCY9LDD ;
-    wdt:P31 faam:fxtj72S3 .
+    wdt:P1535 <https://nicholascornia89.github.io/faam/entity/AcFWzeQH>,
+        <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    wdt:P279 <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/fxtj72S3> .
 

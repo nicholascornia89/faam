@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,31 +12,31 @@ faam:iY78UHRF a rdfs:Resource ;
     rdfs:label "César Franck" ;
     bf:PublisherNumber "16002417",
         "79227869806558" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Belgian-French composer and organist (1822–1890)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Cesar Franck",
         "Cesar-Auguste-Jean-Guillaume-Hubert Franck",
         "César Auguste Jean Guillaume Hubert Franck",
         "César-Auguste-Jean-Guillaume-Hubert Franck" ;
-    wdt:P108 faam:K4cyR6ei,
-        faam:mNynReve ;
-    wdt:P1303 faam:ARCBiyhQ ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:3FiGxCBk,
-        faam:mNynReve ;
-    wdt:P737 faam:6vuSuwrv,
-        faam:C2HMXPaX,
-        faam:GrmBeLEJ,
-        faam:SgJFWhdM,
-        faam:nqNsEqzn ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei>,
+        <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/ARCBiyhQ> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/3FiGxCBk>,
+        <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/6vuSuwrv>,
+        <https://nicholascornia89.github.io/faam/entity/C2HMXPaX>,
+        <https://nicholascornia89.github.io/faam/entity/GrmBeLEJ>,
+        <https://nicholascornia89.github.io/faam/entity/SgJFWhdM>,
+        <https://nicholascornia89.github.io/faam/entity/nqNsEqzn> ;
     schema:birthDate "1822-12-10" ;
-    schema:birthPlace faam:nSKgHevT ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/nSKgHevT> ;
     schema:deathDate "1890-11-08" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp ;
-    schema:nationality faam:BJqUa5Kf,
-        faam:Jj6yVN5E,
-        faam:KgyiaBt3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/Jj6yVN5E>,
+        <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

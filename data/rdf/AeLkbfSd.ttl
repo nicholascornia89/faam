@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,22 +15,22 @@ faam:AeLkbfSd a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Georg Wilhelm Hein... Haering",
         "Wilhelm Häring" ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:YqhiCoLK,
-        faam:Yrqr9knc ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/YqhiCoLK>,
+        <https://nicholascornia89.github.io/faam/entity/Yrqr9knc> ;
     schema:birthDate "1798-01-01",
         "1798-06-29" ;
-    schema:birthPlace faam:ghRTkNHk ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/ghRTkNHk> ;
     schema:deathDate "1871-01-01",
         "1871-12-16" ;
-    schema:deathPlace faam:9Tium4Fv ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:3Kncf32R,
-        faam:5aTYuVxp,
-        faam:FmskubuS,
-        faam:GSNsghRd,
-        faam:YrCfZ8vh,
-        faam:ZRPRu8Sj,
-        faam:fKBqCJio ;
-    schema:nationality faam:WN5PAeAx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/9Tium4Fv> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/3Kncf32R>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/FmskubuS>,
+        <https://nicholascornia89.github.io/faam/entity/GSNsghRd>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/ZRPRu8Sj>,
+        <https://nicholascornia89.github.io/faam/entity/fKBqCJio> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/WN5PAeAx> .
 

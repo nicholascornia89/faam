@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,24 +12,24 @@ faam:UeTdWiXH a rdfs:Resource ;
     rdfs:label "Ernst Wilhelm Fritsch" ;
     bf:PublisherNumber "16005728",
         "52077424002474" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dc:description "German musician (1840-1902)" ;
     dcterms:type "Agent" ;
     skos:altLabel "E.W. Fritzsch",
         "Ernst Wilhelm Fritzsch" ;
-    wdt:P31 faam:HmGw8E8i,
-        faam:aJeJBesD ;
-    wdt:P737 faam:2LiJbewP,
-        faam:M5pEm9dz,
-        faam:gkQPai8o ;
-    ns1:role faam:7tdgMgre ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/HmGw8E8i>,
+        <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2LiJbewP>,
+        <https://nicholascornia89.github.io/faam/entity/M5pEm9dz>,
+        <https://nicholascornia89.github.io/faam/entity/gkQPai8o> ;
     schema:birthDate "1840-08-24" ;
-    schema:birthPlace faam:kY3cFr77 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/kY3cFr77> ;
     schema:deathDate "1902-08-14" ;
-    schema:deathPlace faam:4GU7NjmQ ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:MwhmFC4w,
-        faam:bX2aWAhB,
-        faam:jQjsdegi,
-        faam:me4GX7oo,
-        faam:nuEgp7qK .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/MwhmFC4w>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB>,
+        <https://nicholascornia89.github.io/faam/entity/jQjsdegi>,
+        <https://nicholascornia89.github.io/faam/entity/me4GX7oo>,
+        <https://nicholascornia89.github.io/faam/entity/nuEgp7qK> .
 

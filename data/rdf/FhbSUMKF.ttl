@@ -1,6 +1,6 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -9,11 +9,11 @@ faam:FhbSUMKF a rdfs:Resource ;
     rdfs:label "passaggio" ;
     bf:PublisherNumber "15992178",
         "26771342913856" ;
-    ns1:musical_parameter faam:2kxvrpzm,
-        faam:R9hADWGS ;
+    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/2kxvrpzm>,
+        <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dcterms:type "Annotation" ;
-    wdt:P1535 faam:oMERLdSN ;
-    wdt:P279 faam:93GDD9ND ;
-    wdt:P31 faam:6m3ZbnrF,
-        faam:ZcuAcbpG .
+    wdt:P1535 <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    wdt:P279 <https://nicholascornia89.github.io/faam/entity/93GDD9ND> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/6m3ZbnrF>,
+        <https://nicholascornia89.github.io/faam/entity/ZcuAcbpG> .
 

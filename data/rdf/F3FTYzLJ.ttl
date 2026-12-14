@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,23 +12,23 @@ faam:F3FTYzLJ a rdfs:Resource ;
     rdfs:label "Jean-Baptiste Faure" ;
     bf:PublisherNumber "16005779",
         "25456055494300" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "French baritone and composer" ;
     dcterms:type "Agent" ;
     skos:altLabel "J. Faure" ;
-    wdt:P108 faam:mNynReve ;
-    wdt:P1303 faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:NoJzBUwo,
-        faam:VVNY89Aj ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/NoJzBUwo>,
+        <https://nicholascornia89.github.io/faam/entity/VVNY89Aj> ;
     schema:birthDate "1830-01-15" ;
-    schema:birthPlace faam:R6dWWQrG ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/R6dWWQrG> ;
     schema:deathDate "1914-11-09" ;
-    schema:deathPlace faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:6wQB3rwq,
-        faam:9giCtFiy,
-        faam:L7DPWnnr ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/6wQB3rwq>,
+        <https://nicholascornia89.github.io/faam/entity/9giCtFiy>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

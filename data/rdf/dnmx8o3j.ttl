@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,16 +13,16 @@ faam:dnmx8o3j a rdfs:Resource ;
     dc:description "Russian composer (1859–1922)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Nikolay Alexandrovich Sokolov" ;
-    wdt:P108 faam:VwZmF2Uv ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/VwZmF2Uv> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1859-03-14" ;
-    schema:birthPlace faam:ZpwbPoZj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
     schema:deathDate "1922-03-27" ;
-    schema:deathPlace faam:ZpwbPoZj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:XWcaJQty ;
-    schema:nationality faam:DEbEnXwM,
-        faam:WGfsorKE .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/DEbEnXwM>,
+        <https://nicholascornia89.github.io/faam/entity/WGfsorKE> .
 

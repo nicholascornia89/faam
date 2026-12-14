@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,20 +15,20 @@ faam:5yDGjqgE a rdfs:Resource ;
     dcterms:type "Agent" ;
     skos:altLabel "Giuseppe Maria Cambini",
         "Giuseppe Maria Gioacchino Cambini" ;
-    wdt:P1303 faam:2nFJpnZ8,
-        faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1746-02-13" ;
-    schema:birthPlace faam:kW5V4cox ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/kW5V4cox> ;
     schema:deathDate "1825-12-29" ;
-    schema:deathPlace faam:dtkJhYLf,
-        faam:gMFUgkLu ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:9CVVGZdo,
-        faam:TDF2knmi ;
-    schema:nationality faam:NbmmLYHK,
-        faam:SGUpZ6gd,
-        faam:ZKpN3zof,
-        faam:exS3Z92c .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/dtkJhYLf>,
+        <https://nicholascornia89.github.io/faam/entity/gMFUgkLu> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/NbmmLYHK>,
+        <https://nicholascornia89.github.io/faam/entity/SGUpZ6gd>,
+        <https://nicholascornia89.github.io/faam/entity/ZKpN3zof>,
+        <https://nicholascornia89.github.io/faam/entity/exS3Z92c> .
 

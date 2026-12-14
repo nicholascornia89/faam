@@ -1,85 +1,85 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:kUKZ2wfP-2hL8hbZWhJ2V a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
+faam:kUKZ2wfP-2bdmNZDYwY8B a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/6iVvX3mY> ;
+    rdf:predicate <> ;
+    rdf:subject faam:kUKZ2wfP .
+
+faam:kUKZ2wfP-3fD635iJmzor a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1906" ;
-    rdf:object faam:X8CowJzi ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:kUKZ2wfP ;
-    wdt:P131 faam:g9oYkZyL .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/g9oYkZyL> .
 
-faam:kUKZ2wfP-KEHXRyyiUL4u a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:2yHpmJQV ;
+faam:kUKZ2wfP-YnrgHnsF5Gi5 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
     rdf:predicate <> ;
     rdf:subject faam:kUKZ2wfP .
 
-faam:kUKZ2wfP-PepT3VSLgvTU a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:6iVvX3mY ;
-    rdf:predicate <> ;
-    rdf:subject faam:kUKZ2wfP .
-
-faam:kUKZ2wfP-bFPhFyfgykCA a rdf:Statement ;
-    bf:Role faam:6UPEJgTQ ;
-    rdf:object faam:Xqd8kuF3 ;
+faam:kUKZ2wfP-ZRSLqAYY2gQT a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xqd8kuF3> ;
     rdf:predicate <> ;
     rdf:subject faam:kUKZ2wfP .
 
 faam:kUKZ2wfP a rdfs:Resource ;
     rdfs:label "Ungarische Rhapsodien Band 2" ;
-    <> faam:2yHpmJQV,
-        faam:6iVvX3mY,
-        faam:X8CowJzi,
-        faam:Xqd8kuF3 ;
+    <> <https://nicholascornia89.github.io/faam/entity/2yHpmJQV>,
+        <https://nicholascornia89.github.io/faam/entity/6iVvX3mY>,
+        <https://nicholascornia89.github.io/faam/entity/X8CowJzi>,
+        <https://nicholascornia89.github.io/faam/entity/Xqd8kuF3> ;
     bf:PublisherNumber "15992548",
         "83007958517907",
         "KCA-030904702872" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:8z5Pbih8,
-        faam:PHTHD3zR,
-        faam:Tt2RxxEE,
-        faam:mRF6cnDc ;
-    ns1:editiorial_annotation faam:2qoBxv5j,
-        faam:48ukXYmB,
-        faam:7WfWytMV,
-        faam:D6RjeTWv,
-        faam:EXzrp8XT,
-        faam:GpNEm7nw,
-        faam:HHYqWvTC,
-        faam:LQE77nqs,
-        faam:amkJ6EBs,
-        faam:eNyFmkHC,
-        faam:mkCY9LDD ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:EqtAuzbH,
-        faam:GpNEm7nw,
-        faam:HKyA3Qzz,
-        faam:K4TocMAK,
-        faam:LQE77nqs,
-        faam:TLaaNgbw,
-        faam:TUdHPWU8,
-        faam:eNyFmkHC,
-        faam:gb6MiJbD,
-        faam:j3tnVzW5 ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/8z5Pbih8>,
+        <https://nicholascornia89.github.io/faam/entity/PHTHD3zR>,
+        <https://nicholascornia89.github.io/faam/entity/Tt2RxxEE>,
+        <https://nicholascornia89.github.io/faam/entity/mRF6cnDc> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+        <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/EXzrp8XT>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/HHYqWvTC>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/amkJ6EBs>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/K4TocMAK>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/TLaaNgbw>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+        <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
+        <https://nicholascornia89.github.io/faam/entity/j3tnVzW5> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:hasPart """<ul>
 <li> IX. Le Carnaval de Pesth</li>
 <li> X. </li>
 <li> XI. </li>
 <li> XII. </li>
 </ul>""" ;
-    dcterms:subject faam:DsBHiL3K,
-        faam:fCPKhUxw ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/DsBHiL3K>,
+        <https://nicholascornia89.github.io/faam/entity/fCPKhUxw> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://anet.be/record/opacdkvc//N> .
 

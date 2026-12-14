@@ -1,56 +1,56 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:JrXChdhy-269wS3nucFg9 a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
+faam:JrXChdhy-2vgpVQjukpTD a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GyJBKL3i> ;
+    rdf:predicate <> ;
+    rdf:subject faam:JrXChdhy ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
+
+faam:JrXChdhy-C9h7WYDCmLKB a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MdFCS4qM> ;
     rdf:predicate <> ;
     rdf:subject faam:JrXChdhy .
 
-faam:JrXChdhy-GJJPeKJhnsWB a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:GyJBKL3i ;
-    rdf:predicate <> ;
-    rdf:subject faam:JrXChdhy ;
-    wdt:P131 faam:4GU7NjmQ .
-
-faam:JrXChdhy-Qv2XYoxnczdy a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:MdFCS4qM ;
+faam:JrXChdhy-nKLnNUYxsNWW a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:JrXChdhy .
 
 faam:JrXChdhy a rdfs:Resource ;
     rdfs:label "Festpräludium : zu dem Choral \"Ein' feste Burg ist unser Gott\": für die Orgel, op. 38" ;
-    <> faam:DDH7fEFM,
-        faam:GyJBKL3i,
-        faam:MdFCS4qM ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/GyJBKL3i>,
+        <https://nicholascornia89.github.io/faam/entity/MdFCS4qM> ;
     bf:PublisherNumber "15992345",
         "32942151327223",
         "KCA-030904127666" ;
     bf:ShelfMark "MM-TO-BAUME-festpra-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:eME3yXnk ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:7qCCArxX,
-        faam:GpNEm7nw,
-        faam:Jx8FMpyt,
-        faam:LQE77nqs,
-        faam:NRsZG792,
-        faam:iZiYk6VC,
-        faam:iyfjpyT2 ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:LCBnZLoP,
-        faam:Rn2iLGJr ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/eME3yXnk> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/Jx8FMpyt>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
+        <https://nicholascornia89.github.io/faam/entity/iZiYk6VC>,
+        <https://nicholascornia89.github.io/faam/entity/iyfjpyT2> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/LCBnZLoP>,
+        <https://nicholascornia89.github.io/faam/entity/Rn2iLGJr> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:8cygiHEB ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:14807728/N> .
 

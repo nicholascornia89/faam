@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,18 +13,18 @@ faam:CSRR6e6p a rdfs:Resource ;
     dc:description "British-Hungarian composer (1905–1960)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Matyas Seiber" ;
-    wdt:P1303 faam:2nFJpnZ8 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:NCABARog ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/NCABARog> ;
     schema:birthDate "1905-05-04" ;
-    schema:birthPlace faam:Q8KpiYwX ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Q8KpiYwX> ;
     schema:deathDate "1960-09-24" ;
-    schema:deathPlace faam:BtCAkKfM ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:JJEmNCK7,
-        faam:L7DPWnnr,
-        faam:XWcaJQty ;
-    schema:nationality faam:3U7ywGMJ,
-        faam:KmPGztnu .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/BtCAkKfM> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/JJEmNCK7>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3U7ywGMJ>,
+        <https://nicholascornia89.github.io/faam/entity/KmPGztnu> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,19 +14,19 @@ faam:Rg9gr2Zq a rdfs:Resource ;
     dc:description "American composer (1917-2003)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Lou Silver Harrison" ;
-    wdt:P108 faam:VWN9Vxiq ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:2GBdnqZh,
-        faam:dMyrQyHE ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/VWN9Vxiq> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2GBdnqZh>,
+        <https://nicholascornia89.github.io/faam/entity/dMyrQyHE> ;
     schema:birthDate "1917-05-14" ;
-    schema:birthPlace faam:W9kRJg9S ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/W9kRJg9S> ;
     schema:deathDate "2003-02-02" ;
-    schema:deathPlace faam:AgqVHBTT ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:3Kncf32R,
-        faam:5aTYuVxp,
-        faam:ELKwPhtK,
-        faam:ZR4bMGvs,
-        faam:gPszdmNe ;
-    schema:nationality faam:fiWxEeqn .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/AgqVHBTT> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/3Kncf32R>,
+        <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ELKwPhtK>,
+        <https://nicholascornia89.github.io/faam/entity/ZR4bMGvs>,
+        <https://nicholascornia89.github.io/faam/entity/gPszdmNe> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/fiWxEeqn> .
 

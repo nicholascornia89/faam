@@ -1,58 +1,58 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:WhX6dcQv-ACBL9qkJfsVL a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:nTmL95bR ;
-    rdf:predicate <> ;
-    rdf:subject faam:WhX6dcQv .
-
-faam:WhX6dcQv-Fwm5CsxZe5Fq a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:ebhZpZbu ;
-    rdf:predicate <> ;
-    rdf:subject faam:WhX6dcQv .
-
-faam:WhX6dcQv-Kbi7s4v3LvLf a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
+faam:WhX6dcQv-CtmEhscFmztT a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1688" ;
-    rdf:object faam:ebhZpZbu ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/ebhZpZbu> ;
     rdf:predicate <> ;
     rdf:subject faam:WhX6dcQv ;
-    wdt:P131 faam:96rVh94r .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/96rVh94r> .
+
+faam:WhX6dcQv-Sebrv4CtCR9K a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/ebhZpZbu> ;
+    rdf:predicate <> ;
+    rdf:subject faam:WhX6dcQv .
+
+faam:WhX6dcQv-aKgn2uNR5Jib a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/nTmL95bR> ;
+    rdf:predicate <> ;
+    rdf:subject faam:WhX6dcQv .
 
 faam:WhX6dcQv a rdfs:Resource ;
     rdfs:label "Harmonia Sacra or Divine Hymns and Dialogues : with a Thorow Bass for the Theorbo-Lute, Bass Viol, Harpsichord, or Organ. vols. 1-2" ;
-    <> faam:ebhZpZbu,
-        faam:nTmL95bR ;
+    <> <https://nicholascornia89.github.io/faam/entity/ebhZpZbu>,
+        <https://nicholascornia89.github.io/faam/entity/nTmL95bR> ;
     bf:Note "Some pages are missing." ;
     bf:PublisherNumber "16004140",
         "56092189139299",
         "ORP-20134135" ;
     bf:ShelfMark "KTS1 C1.33 07E42" ;
-    bf:heldBy faam:U7DY6oXy ;
-    bf:instanceOf faam:Uf655iQV ;
-    ns1:editiorial_annotation faam:ePSpfWmF ;
-    ns1:handwritten_annotation faam:2qoBxv5j,
-        faam:PprjdkHE,
-        faam:TUdHPWU8,
-        faam:UMravioT,
-        faam:ePSpfWmF ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/Uf655iQV> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/ePSpfWmF> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+        <https://nicholascornia89.github.io/faam/entity/PprjdkHE>,
+        <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+        <https://nicholascornia89.github.io/faam/entity/UMravioT>,
+        <https://nicholascornia89.github.io/faam/entity/ePSpfWmF> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:hasPart "2 Volumes." ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:QELJUJBf,
-        faam:awRfkzzU,
-        faam:nhyHiCdi ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/QELJUJBf>,
+        <https://nicholascornia89.github.io/faam/entity/awRfkzzU>,
+        <https://nicholascornia89.github.io/faam/entity/nhyHiCdi> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:k59fQ7su ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/k59fQ7su> ;
     schema:url <https://koha.orpheusinstituut.be/cgi-bin/koha/catalogue/detail.pl?biblionumber=1637> .
 

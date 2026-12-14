@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -19,32 +19,32 @@ faam:QSZVEcCs a rdfs:Resource ;
         "Alexander Porfiryevich Borodin",
         "Alexandre Borodine",
         "Alexandre Porfirievitch Borodine" ;
-    wdt:P108 faam:PGnoaY2D ;
-    wdt:P1303 faam:2nFJpnZ8,
-        faam:AdNoqEfD,
-        faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:7rEtykNP,
-        faam:DMkpWhfF,
-        faam:Yr3wwkgS ;
-    wdt:P737 faam:HADkrZop ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/PGnoaY2D> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
+        <https://nicholascornia89.github.io/faam/entity/AdNoqEfD>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/7rEtykNP>,
+        <https://nicholascornia89.github.io/faam/entity/DMkpWhfF>,
+        <https://nicholascornia89.github.io/faam/entity/Yr3wwkgS> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/HADkrZop> ;
     schema:birthDate "1833-10-13",
         "1833-10-31",
         "1833-11-12" ;
-    schema:birthPlace faam:ZpwbPoZj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
     schema:deathDate "1887-02",
         "1887-02-15",
         "1887-02-28" ;
-    schema:deathPlace faam:ZpwbPoZj ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:Gmyihe9r,
-        faam:JJEmNCK7,
-        faam:QEpV8SNM,
-        faam:RVTQxuie,
-        faam:T6nAVeGM,
-        faam:TBYigQyt,
-        faam:aB6ga3Wq,
-        faam:bX2aWAhB ;
-    schema:nationality faam:DEbEnXwM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/Gmyihe9r>,
+        <https://nicholascornia89.github.io/faam/entity/JJEmNCK7>,
+        <https://nicholascornia89.github.io/faam/entity/QEpV8SNM>,
+        <https://nicholascornia89.github.io/faam/entity/RVTQxuie>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TBYigQyt>,
+        <https://nicholascornia89.github.io/faam/entity/aB6ga3Wq>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/DEbEnXwM> .
 

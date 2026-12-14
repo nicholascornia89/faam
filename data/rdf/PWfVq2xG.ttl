@@ -1,49 +1,49 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:PWfVq2xG-RGDDJ7JUtVmC a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:9jCVkUSz ;
+faam:PWfVq2xG-h2MaEbBty4vT a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9jCVkUSz> ;
     rdf:predicate <> ;
     rdf:subject faam:PWfVq2xG ;
-    wdt:P131 faam:bSzLPudk .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
 
-faam:PWfVq2xG-T3zsZgvrnKMp a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:Ta5ni5cL ;
+faam:PWfVq2xG-mLZcsxaSkoUu a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Ta5ni5cL> ;
     rdf:predicate <> ;
     rdf:subject faam:PWfVq2xG .
 
 faam:PWfVq2xG a rdfs:Resource ;
     rdfs:label "Aria uit het Voicespel Isa: voor soprano-stem met klavierbegeleiding" ;
-    <> faam:9jCVkUSz,
-        faam:Ta5ni5cL ;
+    <> <https://nicholascornia89.github.io/faam/entity/9jCVkUSz>,
+        <https://nicholascornia89.github.io/faam/entity/Ta5ni5cL> ;
     bf:PublisherNumber "16002631",
         "42035704205324",
         "KCA-030902412995" ;
     bf:ShelfMark "MM-ZL-BENOI-isa-1" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    bf:instanceOf faam:EgdteRr6 ;
-    ns1:editiorial_annotation faam:EqtAuzbH,
-        faam:GpNEm7nw,
-        faam:LQE77nqs,
-        faam:m9rNaSAR,
-        faam:mkCY9LDD ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:7AXGCpck,
-        faam:8eHc2EdM,
-        faam:LmDaVvmF,
-        faam:WiBZjkbR,
-        faam:mGvrzsgB ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    bf:instanceOf <https://nicholascornia89.github.io/faam/entity/EgdteRr6> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
+        <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/8eHc2EdM>,
+        <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:12935675/N> .
 

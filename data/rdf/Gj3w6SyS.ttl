@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,24 +14,24 @@ faam:Gj3w6SyS a rdfs:Resource ;
     dc:description "French composer (1875-1937)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Maurice Joseph Ravel" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:2f832VwN,
-        faam:6fNCgBTJ,
-        faam:GsCCwH8o,
-        faam:Mj6zznNc,
-        faam:VfHXUrdP,
-        faam:WUZ8VDyK,
-        faam:btwYwVv8,
-        faam:gEt6mois ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/2f832VwN>,
+        <https://nicholascornia89.github.io/faam/entity/6fNCgBTJ>,
+        <https://nicholascornia89.github.io/faam/entity/GsCCwH8o>,
+        <https://nicholascornia89.github.io/faam/entity/Mj6zznNc>,
+        <https://nicholascornia89.github.io/faam/entity/VfHXUrdP>,
+        <https://nicholascornia89.github.io/faam/entity/WUZ8VDyK>,
+        <https://nicholascornia89.github.io/faam/entity/btwYwVv8>,
+        <https://nicholascornia89.github.io/faam/entity/gEt6mois> ;
     schema:birthDate "1875-03-07" ;
-    schema:birthPlace faam:7rzJP42T ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/7rzJP42T> ;
     schema:deathDate "1937-12-28" ;
-    schema:deathPlace faam:LpahSk8R,
-        faam:dtkJhYLf ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:T6nAVeGM,
-        faam:TDF2knmi ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/LpahSk8R>,
+        <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

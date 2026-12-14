@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,21 +12,21 @@ faam:HtNGgwXZ a rdfs:Resource ;
         "31050473596714" ;
     dc:description "Italian composer (1846-1922)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:EVBcTsBB ;
-    wdt:P1303 faam:9tdYnPBe,
-        faam:NFAxdnVA ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/EVBcTsBB> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/9tdYnPBe>,
+        <https://nicholascornia89.github.io/faam/entity/NFAxdnVA> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1846-02-23",
         "1846-02-24" ;
-    schema:birthPlace faam:kuQs9DeD ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/kuQs9DeD> ;
     schema:deathDate "1922-01-26",
         "1922-01-27" ;
-    schema:deathPlace faam:96rVh94r ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:TDF2knmi,
-        faam:VwRGjeiG,
-        faam:oJ9qmRVq ;
-    schema:nationality faam:Fkfrx6rD .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/96rVh94r> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/VwRGjeiG>,
+        <https://nicholascornia89.github.io/faam/entity/oJ9qmRVq> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Fkfrx6rD> .
 

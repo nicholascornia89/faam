@@ -1,54 +1,54 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Kpg5X5Dn-8WmdB6HvM5HA a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    rdf:object faam:DDH7fEFM ;
-    rdf:predicate <> ;
-    rdf:subject faam:Kpg5X5Dn .
-
-faam:Kpg5X5Dn-VvGoMWhcdRX2 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:jqZT8vAB ;
-    rdf:predicate <> ;
-    rdf:subject faam:Kpg5X5Dn .
-
-faam:Kpg5X5Dn-kmY8XVxVZH8h a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:X8CowJzi ;
+faam:Kpg5X5Dn-98KzuiWzU8yM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:Kpg5X5Dn ;
-    wdt:P131 faam:4g8XzGFP .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
+
+faam:Kpg5X5Dn-e6AFVNT7dNnY a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jqZT8vAB> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Kpg5X5Dn .
+
+faam:Kpg5X5Dn-iHdSJ7krGyWM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Kpg5X5Dn .
 
 faam:Kpg5X5Dn a rdfs:Resource ;
     rdfs:label "Six Mélodies" ;
-    <> faam:DDH7fEFM,
-        faam:X8CowJzi,
-        faam:jqZT8vAB ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/X8CowJzi>,
+        <https://nicholascornia89.github.io/faam/entity/jqZT8vAB> ;
     bf:Note """Dedication to "Madame De Meuleneere"
 Brussels, May 1912""" ;
     bf:PublisherNumber "16005365",
         "34833795304919",
         "ORP-20143703p6" ;
     bf:ShelfMark "KTS1 H.11.map.003" ;
-    bf:heldBy faam:U7DY6oXy ;
-    ns1:editiorial_annotation faam:EqtAuzbH ;
-    ns1:handwritten_annotation faam:7qCCArxX,
-        faam:hChNthvw ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:Rn2iLGJr,
-        faam:jvLF4xd6,
-        faam:nhyHiCdi ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/EqtAuzbH> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
+        <https://nicholascornia89.github.io/faam/entity/hChNthvw> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/Rn2iLGJr>,
+        <https://nicholascornia89.github.io/faam/entity/jvLF4xd6>,
+        <https://nicholascornia89.github.io/faam/entity/nhyHiCdi> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:NFAxdnVA,
-        faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22185> .
 

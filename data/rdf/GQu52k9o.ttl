@@ -1,56 +1,56 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GQu52k9o-CAmhwqHhqeMU a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    rdf:object faam:n2KyzS34 ;
+faam:GQu52k9o-5NxN97fCooVv a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     rdf:predicate <> ;
     rdf:subject faam:GQu52k9o .
 
-faam:GQu52k9o-DnsxczmhDkGW a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:bkF58EUQ ;
+faam:GQu52k9o-GFRha2RjD9XD a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/bkF58EUQ> ;
     rdf:predicate <> ;
     rdf:subject faam:GQu52k9o .
 
-faam:GQu52k9o-dDRDYYLiHUUH a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:n2KyzS34 ;
+faam:GQu52k9o-MQgQkhFAEGw7 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     rdf:predicate <> ;
     rdf:subject faam:GQu52k9o .
 
 faam:GQu52k9o a rdfs:Resource ;
     rdfs:label "(Preludio) circa 1740" ;
-    <> faam:bkF58EUQ,
-        faam:n2KyzS34 ;
+    <> <https://nicholascornia89.github.io/faam/entity/bkF58EUQ>,
+        <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     bf:PublisherNumber "15992729",
         "28153804843992",
         "CBM-TORRMsA106" ;
     bf:ShelfMark "TORR. Ms.A.106" ;
-    bf:heldBy faam:FqJJaJb7 ;
-    ns1:editiorial_annotation faam:D6RjeTWv,
-        faam:HKyA3Qzz,
-        faam:QyAptNqX,
-        faam:eSzqVmee,
-        faam:hJoKsjEm,
-        faam:kxAqh9HR,
-        faam:mMrUGL4h,
-        faam:mkCY9LDD,
-        faam:nQn3aXpr ;
-    ns1:score_complexity faam:KxvTqqX5 ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:Gx3B7DJH,
-        faam:QHAoKPG8,
-        faam:T9uNf9Ax,
-        faam:WiBZjkbR,
-        faam:YsZjAKhZ ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/FqJJaJb7> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+        <https://nicholascornia89.github.io/faam/entity/QyAptNqX>,
+        <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
+        <https://nicholascornia89.github.io/faam/entity/hJoKsjEm>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
+        <https://nicholascornia89.github.io/faam/entity/mMrUGL4h>,
+        <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
+        <https://nicholascornia89.github.io/faam/entity/nQn3aXpr> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
+        <https://nicholascornia89.github.io/faam/entity/QHAoKPG8>,
+        <https://nicholascornia89.github.io/faam/entity/T9uNf9Ax>,
+        <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
+        <https://nicholascornia89.github.io/faam/entity/YsZjAKhZ> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:Q8MBQBw7 ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/Q8MBQBw7> ;
     schema:url <https://polovea.sebina.it/SebinaOpac/resource/a-modo-di-notturno-preludio-circa-1740-bgaluppiil-buranello-17061785/VEA01143339> .
 

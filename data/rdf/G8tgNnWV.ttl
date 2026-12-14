@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -13,7 +13,7 @@ faam:G8tgNnWV a rdfs:Resource ;
     dc:description "bowed string instrument" ;
     dcterms:type "Concept" ;
     skos:altLabel "fiddle" ;
-    wdt:P279 faam:XLChPm5L,
-        faam:hBQw3Ynu ;
-    wdt:P31 faam:BnwWc34X .
+    wdt:P279 <https://nicholascornia89.github.io/faam/entity/XLChPm5L>,
+        <https://nicholascornia89.github.io/faam/entity/hBQw3Ynu> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/BnwWc34X> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,16 +14,16 @@ faam:mgfnr38k a rdfs:Resource ;
     dc:description "Italian Baroque composer and violinist (1695-1764)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Pietro Antonio Locatelli" ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:QyGsVBr2 ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/QyGsVBr2> ;
     schema:birthDate "1695-09-03" ;
-    schema:birthPlace faam:gjVYGcEQ ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/gjVYGcEQ> ;
     schema:deathDate "1764-03-30" ;
-    schema:deathPlace faam:d5Z68PVs ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:9CVVGZdo ;
-    schema:nationality faam:eYiHyUu4,
-        faam:foBZk7ps .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/d5Z68PVs> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/eYiHyUu4>,
+        <https://nicholascornia89.github.io/faam/entity/foBZk7ps> .
 

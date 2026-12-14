@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -10,6 +10,6 @@ faam:kU9xWPLM a rdfs:Resource ;
     bf:PublisherNumber "83002189465711" ;
     dc:description "opera" ;
     dcterms:type "MusicComposition" ;
-    wdt:P7937 faam:7AXGCpck,
-        faam:h78pJhGf .
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
+        <https://nicholascornia89.github.io/faam/entity/h78pJhGf> .
 

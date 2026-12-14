@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -14,18 +14,18 @@ faam:iGWTaGKR a rdfs:Resource ;
     dc:description "Belgian composer (1807-1866)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Adrien François Servais" ;
-    wdt:P108 faam:K4cyR6ei ;
-    wdt:P1303 faam:2nFJpnZ8 ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:UFbwTaUw ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/K4cyR6ei> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/UFbwTaUw> ;
     schema:birthDate "1807-06-06" ;
-    schema:birthPlace faam:DBDLXJHn ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/DBDLXJHn> ;
     schema:deathDate "1866-11-26" ;
-    schema:deathPlace faam:m8U7ZHMq ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:JJEmNCK7,
-        faam:L7DPWnnr,
-        faam:XWcaJQty ;
-    schema:nationality faam:KgyiaBt3 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/m8U7ZHMq> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/JJEmNCK7>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/KgyiaBt3> .
 

@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,31 +12,31 @@ faam:MVSxrEBT a rdfs:Resource ;
     rdfs:label "Bedřich Smetana" ;
     bf:PublisherNumber "16004305",
         "38084076008602" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Czech composer (1824–1884)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Bedrich Smetana" ;
-    wdt:P108 faam:TtcwU9bJ,
-        faam:UYUzWnMs,
-        faam:WjfrtPxg ;
-    wdt:P1303 faam:G8tgNnWV,
-        faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:koAEAXqV ;
-    wdt:P737 faam:eBb7qGqs ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/TtcwU9bJ>,
+        <https://nicholascornia89.github.io/faam/entity/UYUzWnMs>,
+        <https://nicholascornia89.github.io/faam/entity/WjfrtPxg> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
+        <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/koAEAXqV> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/eBb7qGqs> ;
     schema:birthDate "1824-03-02",
         "1824-04-02" ;
-    schema:birthPlace faam:iYUw435P ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/iYUw435P> ;
     schema:deathDate "1884-05-12" ;
-    schema:deathPlace faam:iR3nZ9nb ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:QBx3kSJW,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:bSHypyYG,
-        faam:bX2aWAhB ;
-    schema:nationality faam:PYaeFADo,
-        faam:WaVFWWCZ .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/iR3nZ9nb> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/QBx3kSJW>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/PYaeFADo>,
+        <https://nicholascornia89.github.io/faam/entity/WaVFWWCZ> .
 

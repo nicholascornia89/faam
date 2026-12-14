@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,27 +12,27 @@ faam:g6oGtxBi a rdfs:Resource ;
         "74450523892558" ;
     dc:description "Italian composer (1925–2003)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:89jLoa5o,
-        faam:LL5spm52,
-        faam:fbNjgZH4 ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:Bt83smaN ;
-    wdt:P737 faam:kZu2nCfq ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/89jLoa5o>,
+        <https://nicholascornia89.github.io/faam/entity/LL5spm52>,
+        <https://nicholascornia89.github.io/faam/entity/fbNjgZH4> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/Bt83smaN> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/kZu2nCfq> ;
     schema:birthDate "1925-10-24" ;
-    schema:birthPlace faam:523WyjKE,
-        faam:nBvQXgEp ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/523WyjKE>,
+        <https://nicholascornia89.github.io/faam/entity/nBvQXgEp> ;
     schema:deathDate "2003-05-27" ;
-    schema:deathPlace faam:D7zj8y2m ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM,
-        faam:TDF2knmi,
-        faam:XWcaJQty,
-        faam:aB6ga3Wq,
-        faam:bSHypyYG,
-        faam:bX2aWAhB ;
-    schema:nationality faam:Fkfrx6rD,
-        faam:fj46nffV .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/D7zj8y2m> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty>,
+        <https://nicholascornia89.github.io/faam/entity/aB6ga3Wq>,
+        <https://nicholascornia89.github.io/faam/entity/bSHypyYG>,
+        <https://nicholascornia89.github.io/faam/entity/bX2aWAhB> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/Fkfrx6rD>,
+        <https://nicholascornia89.github.io/faam/entity/fj46nffV> .
 

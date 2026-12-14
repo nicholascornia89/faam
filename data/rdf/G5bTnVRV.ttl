@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -11,5 +11,5 @@ faam:G5bTnVRV a rdfs:Resource ;
         "27491582221908" ;
     dc:description "Wikimedia disambiguation page" ;
     dcterms:type "Agent" ;
-    wdt:P31 faam:aF2g3cRF .
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aF2g3cRF> .
 

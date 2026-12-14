@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,23 +12,23 @@ faam:KJMivyK4 a rdfs:Resource ;
         "33793864739090" ;
     dc:description "Dutch conductor, recorder player and baroque flautist (1934–2014)" ;
     dcterms:type "Agent" ;
-    wdt:P108 faam:AdtLRLuK,
-        faam:H5vuG5rM ;
-    wdt:P1303 faam:LMnKWZg2,
-        faam:ktU2xaGm ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:4YwrEKVY,
-        faam:AdtLRLuK,
-        faam:fLYUtmf5 ;
-    wdt:P737 faam:BNsehx5m ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/AdtLRLuK>,
+        <https://nicholascornia89.github.io/faam/entity/H5vuG5rM> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/LMnKWZg2>,
+        <https://nicholascornia89.github.io/faam/entity/ktU2xaGm> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/4YwrEKVY>,
+        <https://nicholascornia89.github.io/faam/entity/AdtLRLuK>,
+        <https://nicholascornia89.github.io/faam/entity/fLYUtmf5> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/BNsehx5m> ;
     schema:birthDate "1934-10-30" ;
-    schema:birthPlace faam:d5Z68PVs ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/d5Z68PVs> ;
     schema:deathDate "2014-08-13" ;
-    schema:deathPlace faam:d5Z68PVs ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:49CMncTw,
-        faam:L7DPWnnr,
-        faam:TDF2knmi,
-        faam:XWcaJQty ;
-    schema:nationality faam:UjV2U7Sh .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/d5Z68PVs> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/49CMncTw>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi>,
+        <https://nicholascornia89.github.io/faam/entity/XWcaJQty> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/UjV2U7Sh> .
 

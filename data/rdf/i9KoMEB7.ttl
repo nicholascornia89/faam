@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,12 +13,12 @@ faam:i9KoMEB7 a rdfs:Resource ;
     dc:description "French violinist" ;
     dcterms:type "Agent" ;
     skos:altLabel "Jean Baptiste Martin Thomas" ;
-    wdt:P31 faam:aJeJBesD ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:birthDate "1770-04-15" ;
-    schema:birthPlace faam:M5RyJnDy ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/M5RyJnDy> ;
     schema:deathDate "1823-09-03" ;
-    schema:deathPlace faam:M5RyJnDy ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:9CVVGZdo ;
-    schema:nationality faam:BJqUa5Kf .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/M5RyJnDy> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/9CVVGZdo> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf> .
 

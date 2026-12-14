@@ -1,51 +1,51 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GMzf2weB-E9todGrd6rvQ a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
-    rdf:predicate <> ;
-    rdf:subject faam:GMzf2weB ;
-    wdt:P131 faam:AYShtw7v .
-
-faam:GMzf2weB-TT3quxPosh24 a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:QcnHx5uP ;
+faam:GMzf2weB-8NhAMKdDRTN9 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QcnHx5uP> ;
     rdf:predicate <> ;
     rdf:subject faam:GMzf2weB .
 
-faam:GMzf2weB-hR8qrh894FLn a rdf:Statement ;
-    bf:Role faam:9QaFAsRL ;
-    dcterms:date "1858-01-10" ;
-    rdf:object faam:KW3RZcDp ;
+faam:GMzf2weB-ApFK5SR23Yq8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:GMzf2weB ;
-    wdt:P131 faam:AYShtw7v .
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:GMzf2weB-SUq3w39cyyep a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    dcterms:date "1858-01-10" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GMzf2weB ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
 faam:GMzf2weB a rdfs:Resource ;
     rdfs:label "Grand Concerto : pour le Piano Forte avec Accompagnement d'Orchestre : Opéra 34." ;
-    <> faam:DDH7fEFM,
-        faam:KW3RZcDp,
-        faam:QcnHx5uP ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/KW3RZcDp>,
+        <https://nicholascornia89.github.io/faam/entity/QcnHx5uP> ;
     bf:PublisherNumber "15992634",
         "28054282903920",
         "KCG-000349238" ;
     bf:ShelfMark "II9780" ;
-    bf:heldBy faam:7jH33jwQ ;
-    ns1:handwritten_annotation faam:GpNEm7nw,
-        faam:LQE77nqs,
-        faam:eNyFmkHC ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:ZQLNVHnN ;
-    dcterms:subject faam:X8NxipyB,
-        faam:iHeydB2F ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+        <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    dcterms:subject <https://nicholascornia89.github.io/faam/entity/X8NxipyB>,
+        <https://nicholascornia89.github.io/faam/entity/iHeydB2F> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogus.hogent.be/catalog/hog01:000349238> .
 

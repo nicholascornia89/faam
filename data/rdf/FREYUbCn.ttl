@@ -1,53 +1,53 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:FREYUbCn-JTxL8YZVkAec a rdf:Statement ;
-    bf:Role faam:7tdgMgre ;
-    rdf:object faam:ngDuDyvn ;
-    rdf:predicate <> ;
-    rdf:subject faam:FREYUbCn ;
-    wdt:P131 faam:nSKgHevT .
-
-faam:FREYUbCn-WenEJaf6CYoi a rdf:Statement ;
-    bf:Role faam:oMERLdSN ;
-    rdf:object faam:DDH7fEFM ;
+faam:FREYUbCn-J3tstvtYzmqP a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/R4SyinuD> ;
     rdf:predicate <> ;
     rdf:subject faam:FREYUbCn .
 
-faam:FREYUbCn-dQdApphhvEMd a rdf:Statement ;
-    bf:Role faam:YvQmwaaW ;
-    rdf:object faam:R4SyinuD ;
+faam:FREYUbCn-SzdFMcnVGLE7 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/ngDuDyvn> ;
+    rdf:predicate <> ;
+    rdf:subject faam:FREYUbCn ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/nSKgHevT> .
+
+faam:FREYUbCn-bwoe7yeJ7WhX a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:FREYUbCn .
 
 faam:FREYUbCn a rdfs:Resource ;
     rdfs:label "Berceuse" ;
-    <> faam:DDH7fEFM,
-        faam:R4SyinuD,
-        faam:ngDuDyvn ;
+    <> <https://nicholascornia89.github.io/faam/entity/DDH7fEFM>,
+        <https://nicholascornia89.github.io/faam/entity/R4SyinuD>,
+        <https://nicholascornia89.github.io/faam/entity/ngDuDyvn> ;
     bf:PublisherNumber "15992522",
         "26210027605799",
         "KCA-030904192645" ;
     bf:ShelfMark "UM-SC-RENAR-berce-2" ;
-    bf:heldBy faam:2C9Fy8H6 ;
-    ns1:editiorial_annotation faam:6fQyHcwz,
-        faam:BCLeS5SR,
-        faam:D6RjeTWv,
-        faam:GepDoTXn,
-        faam:eNyFmkHC,
-        faam:kxAqh9HR,
-        faam:m9rNaSAR ;
-    ns1:handwritten_annotation faam:gb6MiJbD,
-        faam:mhohuJYG ;
-    ns1:score_complexity faam:WJHHh56W ;
-    ns1:score_format faam:XyayZhMR ;
+    bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
+    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+        <https://nicholascornia89.github.io/faam/entity/BCLeS5SR>,
+        <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
+        <https://nicholascornia89.github.io/faam/entity/GepDoTXn>,
+        <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+        <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
+        <https://nicholascornia89.github.io/faam/entity/m9rNaSAR> ;
+    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
+        <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
+    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:type "NotatedMusic" ;
-    wdt:P870 faam:PyGNLcfw ;
+    wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:14794102/N> .
 

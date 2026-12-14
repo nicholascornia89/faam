@@ -1,6 +1,6 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -9,11 +9,11 @@ faam:S8SxfonU a rdfs:Resource ;
     rdfs:label "measure subdivision" ;
     bf:PublisherNumber "15992126",
         "47138336154428" ;
-    ns1:musical_parameter faam:R9hADWGS ;
+    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dcterms:type "Annotation" ;
-    wdt:P1535 faam:AcFWzeQH,
-        faam:oMERLdSN ;
-    wdt:P279 faam:mkCY9LDD ;
-    wdt:P31 faam:DidEqfmX,
-        faam:XQ7Dcasr .
+    wdt:P1535 <https://nicholascornia89.github.io/faam/entity/AcFWzeQH>,
+        <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    wdt:P279 <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/DidEqfmX>,
+        <https://nicholascornia89.github.io/faam/entity/XQ7Dcasr> .
 

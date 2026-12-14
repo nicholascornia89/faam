@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -24,25 +24,25 @@ faam:FTmkdBnA a rdfs:Resource ;
         "Igor Strawinsky",
         "Jgor Strawinsky",
         "Stravinsky" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:7rEtykNP,
-        faam:atPgtkXM ;
-    wdt:P737 faam:3qxHzY3Z,
-        faam:DyTsrwPC ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/7rEtykNP>,
+        <https://nicholascornia89.github.io/faam/entity/atPgtkXM> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/3qxHzY3Z>,
+        <https://nicholascornia89.github.io/faam/entity/DyTsrwPC> ;
     schema:birthDate "1882-06-18" ;
-    schema:birthPlace faam:UVXp6EbH,
-        faam:ZpwbPoZj ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/UVXp6EbH>,
+        <https://nicholascornia89.github.io/faam/entity/ZpwbPoZj> ;
     schema:deathDate "1971-04-06" ;
-    schema:deathPlace faam:j3uWLALG ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:BPsUV5WT,
-        faam:T6nAVeGM,
-        faam:TDF2knmi ;
-    schema:nationality faam:3iEGZFo6,
-        faam:BJqUa5Kf,
-        faam:DEbEnXwM,
-        faam:fiWxEeqn,
-        faam:oHTSDFRc .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/j3uWLALG> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/BPsUV5WT>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM>,
+        <https://nicholascornia89.github.io/faam/entity/TDF2knmi> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/3iEGZFo6>,
+        <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/DEbEnXwM>,
+        <https://nicholascornia89.github.io/faam/entity/fiWxEeqn>,
+        <https://nicholascornia89.github.io/faam/entity/oHTSDFRc> .
 

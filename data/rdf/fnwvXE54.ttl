@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,26 +13,26 @@ faam:fnwvXE54 a rdfs:Resource ;
     dc:description "Scottish historian and humanist scholar; (1506-1582)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Seòras Bochanan" ;
-    wdt:P108 faam:P5SkNTZx,
-        faam:fjdADgJc ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:P5SkNTZx,
-        faam:X3H7fQfB ;
-    wdt:P737 faam:iYvVho7R ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/P5SkNTZx>,
+        <https://nicholascornia89.github.io/faam/entity/fjdADgJc> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/P5SkNTZx>,
+        <https://nicholascornia89.github.io/faam/entity/X3H7fQfB> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/iYvVho7R> ;
     schema:birthDate "1506-02",
         "1506-02-01" ;
-    schema:birthPlace faam:QPMQsN25 ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/QPMQsN25> ;
     schema:deathDate "1582-09-28",
         "1582-09-29" ;
-    schema:deathPlace faam:neyfxrfu ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:4oKtB5xy,
-        faam:6pfzESag,
-        faam:CaE8K7ZF,
-        faam:Ln6fxh2R,
-        faam:QXjRD4uh,
-        faam:YrCfZ8vh,
-        faam:fKBqCJio,
-        faam:nrDVDBKf ;
-    schema:nationality faam:S72kemb9 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/neyfxrfu> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/4oKtB5xy>,
+        <https://nicholascornia89.github.io/faam/entity/6pfzESag>,
+        <https://nicholascornia89.github.io/faam/entity/CaE8K7ZF>,
+        <https://nicholascornia89.github.io/faam/entity/Ln6fxh2R>,
+        <https://nicholascornia89.github.io/faam/entity/QXjRD4uh>,
+        <https://nicholascornia89.github.io/faam/entity/YrCfZ8vh>,
+        <https://nicholascornia89.github.io/faam/entity/fKBqCJio>,
+        <https://nicholascornia89.github.io/faam/entity/nrDVDBKf> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/S72kemb9> .
 

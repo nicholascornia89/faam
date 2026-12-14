@@ -1,8 +1,8 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <https://nicholascornia89.github.io/faam/property/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
+@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,23 +12,23 @@ faam:Ztsjgg35 a rdfs:Resource ;
     rdfs:label "Heinrich Schütz" ;
     bf:PublisherNumber "16002720",
         "62346567519123" ;
+    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "German composer and organist (1585–1672)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Heinrich Schutz",
         "Henrich Schütz",
         "Henricus Sagittarius" ;
-    wdt:P1303 faam:8cygiHEB ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:4rMryHtz,
-        faam:6L9tixhA ;
-    ns1:role faam:YvQmwaaW ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/4rMryHtz>,
+        <https://nicholascornia89.github.io/faam/entity/6L9tixhA> ;
     schema:birthDate "1585-10-18" ;
-    schema:birthPlace faam:J5dK7b7k ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/J5dK7b7k> ;
     schema:deathDate "1672-11-06" ;
-    schema:deathPlace faam:mRsCycJu ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:QJhBdvTq ;
-    schema:nationality faam:CTNhzr7a,
-        faam:U3AL7cRs .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/mRsCycJu> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/QJhBdvTq> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/CTNhzr7a>,
+        <https://nicholascornia89.github.io/faam/entity/U3AL7cRs> .
 

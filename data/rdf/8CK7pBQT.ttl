@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -13,9 +13,9 @@ faam:8CK7pBQT a rdfs:Resource ;
     dc:description "German teacher of music (1853–1916)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Iwan Otto Armand Knorr" ;
-    wdt:P108 faam:8o65FHVv,
-        faam:oUawCngd ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    schema:gender faam:ku2dT5kg .
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/8o65FHVv>,
+        <https://nicholascornia89.github.io/faam/entity/oUawCngd> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> .
 

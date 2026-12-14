@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -21,20 +21,20 @@ faam:EzW7C9iv a rdfs:Resource ;
         "Claude Achille Debussy",
         "Claude-Achille Debussy",
         "Debussy" ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:mNynReve ;
-    wdt:P737 faam:55e2GrNr,
-        faam:S8cQ5LB8 ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/mNynReve> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/55e2GrNr>,
+        <https://nicholascornia89.github.io/faam/entity/S8cQ5LB8> ;
     schema:birthDate "1862-08-22" ;
-    schema:birthPlace faam:ZC3PyamC ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/ZC3PyamC> ;
     schema:deathDate "1918-03-25" ;
-    schema:deathPlace faam:LpahSk8R ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:ELKwPhtK,
-        faam:T6nAVeGM ;
-    schema:nationality faam:BJqUa5Kf,
-        faam:SQ6NrVPz,
-        faam:VgmrzfPM .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/LpahSk8R> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/ELKwPhtK>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/BJqUa5Kf>,
+        <https://nicholascornia89.github.io/faam/entity/SQ6NrVPz>,
+        <https://nicholascornia89.github.io/faam/entity/VgmrzfPM> .
 

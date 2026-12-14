@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -12,19 +12,19 @@ faam:27z6kUqd a rdfs:Resource ;
         "205227080735" ;
     dc:description "Italian violist, violinist, teacher and composer (1658–1709)" ;
     dcterms:type "Agent" ;
-    wdt:P1303 faam:G8tgNnWV ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P737 faam:D6ZQ2XXM,
-        faam:EPRWE7g3,
-        faam:JLVXcpTY ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/D6ZQ2XXM>,
+        <https://nicholascornia89.github.io/faam/entity/EPRWE7g3>,
+        <https://nicholascornia89.github.io/faam/entity/JLVXcpTY> ;
     schema:birthDate "1658-04-22" ;
-    schema:birthPlace faam:Y84cmbXC ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/Y84cmbXC> ;
     schema:deathDate "1709-02-08" ;
-    schema:deathPlace faam:MxnLw4ay ;
-    schema:gender faam:ku2dT5kg ;
-    schema:hasOccupation faam:5aTYuVxp,
-        faam:9CVVGZdo,
-        faam:c5ZKjhf7,
-        faam:nuEgp7qK ;
-    schema:nationality faam:eYiHyUu4 .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/MxnLw4ay> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/ku2dT5kg> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/5aTYuVxp>,
+        <https://nicholascornia89.github.io/faam/entity/9CVVGZdo>,
+        <https://nicholascornia89.github.io/faam/entity/c5ZKjhf7>,
+        <https://nicholascornia89.github.io/faam/entity/nuEgp7qK> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/eYiHyUu4> .
 

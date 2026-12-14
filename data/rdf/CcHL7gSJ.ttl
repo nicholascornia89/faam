@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,12 +9,12 @@ faam:CcHL7gSJ a rdfs:Resource ;
     rdfs:label "Omnes amici mei, IGP 70" ;
     bf:PublisherNumber "16002685",
         "20724270578080" ;
-    dc:creator faam:nHfR4BAi ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
     dcterms:type "MusicComposition" ;
-    wdt:P5202 faam:8DHf9Yua,
-        faam:HznvzWQP,
-        faam:mK2saWSr ;
-    wdt:P7937 faam:BRFWyvXx,
-        faam:YJViDXyp,
-        faam:ik3NwdWW .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/8DHf9Yua>,
+        <https://nicholascornia89.github.io/faam/entity/HznvzWQP>,
+        <https://nicholascornia89.github.io/faam/entity/mK2saWSr> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/BRFWyvXx>,
+        <https://nicholascornia89.github.io/faam/entity/YJViDXyp>,
+        <https://nicholascornia89.github.io/faam/entity/ik3NwdWW> .
 

@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,7 +9,7 @@ faam:cXSqKR3A a rdfs:Resource ;
     rdfs:label "Violin Concerto No.2, Op.32" ;
     bf:PublisherNumber "16002479",
         "67476051703271" ;
-    dc:creator faam:SfdhwsSz ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
     dcterms:type "MusicComposition" ;
-    wdt:P7937 faam:X8NxipyB .
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/X8NxipyB> .
 

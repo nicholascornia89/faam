@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,10 +9,10 @@ faam:RUMoSRYx a rdfs:Resource ;
     rdfs:label "Choral Fantasy, Op.80" ;
     bf:PublisherNumber "16004211",
         "45866261662164" ;
-    dc:creator faam:TZfafBBe ;
+    dc:creator <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
     dcterms:type "MusicComposition" ;
-    wdt:P5202 faam:KQYeWCdx ;
-    wdt:P7937 faam:PNUCXvjA,
-        faam:YVdQHjKd,
-        faam:iHeydB2F .
+    wdt:P5202 <https://nicholascornia89.github.io/faam/entity/KQYeWCdx> ;
+    wdt:P7937 <https://nicholascornia89.github.io/faam/entity/PNUCXvjA>,
+        <https://nicholascornia89.github.io/faam/entity/YVdQHjKd>,
+        <https://nicholascornia89.github.io/faam/entity/iHeydB2F> .
 

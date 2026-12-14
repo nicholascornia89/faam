@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
-@prefix faam: <https://nicholascornia89.github.io/faam/entity/> .
+@prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -15,28 +15,28 @@ faam:96zMohM3 a rdfs:Resource ;
     skos:altLabel "Maria Veniaminovna Yudina",
         "Mariya Veniaminovna Yudina",
         "Mariya Yudina" ;
-    wdt:P108 faam:AJGqGYJy,
-        faam:GjurMHUq ;
-    wdt:P1303 faam:PyGNLcfw ;
-    wdt:P31 faam:aJeJBesD ;
-    wdt:P69 faam:VwZmF2Uv ;
-    wdt:P737 faam:8q6XYtqr,
-        faam:HHzk4yh3,
-        faam:HX8ujrS4,
-        faam:VNe4Xzes,
-        faam:ZFu3SiZv,
-        faam:biyCSdJp,
-        faam:brNxETm3,
-        faam:jhDovNPr,
-        faam:oJyuwdgt ;
+    wdt:P108 <https://nicholascornia89.github.io/faam/entity/AJGqGYJy>,
+        <https://nicholascornia89.github.io/faam/entity/GjurMHUq> ;
+    wdt:P1303 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
+    wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
+    wdt:P69 <https://nicholascornia89.github.io/faam/entity/VwZmF2Uv> ;
+    wdt:P737 <https://nicholascornia89.github.io/faam/entity/8q6XYtqr>,
+        <https://nicholascornia89.github.io/faam/entity/HHzk4yh3>,
+        <https://nicholascornia89.github.io/faam/entity/HX8ujrS4>,
+        <https://nicholascornia89.github.io/faam/entity/VNe4Xzes>,
+        <https://nicholascornia89.github.io/faam/entity/ZFu3SiZv>,
+        <https://nicholascornia89.github.io/faam/entity/biyCSdJp>,
+        <https://nicholascornia89.github.io/faam/entity/brNxETm3>,
+        <https://nicholascornia89.github.io/faam/entity/jhDovNPr>,
+        <https://nicholascornia89.github.io/faam/entity/oJyuwdgt> ;
     schema:birthDate "1899-08-28" ;
-    schema:birthPlace faam:FmBmjpRS ;
+    schema:birthPlace <https://nicholascornia89.github.io/faam/entity/FmBmjpRS> ;
     schema:deathDate "1970-11-19" ;
-    schema:deathPlace faam:diUttN86 ;
-    schema:gender faam:KsQFUkWz ;
-    schema:hasOccupation faam:AKfEoRof,
-        faam:L7DPWnnr,
-        faam:T6nAVeGM ;
-    schema:nationality faam:DEbEnXwM,
-        faam:c4DdDGWx .
+    schema:deathPlace <https://nicholascornia89.github.io/faam/entity/diUttN86> ;
+    schema:gender <https://nicholascornia89.github.io/faam/entity/KsQFUkWz> ;
+    schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/AKfEoRof>,
+        <https://nicholascornia89.github.io/faam/entity/L7DPWnnr>,
+        <https://nicholascornia89.github.io/faam/entity/T6nAVeGM> ;
+    schema:nationality <https://nicholascornia89.github.io/faam/entity/DEbEnXwM>,
+        <https://nicholascornia89.github.io/faam/entity/c4DdDGWx> .
 
