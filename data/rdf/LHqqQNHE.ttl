@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LHqqQNHE-C8NJatiaNTTj a rdf:Statement ;
+faam:LHqqQNHE-PsTmxqodbKGE a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
+    rdf:predicate <> ;
+    rdf:subject faam:LHqqQNHE .
+
+faam:LHqqQNHE-jvs5jHSnLVW2 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     dcterms:date "1792" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/YwdYGCWW> ;
     rdf:predicate <> ;
     rdf:subject faam:LHqqQNHE ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:LHqqQNHE-b48pNAFQuKeA a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
-    rdf:predicate <> ;
-    rdf:subject faam:LHqqQNHE .
 
 faam:LHqqQNHE a rdfs:Resource ;
     rdfs:label "12 Sonates pour clavecin ou forte-piano composées dans le style du célèbre Scarlatti... Op. 27" ;
@@ -40,7 +40,7 @@ faam:LHqqQNHE a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/fWidpdNg>,
         <https://nicholascornia89.github.io/faam/entity/gKVg4asf>,
         <https://nicholascornia89.github.io/faam/entity/nDc3DFJk> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/7TfyuFpZ>,
         <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
         <https://nicholascornia89.github.io/faam/entity/Cbxx8HUs>,
@@ -52,8 +52,8 @@ faam:LHqqQNHE a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
         <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/DrGjSfwU>,
         <https://nicholascornia89.github.io/faam/entity/FDSkv45i>,
         <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,

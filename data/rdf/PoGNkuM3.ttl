@@ -1,13 +1,13 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:PoGNkuM3-QNACqpAHTap6 a rdf:Statement ;
+faam:PoGNkuM3-7os3AP3AKmUD a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:date "1858" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
@@ -15,20 +15,20 @@ faam:PoGNkuM3-QNACqpAHTap6 a rdf:Statement ;
     rdf:subject faam:PoGNkuM3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:PoGNkuM3-Vg9DKvQTvgHs a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    dcterms:date "1837" ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/h7iqGs87> ;
-    rdf:predicate <> ;
-    rdf:subject faam:PoGNkuM3 .
-
-faam:PoGNkuM3-jBqvvAMVnuS8 a rdf:Statement ;
+faam:PoGNkuM3-9xwWphdTTcMg a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     dcterms:date "1858" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:PoGNkuM3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:PoGNkuM3-JRPRD7irCNzf a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    dcterms:date "1837" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/h7iqGs87> ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoGNkuM3 .
 
 faam:PoGNkuM3 a rdfs:Resource ;
     rdfs:label "Concerto (en RE mineur) : pour Piano avec Accompagnement d'Orchestre ou de Quatuor : Op: 40" ;
@@ -40,7 +40,7 @@ faam:PoGNkuM3 a rdfs:Resource ;
     bf:ShelfMark "II535 (1); II 22895" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/g9q7Pf6S> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2mb4qe86>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2mb4qe86>,
         <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
@@ -53,8 +53,8 @@ faam:PoGNkuM3 a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
         <https://nicholascornia89.github.io/faam/entity/nYFUSbbz> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;

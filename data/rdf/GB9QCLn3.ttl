@@ -1,32 +1,32 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GB9QCLn3-A8ob7GLP2KP9 a rdf:Statement ;
+faam:GB9QCLn3-4pGUC3myGniK a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:GB9QCLn3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:GB9QCLn3-Uu69QNXczwnr a rdf:Statement ;
+faam:GB9QCLn3-Vap6MtX9DvuX a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/hGBUn64f> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GB9QCLn3 .
+
+faam:GB9QCLn3-k3Tqe6i5Xoxq a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-05-30" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:GB9QCLn3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:GB9QCLn3-ea8k8P4U8Jtf a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/hGBUn64f> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GB9QCLn3 .
 
 faam:GB9QCLn3 a rdfs:Resource ;
     rdfs:label "La Petite maison" ;
@@ -38,8 +38,8 @@ faam:GB9QCLn3 a rdfs:Resource ;
         "ORP-20143700p23" ;
     bf:ShelfMark "KTS1 H.11.map.006" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,

@@ -1,20 +1,19 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:oNY782a9-6FuY5SX3yJMX a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+faam:oNY782a9-686be97A5Wwd a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/NvwK4Zvy> ;
     rdf:predicate <> ;
-    rdf:subject faam:oNY782a9 ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+    rdf:subject faam:oNY782a9 .
 
-faam:oNY782a9-78fm2tvkZi4x a rdf:Statement ;
+faam:oNY782a9-TPYdE6MxuAdP a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1907-10-12" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -22,11 +21,12 @@ faam:oNY782a9-78fm2tvkZi4x a rdf:Statement ;
     rdf:subject faam:oNY782a9 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:oNY782a9-X2Nj5GhM2C3J a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/NvwK4Zvy> ;
+faam:oNY782a9-n8WMtbZdU5q5 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
-    rdf:subject faam:oNY782a9 .
+    rdf:subject faam:oNY782a9 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:oNY782a9 a rdfs:Resource ;
     rdfs:label "Chanson de ma Mie" ;
@@ -38,8 +38,8 @@ faam:oNY782a9 a rdfs:Resource ;
         "ORP-20143988p81" ;
     bf:ShelfMark "KTS1 H.11.map.008" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/8eHc2EdM> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,

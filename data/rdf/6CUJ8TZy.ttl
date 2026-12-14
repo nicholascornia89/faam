@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:6CUJ8TZy-VpZmLaffjf8n a rdf:Statement ;
+faam:6CUJ8TZy-3pSseCJv77u9 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/6UrJ5gwo> ;
+    rdf:predicate <> ;
+    rdf:subject faam:6CUJ8TZy .
+
+faam:6CUJ8TZy-JYaiZPNSEn9V a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:6CUJ8TZy .
+
+faam:6CUJ8TZy-JrAgWmBWumWA a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1897" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
     rdf:predicate <> ;
     rdf:subject faam:6CUJ8TZy ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:6CUJ8TZy-dcF8yGBgomc3 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:6CUJ8TZy .
-
-faam:6CUJ8TZy-iALfESSW73oG a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/6UrJ5gwo> ;
-    rdf:predicate <> ;
-    rdf:subject faam:6CUJ8TZy .
 
 faam:6CUJ8TZy a rdfs:Resource ;
     rdfs:label "Lied van Reinilde: voor mezzo-soprano" ;
@@ -38,15 +38,15 @@ faam:6CUJ8TZy a rdfs:Resource ;
     bf:ShelfMark "MM-ZL-BLOCK-herberg-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/mSGe59oN> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
         <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
         <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
         <https://nicholascornia89.github.io/faam/entity/LBfWd2va>,
         <https://nicholascornia89.github.io/faam/entity/LQE77nqs> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/8eHc2EdM>,
         <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,

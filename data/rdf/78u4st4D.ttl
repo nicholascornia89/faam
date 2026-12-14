@@ -1,19 +1,13 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:78u4st4D-HEYaJuVA5eHn a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/KChV7zcZ> ;
-    rdf:predicate <> ;
-    rdf:subject faam:78u4st4D .
-
-faam:78u4st4D-UY5FhpHJ5ifj a rdf:Statement ;
+faam:78u4st4D-7PoDn42kGcFL a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-07-11" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -21,12 +15,18 @@ faam:78u4st4D-UY5FhpHJ5ifj a rdf:Statement ;
     rdf:subject faam:78u4st4D ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:78u4st4D-boNusjYomsC7 a rdf:Statement ;
+faam:78u4st4D-LLdcYN3mNTUR a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:78u4st4D ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:78u4st4D-MtD82uBS85rS a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KChV7zcZ> ;
+    rdf:predicate <> ;
+    rdf:subject faam:78u4st4D .
 
 faam:78u4st4D a rdfs:Resource ;
     rdfs:label "Sérénade mutine. Piece humoristique" ;
@@ -38,8 +38,8 @@ faam:78u4st4D a rdfs:Resource ;
         "ORP-20143700p28" ;
     bf:ShelfMark "KTS1 H.11.map.006" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/hcZB9haW> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;

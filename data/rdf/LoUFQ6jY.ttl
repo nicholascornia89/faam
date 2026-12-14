@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LoUFQ6jY-2sibQrEQRdTA a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/66pdprvL> ;
+faam:LoUFQ6jY-KCMsxc5y7vWJ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DfHHYDni> ;
     rdf:predicate <> ;
-    rdf:subject faam:LoUFQ6jY ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AkFJMLpt> .
+    rdf:subject faam:LoUFQ6jY .
 
-faam:LoUFQ6jY-7SbxVf23bVsk a rdf:Statement ;
+faam:LoUFQ6jY-Q5PY9rmwjF5w a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/FzuLDZCr> ;
     rdf:predicate <> ;
     rdf:subject faam:LoUFQ6jY .
 
-faam:LoUFQ6jY-887iMSkUfpz8 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DfHHYDni> ;
+faam:LoUFQ6jY-dRe3hUDZqg95 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/66pdprvL> ;
     rdf:predicate <> ;
-    rdf:subject faam:LoUFQ6jY .
+    rdf:subject faam:LoUFQ6jY ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AkFJMLpt> .
 
 faam:LoUFQ6jY a rdfs:Resource ;
     rdfs:label "Les délices de l'opéra : rondos, fantaisies, mosaïque et variations sur des thêmes favorits des opéras modernes: pour la flûte avec accompagnement de pianoforte" ;
@@ -37,14 +37,14 @@ faam:LoUFQ6jY a rdfs:Resource ;
     bf:ShelfMark "A1461 (1-4)" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/JbE9VQs8> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7TfyuFpZ>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7TfyuFpZ>,
         <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/Cbxx8HUs>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/amkJ6EBs>,
         <https://nicholascornia89.github.io/faam/entity/mMrUGL4h> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,

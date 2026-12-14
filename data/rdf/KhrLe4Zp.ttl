@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:KhrLe4Zp-3s4gikE5dLa3 a rdf:Statement ;
+faam:KhrLe4Zp-QJC9HmVsNQSj a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/T4UPmCxj> ;
+    rdf:predicate <> ;
+    rdf:subject faam:KhrLe4Zp .
+
+faam:KhrLe4Zp-cAgmMZmvLBtA a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1871" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/8CYEAfXV> ;
     rdf:predicate <> ;
     rdf:subject faam:KhrLe4Zp ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
-
-faam:KhrLe4Zp-nAVSt8zDVnEJ a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/T4UPmCxj> ;
-    rdf:predicate <> ;
-    rdf:subject faam:KhrLe4Zp .
 
 faam:KhrLe4Zp a rdfs:Resource ;
     rdfs:label "Offener Brief an Eduard Hanslick : Über Bearbeitungen älterer Tonwerke, namentlich Bach'scher und Händel'scher Vocalmusik. Von Robert Franz" ;
@@ -30,8 +30,8 @@ faam:KhrLe4Zp a rdfs:Resource ;
         "BSB-991125835919707356" ;
     bf:ShelfMark "B.Sandb. 269" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/KkB2M6Gx> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/KEwR4rEs> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/KEwR4rEs> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/TKrPz99q>,
         <https://nicholascornia89.github.io/faam/entity/ZMpsLcpT> ;

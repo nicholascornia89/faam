@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:V9WRQNdU-4MY5NRueY8MY a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/aWgnWnGb> ;
-    rdf:predicate <> ;
-    rdf:subject faam:V9WRQNdU .
-
-faam:V9WRQNdU-ke9hx2LpTFDo a rdf:Statement ;
+faam:V9WRQNdU-dzEDYN4chjyZ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1926" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/WcAqRjDY> ;
     rdf:predicate <> ;
     rdf:subject faam:V9WRQNdU ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/Tex3XPhr> .
+
+faam:V9WRQNdU-kNZo5mGKoSsy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/aWgnWnGb> ;
+    rdf:predicate <> ;
+    rdf:subject faam:V9WRQNdU .
 
 faam:V9WRQNdU a rdfs:Resource ;
     rdfs:label "Melba method / by Dame Nellie Melba" ;
@@ -30,8 +30,8 @@ faam:V9WRQNdU a rdfs:Resource ;
         "NLA-1340307" ;
     bf:ShelfMark "MUS NL m 784.932 M517" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/6Uf4nC8s> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;

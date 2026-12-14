@@ -1,24 +1,24 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:KA5SjCqP-Mqv45JUp6LD6 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/L7UbY6cm> ;
-    rdf:predicate <> ;
-    rdf:subject faam:KA5SjCqP .
-
-faam:KA5SjCqP-jwdbVn3Uh22S a rdf:Statement ;
+faam:KA5SjCqP-DzfFFguYEpC8 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:KA5SjCqP ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:KA5SjCqP-ezmE3jJVfmzH a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/L7UbY6cm> ;
+    rdf:predicate <> ;
+    rdf:subject faam:KA5SjCqP .
 
 faam:KA5SjCqP a rdfs:Resource ;
     rdfs:label "1er Concertino : pour la contre basse" ;
@@ -30,15 +30,15 @@ faam:KA5SjCqP a rdfs:Resource ;
     bf:ShelfMark "II1362" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/9DYXmAtP> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
         <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
         <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,

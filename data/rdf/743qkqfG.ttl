@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:743qkqfG-9fQRod2aHvB3 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/UV4kKxSP> ;
+faam:743qkqfG-VRyq6xutoUry a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/XC8Yynik> ;
     rdf:predicate <> ;
-    rdf:subject faam:743qkqfG ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+    rdf:subject faam:743qkqfG .
 
-faam:743qkqfG-W8Bsbm6CdjFJ a rdf:Statement ;
+faam:743qkqfG-Xxtpxtey9fnv a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:743qkqfG .
 
-faam:743qkqfG-hZwFVZnp7ZPw a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/XC8Yynik> ;
+faam:743qkqfG-d6LaoeaJjiky a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/UV4kKxSP> ;
     rdf:predicate <> ;
-    rdf:subject faam:743qkqfG .
+    rdf:subject faam:743qkqfG ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:743qkqfG a rdfs:Resource ;
     rdfs:label "La Mascotte : opéra-comique en 3 actes" ;
@@ -38,12 +38,12 @@ faam:743qkqfG a rdfs:Resource ;
     bf:ShelfMark "MM-ZP-AUDRA-mascott-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/cvNtPTvq> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/QeqFpJLJ>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/96Uobb4a>,
         <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,

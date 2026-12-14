@@ -1,28 +1,28 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:4gqxB2fN-NdoJsK2U4znq a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:4gqxB2fN ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:4gqxB2fN-fzND4m5v9JLQ a rdf:Statement ;
+faam:4gqxB2fN-KgD4JpSPKHCW a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/g8Zgp4tQ> ;
     rdf:predicate <> ;
     rdf:subject faam:4gqxB2fN .
 
-faam:4gqxB2fN-hRzj6CsL8FJf a rdf:Statement ;
+faam:4gqxB2fN-csqV3D39eKrd a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-03-12" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:4gqxB2fN ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:4gqxB2fN-mcCrrDbAfMCU a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:4gqxB2fN ;
@@ -38,8 +38,8 @@ faam:4gqxB2fN a rdfs:Resource ;
         "ORP-20143988p10" ;
     bf:ShelfMark "KTS1 H.11.map.008" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22440> .

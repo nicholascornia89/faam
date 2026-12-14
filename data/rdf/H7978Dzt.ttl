@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -13,8 +13,8 @@ faam:H7978Dzt a rdfs:Resource ;
         "BNF-429307345" ;
     bf:ShelfMark "VM8 S-1056" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Mk25KX72>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM> ;
     dcterms:type "NotatedMusic" ;

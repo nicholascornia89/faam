@@ -1,13 +1,19 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:UWSwdWvi-Hf2jB7tHQ8Rv a rdf:Statement ;
+faam:UWSwdWvi-RCjztxw6nmfQ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Y7stG82h> ;
+    rdf:predicate <> ;
+    rdf:subject faam:UWSwdWvi .
+
+faam:UWSwdWvi-i4cnGZuCvnDd a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:date "1867" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
@@ -15,18 +21,12 @@ faam:UWSwdWvi-Hf2jB7tHQ8Rv a rdf:Statement ;
     rdf:subject faam:UWSwdWvi ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
-faam:UWSwdWvi-W6d3Aw2mdo6P a rdf:Statement ;
+faam:UWSwdWvi-mBzjNaUWuqFf a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/XSsy2sVu> ;
     rdf:predicate <> ;
     rdf:subject faam:UWSwdWvi ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:UWSwdWvi-iPJJCDfMTiZt a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Y7stG82h> ;
-    rdf:predicate <> ;
-    rdf:subject faam:UWSwdWvi .
 
 faam:UWSwdWvi a rdfs:Resource ;
     rdfs:label "Le farfadet : opéra comique en un acte" ;
@@ -39,14 +39,14 @@ faam:UWSwdWvi a rdfs:Resource ;
     bf:ShelfMark "MM-ZP-ADAM-farfade-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/LnhPQvt2> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,

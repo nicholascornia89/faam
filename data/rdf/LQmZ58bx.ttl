@@ -1,24 +1,24 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LQmZ58bx-RdqnRx7HPhhB a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/j4DJfCC2> ;
-    rdf:predicate <> ;
-    rdf:subject faam:LQmZ58bx .
-
-faam:LQmZ58bx-WUuYMKvHYR7X a rdf:Statement ;
+faam:LQmZ58bx-7sUKddjRVp6H a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
     rdf:predicate <> ;
     rdf:subject faam:LQmZ58bx ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:LQmZ58bx-gitLG76i988o a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/j4DJfCC2> ;
+    rdf:predicate <> ;
+    rdf:subject faam:LQmZ58bx .
 
 faam:LQmZ58bx a rdfs:Resource ;
     rdfs:label "Traité de l'expression musicale : accents, nuances et mouvements dans la musique vocale et instrumentale / par Mathis Lussy..." ;
@@ -29,8 +29,8 @@ faam:LQmZ58bx a rdfs:Resource ;
         "BNF-308477215" ;
     bf:ShelfMark "V-15940" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Mk25KX72>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/RnvRZsHk> ;

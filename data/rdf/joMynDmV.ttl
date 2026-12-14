@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:joMynDmV-HuzZXJsfPWcY a rdf:Statement ;
+faam:joMynDmV-8sYEpksPZh9n a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/BHzSccaL> ;
     rdf:predicate <> ;
     rdf:subject faam:joMynDmV .
 
-faam:joMynDmV-dWzW7rpXkP8t a rdf:Statement ;
+faam:joMynDmV-G5inc2BFWJs6 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/gUAVo2ie> ;
     rdf:predicate <> ;
     rdf:subject faam:joMynDmV .
 
-faam:joMynDmV-jbW7odKAqScU a rdf:Statement ;
+faam:joMynDmV-nUy56QCF28Ew a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1926" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
@@ -38,7 +38,7 @@ faam:joMynDmV a rdfs:Resource ;
     bf:ShelfMark "UM-SV-HANDE-sona371-2" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/YLZYWdtk> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
@@ -49,9 +49,9 @@ faam:joMynDmV a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/Tf6tmSRP>,
         <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,

@@ -1,19 +1,13 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Ed7fP8AW-Y4ZcUKXVXDVU a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2xdjPXtz> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Ed7fP8AW .
-
-faam:Ed7fP8AW-eupzFXm9VKkK a rdf:Statement ;
+faam:Ed7fP8AW-8SYRq7Fr8Zvn a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1908-02-29" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -21,7 +15,13 @@ faam:Ed7fP8AW-eupzFXm9VKkK a rdf:Statement ;
     rdf:subject faam:Ed7fP8AW ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:Ed7fP8AW-fJYRn4vUzvXo a rdf:Statement ;
+faam:Ed7fP8AW-Uzij2c9Kh4qy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2xdjPXtz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ed7fP8AW .
+
+faam:Ed7fP8AW-ncAiBixniN4z a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
@@ -38,8 +38,8 @@ faam:Ed7fP8AW a rdfs:Resource ;
         "ORP-20143988p85" ;
     bf:ShelfMark "KTS1 H.11.map.008" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/6wpp746x>,
         <https://nicholascornia89.github.io/faam/entity/8rovk6Ag> ;
     dcterms:type "NotatedMusic" ;

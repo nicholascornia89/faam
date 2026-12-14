@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:cSKaUDMG-e7xSPiaauzVv a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:cSKaUDMG .
-
-faam:cSKaUDMG-i7qL7Nr4syJ6 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/gcN2vtGr> ;
-    rdf:predicate <> ;
-    rdf:subject faam:cSKaUDMG .
-
-faam:cSKaUDMG-jzwjwPkkDBof a rdf:Statement ;
+faam:cSKaUDMG-FaY2yvzg4QrT a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:cSKaUDMG ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
+
+faam:cSKaUDMG-NRdcWhfdvMK4 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:cSKaUDMG .
+
+faam:cSKaUDMG-k8DU7kBQZt99 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/gcN2vtGr> ;
+    rdf:predicate <> ;
+    rdf:subject faam:cSKaUDMG .
 
 faam:cSKaUDMG a rdfs:Resource ;
     rdfs:label "QUATRE MORCEAUX CLASSIQUES" ;
@@ -36,19 +36,19 @@ faam:cSKaUDMG a rdfs:Resource ;
         "KCG-000369609" ;
     bf:ShelfMark "II 1681; II6663; II6664 (1898)" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y>,
         <https://nicholascornia89.github.io/faam/entity/iZiYk6VC>,
         <https://nicholascornia89.github.io/faam/entity/jLreunkg> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
         <https://nicholascornia89.github.io/faam/entity/hChNthvw>,
         <https://nicholascornia89.github.io/faam/entity/iZiYk6VC> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/L3JmRWH5>,
         <https://nicholascornia89.github.io/faam/entity/WgWRP5cq> ;
     dcterms:type "NotatedMusic" ;

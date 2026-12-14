@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,7 +10,7 @@ faam:YMXCcMXZ a rdfs:Resource ;
     rdfs:label "Gennevouise, L.A.J." ;
     bf:PublisherNumber "16002487",
         "59316118283161" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    fprop:role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:type "Agent" ;
     wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;
     schema:hasOccupation <https://nicholascornia89.github.io/faam/entity/9giCtFiy> .

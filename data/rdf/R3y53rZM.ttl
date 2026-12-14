@@ -1,36 +1,36 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:R3y53rZM-7pR7mFzqvaWC a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/SnTwYr4w> ;
-    rdf:predicate <> ;
-    rdf:subject faam:R3y53rZM .
-
-faam:R3y53rZM-8btD8TKqXQA9 a rdf:Statement ;
+faam:R3y53rZM-3nGvkDzmPn7e a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:R3y53rZM ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:R3y53rZM-A4xzxuexrs3n a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+faam:R3y53rZM-AixMoz85V7xb a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SnTwYr4w> ;
+    rdf:predicate <> ;
+    rdf:subject faam:R3y53rZM .
+
+faam:R3y53rZM-GaEJTAotj689 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    dcterms:date "1871-08-13" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:R3y53rZM ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:R3y53rZM-GFjDSr7CRNtW a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
-    dcterms:date "1871-08-13" ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
+faam:R3y53rZM-ckdfBt4CrUyC a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:R3y53rZM ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
@@ -47,13 +47,13 @@ faam:R3y53rZM a rdfs:Resource ;
     bf:ShelfMark "II703" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/5xqtFbkb> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX>,
         <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/DawBtzdU>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/RV2os4Ug>,
         <https://nicholascornia89.github.io/faam/entity/ik3NwdWW> ;
     dcterms:type "NotatedMusic" ;

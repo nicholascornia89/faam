@@ -1,38 +1,38 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:mM92yEzz-8mNVuVeB7h76 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    dcterms:date "1948" ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
-    rdf:predicate <> ;
-    rdf:subject faam:mM92yEzz ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:mM92yEzz-S7JMKfWjHPji a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/LCf5gW7Z> ;
-    rdf:predicate <> ;
-    rdf:subject faam:mM92yEzz .
-
-faam:mM92yEzz-gQNP9DY7Yzy6 a rdf:Statement ;
+faam:mM92yEzz-RApKH6XE7PzZ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:mM92yEzz ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
 
-faam:mM92yEzz-mAxtbVsH8exc a rdf:Statement ;
+faam:mM92yEzz-aRGJqqeHxULX a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/QyGsVBr2> ;
     rdf:predicate <> ;
     rdf:subject faam:mM92yEzz .
+
+faam:mM92yEzz-aTPCgpEofDUM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LCf5gW7Z> ;
+    rdf:predicate <> ;
+    rdf:subject faam:mM92yEzz .
+
+faam:mM92yEzz-nShFG9T3mKim a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    dcterms:date "1948" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
+    rdf:predicate <> ;
+    rdf:subject faam:mM92yEzz ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
 faam:mM92yEzz a rdfs:Resource ;
     rdfs:label "Sonates : pour violon et piano, op. 5" ;
@@ -47,7 +47,7 @@ faam:mM92yEzz a rdfs:Resource ;
     bf:ShelfMark "MM-SV-COREL-sonat-2" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/FZuFAync> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
         <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
@@ -58,12 +58,12 @@ faam:mM92yEzz a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/jP8px5zn>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/Jx8FMpyt>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/Tf6tmSRP>,
         <https://nicholascornia89.github.io/faam/entity/gKMU7J89> ;

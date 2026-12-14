@@ -1,23 +1,23 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:KuGVAhXq-5HhqaxZNjHus a rdf:Statement ;
+faam:KuGVAhXq-NvdwLP5Lbt7E a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/BzfaYvCj> ;
+    rdf:predicate <> ;
+    rdf:subject faam:KuGVAhXq .
+
+faam:KuGVAhXq-USEYbXeoJCUd a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     rdf:predicate <> ;
     rdf:subject faam:KuGVAhXq ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/CgZzMq22> .
-
-faam:KuGVAhXq-VYp9PiooTKnW a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/BzfaYvCj> ;
-    rdf:predicate <> ;
-    rdf:subject faam:KuGVAhXq .
 
 faam:KuGVAhXq a rdfs:Resource ;
     rdfs:label "A | Collection of Lessons | for the Harpsicord | or Piano et Forte | Composed by | Ferdinando Tenducci | Dedicated to the Right Hon.ble | Lady Hope" ;
@@ -28,10 +28,10 @@ faam:KuGVAhXq a rdfs:Resource ;
         "CBM-TORRMsA76" ;
     bf:ShelfMark "TORR. Ms.A.76" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/FqJJaJb7> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/RtkoMT89> ;
     dcterms:type "NotatedMusic" ;

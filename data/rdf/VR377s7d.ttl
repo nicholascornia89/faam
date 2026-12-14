@@ -1,19 +1,19 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:VR377s7d-UTdV8V5R4Eji a rdf:Statement ;
+faam:VR377s7d-EZChtKstNzh7 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     rdf:predicate <> ;
     rdf:subject faam:VR377s7d ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/CgZzMq22> .
 
-faam:VR377s7d-YQL44ufeqNBm a rdf:Statement ;
+faam:VR377s7d-Jmxge6XZLJei a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GSqAPxLN> ;
     rdf:predicate <> ;
@@ -29,10 +29,10 @@ faam:VR377s7d a rdfs:Resource ;
     bf:ShelfMark "TORR. Ms.A.9" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/FqJJaJb7> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/eZq8Yy9r> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/LtW88Gtx>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/LtW88Gtx>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/TRs5bffo>,
         <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;

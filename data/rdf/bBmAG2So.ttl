@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:bBmAG2So-PLZczEkJaZyG a rdf:Statement ;
+faam:bBmAG2So-JA4VXWV9qeJm a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
+    rdf:predicate <> ;
+    rdf:subject faam:bBmAG2So .
+
+faam:bBmAG2So-o9iugqgPVb79 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-05" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/UKFh22Sf> ;
     rdf:predicate <> ;
     rdf:subject faam:bBmAG2So ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:bBmAG2So-SijdAsHQZyhc a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
-    rdf:predicate <> ;
-    rdf:subject faam:bBmAG2So .
 
 faam:bBmAG2So a rdfs:Resource ;
     rdfs:label "Souvenir a Élise" ;
@@ -30,8 +30,8 @@ faam:bBmAG2So a rdfs:Resource ;
         "ORP-20143701p2" ;
     bf:ShelfMark "KTS1 H.11.map.005" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://cat.orpheusinstituut.be/cgi-bin/koha/opac-detail.pl?biblionumber=22187> .

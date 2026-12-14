@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:CRd75CMT-27NsyYxvxMax a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:CRd75CMT .
-
-faam:CRd75CMT-4RXPwmsu8Pbz a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/NFK6SYzn> ;
-    rdf:predicate <> ;
-    rdf:subject faam:CRd75CMT .
-
-faam:CRd75CMT-YAzY9AhpFieZ a rdf:Statement ;
+faam:CRd75CMT-FZejFUt78DvF a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/eKVT4McV> ;
     rdf:predicate <> ;
     rdf:subject faam:CRd75CMT ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:CRd75CMT-WhwHP2xCFPue a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:CRd75CMT .
+
+faam:CRd75CMT-hsNhnSALRXiu a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/NFK6SYzn> ;
+    rdf:predicate <> ;
+    rdf:subject faam:CRd75CMT .
 
 faam:CRd75CMT a rdfs:Resource ;
     rdfs:label "La Patrouille Turque - Op. 83" ;
@@ -36,10 +36,10 @@ faam:CRd75CMT a rdfs:Resource ;
         "ORP-20143703p13" ;
     bf:ShelfMark "KTS1 H.11.map.003" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/8rovk6Ag>,
         <https://nicholascornia89.github.io/faam/entity/jCP9njok> ;
     dcterms:type "NotatedMusic" ;

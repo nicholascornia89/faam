@@ -1,37 +1,37 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:eYfpVzbV-6dXhpTj4LkjD a rdf:Statement ;
+faam:eYfpVzbV-FSDdGkGy92Uu a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
     rdf:predicate <> ;
     rdf:subject faam:eYfpVzbV ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:eYfpVzbV-KSonE8QR7R7X a rdf:Statement ;
+faam:eYfpVzbV-HUbPu9CWQoBj a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
     rdf:predicate <> ;
     rdf:subject faam:eYfpVzbV .
 
-faam:eYfpVzbV-Q3GEo2j7Zvrt a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/TPyyUA9Y> ;
-    rdf:predicate <> ;
-    rdf:subject faam:eYfpVzbV .
-
-faam:eYfpVzbV-cm3TvBYwzpeg a rdf:Statement ;
+faam:eYfpVzbV-L5vpNQX4sBT8 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1938" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
     rdf:predicate <> ;
     rdf:subject faam:eYfpVzbV ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
+
+faam:eYfpVzbV-TSGMjegowK8F a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TPyyUA9Y> ;
+    rdf:predicate <> ;
+    rdf:subject faam:eYfpVzbV .
 
 faam:eYfpVzbV a rdfs:Resource ;
     rdfs:label "Ave Maria. Ad duas voces aequales comitante organo" ;
@@ -45,7 +45,7 @@ faam:eYfpVzbV a rdfs:Resource ;
         "DPF-202502022" ;
     bf:ShelfMark "ms-1938-02" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/HkU9txzL> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/MR3kLpuM>,
@@ -55,8 +55,8 @@ faam:eYfpVzbV a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/ieqEGEHo>,
         <https://nicholascornia89.github.io/faam/entity/mMrUGL4h> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7UGJWsQF>,
         <https://nicholascornia89.github.io/faam/entity/BdJHjaCE>,
         <https://nicholascornia89.github.io/faam/entity/Rn2iLGJr>,

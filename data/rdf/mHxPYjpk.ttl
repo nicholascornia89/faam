@@ -1,13 +1,13 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:mHxPYjpk-ZNdw3EG3N3Vu a rdf:Statement ;
+faam:mHxPYjpk-U9ScpD7uSjCM a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:date "1922" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/2Cu75SXC> ;
@@ -22,12 +22,12 @@ faam:mHxPYjpk a rdfs:Resource ;
         "KCA-030904517767" ;
     bf:ShelfMark "UM-TP-MORTE-lied27-1/2/3" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/Jx8FMpyt>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/Jx8FMpyt>,
         <https://nicholascornia89.github.io/faam/entity/aAsRZoVk>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:hasPart """[h=1]Book III[/h]
 <ul>
 <li> XIX. Hartverheffing. Uplifting of the Heart </li>

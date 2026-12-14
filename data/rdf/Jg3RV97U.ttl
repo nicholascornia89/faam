@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Jg3RV97U-77G2CdKP5MRG a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/S2cBi8P9> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Jg3RV97U ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/C7kdb9pB> .
-
-faam:Jg3RV97U-SqET6EosYpDz a rdf:Statement ;
+faam:Jg3RV97U-GXphDg698fLo a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     rdf:predicate <> ;
     rdf:subject faam:Jg3RV97U .
 
-faam:Jg3RV97U-kKqwuutVw3Ke a rdf:Statement ;
+faam:Jg3RV97U-UAPP4EvfGxKx a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/2piRAHqK> ;
     rdf:predicate <> ;
     rdf:subject faam:Jg3RV97U .
+
+faam:Jg3RV97U-eYNtaTZNFdoF a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/S2cBi8P9> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Jg3RV97U ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/C7kdb9pB> .
 
 faam:Jg3RV97U a rdfs:Resource ;
     rdfs:label "12 petits préludes : pour piano à 2 mains = 12 kleine preluden : voor piano met 2 handen" ;
@@ -37,22 +37,22 @@ faam:Jg3RV97U a rdfs:Resource ;
     bf:ShelfMark "UM-TP-BACH-prelu12-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/VPxtxJ4E> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/DawBtzdU>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/DawBtzdU>,
         <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
         <https://nicholascornia89.github.io/faam/entity/bTYqbr5b>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/T9uNf9Ax> ;

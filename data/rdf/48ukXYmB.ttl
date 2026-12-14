@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,7 +11,7 @@ faam:48ukXYmB a rdfs:Resource ;
     rdfs:label "articulation" ;
     bf:PublisherNumber "15992143",
         "4146708787356" ;
-    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8>,
+    fprop:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8>,
         <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dc:description "musical performance technique that affects the transition or continuity on notes" ;
     dcterms:type "Annotation" ;

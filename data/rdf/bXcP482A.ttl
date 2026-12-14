@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:bXcP482A-CyPRK6Mbg7Mu a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/kHoYwJ3n> ;
-    rdf:predicate <> ;
-    rdf:subject faam:bXcP482A .
-
-faam:bXcP482A-NbBxw9HXhCCe a rdf:Statement ;
+faam:bXcP482A-8A6UzB9jZ7fX a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1835" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/PkZM93eA> ;
     rdf:predicate <> ;
     rdf:subject faam:bXcP482A ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/mRsCycJu> .
+
+faam:bXcP482A-HSzK2yumeuya a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/kHoYwJ3n> ;
+    rdf:predicate <> ;
+    rdf:subject faam:bXcP482A .
 
 faam:bXcP482A a rdfs:Resource ;
     rdfs:label "Das System der großen Gesangschule des Bernacchi von Bologna : nebst klassischen, bisher ungedruckten Singübungen von Meistern aus derselben Schule" ;
@@ -30,10 +30,10 @@ faam:bXcP482A a rdfs:Resource ;
         "BSL-848545451" ;
     bf:ShelfMark "SBB-PK Berlin <4\"@Mus. E 1117>" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2DsweKwv> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/93GDD9ND> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;

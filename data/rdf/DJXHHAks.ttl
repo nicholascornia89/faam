@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,7 +10,7 @@ faam:DJXHHAks a rdfs:Resource ;
     rdfs:label "P. Nacher" ;
     bf:PublisherNumber "16002525",
         "22070225797105" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre>,
+    fprop:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre>,
         <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:type "Agent" ;
     wdt:P31 <https://nicholascornia89.github.io/faam/entity/HmGw8E8i>,

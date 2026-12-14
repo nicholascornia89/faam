@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:mUwfzkxw-CT8E48wUbgTD a rdf:Statement ;
+faam:mUwfzkxw-Pn7E6bPiSNHW a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5MMa69Kf> ;
+    rdf:predicate <> ;
+    rdf:subject faam:mUwfzkxw .
+
+faam:mUwfzkxw-m4SVyZVQ8ad3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     dcterms:date "1842" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:mUwfzkxw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
-
-faam:mUwfzkxw-oCgbD8FjVtFh a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5MMa69Kf> ;
-    rdf:predicate <> ;
-    rdf:subject faam:mUwfzkxw .
 
 faam:mUwfzkxw a rdfs:Resource ;
     rdfs:label "Dernier Concerto : pour Piano, avec Accompagnement d'Orchestre : N° 1. des Oeuvres Posthumes" ;
@@ -31,12 +31,12 @@ faam:mUwfzkxw a rdfs:Resource ;
     bf:ShelfMark "II643" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/XgffK43M> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Lifw9vuE>,
         <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;

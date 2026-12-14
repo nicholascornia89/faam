@@ -1,49 +1,49 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:4DUXUR2w-4AQVNrrYfsHs a rdf:Statement ;
+faam:4DUXUR2w-334fX9mm7oiD a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/FzuLDZCr> ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
+
+faam:4DUXUR2w-9uys36KH3CJ2 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/kCr22AfX> ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
+
+faam:4DUXUR2w-BLL7BEFmsMQj a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/PNsdjaKx> ;
     rdf:predicate <> ;
     rdf:subject faam:4DUXUR2w ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
-faam:4DUXUR2w-9HKggMme2QdB a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/kCr22AfX> ;
-    rdf:predicate <> ;
-    rdf:subject faam:4DUXUR2w .
-
-faam:4DUXUR2w-KjW5GfuVww86 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ> ;
-    rdf:predicate <> ;
-    rdf:subject faam:4DUXUR2w .
-
-faam:4DUXUR2w-LdQvvfHPhj6E a rdf:Statement ;
+faam:4DUXUR2w-KNR2wLMhkXSW a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/kv4NyzvW> ;
     rdf:predicate <> ;
     rdf:subject faam:4DUXUR2w .
 
-faam:4DUXUR2w-MtKE6u4FgPVF a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/FzuLDZCr> ;
-    rdf:predicate <> ;
-    rdf:subject faam:4DUXUR2w .
-
-faam:4DUXUR2w-ZaeU9GP4ebqu a rdf:Statement ;
+faam:4DUXUR2w-ffi6NVnsm949 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Z4Mej9De> ;
     rdf:predicate <> ;
     rdf:subject faam:4DUXUR2w ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AkFJMLpt> .
+
+faam:4DUXUR2w-oEt4z4fu6HGF a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ> ;
+    rdf:predicate <> ;
+    rdf:subject faam:4DUXUR2w .
 
 faam:4DUXUR2w a rdfs:Resource ;
     rdfs:label "ECRIN DES JEUNES FLUTISTES: trois airs variés sur des motifs de Donizetti, Mercadante, Bellini, pour flûte et piano/par Berbiguier [et A. Miné ?]." ;
@@ -58,14 +58,14 @@ faam:4DUXUR2w a rdfs:Resource ;
         "KCG-000334244" ;
     bf:ShelfMark "A1461 (11);A1461 (BIS23)" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
         <https://nicholascornia89.github.io/faam/entity/hJoKsjEm>,
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,

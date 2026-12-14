@@ -1,24 +1,24 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:CV9zeiYd-FDeaXVVnjhzu a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/hpHV6YiB> ;
-    rdf:predicate <> ;
-    rdf:subject faam:CV9zeiYd .
-
-faam:CV9zeiYd-Mu89gaNZ9USg a rdf:Statement ;
+faam:CV9zeiYd-3DJuEoeFtVFA a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/jJVJWFa2> ;
     rdf:predicate <> ;
     rdf:subject faam:CV9zeiYd ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
+
+faam:CV9zeiYd-i6dCND2GQKjW a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/hpHV6YiB> ;
+    rdf:predicate <> ;
+    rdf:subject faam:CV9zeiYd .
 
 faam:CV9zeiYd a rdfs:Resource ;
     rdfs:label "Fantaisie sur le Carillonneur" ;
@@ -29,8 +29,8 @@ faam:CV9zeiYd a rdfs:Resource ;
         "ORP-20143702p22" ;
     bf:ShelfMark "KTS1 H.11.map.004" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/6wpp746x> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;

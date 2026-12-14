@@ -1,27 +1,27 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:PJbZriFJ-Ctr4Vf7szNcJ a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+faam:PJbZriFJ-6HWZkE2E3Z92 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/CWKiEvvh> ;
     rdf:predicate <> ;
     rdf:subject faam:PJbZriFJ .
 
-faam:PJbZriFJ-DSBKsiqTXRa6 a rdf:Statement ;
+faam:PJbZriFJ-EZsZKHw4uPV5 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:PJbZriFJ .
 
-faam:PJbZriFJ-SZrkLf4NRpLF a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/CWKiEvvh> ;
+faam:PJbZriFJ-Hw4aZc7uV3sn a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:PJbZriFJ .
 
@@ -36,12 +36,12 @@ faam:PJbZriFJ a rdfs:Resource ;
     bf:ShelfMark "MM-TP-SCHUB-momentm-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/R4kbx2j4> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/DawBtzdU>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/DawBtzdU>,
         <https://nicholascornia89.github.io/faam/entity/aAsRZoVk>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/KdGKqPWR> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;

@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -10,7 +10,7 @@ faam:8Au3ocED a rdfs:Resource ;
     rdfs:label "staccato" ;
     bf:PublisherNumber "12034461832904",
         "15992142" ;
-    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8>,
+    fprop:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8>,
         <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dc:description "form of musical articulation" ;
     dcterms:type "Annotation" ;

@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,7 +12,7 @@ faam:oG3kSVse a rdfs:Resource ;
     rdfs:label "Lambrecht Lambrechts" ;
     bf:PublisherNumber "16002603",
         "88451587034454" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
+    fprop:role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
     dc:description "Flemish writer and poet (1865-1932)" ;
     dcterms:type "Agent" ;
     skos:altLabel "J. Herten",

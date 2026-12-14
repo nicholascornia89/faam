@@ -1,24 +1,24 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:9Q5hZDyB-5Px89b43P8et a rdf:Statement ;
+faam:9Q5hZDyB-KguYWyBhmWui a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SgJFWhdM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:9Q5hZDyB .
+
+faam:9Q5hZDyB-mjzDPx66QViG a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:9Q5hZDyB ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
-
-faam:9Q5hZDyB-iKjnGQA39pdQ a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/SgJFWhdM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:9Q5hZDyB .
 
 faam:9Q5hZDyB a rdfs:Resource ;
     rdfs:label "24 Trio's : voor 3 French Horns : Opus 82." ;
@@ -30,9 +30,9 @@ faam:9Q5hZDyB a rdfs:Resource ;
     bf:ShelfMark "II403" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/UmVZ55Gc> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Mr4ByBuL> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/SRXTUjuW> ;

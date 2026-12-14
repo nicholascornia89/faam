@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:gRZFBjKu-UKRtVJPR94e5 a rdf:Statement ;
+faam:gRZFBjKu-AGNTFsUpjtV8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gRZFBjKu .
+
+faam:gRZFBjKu-YdE9frkrJ9Mf a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jihjgQpH> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gRZFBjKu .
+
+faam:gRZFBjKu-cVNq27X5hSnD a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1843" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2> ;
     rdf:predicate <> ;
     rdf:subject faam:gRZFBjKu ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:gRZFBjKu-cjRBVAehbPgH a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
-    rdf:predicate <> ;
-    rdf:subject faam:gRZFBjKu .
-
-faam:gRZFBjKu-hfyuzhosrdLT a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/jihjgQpH> ;
-    rdf:predicate <> ;
-    rdf:subject faam:gRZFBjKu .
 
 faam:gRZFBjKu a rdfs:Resource ;
     rdfs:label "Recueil des morceaux de musique ancienne. [Quatrième volume] [Música notada] :exécutés aux concerts de la Société de musique vocale religieuse et classique, fondée à Paris en 1843 sous le patronage de Mesdames La Mle. Duchesse d'Albufera ... et sous la Direction de Mr. Le Prince de la Moskowa" ;
@@ -38,7 +38,7 @@ faam:gRZFBjKu a rdfs:Resource ;
         "BNE-bdh0000138923" ;
     bf:ShelfMark "M/1028" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/GnkzLFgd> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/LtW88Gtx>,
         <https://nicholascornia89.github.io/faam/entity/QGRAMUu8>,
@@ -47,8 +47,8 @@ faam:gRZFBjKu a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
         <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/BdJHjaCE>,
         <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/YVdQHjKd>,

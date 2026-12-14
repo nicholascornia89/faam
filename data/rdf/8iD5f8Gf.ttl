@@ -1,37 +1,37 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:8iD5f8Gf-8m8SD4adckhG a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
-    rdf:predicate <> ;
-    rdf:subject faam:8iD5f8Gf .
-
-faam:8iD5f8Gf-Wf94tG8iL3y2 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/muPeVVwX> ;
-    rdf:predicate <> ;
-    rdf:subject faam:8iD5f8Gf .
-
-faam:8iD5f8Gf-XVAq94tJcKtM a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/ivLCrpn3> ;
-    rdf:predicate <> ;
-    rdf:subject faam:8iD5f8Gf .
-
-faam:8iD5f8Gf-YJ8gWSMWmtoW a rdf:Statement ;
+faam:8iD5f8Gf-6GxebfdsCkG7 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1862" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/LQND7DE7> ;
     rdf:predicate <> ;
     rdf:subject faam:8iD5f8Gf ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
+
+faam:8iD5f8Gf-6m236nU7zC8t a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf .
+
+faam:8iD5f8Gf-gUKCrNvUw5go a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/ivLCrpn3> ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf .
+
+faam:8iD5f8Gf-kfLMwMaku5ab a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/muPeVVwX> ;
+    rdf:predicate <> ;
+    rdf:subject faam:8iD5f8Gf .
 
 faam:8iD5f8Gf a rdfs:Resource ;
     rdfs:label "Pierluigi da Palestrina's Werke. 2: Fünf-, sechs- und achtstimmige Motetten" ;
@@ -44,9 +44,9 @@ faam:8iD5f8Gf a rdfs:Resource ;
         "BSB-991082707169707356" ;
     bf:ShelfMark "S nv/Ol 2-1/3" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/KkB2M6Gx> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/JXYgRRuc> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/JXYgRRuc> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/YVdQHjKd>,
         <https://nicholascornia89.github.io/faam/entity/ZMpsLcpT> ;

@@ -1,19 +1,19 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:RV7gSF6E-JxvswgUCQkLY a rdf:Statement ;
+faam:RV7gSF6E-hTf8LFrVQN3P a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/h7iqGs87> ;
     rdf:predicate <> ;
     rdf:subject faam:RV7gSF6E .
 
-faam:RV7gSF6E-eAJbkc9RSWjg a rdf:Statement ;
+faam:RV7gSF6E-n6DpP8qtmZo7 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:date "1842" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
@@ -31,12 +31,12 @@ faam:RV7gSF6E a rdfs:Resource ;
     bf:ShelfMark "II-47-(2)" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/bUThF32t> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W>,
         <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/8hehX45V> ;
     dcterms:type "NotatedMusic" ;

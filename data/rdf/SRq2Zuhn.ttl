@@ -1,37 +1,37 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:SRq2Zuhn-45QEfuJqCSWv a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/25bLvjC3> ;
-    rdf:predicate <> ;
-    rdf:subject faam:SRq2Zuhn ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:SRq2Zuhn-EZkUHNFwYqAR a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/NPPV2XtG> ;
+faam:SRq2Zuhn-8f5JhYNyf58Q a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:SRq2Zuhn .
 
-faam:SRq2Zuhn-dYrbV7ZqLBtX a rdf:Statement ;
+faam:SRq2Zuhn-JMvmHp3hcJtJ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/25bLvjC3> ;
     rdf:predicate <> ;
     rdf:subject faam:SRq2Zuhn ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
-faam:SRq2Zuhn-fKmhEAeNroSV a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+faam:SRq2Zuhn-VgUxSaGdRYHa a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/NPPV2XtG> ;
     rdf:predicate <> ;
     rdf:subject faam:SRq2Zuhn .
+
+faam:SRq2Zuhn-izESJ9t32Lqw a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/25bLvjC3> ;
+    rdf:predicate <> ;
+    rdf:subject faam:SRq2Zuhn ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:SRq2Zuhn a rdfs:Resource ;
     rdfs:label "La juive : opéra en cinq actes" ;
@@ -44,15 +44,15 @@ faam:SRq2Zuhn a rdfs:Resource ;
     bf:ShelfMark "UM-ZP-HALEV-juive-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/eoBS6Wh2> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z>,
         <https://nicholascornia89.github.io/faam/entity/LUbNb3Vy>,
         <https://nicholascornia89.github.io/faam/entity/QeqFpJLJ>,
         <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
         <https://nicholascornia89.github.io/faam/entity/mhohuJYG>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/LmDaVvmF> ;
     dcterms:type "NotatedMusic" ;

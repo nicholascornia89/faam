@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:f37jKA4V-6D8twc23RVDx a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
+faam:f37jKA4V-2cRapaWP6pkA a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MpcFo7ct> ;
     rdf:predicate <> ;
-    rdf:subject faam:f37jKA4V .
+    rdf:subject faam:f37jKA4V ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:f37jKA4V-XMUiVAG4ZQvF a rdf:Statement ;
+faam:f37jKA4V-6iLNExFDfv9s a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:date "1730" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
     rdf:predicate <> ;
     rdf:subject faam:f37jKA4V .
 
-faam:f37jKA4V-Ztz4HAuDQn9e a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/MpcFo7ct> ;
+faam:f37jKA4V-igDYPGB8cf99 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
     rdf:predicate <> ;
-    rdf:subject faam:f37jKA4V ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+    rdf:subject faam:f37jKA4V .
 
 faam:f37jKA4V a rdfs:Resource ;
     rdfs:label "Sonate n° 48 [i.e. 434] : courante / Domenico Scarlatti... ; révision par Vincent d'Indy" ;
@@ -38,7 +38,7 @@ faam:f37jKA4V a rdfs:Resource ;
     bf:ShelfMark "FOL-VM-1 (9)" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/P6KNC7Pm> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/K4TocMAK>,
@@ -48,8 +48,8 @@ faam:f37jKA4V a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/RtkoMT89> ;
     dcterms:type "NotatedMusic" ;

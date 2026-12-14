@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -10,7 +10,7 @@ faam:YC8uM4xD a rdfs:Resource ;
     rdfs:label "C. Sauveur" ;
     bf:PublisherNumber "15996286",
         "58994041304927" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    fprop:role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:type "Agent" ;
     wdt:P1303 <https://nicholascornia89.github.io/faam/entity/HQVKy2Gm>,
         <https://nicholascornia89.github.io/faam/entity/WVAicT8o> ;

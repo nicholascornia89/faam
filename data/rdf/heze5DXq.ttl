@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:heze5DXq-8y8E4V8ssrzt a rdf:Statement ;
+faam:heze5DXq-FHuY9CrM5er4 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KyANmEGx> ;
+    rdf:predicate <> ;
+    rdf:subject faam:heze5DXq .
+
+faam:heze5DXq-czv7EoWp8pzY a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/8mQfxw3N> ;
     rdf:predicate <> ;
     rdf:subject faam:heze5DXq ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AkFJMLpt> .
 
-faam:heze5DXq-LtbrXjN8HqpP a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/KyANmEGx> ;
-    rdf:predicate <> ;
-    rdf:subject faam:heze5DXq .
-
-faam:heze5DXq-cp6GBJSBhMSm a rdf:Statement ;
+faam:heze5DXq-nyJam22amusW a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
@@ -36,13 +36,13 @@ faam:heze5DXq a rdfs:Resource ;
     bf:ShelfMark "UL-KM" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/8a5T7rJE> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z>,
         <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:hasPart """<ol>
 <li> Psalm </li>
 </ol>""" ;

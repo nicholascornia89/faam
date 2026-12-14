@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,7 +9,7 @@ faam:crUkNjhF a rdfs:Resource ;
     rdfs:label "tactus subdivision" ;
     bf:PublisherNumber "15992222",
         "68128835421343" ;
-    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
+    fprop:musical_parameter <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dcterms:type "Annotation" ;
     wdt:P1535 <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     wdt:P279 <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;

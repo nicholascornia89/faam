@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:RsSE2YQa-8sZYKMvpzyeK a rdf:Statement ;
+faam:RsSE2YQa-b6j2Ae9ZiweS a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
+    rdf:predicate <> ;
+    rdf:subject faam:RsSE2YQa .
+
+faam:RsSE2YQa-fxmSD6ZFKPFR a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1840" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/LQND7DE7> ;
     rdf:predicate <> ;
     rdf:subject faam:RsSE2YQa ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
-
-faam:RsSE2YQa-cg2tS4hc9wyK a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
-    rdf:predicate <> ;
-    rdf:subject faam:RsSE2YQa .
 
 faam:RsSE2YQa a rdfs:Resource ;
     rdfs:label "Introduction et variations sur un thème Russe" ;
@@ -31,7 +31,7 @@ faam:RsSE2YQa a rdfs:Resource ;
     bf:ShelfMark "4 Mus.pr. 11595" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/KkB2M6Gx> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/ifuQx2Fe> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/GepDoTXn>,
         <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
@@ -41,7 +41,7 @@ faam:RsSE2YQa a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/4Jjg5FwX>,
         <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
         <https://nicholascornia89.github.io/faam/entity/PJUnFxn4>,

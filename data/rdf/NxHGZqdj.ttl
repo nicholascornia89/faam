@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,7 +11,7 @@ faam:NxHGZqdj a rdfs:Resource ;
     rdfs:label "natural sign" ;
     bf:PublisherNumber "16002350",
         "40959137075897" ;
-    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/2kxvrpzm> ;
+    fprop:musical_parameter <https://nicholascornia89.github.io/faam/entity/2kxvrpzm> ;
     dc:description "musical sign (accidental) cancelling previous accidentals returning the frequency of the note to the natural/original value" ;
     dcterms:type "Annotation" ;
     skos:altLabel "natural",

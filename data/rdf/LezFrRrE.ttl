@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LezFrRrE-BYuKbyPCYWSY a rdf:Statement ;
+faam:LezFrRrE-38JnMiZob9nd a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/fcUzVpvQ> ;
     rdf:predicate <> ;
     rdf:subject faam:LezFrRrE .
 
-faam:LezFrRrE-aXWg46LTpu9a a rdf:Statement ;
+faam:LezFrRrE-FdYNr4jcAgAo a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/YWvFQ75E> ;
+    rdf:predicate <> ;
+    rdf:subject faam:LezFrRrE .
+
+faam:LezFrRrE-iCAkgBii6v2S a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/ZH9Tn89c> ;
     rdf:predicate <> ;
     rdf:subject faam:LezFrRrE ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:LezFrRrE-kPiUMEjArhcG a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/YWvFQ75E> ;
-    rdf:predicate <> ;
-    rdf:subject faam:LezFrRrE .
 
 faam:LezFrRrE a rdfs:Resource ;
     rdfs:label "Fantaisie pour piano et cor ou violon : sur des Thêmes de l'Opéra d'Otello de Rossini" ;
@@ -38,7 +38,7 @@ faam:LezFrRrE a rdfs:Resource ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/553jii5u>,
         <https://nicholascornia89.github.io/faam/entity/gf7FahV7> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
         <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
@@ -50,8 +50,8 @@ faam:LezFrRrE a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/iyfjpyT2>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
         <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> ;

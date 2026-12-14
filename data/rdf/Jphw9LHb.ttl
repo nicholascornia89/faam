@@ -1,24 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Jphw9LHb-2zZsyf9KvzMn a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
+faam:Jphw9LHb-7d6ZtckFM56u a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
     rdf:predicate <> ;
-    rdf:subject faam:Jphw9LHb .
+    rdf:subject faam:Jphw9LHb ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:Jphw9LHb-8ueGuzyEHwmG a rdf:Statement ;
+faam:Jphw9LHb-StKYz4FsD8WM a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/7P9nLMH8> ;
     rdf:predicate <> ;
     rdf:subject faam:Jphw9LHb .
 
-faam:Jphw9LHb-QStMdSKnFov6 a rdf:Statement ;
+faam:Jphw9LHb-TjqTdimGdGyn a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1907" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
@@ -26,12 +27,11 @@ faam:Jphw9LHb-QStMdSKnFov6 a rdf:Statement ;
     rdf:subject faam:Jphw9LHb ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:Jphw9LHb-RF8J9Hxnc59Q a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
+faam:Jphw9LHb-Zn2TDJ8RA5WS a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
     rdf:predicate <> ;
-    rdf:subject faam:Jphw9LHb ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
+    rdf:subject faam:Jphw9LHb .
 
 faam:Jphw9LHb a rdfs:Resource ;
     rdfs:label "Homo quidam. puor trois voix mixtes et orgue." ;
@@ -45,7 +45,7 @@ faam:Jphw9LHb a rdfs:Resource ;
         "DPF-202502047" ;
     bf:ShelfMark "ms-1907-08" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/HkU9txzL> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
         <https://nicholascornia89.github.io/faam/entity/aAsRZoVk>,
@@ -53,8 +53,8 @@ faam:Jphw9LHb a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/BdJHjaCE>,
         <https://nicholascornia89.github.io/faam/entity/Rn2iLGJr>,
         <https://nicholascornia89.github.io/faam/entity/ZMpsLcpT>,

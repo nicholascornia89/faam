@@ -1,42 +1,42 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:3BQ3EUi9-3AMYRT7NiFvF a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/JxQrznrh> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3BQ3EUi9 .
-
-faam:3BQ3EUi9-K7Cx7NodKoWr a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/exkHE6xt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3BQ3EUi9 .
-
-faam:3BQ3EUi9-cNhqjG4qFJfN a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/myeBxemb> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3BQ3EUi9 .
-
-faam:3BQ3EUi9-cYMtXpYTmzGJ a rdf:Statement ;
+faam:3BQ3EUi9-2xxo8o2XdUAp a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:3BQ3EUi9 .
 
-faam:3BQ3EUi9-fMjFwQEGsd84 a rdf:Statement ;
+faam:3BQ3EUi9-RuGk3w6xE97F a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/JxQrznrh> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
+
+faam:3BQ3EUi9-UixksFpPJ7vs a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/myeBxemb> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
+
+faam:3BQ3EUi9-Z8r4oTbP5XcE a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/dPpjet3b> ;
     rdf:predicate <> ;
     rdf:subject faam:3BQ3EUi9 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:3BQ3EUi9-mskih4TUwJ8t a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/exkHE6xt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3BQ3EUi9 .
 
 faam:3BQ3EUi9 a rdfs:Resource ;
     rdfs:label "Faust, Opéra en 5 Actes, de Ch. Gounod" ;
@@ -51,8 +51,8 @@ faam:3BQ3EUi9 a rdfs:Resource ;
     bf:ShelfMark "KTS1 H.11.map.003" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/EAHu7PDa> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
         <https://nicholascornia89.github.io/faam/entity/WiBZjkbR> ;

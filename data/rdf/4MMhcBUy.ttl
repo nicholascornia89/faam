@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:4MMhcBUy-ECENfYVjaAUk a rdf:Statement ;
+faam:4MMhcBUy-8zfYtegqwMFK a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2> ;
     rdf:predicate <> ;
     rdf:subject faam:4MMhcBUy .
 
-faam:4MMhcBUy-ThiaxQvANfxc a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
-    rdf:predicate <> ;
-    rdf:subject faam:4MMhcBUy .
-
-faam:4MMhcBUy-nTXffSoH9KCp a rdf:Statement ;
+faam:4MMhcBUy-MMmDPgKMhCtW a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1843" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/jZ5Za9W2> ;
     rdf:predicate <> ;
     rdf:subject faam:4MMhcBUy ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:4MMhcBUy-bknDzrA942WB a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
+    rdf:predicate <> ;
+    rdf:subject faam:4MMhcBUy .
 
 faam:4MMhcBUy a rdfs:Resource ;
     rdfs:label "Recueil des morceaux de musique ancienne exécutés aux concerts de la Société de musique vocale religieuse et classique, fondée à Paris en 1843..., sous la direction de Mr. le Prince de la Moskowa. Vol. 1 (nos 1-7)" ;
@@ -43,7 +43,7 @@ faam:4MMhcBUy a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/Xz6TXMHk>,
         <https://nicholascornia89.github.io/faam/entity/biERyymK>,
         <https://nicholascornia89.github.io/faam/entity/nxBdrGWL> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
@@ -58,10 +58,10 @@ faam:4MMhcBUy a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/TUdHPWU8>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7UGJWsQF>,
         <https://nicholascornia89.github.io/faam/entity/BdJHjaCE>,
         <https://nicholascornia89.github.io/faam/entity/DrGjSfwU>,

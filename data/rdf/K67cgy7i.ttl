@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:K67cgy7i-BtyhMTbM7uPE a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/jieDZf2J> ;
-    rdf:predicate <> ;
-    rdf:subject faam:K67cgy7i .
-
-faam:K67cgy7i-DiTANVoP5mXk a rdf:Statement ;
+faam:K67cgy7i-77NQk9Moh2kf a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
     rdf:predicate <> ;
     rdf:subject faam:K67cgy7i .
 
-faam:K67cgy7i-QJXGXUYZtttB a rdf:Statement ;
+faam:K67cgy7i-bdY6acb6F5LQ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/QE9UrJXo> ;
     rdf:predicate <> ;
     rdf:subject faam:K67cgy7i ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
+
+faam:K67cgy7i-dcgibQ2tHR4R a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jieDZf2J> ;
+    rdf:predicate <> ;
+    rdf:subject faam:K67cgy7i .
 
 faam:K67cgy7i a rdfs:Resource ;
     rdfs:label "Pastorale und Capriccio" ;
@@ -38,7 +38,7 @@ faam:K67cgy7i a rdfs:Resource ;
     bf:ShelfMark "TP44158" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/JHg9MPVu> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2mb4qe86>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2mb4qe86>,
         <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
@@ -56,8 +56,8 @@ faam:K67cgy7i a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
         <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/FDSkv45i>,
         <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/PPhziStg>,

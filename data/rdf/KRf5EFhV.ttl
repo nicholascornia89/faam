@@ -1,34 +1,34 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:KRf5EFhV-22sySwdREUhP a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Rz4AdCV3> ;
-    rdf:predicate <> ;
-    rdf:subject faam:KRf5EFhV .
-
-faam:KRf5EFhV-MDWenwpWqLJB a rdf:Statement ;
+faam:KRf5EFhV-AmsYejthFXqM a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:KRf5EFhV .
 
-faam:KRf5EFhV-agUP6TPBnp52 a rdf:Statement ;
+faam:KRf5EFhV-MV27omUtSYAp a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:KRf5EFhV .
 
-faam:KRf5EFhV-bbsVrM5nSjWJ a rdf:Statement ;
+faam:KRf5EFhV-UxmrSg7ycJS6 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:date "1991" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/BVmnZjBu> ;
+    rdf:predicate <> ;
+    rdf:subject faam:KRf5EFhV .
+
+faam:KRf5EFhV-ictgGfYYUZ6g a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Rz4AdCV3> ;
     rdf:predicate <> ;
     rdf:subject faam:KRf5EFhV .
 
@@ -42,7 +42,7 @@ faam:KRf5EFhV a rdfs:Resource ;
         "KCA-030904186639" ;
     bf:ShelfMark "MM-CEBED-VANHO-groenin-56" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
         <https://nicholascornia89.github.io/faam/entity/QeqFpJLJ>,
         <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
@@ -50,8 +50,8 @@ faam:KRf5EFhV a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/jP8px5zn>,
         <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/YVdQHjKd> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/fTDkNCW3>,

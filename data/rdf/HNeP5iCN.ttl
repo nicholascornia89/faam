@@ -1,40 +1,40 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:HNeP5iCN-5d7Xu4Qs5iSF a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
-    rdf:predicate <> ;
-    rdf:subject faam:HNeP5iCN .
-
-faam:HNeP5iCN-D2GM79hGKzv3 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
-    rdf:predicate <> ;
-    rdf:subject faam:HNeP5iCN .
-
-faam:HNeP5iCN-DiTAH6PQVN3L a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/6RuEaDAJ> ;
-    rdf:predicate <> ;
-    rdf:subject faam:HNeP5iCN .
-
-faam:HNeP5iCN-QSXwCxCFZUWh a rdf:Statement ;
+faam:HNeP5iCN-Kc5DGccCJaj3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:HNeP5iCN ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
-faam:HNeP5iCN-YdEVt2PDrxs3 a rdf:Statement ;
+faam:HNeP5iCN-UE3ttxcKSwG8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN-ZdFBohfnzvuS a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/JmsQ8D5i> ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN-j33EurVtpLEs a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
+    rdf:predicate <> ;
+    rdf:subject faam:HNeP5iCN .
+
+faam:HNeP5iCN-m6mNhAQRyhKa a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/6RuEaDAJ> ;
     rdf:predicate <> ;
     rdf:subject faam:HNeP5iCN .
 
@@ -52,7 +52,7 @@ faam:HNeP5iCN a rdfs:Resource ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/SW6dnY4F>,
         <https://nicholascornia89.github.io/faam/entity/YDUFYBeT> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
         <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
@@ -70,8 +70,8 @@ faam:HNeP5iCN a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
         <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:hasPart """<ul>
 <li> N.1 </li>

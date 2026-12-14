@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,7 +11,7 @@ faam:WEgPqx5q a rdfs:Resource ;
     rdfs:label "John Blow" ;
     bf:PublisherNumber "16005054",
         "55171782030314" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    fprop:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "English composer" ;
     dcterms:type "Agent" ;
     wdt:P1303 <https://nicholascornia89.github.io/faam/entity/8cygiHEB>,

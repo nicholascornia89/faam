@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:2BArFkGf-DgFPUuP2HUkt a rdf:Statement ;
+faam:2BArFkGf-BmXF2VQuDDyz a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/6fNCgBTJ> ;
     rdf:predicate <> ;
     rdf:subject faam:2BArFkGf .
 
-faam:2BArFkGf-Tz39AshTrwrH a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/fSBXq2xs> ;
-    rdf:predicate <> ;
-    rdf:subject faam:2BArFkGf ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:2BArFkGf-V3AyJHzRoiJL a rdf:Statement ;
+faam:2BArFkGf-Qfz2zSKXNzXy a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:2BArFkGf ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:2BArFkGf-UC6rd5gb8pvM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/fSBXq2xs> ;
+    rdf:predicate <> ;
+    rdf:subject faam:2BArFkGf ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:2BArFkGf a rdfs:Resource ;
     rdfs:label "Prélude et meneuet : Extraits du Capitaine Fracasse Transcrits pour Flûte, Hautbois, Clarinette, Cor et Basson" ;
@@ -38,7 +38,7 @@ faam:2BArFkGf a rdfs:Resource ;
     bf:ShelfMark "DS-1389" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/j7QvGcV9> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/3TH8dCwg>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/3TH8dCwg>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
         <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
@@ -51,9 +51,9 @@ faam:2BArFkGf a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD>,
         <https://nicholascornia89.github.io/faam/entity/nTx2RkTQ> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/JwqBvu9Z> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/Qw4zjHnS>,
         <https://nicholascornia89.github.io/faam/entity/T9uNf9Ax>,

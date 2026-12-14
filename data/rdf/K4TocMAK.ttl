@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -10,7 +10,7 @@ faam:K4TocMAK a rdfs:Resource ;
     rdfs:label "slur" ;
     bf:PublisherNumber "15996294",
         "33317373959015" ;
-    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8>,
+    fprop:musical_parameter <https://nicholascornia89.github.io/faam/entity/4AMPVsN8>,
         <https://nicholascornia89.github.io/faam/entity/R9hADWGS> ;
     dc:description "symbol in musical notation" ;
     dcterms:type "Annotation" ;

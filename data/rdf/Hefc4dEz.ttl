@@ -1,23 +1,23 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Hefc4dEz-RAPSTRYE9oA2 a rdf:Statement ;
+faam:Hefc4dEz-44RCrBJvjFqP a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GSqAPxLN> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Hefc4dEz .
+
+faam:Hefc4dEz-WhMJw7YX4e9x a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/n2KyzS34> ;
     rdf:predicate <> ;
     rdf:subject faam:Hefc4dEz ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/CgZzMq22> .
-
-faam:Hefc4dEz-ik7GhvKjMj4j a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/GSqAPxLN> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Hefc4dEz .
 
 faam:Hefc4dEz a rdfs:Resource ;
     rdfs:label "24. | Concerto | a Viol. conc., 2 Viol., Viola, Violoncello e Basso | del Sig. Vivaldi." ;
@@ -30,11 +30,11 @@ faam:Hefc4dEz a rdfs:Resource ;
     bf:ShelfMark "TORR. Ms.A.15" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/FqJJaJb7> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/njMhPb36> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/KxvTqqX5> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/TRs5bffo>,
         <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;

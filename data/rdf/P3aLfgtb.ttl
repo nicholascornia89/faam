@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:P3aLfgtb-EKHub2HeKdw7 a rdf:Statement ;
+faam:P3aLfgtb-SUiAa4LReZig a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/7NUpzMVV> ;
+    rdf:predicate <> ;
+    rdf:subject faam:P3aLfgtb .
+
+faam:P3aLfgtb-kjfsvS55c3SY a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1857" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/ZaG64Piz> ;
     rdf:predicate <> ;
     rdf:subject faam:P3aLfgtb ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/ZsURQGSW> .
-
-faam:P3aLfgtb-jGQrWo9ECy4q a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/7NUpzMVV> ;
-    rdf:predicate <> ;
-    rdf:subject faam:P3aLfgtb .
 
 faam:P3aLfgtb a rdfs:Resource ;
     rdfs:label "Bassini's art of singing : an analytical, physiological and practical system for the cultivation of the voice" ;
@@ -30,8 +30,8 @@ faam:P3aLfgtb a rdfs:Resource ;
         "BUL-ml-rare-sco_mt845-b36-a79-1857" ;
     bf:ShelfMark "Crouch SpecColl MT845 .B36 A79 1857" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/MiP8Tgm9> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;

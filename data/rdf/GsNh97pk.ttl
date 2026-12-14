@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GsNh97pk-SwjDSizq7CiL a rdf:Statement ;
+faam:GsNh97pk-FxXBw9o6DQku a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5zYxp5vL> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GsNh97pk .
+
+faam:GsNh97pk-ZZUDm5XERrSF a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1854" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/5zYxp5vL> ;
     rdf:predicate <> ;
     rdf:subject faam:GsNh97pk ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:GsNh97pk-gufpPSxaguTi a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5zYxp5vL> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GsNh97pk .
 
 faam:GsNh97pk a rdfs:Resource ;
     rdfs:label "Nouvelle méthode de chant des jeunes demoiselles (convenable aussi aux voix de mezzo soprano ou de second ténor, oeuvre 66)" ;
@@ -29,8 +29,8 @@ faam:GsNh97pk a rdfs:Resource ;
         "BNF-43004086d" ;
     bf:ShelfMark "VM8 A-99" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/QMkarpd5>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;

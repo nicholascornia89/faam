@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:gex3sqyu-DynbJV4hUKhJ a rdf:Statement ;
+faam:gex3sqyu-JxNhya3YfHTQ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/T4UPmCxj> ;
     rdf:predicate <> ;
     rdf:subject faam:gex3sqyu .
 
-faam:gex3sqyu-PGxwuMjNHu4L a rdf:Statement ;
+faam:gex3sqyu-jDdB9t6f8QG3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     rdf:predicate <> ;
     rdf:subject faam:gex3sqyu .
 
-faam:gex3sqyu-W56NhM4yUuNU a rdf:Statement ;
+faam:gex3sqyu-kuRBEeRX9N8W a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1860" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/a6WmY75X> ;
@@ -45,14 +45,14 @@ faam:gex3sqyu a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/SucFma9H>,
         <https://nicholascornia89.github.io/faam/entity/VKDKaHxK>,
         <https://nicholascornia89.github.io/faam/entity/kcYzpAVp> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
         <https://nicholascornia89.github.io/faam/entity/LtW88Gtx>,
         <https://nicholascornia89.github.io/faam/entity/SRaiiKJr>,
         <https://nicholascornia89.github.io/faam/entity/UJ57Ew5y>,
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:hasPart """<ol>
 <li> Wer Dank opfert, der preiset mich </li>
 <li> Wo soll ich fliehen hin</li>

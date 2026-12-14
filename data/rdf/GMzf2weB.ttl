@@ -1,32 +1,32 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GMzf2weB-8NhAMKdDRTN9 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/QcnHx5uP> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GMzf2weB .
-
-faam:GMzf2weB-ApFK5SR23Yq8 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GMzf2weB ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
-
-faam:GMzf2weB-SUq3w39cyyep a rdf:Statement ;
+faam:GMzf2weB-GSz3Vn946txS a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     dcterms:date "1858-01-10" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:GMzf2weB ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:GMzf2weB-YHwfJ34Vjk8H a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GMzf2weB ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:GMzf2weB-bXb3RA5MhTyW a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QcnHx5uP> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GMzf2weB .
 
 faam:GMzf2weB a rdfs:Resource ;
     rdfs:label "Grand Concerto : pour le Piano Forte avec Accompagnement d'Orchestre : Opéra 34." ;
@@ -38,11 +38,11 @@ faam:GMzf2weB a rdfs:Resource ;
         "KCG-000349238" ;
     bf:ShelfMark "II9780" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
         <https://nicholascornia89.github.io/faam/entity/LQE77nqs>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/X8NxipyB>,
         <https://nicholascornia89.github.io/faam/entity/iHeydB2F> ;
     dcterms:type "NotatedMusic" ;

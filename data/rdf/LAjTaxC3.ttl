@@ -1,37 +1,37 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LAjTaxC3-AbBfg3sTcqF7 a rdf:Statement ;
+faam:LAjTaxC3-GfPXQj7HjGcr a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
+    rdf:predicate <> ;
+    rdf:subject faam:LAjTaxC3 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/g9oYkZyL> .
+
+faam:LAjTaxC3-Hc9nJjedtK79 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
     rdf:predicate <> ;
     rdf:subject faam:LAjTaxC3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
 
-faam:LAjTaxC3-PKLqVVwzta2K a rdf:Statement ;
+faam:LAjTaxC3-J46vdzRdM9FS a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/WXLXgEpt> ;
     rdf:predicate <> ;
     rdf:subject faam:LAjTaxC3 .
 
-faam:LAjTaxC3-VXnTjALtSh6t a rdf:Statement ;
+faam:LAjTaxC3-Zn7gLjJu2dyj a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     rdf:predicate <> ;
     rdf:subject faam:LAjTaxC3 .
-
-faam:LAjTaxC3-YiedL5KGhKQ5 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
-    rdf:predicate <> ;
-    rdf:subject faam:LAjTaxC3 ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/g9oYkZyL> .
 
 faam:LAjTaxC3 a rdfs:Resource ;
     rdfs:label "Capriccio: B dur (abreise)" ;
@@ -45,7 +45,7 @@ faam:LAjTaxC3 a rdfs:Resource ;
     bf:ShelfMark "TP140299" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/ZDkwCfjK> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
@@ -62,9 +62,9 @@ faam:LAjTaxC3 a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gb6MiJbD> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/PPhziStg> ;
     dcterms:type "NotatedMusic" ;

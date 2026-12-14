@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Ntrb34h5-Yn6MWZ6VrDNe a rdf:Statement ;
+faam:Ntrb34h5-3CrcKXKD665Y a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/KW3RZcDp> ;
     rdf:predicate <> ;
     rdf:subject faam:Ntrb34h5 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:Ntrb34h5-dvEZxgheKpbZ a rdf:Statement ;
+faam:Ntrb34h5-9JnVDiAPhWvG a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ntrb34h5 .
+
+faam:Ntrb34h5-i2oDCD3t7eqv a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:Ntrb34h5 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
-
-faam:Ntrb34h5-nisor2yneDyX a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Ntrb34h5 .
 
 faam:Ntrb34h5 a rdfs:Resource ;
     rdfs:label "CONCERTO N°8 in D uitgave voor Violin en piano" ;
@@ -38,17 +38,17 @@ faam:Ntrb34h5 a rdfs:Resource ;
         "KCG-000334484" ;
     bf:ShelfMark "II 1611" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/DT4vQExr>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/DT4vQExr>,
         <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/HohjWQAt>,
         <https://nicholascornia89.github.io/faam/entity/TK9UAG2p> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/E4rhHet3>,
         <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
         <https://nicholascornia89.github.io/faam/entity/mhohuJYG> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/4Jjg5FwX>,
         <https://nicholascornia89.github.io/faam/entity/X8NxipyB> ;
     dcterms:type "NotatedMusic" ;

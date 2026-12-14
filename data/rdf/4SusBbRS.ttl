@@ -1,19 +1,19 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:4SusBbRS-58j5ReaBMQ86 a rdf:Statement ;
+faam:4SusBbRS-D8e3xAbeg7WF a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/AsPJ6dfX> ;
     rdf:predicate <> ;
     rdf:subject faam:4SusBbRS .
 
-faam:4SusBbRS-9vXBj4Appu5d a rdf:Statement ;
+faam:4SusBbRS-MJbDDMXytD9e a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:date "1846" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
@@ -31,11 +31,11 @@ faam:4SusBbRS a rdfs:Resource ;
     bf:ShelfMark "A-308" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/A3yXj2r8> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/93GDD9ND>,
         <https://nicholascornia89.github.io/faam/entity/hJoKsjEm> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W>,
         <https://nicholascornia89.github.io/faam/entity/cmQGFaLi> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/LmDaVvmF>,
         <https://nicholascornia89.github.io/faam/entity/QHAoKPG8>,

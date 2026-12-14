@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:5djTxyK6-A96yjzKTjugk a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/YrgDTAnk> ;
-    rdf:predicate <> ;
-    rdf:subject faam:5djTxyK6 ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:5djTxyK6-Xuy9qbZW8zix a rdf:Statement ;
+faam:5djTxyK6-DYBEKKM8AT24 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:5djTxyK6 .
 
-faam:5djTxyK6-euyybc62KGAx a rdf:Statement ;
+faam:5djTxyK6-QzTug2ShMX9d a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/PbUfaERk> ;
     rdf:predicate <> ;
     rdf:subject faam:5djTxyK6 .
+
+faam:5djTxyK6-eVanPJreaZvF a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/YrgDTAnk> ;
+    rdf:predicate <> ;
+    rdf:subject faam:5djTxyK6 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
 faam:5djTxyK6 a rdfs:Resource ;
     rdfs:label "Fée d'amour : mazurka: extraite du ballet divertissement en un acte" ;
@@ -36,14 +36,14 @@ faam:5djTxyK6 a rdfs:Resource ;
         "KCA-030904328777" ;
     bf:ShelfMark "MM-TP-WEYTS-feedamo-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/NRsZG792>,
         <https://nicholascornia89.github.io/faam/entity/PprjdkHE>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/gaLrAUbu> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/6wpp746x>,
         <https://nicholascornia89.github.io/faam/entity/PNUCXvjA>,
         <https://nicholascornia89.github.io/faam/entity/fCPKhUxw> ;

@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:FK7nUCLe-KdhQP7Y5vgAt a rdf:Statement ;
+faam:FK7nUCLe-4Z7ASAYNQJLp a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/BhzTmsge> ;
     rdf:predicate <> ;
     rdf:subject faam:FK7nUCLe .
 
-faam:FK7nUCLe-Rkysrjh8u9Jm a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Ztsjgg35> ;
-    rdf:predicate <> ;
-    rdf:subject faam:FK7nUCLe .
-
-faam:FK7nUCLe-ajvuZGYgsj8w a rdf:Statement ;
+faam:FK7nUCLe-9ymwTsL8YCdN a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1935" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/QE9UrJXo> ;
     rdf:predicate <> ;
     rdf:subject faam:FK7nUCLe ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
+
+faam:FK7nUCLe-S4FXnhfL93am a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Ztsjgg35> ;
+    rdf:predicate <> ;
+    rdf:subject faam:FK7nUCLe .
 
 faam:FK7nUCLe a rdfs:Resource ;
     rdfs:label "3 Psalmen : für Doppelchor" ;
@@ -40,7 +40,7 @@ faam:FK7nUCLe a rdfs:Resource ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/Hd5mxSyD>,
         <https://nicholascornia89.github.io/faam/entity/LPqkQpTY>,
         <https://nicholascornia89.github.io/faam/entity/hBgFgCGz> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/8N6k5W5i>,
         <https://nicholascornia89.github.io/faam/entity/H9peVKU2>,
@@ -50,8 +50,8 @@ faam:FK7nUCLe a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eSzqVmee>,
         <https://nicholascornia89.github.io/faam/entity/ieqEGEHo>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/EHXeMNgG>,
         <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/RV2os4Ug>,

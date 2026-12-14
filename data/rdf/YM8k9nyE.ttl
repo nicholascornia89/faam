@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:YM8k9nyE-3HYNnpdc7ei5 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/8cEGTiq9> ;
+faam:YM8k9nyE-MVP5675H5RGH a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ> ;
     rdf:predicate <> ;
-    rdf:subject faam:YM8k9nyE ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> .
+    rdf:subject faam:YM8k9nyE .
 
-faam:YM8k9nyE-JMLSDXzWqVDQ a rdf:Statement ;
+faam:YM8k9nyE-YxUZH6TP44BA a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/aovZZUxK> ;
     rdf:predicate <> ;
     rdf:subject faam:YM8k9nyE .
 
-faam:YM8k9nyE-gYeyy9EZdqZ6 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Zh2b6vBQ> ;
+faam:YM8k9nyE-fexjdsKwamFG a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/8cEGTiq9> ;
     rdf:predicate <> ;
-    rdf:subject faam:YM8k9nyE .
+    rdf:subject faam:YM8k9nyE ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/UvT8FR5N> .
 
 faam:YM8k9nyE a rdfs:Resource ;
     rdfs:label "DER JUNGE OPERNFREUND" ;
@@ -38,8 +38,8 @@ faam:YM8k9nyE a rdfs:Resource ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/HBHobTC5>,
         <https://nicholascornia89.github.io/faam/entity/HU73MUnK> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/7AXGCpck>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,

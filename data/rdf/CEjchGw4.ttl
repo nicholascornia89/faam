@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,7 +11,7 @@ faam:CEjchGw4 a rdfs:Resource ;
     rdfs:label "Maria Anfossi" ;
     bf:PublisherNumber "16004163",
         "19985567848325" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre>,
+    fprop:role <https://nicholascornia89.github.io/faam/entity/7tdgMgre>,
         <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "Italian singer and music teacher" ;
     dcterms:type "Agent" ;

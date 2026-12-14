@@ -1,34 +1,34 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LerwzdwB-LSuPK5AjUYMn a rdf:Statement ;
+faam:LerwzdwB-3hdU4ZpRuqsj a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DyTsrwPC> ;
     rdf:predicate <> ;
     rdf:subject faam:LerwzdwB .
 
-faam:LerwzdwB-USCdXA6f4tvg a rdf:Statement ;
+faam:LerwzdwB-HyzrF6Di3GHL a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/KLcqFTj4> ;
     rdf:predicate <> ;
     rdf:subject faam:LerwzdwB ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:LerwzdwB-eP7RefathiyS a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/eqc4UJfy> ;
+faam:LerwzdwB-Y6DsLyQJRoFc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:LerwzdwB .
 
-faam:LerwzdwB-joeqPQSkRQve a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+faam:LerwzdwB-fFaovLjvurh7 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/eqc4UJfy> ;
     rdf:predicate <> ;
     rdf:subject faam:LerwzdwB .
 
@@ -44,10 +44,10 @@ faam:LerwzdwB a rdfs:Resource ;
     bf:ShelfMark "MM-LEPP-MOESS-chefdar-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/KLwzvJCC> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/AB4X4hGP>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/nhyHiCdi> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,

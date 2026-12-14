@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:9o9xj5Gw-9838XAc35bno a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
-    rdf:predicate <> ;
-    rdf:subject faam:9o9xj5Gw .
-
-faam:9o9xj5Gw-JfJGmtSsoiEf a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
-    rdf:predicate <> ;
-    rdf:subject faam:9o9xj5Gw .
-
-faam:9o9xj5Gw-MduV7p4JxoZp a rdf:Statement ;
+faam:9o9xj5Gw-4N7vLkFxAMdM a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1865" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/JHe3MCgS> ;
     rdf:predicate <> ;
     rdf:subject faam:9o9xj5Gw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
+
+faam:9o9xj5Gw-4oDvvUyEsHGz a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
+    rdf:predicate <> ;
+    rdf:subject faam:9o9xj5Gw .
+
+faam:9o9xj5Gw-Rq3VDusfgvLu a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
+    rdf:predicate <> ;
+    rdf:subject faam:9o9xj5Gw .
 
 faam:9o9xj5Gw a rdfs:Resource ;
     rdfs:label "Concert in D-dur : für d. Violine ; KV 218 ; op. 121" ;
@@ -38,10 +38,10 @@ faam:9o9xj5Gw a rdfs:Resource ;
     bf:ShelfMark "4 Mus.pr. 5954" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/KkB2M6Gx> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/P6UciQe2> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
         <https://nicholascornia89.github.io/faam/entity/LQE77nqs> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/4Jjg5FwX>,
         <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,

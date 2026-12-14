@@ -1,19 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:kUKZ2wfP-2bdmNZDYwY8B a rdf:Statement ;
+faam:kUKZ2wfP-6GBqnwcnQVAo a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/6iVvX3mY> ;
     rdf:predicate <> ;
     rdf:subject faam:kUKZ2wfP .
 
-faam:kUKZ2wfP-3fD635iJmzor a rdf:Statement ;
+faam:kUKZ2wfP-CVv6rHCrWfpU a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xqd8kuF3> ;
+    rdf:predicate <> ;
+    rdf:subject faam:kUKZ2wfP .
+
+faam:kUKZ2wfP-bgHvYfSr7LFL a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1906" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
@@ -21,15 +27,9 @@ faam:kUKZ2wfP-3fD635iJmzor a rdf:Statement ;
     rdf:subject faam:kUKZ2wfP ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/g9oYkZyL> .
 
-faam:kUKZ2wfP-YnrgHnsF5Gi5 a rdf:Statement ;
+faam:kUKZ2wfP-mhFbg9MCTRTt a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
-    rdf:predicate <> ;
-    rdf:subject faam:kUKZ2wfP .
-
-faam:kUKZ2wfP-ZRSLqAYY2gQT a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Xqd8kuF3> ;
     rdf:predicate <> ;
     rdf:subject faam:kUKZ2wfP .
 
@@ -47,7 +47,7 @@ faam:kUKZ2wfP a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/PHTHD3zR>,
         <https://nicholascornia89.github.io/faam/entity/Tt2RxxEE>,
         <https://nicholascornia89.github.io/faam/entity/mRF6cnDc> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/48ukXYmB>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/D6RjeTWv>,
@@ -58,7 +58,7 @@ faam:kUKZ2wfP a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/amkJ6EBs>,
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j>,
         <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
         <https://nicholascornia89.github.io/faam/entity/GpNEm7nw>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
@@ -69,8 +69,8 @@ faam:kUKZ2wfP a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/eNyFmkHC>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:hasPart """<ul>
 <li> IX. Le Carnaval de Pesth</li>
 <li> X. </li>

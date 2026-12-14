@@ -1,30 +1,30 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:dVN3Fd8Q-T9dg93KbCyvD a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/NF3AmABy> ;
-    rdf:predicate <> ;
-    rdf:subject faam:dVN3Fd8Q .
-
-faam:dVN3Fd8Q-X2xqLDbgCuWP a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:dVN3Fd8Q .
-
-faam:dVN3Fd8Q-m87dasEhGNqV a rdf:Statement ;
+faam:dVN3Fd8Q-M5zW9wozQtu3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/VHEan89z> ;
     rdf:predicate <> ;
     rdf:subject faam:dVN3Fd8Q ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
+
+faam:dVN3Fd8Q-VtPJQArEtAtU a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/NF3AmABy> ;
+    rdf:predicate <> ;
+    rdf:subject faam:dVN3Fd8Q .
+
+faam:dVN3Fd8Q-niGwjLjx6FHj a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:dVN3Fd8Q .
 
 faam:dVN3Fd8Q a rdfs:Resource ;
     rdfs:label "Le Départ de la Fauvette" ;
@@ -36,9 +36,9 @@ faam:dVN3Fd8Q a rdfs:Resource ;
         "ORP-20143703p1" ;
     bf:ShelfMark "KTS1 H.11.map.003" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/U7DY6oXy> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/eNyFmkHC> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/ZQLNVHnN> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Qw4zjHnS> ;
     dcterms:type "NotatedMusic" ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;

@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
@@ -11,7 +11,7 @@ faam:7SJjsBpR a rdfs:Resource ;
     rdfs:label "Jean-Joseph Mouret" ;
     bf:PublisherNumber "10607671175237",
         "16005063" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    fprop:role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dc:description "French composer (1682-1738)" ;
     dcterms:type "Agent" ;
     wdt:P31 <https://nicholascornia89.github.io/faam/entity/aJeJBesD> ;

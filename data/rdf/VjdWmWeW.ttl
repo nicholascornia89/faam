@@ -2,7 +2,7 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -12,7 +12,7 @@ faam:VjdWmWeW a rdfs:Resource ;
     rdfs:label "Anton Rubinstein" ;
     bf:PublisherNumber "16002802",
         "54209749499794" ;
-    ns1:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    fprop:role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     dc:description "Russian pianist, composer and conductor (1829–1894)" ;
     dcterms:type "Agent" ;
     skos:altLabel "Anton G. Rubinštejn",

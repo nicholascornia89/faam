@@ -1,36 +1,36 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:eEC74fNj-LaSHhGXoVfB7 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
-    rdf:predicate <> ;
-    rdf:subject faam:eEC74fNj ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:eEC74fNj-fJQ8AUKMUBvy a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
-    rdf:predicate <> ;
-    rdf:subject faam:eEC74fNj .
-
-faam:eEC74fNj-i2bG5jRX5yDG a rdf:Statement ;
+faam:eEC74fNj-DqPT543LfENX a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
     rdf:predicate <> ;
     rdf:subject faam:eEC74fNj .
 
-faam:eEC74fNj-kVzdXVbN3Qus a rdf:Statement ;
+faam:eEC74fNj-J53bKYqgCbf4 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LLpPqfa8> ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj .
+
+faam:eEC74fNj-JKHJvYCG9ZQ8 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Mj6zznNc> ;
     rdf:predicate <> ;
     rdf:subject faam:eEC74fNj .
+
+faam:eEC74fNj-UZ6RvUFePtJt a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
+    rdf:predicate <> ;
+    rdf:subject faam:eEC74fNj ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
 faam:eEC74fNj a rdfs:Resource ;
     rdfs:label "Souvenirs Dramatiques : Arrangés en Quatuors pour Piano, 2 Violons et Violoncelle : 18e La Flûte enchantée" ;
@@ -45,7 +45,7 @@ faam:eEC74fNj a rdfs:Resource ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/YDUFYBeT>,
         <https://nicholascornia89.github.io/faam/entity/h2REmxTx> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/6fQyHcwz>,
         <https://nicholascornia89.github.io/faam/entity/7WfWytMV>,
         <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/9tkKrhbM>,
@@ -64,9 +64,9 @@ faam:eEC74fNj a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/j3tnVzW5>,
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/H9peVKU2> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/H9peVKU2> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR>,
         <https://nicholascornia89.github.io/faam/entity/guXbuHaq> ;
     dcterms:hasPart """<ul>
 <li> N.1 </li>

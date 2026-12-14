@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:YpMGRYt3-CmriHZsekkRm a rdf:Statement ;
+faam:YpMGRYt3-4SUHcTpA9sYU a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    dcterms:date "1927" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9z8RdMRP> ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpMGRYt3 .
+
+faam:YpMGRYt3-7hhbfvo8NCV4 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GDpGVns7> ;
+    rdf:predicate <> ;
+    rdf:subject faam:YpMGRYt3 .
+
+faam:YpMGRYt3-SEQuBs27JY2b a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1927" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
     rdf:predicate <> ;
     rdf:subject faam:YpMGRYt3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
-
-faam:YpMGRYt3-H3X83RtK6b3x a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/GDpGVns7> ;
-    rdf:predicate <> ;
-    rdf:subject faam:YpMGRYt3 .
-
-faam:YpMGRYt3-Ro9ZoaiBLhPi a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    dcterms:date "1927" ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9z8RdMRP> ;
-    rdf:predicate <> ;
-    rdf:subject faam:YpMGRYt3 .
 
 faam:YpMGRYt3 a rdfs:Resource ;
     rdfs:label "Philippi de Monte. Motetum \"O bone Jesu\" tripartitum" ;
@@ -37,7 +37,7 @@ faam:YpMGRYt3 a rdfs:Resource ;
         "KCG-39.OP.OM.deMonte24" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/7jH33jwQ> ;
     bf:instanceOf <https://nicholascornia89.github.io/faam/entity/FayULDdv> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/7XBG3iZJ>,
         <https://nicholascornia89.github.io/faam/entity/EqtAuzbH>,
         <https://nicholascornia89.github.io/faam/entity/HKyA3Qzz>,
         <https://nicholascornia89.github.io/faam/entity/LBfWd2va>,
@@ -49,11 +49,11 @@ faam:YpMGRYt3 a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/kxAqh9HR>,
         <https://nicholascornia89.github.io/faam/entity/m9rNaSAR>,
         <https://nicholascornia89.github.io/faam/entity/mkCY9LDD> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/gaLrAUbu>,
         <https://nicholascornia89.github.io/faam/entity/gb6MiJbD>,
         <https://nicholascornia89.github.io/faam/entity/hChNthvw> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/XyayZhMR> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/BdJHjaCE>,
         <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/Jz7WgRXa>,

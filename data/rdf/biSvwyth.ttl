@@ -1,31 +1,31 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:biSvwyth-aCsARV8LQYWX a rdf:Statement ;
+faam:biSvwyth-6APzcEvJL5Zs a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/YR7Z6wuB> ;
+    rdf:predicate <> ;
+    rdf:subject faam:biSvwyth .
+
+faam:biSvwyth-GnywLCFddjxZ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/hBcFSi6N> ;
+    rdf:predicate <> ;
+    rdf:subject faam:biSvwyth .
+
+faam:biSvwyth-VfgUydKr9DKX a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1930" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:biSvwyth ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:biSvwyth-dRf47CPnVfev a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/hBcFSi6N> ;
-    rdf:predicate <> ;
-    rdf:subject faam:biSvwyth .
-
-faam:biSvwyth-dTxtW2bAS89h a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/YR7Z6wuB> ;
-    rdf:predicate <> ;
-    rdf:subject faam:biSvwyth .
 
 faam:biSvwyth a rdfs:Resource ;
     rdfs:label "2 mélodies" ;
@@ -37,8 +37,8 @@ faam:biSvwyth a rdfs:Resource ;
         "KCA-030902653291" ;
     bf:ShelfMark "MM-LEPP-SCHOE-melodie-1" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/2C9Fy8H6> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/EqtAuzbH> ;
-    ns1:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX> ;
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/EqtAuzbH> ;
+    fprop:handwritten_annotation <https://nicholascornia89.github.io/faam/entity/7qCCArxX> ;
     dcterms:type "NotatedMusic" ;
     schema:url <https://anet.be/record/opacdkvc/c:lvd:12925123/N> .
 

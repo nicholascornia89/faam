@@ -1,7 +1,7 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
@@ -9,7 +9,7 @@ faam:QfLRrJ2B a rdfs:Resource ;
     rdfs:label "rinforzando" ;
     bf:PublisherNumber "16003993",
         "44287795584765" ;
-    ns1:musical_parameter <https://nicholascornia89.github.io/faam/entity/hRoLgzSv> ;
+    fprop:musical_parameter <https://nicholascornia89.github.io/faam/entity/hRoLgzSv> ;
     dcterms:type "Annotation" ;
     wdt:P1535 <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ>,
         <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;

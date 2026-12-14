@@ -1,25 +1,25 @@
 @prefix bf: <http://id.loc.gov/ontologies/bibframe/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix faam: <http://nicholascornia89.github.io/faam/entity/> .
-@prefix ns1: <http://nicholascornia89.github.io/faam/property/> .
+@prefix fprop: <http://nicholascornia89.github.io/faam/property/> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:54gdGXmo-J6fBdxBwBwiz a rdf:Statement ;
+faam:54gdGXmo-5tqCT3gfxuYr a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/aML9Y4Xf> ;
+    rdf:predicate <> ;
+    rdf:subject faam:54gdGXmo .
+
+faam:54gdGXmo-g3d5axXUfdnq a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1847" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/aML9Y4Xf> ;
     rdf:predicate <> ;
     rdf:subject faam:54gdGXmo ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:54gdGXmo-nTqvp7o36gp9 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/aML9Y4Xf> ;
-    rdf:predicate <> ;
-    rdf:subject faam:54gdGXmo .
 
 faam:54gdGXmo a rdfs:Resource ;
     rdfs:label "Ecole de Garcia. Traité complet de l'art du chant en 2 parties" ;
@@ -29,9 +29,9 @@ faam:54gdGXmo a rdfs:Resource ;
         "BNF-43004210q" ;
     bf:ShelfMark "VM8 A-101" ;
     bf:heldBy <https://nicholascornia89.github.io/faam/entity/PRjsXYR5> ;
-    ns1:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j> ;
-    ns1:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
-    ns1:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
+    fprop:editiorial_annotation <https://nicholascornia89.github.io/faam/entity/2qoBxv5j> ;
+    fprop:score_complexity <https://nicholascornia89.github.io/faam/entity/WJHHh56W> ;
+    fprop:score_format <https://nicholascornia89.github.io/faam/entity/FYtu6ya8> ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;
