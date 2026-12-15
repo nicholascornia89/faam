@@ -7,7 +7,13 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:MxS3GvEN-E8x7x5PR2buT a rdf:Statement ;
+faam:MxS3GvEN-YWhWXpVezTSz a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
+    rdf:predicate <> ;
+    rdf:subject faam:MxS3GvEN .
+
+faam:MxS3GvEN-ZQozALQbVvMo a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1867" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/LQND7DE7> ;
@@ -15,15 +21,9 @@ faam:MxS3GvEN-E8x7x5PR2buT a rdf:Statement ;
     rdf:subject faam:MxS3GvEN ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
 
-faam:MxS3GvEN-JhBqqebTLBYw a rdf:Statement ;
+faam:MxS3GvEN-gP5Sd5gdWSkP a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
-    rdf:predicate <> ;
-    rdf:subject faam:MxS3GvEN .
-
-faam:MxS3GvEN-U6CYkrb8isFE a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
     rdf:predicate <> ;
     rdf:subject faam:MxS3GvEN .
 

@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:nwphaY5b-5vvkFTafqRNQ a rdf:Statement ;
+faam:nwphaY5b-84P9CbqMAAZM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LgSx2Az3> ;
+    rdf:predicate <> ;
+    rdf:subject faam:nwphaY5b .
+
+faam:nwphaY5b-QM9LeC9Ltnwy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:nwphaY5b ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:nwphaY5b-bNQyyLs4Eu9j a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1906-07-21" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:nwphaY5b ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:nwphaY5b-SV39io7eciHs a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:nwphaY5b ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:nwphaY5b-ihGWG2nvSxzE a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/LgSx2Az3> ;
-    rdf:predicate <> ;
-    rdf:subject faam:nwphaY5b .
 
 faam:nwphaY5b a rdfs:Resource ;
     rdfs:label "Gavotte" ;

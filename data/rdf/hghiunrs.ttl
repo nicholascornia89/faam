@@ -7,7 +7,14 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:hghiunrs-B8RVJCiSvPgV a rdf:Statement ;
+faam:hghiunrs-RDbYpQsfMRmt a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:hghiunrs ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:hghiunrs-UetZSquYnT83 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-01-02" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +22,11 @@ faam:hghiunrs-B8RVJCiSvPgV a rdf:Statement ;
     rdf:subject faam:hghiunrs ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:hghiunrs-SHoTFJ9PGCsF a rdf:Statement ;
+faam:hghiunrs-knKZTLKiwhgH a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/EctDqCMY> ;
     rdf:predicate <> ;
     rdf:subject faam:hghiunrs .
-
-faam:hghiunrs-m6YQ4YAwHhSu a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:hghiunrs ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:hghiunrs a rdfs:Resource ;
     rdfs:label "La Bergère" ;

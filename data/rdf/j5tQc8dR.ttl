@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:j5tQc8dR-YFw43FwqtgDy a rdf:Statement ;
+faam:j5tQc8dR-CUX5N6sDCnVC a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
+    rdf:predicate <> ;
+    rdf:subject faam:j5tQc8dR .
+
+faam:j5tQc8dR-YGx9osS8u79U a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-05" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/UKFh22Sf> ;
     rdf:predicate <> ;
     rdf:subject faam:j5tQc8dR ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:j5tQc8dR-ZfWikygUbhdH a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
-    rdf:predicate <> ;
-    rdf:subject faam:j5tQc8dR .
 
 faam:j5tQc8dR a rdfs:Resource ;
     rdfs:label "Loin d'elle" ;

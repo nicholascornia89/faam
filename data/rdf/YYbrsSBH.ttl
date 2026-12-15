@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:YYbrsSBH-Xd9oDvASJCnq a rdf:Statement ;
+faam:YYbrsSBH-QcCrWP399rsu a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
+    rdf:predicate <> ;
+    rdf:subject faam:YYbrsSBH .
+
+faam:YYbrsSBH-SWoPzcp9hzpK a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-05" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/UKFh22Sf> ;
     rdf:predicate <> ;
     rdf:subject faam:YYbrsSBH ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:YYbrsSBH-itTbBxrLzz8g a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
-    rdf:predicate <> ;
-    rdf:subject faam:YYbrsSBH .
 
 faam:YYbrsSBH a rdfs:Resource ;
     rdfs:label "Adagio (de la sonate Au Clair de Lune)" ;

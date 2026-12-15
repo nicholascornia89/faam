@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:76zG4fZ5-D9hH9oJewbeb a rdf:Statement ;
+faam:76zG4fZ5-BRjNqC36iMZv a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:76zG4fZ5 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:76zG4fZ5-ZAKpGLTigH2A a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/mqpTBfp2> ;
+    rdf:predicate <> ;
+    rdf:subject faam:76zG4fZ5 .
+
+faam:76zG4fZ5-jhimGr2A7QdT a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-05-14" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:76zG4fZ5 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:76zG4fZ5-QGUqdZ9ohwfC a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:76zG4fZ5 ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:76zG4fZ5-fxRN2pXNETYo a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/mqpTBfp2> ;
-    rdf:predicate <> ;
-    rdf:subject faam:76zG4fZ5 .
 
 faam:76zG4fZ5 a rdfs:Resource ;
     rdfs:label "Berceuse" ;

@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:hA6FN34W-XcBZXDDG2bmJ a rdf:Statement ;
+faam:hA6FN34W-RTH7kSMCwVHc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/MHpHZWCC> ;
+    rdf:predicate <> ;
+    rdf:subject faam:hA6FN34W .
+
+faam:hA6FN34W-kDqRUqzjFnjt a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1855-11" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Asu9TycB> ;
     rdf:predicate <> ;
     rdf:subject faam:hA6FN34W ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:hA6FN34W-fdqjUimq9Ppf a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/MHpHZWCC> ;
-    rdf:predicate <> ;
-    rdf:subject faam:hA6FN34W .
 
 faam:hA6FN34W a rdfs:Resource ;
     rdfs:label "Emilie" ;

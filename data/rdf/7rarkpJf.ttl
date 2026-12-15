@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:7rarkpJf-Q78vJMNARjhm a rdf:Statement ;
+faam:7rarkpJf-HXQikzqsdmLz a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GBEySAxU> ;
+    rdf:predicate <> ;
+    rdf:subject faam:7rarkpJf .
+
+faam:7rarkpJf-K4qVMMEk3QBs a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1891" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GBEySAxU> ;
     rdf:predicate <> ;
     rdf:subject faam:7rarkpJf ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
-
-faam:7rarkpJf-TVraVXznS3cp a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/GBEySAxU> ;
-    rdf:predicate <> ;
-    rdf:subject faam:7rarkpJf .
 
 faam:7rarkpJf a rdfs:Resource ;
     rdfs:label "Zur Wiederbelebung der Mozart'schen Clavier-Concerte: Ein Wort der Anregung an die clavierspielende Welt" ;

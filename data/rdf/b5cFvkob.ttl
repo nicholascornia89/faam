@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:b5cFvkob-RHL3M5n5pBae a rdf:Statement ;
+faam:b5cFvkob-9SUuwBq6p92H a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jwWs2UgB> ;
+    rdf:predicate <> ;
+    rdf:subject faam:b5cFvkob .
+
+faam:b5cFvkob-ZvrRvacSiB5s a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1844" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/ZH9Tn89c> ;
     rdf:predicate <> ;
     rdf:subject faam:b5cFvkob ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:b5cFvkob-Y4NqUnuYYcU3 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/jwWs2UgB> ;
-    rdf:predicate <> ;
-    rdf:subject faam:b5cFvkob .
 
 faam:b5cFvkob a rdfs:Resource ;
     rdfs:label "Méthode de chant : composée pour ses élèves (2e édition) / par José Melchior Gomis,..." ;

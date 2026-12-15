@@ -6,19 +6,19 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:iMzLtaAv-A52WwQ2w8WYA a rdf:Statement ;
+faam:iMzLtaAv-LqQxUqnDGL7J a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5rZmZPuR> ;
+    rdf:predicate <> ;
+    rdf:subject faam:iMzLtaAv .
+
+faam:iMzLtaAv-QHAQBHP3Ckvu a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1910" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/axRs2osF> ;
     rdf:predicate <> ;
     rdf:subject faam:iMzLtaAv ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/bbhvKkZo> .
-
-faam:iMzLtaAv-Cvyr3AmtATox a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5rZmZPuR> ;
-    rdf:predicate <> ;
-    rdf:subject faam:iMzLtaAv .
 
 faam:iMzLtaAv a rdfs:Resource ;
     rdfs:label "Traité d'Harmonisation du Chant Gregorien" ;

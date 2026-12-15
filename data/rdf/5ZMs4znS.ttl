@@ -7,7 +7,13 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:5ZMs4znS-4oh5yuYPLDxr a rdf:Statement ;
+faam:5ZMs4znS-8695rRLeggz9 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/4eNWFRfx> ;
+    rdf:predicate <> ;
+    rdf:subject faam:5ZMs4znS .
+
+faam:5ZMs4znS-9sAZMrjP3Nzk a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1907-06-15" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +21,12 @@ faam:5ZMs4znS-4oh5yuYPLDxr a rdf:Statement ;
     rdf:subject faam:5ZMs4znS ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:5ZMs4znS-JHxGkVGndcU6 a rdf:Statement ;
+faam:5ZMs4znS-bb8LGsQpTnh7 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:5ZMs4znS ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:5ZMs4znS-XeTtjRgPMvLq a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/4eNWFRfx> ;
-    rdf:predicate <> ;
-    rdf:subject faam:5ZMs4znS .
 
 faam:5ZMs4znS a rdfs:Resource ;
     rdfs:label "Danse Noble" ;

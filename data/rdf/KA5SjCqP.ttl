@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:KA5SjCqP-DzfFFguYEpC8 a rdf:Statement ;
+faam:KA5SjCqP-J7J3fQhHuXua a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/L7UbY6cm> ;
+    rdf:predicate <> ;
+    rdf:subject faam:KA5SjCqP .
+
+faam:KA5SjCqP-Zmqc54pPZuiE a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:KA5SjCqP ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
-
-faam:KA5SjCqP-ezmE3jJVfmzH a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/L7UbY6cm> ;
-    rdf:predicate <> ;
-    rdf:subject faam:KA5SjCqP .
 
 faam:KA5SjCqP a rdfs:Resource ;
     rdfs:label "1er Concertino : pour la contre basse" ;

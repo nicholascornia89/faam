@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:AJLS6ZAZ-JWunWHgufP3s a rdf:Statement ;
+faam:AJLS6ZAZ-YhsHxgGRcmo3 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/S53TRsNR> ;
+    rdf:predicate <> ;
+    rdf:subject faam:AJLS6ZAZ .
+
+faam:AJLS6ZAZ-bnHYAsHhpYMu a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1908-09-05" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:AJLS6ZAZ ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:AJLS6ZAZ-n4deEJcK9mwo a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/S53TRsNR> ;
-    rdf:predicate <> ;
-    rdf:subject faam:AJLS6ZAZ .
 
 faam:AJLS6ZAZ a rdfs:Resource ;
     rdfs:label "Rondel Galant" ;

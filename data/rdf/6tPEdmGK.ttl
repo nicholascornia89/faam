@@ -7,7 +7,13 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:6tPEdmGK-5EXVb2ThUyv8 a rdf:Statement ;
+faam:6tPEdmGK-a6QdvXjqVocY a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/nfsjuNCe> ;
+    rdf:predicate <> ;
+    rdf:subject faam:6tPEdmGK .
+
+faam:6tPEdmGK-a8ocPbctkeVK a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1907-10-12" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +21,12 @@ faam:6tPEdmGK-5EXVb2ThUyv8 a rdf:Statement ;
     rdf:subject faam:6tPEdmGK ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:6tPEdmGK-R7jZgaqWm3ov a rdf:Statement ;
+faam:6tPEdmGK-cdRDcNpUxqVP a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:6tPEdmGK ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:6tPEdmGK-eZNUeyh8UJyN a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/nfsjuNCe> ;
-    rdf:predicate <> ;
-    rdf:subject faam:6tPEdmGK .
 
 faam:6tPEdmGK a rdfs:Resource ;
     rdfs:label "Près du Berceau" ;

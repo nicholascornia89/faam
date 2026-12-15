@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:TpT4SaZw-YfUMuT5mHh6a a rdf:Statement ;
+faam:TpT4SaZw-8UEpGnGHKonf a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/NSkqAh3R> ;
+    rdf:predicate <> ;
+    rdf:subject faam:TpT4SaZw .
+
+faam:TpT4SaZw-fYRdEfVN5mmi a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1857-01" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Asu9TycB> ;
     rdf:predicate <> ;
     rdf:subject faam:TpT4SaZw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:TpT4SaZw-jvM5HbWAq9Rm a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/NSkqAh3R> ;
-    rdf:predicate <> ;
-    rdf:subject faam:TpT4SaZw .
 
 faam:TpT4SaZw a rdfs:Resource ;
     rdfs:label "Vole Vite" ;

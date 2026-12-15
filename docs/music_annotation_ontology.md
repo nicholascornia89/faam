@@ -81,7 +81,7 @@ window.entityGraphUrl =
 </script>
 
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
-<script src="../assets/javascripts/d3-graph.js"></script>
+<script src="../assets/js/d3-graph.js"></script>
 
 <style>
 #annotation-graph-page {

@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:TuHt9GS3-5UC2Kq4oznSp a rdf:Statement ;
+faam:TuHt9GS3-JajVcve6HhEs a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/aNSXX54T> ;
+    rdf:predicate <> ;
+    rdf:subject faam:TuHt9GS3 .
+
+faam:TuHt9GS3-VdPAWbJjaoZC a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:TuHt9GS3 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:TuHt9GS3-fFc8qkRBGZFH a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-10-17" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:TuHt9GS3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:TuHt9GS3-9BzzNCL4jC37 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:TuHt9GS3 ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:TuHt9GS3-VihH2VMwAdJW a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/aNSXX54T> ;
-    rdf:predicate <> ;
-    rdf:subject faam:TuHt9GS3 .
 
 faam:TuHt9GS3 a rdfs:Resource ;
     rdfs:label "Mascarade. Scènes Fantaisistes. Op. 24 N. 3" ;

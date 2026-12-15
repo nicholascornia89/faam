@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:MgQHhQbj-VQ2V9rmyk78r a rdf:Statement ;
+faam:MgQHhQbj-VX8YpQRec2o4 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/dxmNfHRR> ;
+    rdf:predicate <> ;
+    rdf:subject faam:MgQHhQbj .
+
+faam:MgQHhQbj-XkQpywkFtUSj a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1856-01" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Asu9TycB> ;
     rdf:predicate <> ;
     rdf:subject faam:MgQHhQbj ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:MgQHhQbj-f9PoJtnUiX33 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/dxmNfHRR> ;
-    rdf:predicate <> ;
-    rdf:subject faam:MgQHhQbj .
 
 faam:MgQHhQbj a rdfs:Resource ;
     rdfs:label "Mandoline" ;

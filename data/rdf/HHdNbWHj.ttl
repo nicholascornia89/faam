@@ -6,20 +6,19 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:HHdNbWHj-BMjDm2Qqhsxe a rdf:Statement ;
+faam:HHdNbWHj-9dA7sfAwgYau a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
+    rdf:predicate <> ;
+    rdf:subject faam:HHdNbWHj .
+
+faam:HHdNbWHj-LdowD62snqSG a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
     rdf:predicate <> ;
     rdf:subject faam:HHdNbWHj .
 
-faam:HHdNbWHj-F2csyG7G6V3g a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
-    rdf:predicate <> ;
-    rdf:subject faam:HHdNbWHj ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
-
-faam:HHdNbWHj-YW8uwdioe8YU a rdf:Statement ;
+faam:HHdNbWHj-MRVGYnYuvXQ7 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1931-09" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
@@ -27,11 +26,12 @@ faam:HHdNbWHj-YW8uwdioe8YU a rdf:Statement ;
     rdf:subject faam:HHdNbWHj ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:HHdNbWHj-mx2rANTqanji a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
+faam:HHdNbWHj-aRrZryMKrZha a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
     rdf:predicate <> ;
-    rdf:subject faam:HHdNbWHj .
+    rdf:subject faam:HHdNbWHj ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
 faam:HHdNbWHj a rdfs:Resource ;
     rdfs:label "Missa in honorem Sancti Francisci. Ad duas voces aequales comitante organo" ;

@@ -7,25 +7,25 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:gjcaavny-6CVy4uwZBZYD a rdf:Statement ;
+faam:gjcaavny-C3Q6MJocTUUG a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/mK2saWSr> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gjcaavny .
+
+faam:gjcaavny-ZwGakMQab82z a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gjcaavny .
+
+faam:gjcaavny-hgEqKp2QWGmA a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1910" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/mK2saWSr> ;
     rdf:predicate <> ;
     rdf:subject faam:gjcaavny ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:gjcaavny-SNChaikFWV97 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/nHfR4BAi> ;
-    rdf:predicate <> ;
-    rdf:subject faam:gjcaavny .
-
-faam:gjcaavny-emrg8F2BKkz6 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/mK2saWSr> ;
-    rdf:predicate <> ;
-    rdf:subject faam:gjcaavny .
 
 faam:gjcaavny a rdfs:Resource ;
     rdfs:label "Messe 'Brevis' à 4 voix. Partituur" ;

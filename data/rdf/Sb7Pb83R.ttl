@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Sb7Pb83R-8xdTFRuEKJjA a rdf:Statement ;
+faam:Sb7Pb83R-2B74oqSckMeW a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Sb7Pb83R ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:Sb7Pb83R-Lz2HicqMJsvo a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2yhBhE5N> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Sb7Pb83R .
+
+faam:Sb7Pb83R-fBoTwqH7dFid a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-08-22" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:Sb7Pb83R ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:Sb7Pb83R-fv4J5aRSqZ74 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Sb7Pb83R ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:Sb7Pb83R-mZNUsUshmNko a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2yhBhE5N> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Sb7Pb83R .
 
 faam:Sb7Pb83R a rdfs:Resource ;
     rdfs:label "Les Nuages" ;

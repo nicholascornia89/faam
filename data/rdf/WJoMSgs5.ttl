@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:WJoMSgs5-6uTj7CR7F5ym a rdf:Statement ;
+faam:WJoMSgs5-EcDSToHd8FLe a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
+    rdf:predicate <> ;
+    rdf:subject faam:WJoMSgs5 .
+
+faam:WJoMSgs5-gBTquGEUuezq a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/jtE66RbA> ;
     rdf:predicate <> ;
     rdf:subject faam:WJoMSgs5 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/G8KijfkK> .
-
-faam:WJoMSgs5-fTJ65a5gkBE6 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Xt8m8K6L> ;
-    rdf:predicate <> ;
-    rdf:subject faam:WJoMSgs5 .
 
 faam:WJoMSgs5 a rdfs:Resource ;
     rdfs:label "L'Angelus : Fantaisie : pour La Flûte avec Accompagnement de deux Violons, Alto, Basse, deux Clarinettes, deux Cors obligés et deux Bassons, (ou du Piano Forte) : Op. 46." ;

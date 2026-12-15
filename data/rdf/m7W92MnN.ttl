@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:m7W92MnN-FPfZosZGPnUt a rdf:Statement ;
+faam:m7W92MnN-6nEHLax4Mwbf a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/VaLifJKc> ;
+    rdf:predicate <> ;
+    rdf:subject faam:m7W92MnN .
+
+faam:m7W92MnN-AN9z6UpMQDUV a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1853" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/jJVJWFa2> ;
     rdf:predicate <> ;
     rdf:subject faam:m7W92MnN ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:m7W92MnN-PxuWwQ4NZkes a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/VaLifJKc> ;
-    rdf:predicate <> ;
-    rdf:subject faam:m7W92MnN .
 
 faam:m7W92MnN a rdfs:Resource ;
     rdfs:label "Le Bouquet" ;

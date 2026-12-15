@@ -7,7 +7,13 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:SDmkdyAG-CGrnkFZ6dBUg a rdf:Statement ;
+faam:SDmkdyAG-BHBJ3bSuHabU a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/KyXhycd6> ;
+    rdf:predicate <> ;
+    rdf:subject faam:SDmkdyAG .
+
+faam:SDmkdyAG-icZPZJ9o5EdQ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-02-21" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +21,12 @@ faam:SDmkdyAG-CGrnkFZ6dBUg a rdf:Statement ;
     rdf:subject faam:SDmkdyAG ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:SDmkdyAG-MX2UfRG782gA a rdf:Statement ;
+faam:SDmkdyAG-kyHg3dxvzE7E a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:SDmkdyAG ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:SDmkdyAG-iVmXnGQ45M5G a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/KyXhycd6> ;
-    rdf:predicate <> ;
-    rdf:subject faam:SDmkdyAG .
 
 faam:SDmkdyAG a rdfs:Resource ;
     rdfs:label "Doux entretien. Boston" ;
