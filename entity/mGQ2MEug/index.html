@@ -470,6 +470,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#digital-assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Digital Assets
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -649,6 +660,23 @@
 </li>
 </ul>
 </details>
+<h2 id="digital-assets">Digital Assets</h2>
+<details class="abstract">
+<summary>Digitised images</summary>
+</details>
+<div id="openseadragon-container-0" data-admonition-title="Digitised images" style="height:800px;border:1px solid #ddd;border-radius:8px;overflow:hidden;background:#333;margin-bottom:12px;">
+  <div id="osd-viewer-0" class="osd-viewer" style="width:100%;height:100%;"></div>
+</div>
+
+<script>
+window.kbGraphConfig = window.kbGraphConfig || {};
+window.kbGraphConfig.assets = {
+  base_github_url: "https://raw.githubusercontent.com/nicholascornia89/faam/main/",
+  local_path: "data/faam/assets/scores/KCA-030901836749/",
+  images: ["kca-gersh-preludp-030901836749-ps-00001.jpg", "kca-gersh-preludp-030901836749-ps-00002.jpg", "kca-gersh-preludp-030901836749-ps-00003.jpg", "kca-gersh-preludp-030901836749-ps-00004.jpg", "kca-gersh-preludp-030901836749-ps-00005.jpg", "kca-gersh-preludp-030901836749-ps-00006.jpg", "kca-gersh-preludp-030901836749-ps-00007.jpg", "kca-gersh-preludp-030901836749-ps-00008.jpg", "kca-gersh-preludp-030901836749-ps-00009.jpg", "kca-gersh-preludp-030901836749-ps-00010.jpg", "kca-gersh-preludp-030901836749-ps-00011.jpg", "kca-gersh-preludp-030901836749-ps-00012.jpg"],
+  iiif: []
+};
+</script>
 
 
 
@@ -727,6 +755,12 @@
         <script src="https://d3js.org/d3.v7.min.js"></script>
       
         <script src="../../assets/js/kb-init.js"></script>
+      
+        <script src="../../assets/js/d3-graph.js"></script>
+      
+        <script src="../../assets/js/openseadragon-init.js"></script>
+      
+        <script src="../../assets/explore-controller.js"></script>
       
     
   </body>
