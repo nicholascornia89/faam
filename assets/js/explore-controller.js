@@ -6,11 +6,105 @@ function onReady(fn) {
 
 onReady(async function() {
     console.debug("Explore: starting script");
+    if (!document.getElementById('explore-year-range-styles')) {
+        const style = document.createElement('style');
+        style.id = 'explore-year-range-styles';
+        style.textContent = `
+            .year-range-control {
+                position: relative !important;
+                display: block !important;
+                width: min(100%, 560px) !important;
+                height: 36px !important;
+                min-height: 36px !important;
+                margin: 8px 0 !important;
+                padding: 0 !important;
+                touch-action: none;
+                --range-start: 0%;
+                --range-end: 100%;
+            }
+            .year-range-control .year-range-track {
+                position: absolute;
+                top: 16px;
+                right: 9px;
+                left: 9px;
+                height: 4px;
+                border-radius: 4px;
+                pointer-events: none;
+                background: linear-gradient(
+                    to right,
+                    var(--md-default-fg-color--lighter, #aaa) 0%,
+                    var(--md-default-fg-color--lighter, #aaa) var(--range-start),
+                    var(--md-accent-fg-color, #792b4f) var(--range-start),
+                    var(--md-accent-fg-color, #792b4f) var(--range-end),
+                    var(--md-default-fg-color--lighter, #aaa) var(--range-end),
+                    var(--md-default-fg-color--lighter, #aaa) 100%
+                );
+            }
+            .year-range-control input.year-range-input {
+                position: absolute !important;
+                inset: 0 !important;
+                display: block !important;
+                width: 100% !important;
+                height: 36px !important;
+                min-height: 36px !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                border: 0 !important;
+                pointer-events: none !important;
+                appearance: none !important;
+                -webkit-appearance: none !important;
+                background: transparent !important;
+            }
+            .year-range-control input.year-range-input::-webkit-slider-runnable-track {
+                height: 4px;
+                background: transparent;
+            }
+            .year-range-control input.year-range-input::-moz-range-track {
+                height: 4px;
+                background: transparent;
+            }
+            .year-range-control input.year-range-input::-webkit-slider-thumb {
+                width: 18px;
+                height: 18px;
+                margin-top: -7px;
+                border: 2px solid var(--md-default-bg-color, #fff);
+                border-radius: 50%;
+                background: var(--md-accent-fg-color, #792b4f);
+                box-shadow: 0 0 0 1px var(--md-accent-fg-color, #792b4f);
+                pointer-events: auto;
+                appearance: none;
+                -webkit-appearance: none;
+                cursor: grab;
+            }
+            .year-range-control input.year-range-input::-moz-range-thumb {
+                width: 14px;
+                height: 14px;
+                border: 2px solid var(--md-default-bg-color, #fff);
+                border-radius: 50%;
+                background: var(--md-accent-fg-color, #792b4f);
+                box-shadow: 0 0 0 1px var(--md-accent-fg-color, #792b4f);
+                pointer-events: auto;
+                cursor: grab;
+            }
+            .search-result-count {
+                margin: 4px 0 12px;
+                color: var(--md-default-fg-color--light, #666);
+                font-size: 0.9em;
+            }
+        `;
+        document.head.appendChild(style);
+    }
+
     const resultsGrid = document.getElementById('search-results');
     if (!resultsGrid) {
         console.warn("Explore: #search-results not found - aborting script");
         return;
     }
+    if (resultsGrid.dataset.exploreControllerInitialized === 'true') {
+        console.debug("Explore: controller already initialized");
+        return;
+    }
+    resultsGrid.dataset.exploreControllerInitialized = 'true';
 
     const reponame = "nicholascornia89/faam"
 
@@ -45,22 +139,37 @@ onReady(async function() {
     // URL of an image value: string, {value|url}, or a list of those (first non-empty wins)
     function urlOf(v) {
         if (v === null || v === undefined) return '';
-        if (typeof v === 'string') return v.trim();
+        if (typeof v === 'string') {
+            const value = v.trim();
+            return value === 'None' || value === 'null' ? '' : value;
+        }
         if (Array.isArray(v)) {
             for (const x of v) { const u = urlOf(x); if (u) return u; }
             return '';
         }
-        if (typeof v === 'object') return urlOf(v.value || v.url);
+        if (typeof v === 'object') {
+            for (const key of ['value', 'url', '@id', 'id', 'src', 'href', 'path', 'image', 'thumbnail']) {
+                const url = urlOf(v[key]);
+                if (url) return url;
+            }
+        }
         return '';
     }
 
     // Repairs 'https:/host/...' (single slash) and turns repository paths ('data/faam/...') into raw URLs
-    function normaliseImageUrl(u) {
+    function normaliseImageUrl(u, pageHref) {
         if (!u) return '';
         u = u.replace(/^(https?):\/+/i, '$1://');
         if (/^(https?:)?\/\//i.test(u)) return u;
-        const p = u.replace(/^(\.\/)+/, '');
+        const p = u.replace(/^\/+/, '').replace(/^(\.\/)+/, '');
         if (/^(data|faam)\//.test(p)) return rawBase + p;
+        if (pageHref) {
+            try {
+                return new URL(u, new URL(pageHref, document.baseURI)).href;
+            } catch (error) {
+                console.debug('Explore: could not resolve relative image URL', u, error);
+            }
+        }
         return u;
     }
 
@@ -190,28 +299,24 @@ onReady(async function() {
         const propertyKeys = new Set();
         let allYears = [];
 
-        // Helper: extract years from "date" property (arrays of numbers)
+        // Extract 4-digit years from numeric, string, array, or nested date values.
         function extractYearsFromDateProperty(dateValue) {
-            if (dateValue === null || dateValue === undefined) return [];
-            
-            const years = [];
-            
-            // If dateValue is an array (e.g., [1544, 1540])
-            if (Array.isArray(dateValue)) {
-                dateValue.forEach(item => {
-                    if (typeof item === 'number' && !Number.isNaN(item) && item >= 1000 && item <= 3000) {
-                        years.push(item);
-                    }
-                });
-            }
-            // If dateValue is a single number
-            else if (typeof dateValue === 'number' && !Number.isNaN(dateValue) && dateValue >= 1000 && dateValue <= 3000) {
-                years.push(dateValue);
-            }
-            
-            return years;
+            const years = new Set();
+            const visit = value => {
+                if (typeof value === 'number' && Number.isInteger(value) && value >= 1000 && value <= 3000) {
+                    years.add(value);
+                } else if (typeof value === 'string') {
+                    const matches = value.matchAll(/\b(?:1\d{3}|2\d{3}|3000)\b/g);
+                    for (const match of matches) years.add(Number(match[0]));
+                } else if (Array.isArray(value)) {
+                    value.forEach(visit);
+                } else if (value && typeof value === 'object') {
+                    Object.values(value).forEach(visit);
+                }
+            };
+            visit(dateValue);
+            return Array.from(years);
         }
-
         // Build propertyKeys and allYears (from date property only)
         for (let i = 0; i < searchData.length; i++) {
             const doc = searchData[i];
@@ -219,12 +324,7 @@ onReady(async function() {
             if (doc.properties && typeof doc.properties === 'object') {
                 Object.keys(doc.properties).forEach(k => propertyKeys.add(k));
                 
-                // Extract years ONLY from the "date" property
-                const dateValue = doc.properties.date;
-                if (dateValue) {
-                    const yearsInDoc = extractYearsFromDateProperty(dateValue);
-                    allYears.push(...yearsInDoc);
-                }
+                allYears.push(...extractYearsFromDateProperty(doc.properties.date));
             }
         }
 
@@ -232,25 +332,149 @@ onReady(async function() {
         console.debug("Explore: years extracted from 'date' property:", allYears.length);
 
         const sortedKeys = Array.from(propertyKeys).sort();
+        let propertyDatalist = document.getElementById('explore-property-options');
+        if (!propertyDatalist) {
+            propertyDatalist = document.createElement('datalist');
+            propertyDatalist.id = 'explore-property-options';
+            document.body.appendChild(propertyDatalist);
+        }
+        propertyDatalist.replaceChildren();
+        sortedKeys.forEach(key => {
+            const option = document.createElement('option');
+            option.value = key;
+            propertyDatalist.appendChild(option);
+        });
         const minYear = (allYears.length > 0) ? Math.min(...allYears) : 0;
         const maxYear = (allYears.length > 0) ? Math.max(...allYears) : 2030;
 
-        // Initialize UI: date range sliders
+        // Keep the existing range inputs and IDs, but present them as one dual-thumb control.
         const minSlider = document.getElementById('time-min');
         const maxSlider = document.getElementById('time-max');
+        const minDisplay = document.getElementById('date-display-min');
+        const maxDisplay = document.getElementById('date-display-max');
+        let yearRangeControl;
+        let yearRangeTrack;
         if (minSlider && maxSlider) {
-            [minSlider, maxSlider].forEach(s => { 
-                s.min = minYear; 
-                s.max = maxYear; 
+            yearRangeControl = document.getElementById('year-range-control');
+            if (!yearRangeControl) {
+                yearRangeControl = document.createElement('div');
+                yearRangeControl.id = 'year-range-control';
+                yearRangeControl.className = 'year-range-control';
+                yearRangeTrack = document.createElement('div');
+                yearRangeTrack.className = 'year-range-track';
+                yearRangeTrack.setAttribute('aria-hidden', 'true');
+                const originalParent = minSlider.parentNode;
+                originalParent.insertBefore(yearRangeControl, minSlider);
+                yearRangeControl.append(yearRangeTrack, minSlider, maxSlider);
+            } else {
+                yearRangeTrack = yearRangeControl.querySelector('.year-range-track');
+                if (!yearRangeTrack) {
+                    yearRangeTrack = document.createElement('div');
+                    yearRangeTrack.className = 'year-range-track';
+                    yearRangeTrack.setAttribute('aria-hidden', 'true');
+                    yearRangeControl.prepend(yearRangeTrack);
+                }
+                yearRangeControl.append(minSlider, maxSlider);
+            }
+
+            [minSlider, maxSlider].forEach(slider => {
+                slider.type = 'range';
+                slider.min = String(minYear);
+                slider.max = String(maxYear);
+                slider.step = '1';
+                slider.classList.add('year-range-input');
             });
-            minSlider.value = minYear;
-            maxSlider.value = maxYear;
-            const minDisplay = document.getElementById('date-display-min');
-            const maxDisplay = document.getElementById('date-display-max');
-            if (minDisplay) minDisplay.innerText = minYear;
-            if (maxDisplay) maxDisplay.innerText = maxYear;
+            minSlider.classList.add('year-range-min');
+            maxSlider.classList.add('year-range-max');
+            minSlider.setAttribute('aria-label', 'Earliest year');
+            maxSlider.setAttribute('aria-label', 'Latest year');
+            minSlider.value = String(minYear);
+            maxSlider.value = String(maxYear);
+
+            const updateYearRange = (changed) => {
+                let minValue = Number(minSlider.value);
+                let maxValue = Number(maxSlider.value);
+                if (minValue > maxValue) {
+                    if (changed === minSlider) maxValue = minValue;
+                    else minValue = maxValue;
+                    minSlider.value = String(minValue);
+                    maxSlider.value = String(maxValue);
+                }
+                const span = maxYear - minYear || 1;
+                const start = ((minValue - minYear) / span) * 100;
+                const end = ((maxValue - minYear) / span) * 100;
+                yearRangeControl.style.setProperty('--range-start', `${start}%`);
+                yearRangeControl.style.setProperty('--range-end', `${end}%`);
+                minSlider.style.zIndex = minValue > maxYear - 1 ? '4' : '3';
+                maxSlider.style.zIndex = minValue > maxYear - 1 ? '3' : '4';
+                if (minDisplay) minDisplay.textContent = String(minValue);
+                if (maxDisplay) maxDisplay.textContent = String(maxValue);
+            };
+            const setYearFromPointer = (event, slider) => {
+                const bounds = yearRangeControl.getBoundingClientRect();
+                const thumbInset = 9;
+                const usableWidth = Math.max(1, bounds.width - thumbInset * 2);
+                const ratio = Math.max(0, Math.min(1,
+                    (event.clientX - bounds.left - thumbInset) / usableWidth));
+                slider.value = String(Math.round(minYear + ratio * (maxYear - minYear)));
+                slider.dispatchEvent(new Event('input', { bubbles: true }));
+            };
+            let activeYearSlider = null;
+            yearRangeControl.addEventListener('pointerdown', event => {
+                if (event.button !== 0 && event.pointerType !== 'touch') return;
+                const bounds = yearRangeControl.getBoundingClientRect();
+                const usableWidth = Math.max(1, bounds.width - 18);
+                const position = Math.max(0, Math.min(1, (event.clientX - bounds.left - 9) / usableWidth));
+                const minPosition = (Number(minSlider.value) - minYear) / (maxYear - minYear || 1);
+                const maxPosition = (Number(maxSlider.value) - minYear) / (maxYear - minYear || 1);
+                activeYearSlider = Math.abs(position - minPosition) <= Math.abs(position - maxPosition)
+                    ? minSlider : maxSlider;
+                event.preventDefault();
+                yearRangeControl.setPointerCapture(event.pointerId);
+                setYearFromPointer(event, activeYearSlider);
+            });
+            yearRangeControl.addEventListener('pointermove', event => {
+                if (activeYearSlider && yearRangeControl.hasPointerCapture(event.pointerId)) {
+                    setYearFromPointer(event, activeYearSlider);
+                }
+            });
+            const endYearDrag = event => {
+                if (yearRangeControl.hasPointerCapture(event.pointerId)) {
+                    yearRangeControl.releasePointerCapture(event.pointerId);
+                }
+                activeYearSlider = null;
+            };
+            yearRangeControl.addEventListener('pointerup', endYearDrag);
+            yearRangeControl.addEventListener('pointercancel', endYearDrag);
+            updateYearRange();
+            [minSlider, maxSlider].forEach(slider => {
+                slider.addEventListener('input', () => {
+                    updateYearRange(slider);
+                    markInteracted();
+                    performSearch();
+                });
+                slider.addEventListener('change', () => {
+                    updateYearRange(slider);
+                    markInteracted();
+                    performSearch();
+                });
+            });
         } else {
             console.warn("Explore: sliders not found in DOM (#time-min/#time-max)");
+        }
+
+        let resultCount = document.getElementById('search-result-count');
+        if (!resultCount) {
+            resultCount = document.createElement('p');
+            resultCount.id = 'search-result-count';
+            resultCount.className = 'search-result-count';
+        }
+        resultCount.setAttribute('role', 'status');
+        resultCount.setAttribute('aria-live', 'polite');
+        if (yearRangeControl) {
+            yearRangeControl.insertAdjacentElement('afterend', resultCount);
+        } else if (minSlider || maxSlider) {
+            (minSlider || maxSlider).insertAdjacentElement('afterend', resultCount);
         }
 
         // Helper to create value control (class dropdown or text input)
@@ -294,13 +518,15 @@ onReady(async function() {
             row.className = 'filter-row';
             row.style = 'display: flex; gap: 10px; margin-bottom: 10px; align-items:center;';
 
-            const propSelect = document.createElement('select');
-            propSelect.className = 'filter-property';
-            propSelect.style.padding = '8px';
-            propSelect.innerHTML = sortedKeys.map(k => `<option value="${k}">${k.replace(/_/g, ' ')}</option>`).join('');
+            const propInput = document.createElement('input');
+            propInput.type = 'search';
+            propInput.className = 'filter-property explore-control';
+            propInput.setAttribute('list', propertyDatalist.id);
+            propInput.setAttribute('aria-label', 'Search properties');
+            propInput.placeholder = 'Search properties…';
+            propInput.value = sortedKeys[0] || '';
 
-            const initialProp = propSelect.value;
-            const valueControl = createValueControlForProperty(initialProp);
+            const valueControl = createValueControlForProperty(propInput.value);
 
             const removeBtn = document.createElement('button');
             removeBtn.className = 'remove-filter';
@@ -310,36 +536,54 @@ onReady(async function() {
             removeBtn.style.fontSize = '20px';
             removeBtn.innerHTML = '&times;';
 
-            row.appendChild(propSelect);
+            row.appendChild(propInput);
             row.appendChild(valueControl);
             row.appendChild(removeBtn);
 
-            propSelect.addEventListener('change', (e) => {
+            const updatePropertyControl = () => {
                 markInteracted();
-                const newProp = e.target.value;
                 const existingValueControl = row.querySelector('.filter-query');
-                const newControl = createValueControlForProperty(newProp);
+                const newControl = createValueControlForProperty(propInput.value);
                 if (existingValueControl && existingValueControl.tagName === 'INPUT' && newControl.tagName === 'INPUT') {
                     newControl.value = existingValueControl.value;
                 }
                 if (existingValueControl) existingValueControl.replaceWith(newControl);
-                if (newControl.tagName === 'INPUT') {
-                    newControl.addEventListener('keydown', ev => { if (ev.key === 'Enter') performSearch(); });
-                } else {
-                    newControl.addEventListener('change', () => { markInteracted(); performSearch(); });
-                }
+                bindValueControl(newControl);
                 performSearch();
+            };
+            propInput.addEventListener('change', updatePropertyControl);
+            propInput.addEventListener('keydown', event => {
+                if (event.key === 'Enter') {
+                    event.preventDefault();
+                    updatePropertyControl();
+                }
             });
 
-            if (valueControl.tagName === 'INPUT') {
-                valueControl.addEventListener('keydown', e => { if (e.key === 'Enter') { markInteracted(); performSearch(); } });
-            } else {
-                valueControl.addEventListener('change', () => { markInteracted(); performSearch(); });
-            }
+            bindValueControl(valueControl);
 
             removeBtn.addEventListener('click', () => { markInteracted(); row.remove(); performSearch(); });
 
             filterContainer.appendChild(row);
+        }
+
+        function bindValueControl(control) {
+            if (control.tagName === 'INPUT') {
+                control.addEventListener('keydown', event => {
+                    if (event.key === 'Enter') {
+                        markInteracted();
+                        performSearch();
+                    }
+                });
+                control.addEventListener('change', () => {
+                    markInteracted();
+                    performSearch();
+                });
+            } else {
+                control.addEventListener('change', () => {
+                    markInteracted();
+                    performSearch();
+                });
+            }
         }
 
         // Search logic
@@ -347,32 +591,23 @@ onReady(async function() {
             console.debug("Explore: performSearch() invoked - userInteracted:", userInteracted);
             const generalEl = document.getElementById('general-search');
             const general = generalEl ? generalEl.value.trim().toLowerCase() : '';
-            const minV = minSlider ? parseInt(minSlider.value, 10) : minYear;
-            const maxV = maxSlider ? parseInt(maxSlider.value, 10) : maxYear;
+            const minRaw = minSlider ? Number(minSlider.value) : minYear;
+            const maxRaw = maxSlider ? Number(maxSlider.value) : maxYear;
+            let minV = Number.isFinite(minRaw) ? minRaw : minYear;
+            let maxV = Number.isFinite(maxRaw) ? maxRaw : maxYear;
+            if (minV > maxV) [minV, maxV] = [maxV, minV];
             const rows = document.querySelectorAll('.filter-row');
 
             const results = searchData.filter(doc => {
                 if (!doc || typeof doc !== 'object') return false;
                 if (!doc.location || !doc.location.startsWith('/entity/')) return false;
 
-                const matchesGeneral = !general || JSON.stringify(doc.properties).toLowerCase().includes(general);
+                const matchesGeneral = !general ||
+                    JSON.stringify(doc.properties || {}).toLowerCase().includes(general);
 
-                // Date range filter: only check the "date" property
-                let inDateRange = true;
-                const dateValue = doc.properties && doc.properties.date;
-                if (dateValue) {
-                    const docYears = extractYearsFromDateProperty(dateValue);
-                    if (docYears.length > 0) {
-                        // Accept if ANY year in the date property falls within range
-                        inDateRange = docYears.some(y => y >= minV && y <= maxV);
-                    } else {
-                        // No valid years found in date property, include anyway
-                        inDateRange = true;
-                    }
-                } else {
-                    // No date property at all, include anyway (permissive)
-                    inDateRange = true;
-                }
+                // Only properties.date is used; records without a valid date remain included.
+                const docYears = extractYearsFromDateProperty(doc.properties?.date);
+                const inDateRange = docYears.length === 0 || docYears.some(year => year >= minV && year <= maxV);
 
                 // Property filters (AND logic)
                 let matchesAll = true;
@@ -390,7 +625,10 @@ onReady(async function() {
                         if (!query) return;
                     }
 
-                    const vals = doc.properties[prop] || [];
+                    const rawValues = doc.properties?.[prop];
+                    const vals = Array.isArray(rawValues)
+                        ? rawValues
+                        : rawValues === null || rawValues === undefined ? [] : [rawValues];
                     const found = vals.some(v => {
                         if (v === null || v === undefined) return false;
                         if (typeof v === 'object') {
@@ -407,6 +645,9 @@ onReady(async function() {
             });
 
             console.debug("Explore: results count:", results.length);
+            if (resultCount) {
+                resultCount.textContent = `${results.length.toLocaleString()} search ${results.length === 1 ? 'result' : 'results'}`;
+            }
             renderResults(results);
         }
 
@@ -434,7 +675,10 @@ onReady(async function() {
                 // Image: entity image -> thumbnail -> default icon of its class -> generic icon
                 const cls = textOf(props.class);
                 const defaultIcon = normaliseImageUrl(classDefaultImage[cls]) || FALLBACK_ICON;
-                const ownImage = normaliseImageUrl(urlOf(props.image) || urlOf(props.thumbnails));
+                const entityHref = `..${doc.location}/`;
+                const ownImageValue = urlOf(props.image) || urlOf(props.thumbnail) ||
+                    urlOf(props.thumbnails) || urlOf(props.image_url) || urlOf(props.thumbnail_url);
+                const ownImage = normaliseImageUrl(ownImageValue, entityHref);
                 const imgSrc = ownImage || defaultIcon;
                 const isIcon = !ownImage;
                 const imgStyle = isIcon
@@ -442,9 +686,9 @@ onReady(async function() {
                     : "width:100%; height:100%; object-fit:cover;";
 
                 return `
-                <a href="..${escapeHtml(doc.location)}/" class="card-link" title="${escapeHtml(fullTitle)}">
+                <a href="${escapeHtml(entityHref)}" class="card-link" title="${escapeHtml(fullTitle)}">
                     <div class="card" style="border: 1px solid var(--md-typeset-table-color); border-radius: 8px; overflow: hidden; height: 100%;">
-                        <div style="height: 180px; background: #eee;">
+                        <div style="height: 270px; background: #eee;">
                             <img src="${escapeHtml(imgSrc)}" data-fallback="${escapeHtml(defaultIcon)}"
                                  style="${imgStyle}" loading="lazy" alt="${escapeHtml(fullTitle)}">
                         </div>
@@ -470,6 +714,7 @@ onReady(async function() {
                 img.addEventListener('error', useFallback);
                 if (img.complete && img.naturalWidth === 0 && img.currentSrc) useFallback();
             });
+
         }
 
         // Wire UI event listeners
@@ -478,17 +723,6 @@ onReady(async function() {
 
         const generalInput = document.getElementById('general-search');
         if (generalInput) generalInput.addEventListener('keydown', e => { if (e.key === 'Enter') { markInteracted(); performSearch(); } });
-
-        if (minSlider && maxSlider) {
-            [minSlider, maxSlider].forEach(s => s.addEventListener('input', () => {
-                const minDisplay = document.getElementById('date-display-min');
-                const maxDisplay = document.getElementById('date-display-max');
-                if (minDisplay) minDisplay.innerText = minSlider.value;
-                if (maxDisplay) maxDisplay.innerText = maxSlider.value;
-                markInteracted();
-                performSearch();
-            }));
-        }
 
         // Start UI: initial preview list
         addRow();

@@ -7,9 +7,7 @@
 
 class KBLightInit {
   constructor() {
-    this.d3Initialized = false;
     this.config = window.kbGraphConfig || {};
-    this.graphInitialized = false;
     this._running = false;
     this._observerTimer = null;
     this._observer = null;
@@ -21,7 +19,6 @@ class KBLightInit {
     if (typeof document$ !== "undefined") {
       document$.subscribe(() => {
         console.log("Instant Loading: Re-initializing components...");
-        this.graphInitialized = false;
         this.runPageLogic();
       });
     } else {
@@ -82,7 +79,6 @@ class KBLightInit {
     }
     this._running = true;
     try {
-      this.initD3Graph();
       this._relocateOSDContainersIntoAdmonitions();
       await this.initOpenSeadragon();
     } catch (err) {
@@ -90,26 +86,6 @@ class KBLightInit {
     } finally {
       this._running = false;
     }
-  }
-
-  initD3Graph() {
-    const graphContainer = document.querySelector("#graph-container");
-    const graphUrl = this.config.graphUrl;
-    if (!graphContainer || !graphUrl || graphUrl.trim() === "" || graphUrl === "None") return;
-    if (this.d3Initialized) return;
-    this.d3Initialized = true;
-
-    console.log("KB: Initializing D3 graph from", graphUrl);
-    const csvUrl = "https://raw.githubusercontent.com/nicholascornia89/faam/main/data/mappings/yaml_classes2lod.csv";
-
-    Promise.all([d3.csv(csvUrl), d3.json(graphUrl)])
-      .then(([mappingData, graph]) => this._renderD3Graph(graph, mappingData))
-      .catch(err => {
-        console.error("D3 Graph failed:", err);
-        if (graphContainer) {
-          graphContainer.innerHTML = '<p style="color: red; padding: 20px;">Failed to load graph.</p>';
-        }
-      });
   }
 
   async initOpenSeadragon() {
@@ -763,6 +739,7 @@ class KBLightInit {
 
       viewer.addHandler('open-failed', e => console.error("KB: OpenSeadragon open-failed", e));
       viewer.addHandler('tile-load-failed', e => console.warn("KB: OpenSeadragon tile-load-failed", e));
+      this._addOSDPageControls(viewer, container, tileSources.length);
       console.log("KB: OpenSeadragon initialized with", tileSources.length, "tileSources on", container.id);
     } catch (err) {
       console.error("KB: OSD initialization failed:", err);
@@ -770,123 +747,94 @@ class KBLightInit {
     }
   }
 
+  _addOSDPageControls(viewer, container, pageCount) {
+    const host = container.parentElement;
+    if (!host || pageCount < 2 || host.querySelector(".osd-page-controls")) return;
+
+    host.style.display = "flex";
+    host.style.flexDirection = "column";
+    container.style.flex = "1 1 0";
+    container.style.minHeight = "0";
+    container.style.height = "auto";
+
+    const controls = document.createElement("div");
+    controls.className = "osd-page-controls";
+    controls.setAttribute("role", "group");
+    controls.setAttribute("aria-label", "Image page navigation");
+    Object.assign(controls.style, {
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: "8px",
+      flex: "0 0 auto",
+      padding: "8px",
+      background: "var(--md-default-bg-color, #fff)",
+      color: "var(--md-default-fg-color, #222)"
+    });
+
+    const button = (text, label) => {
+      const element = document.createElement("button");
+      element.type = "button";
+      element.textContent = text;
+      element.setAttribute("aria-label", label);
+      element.style.padding = "4px 10px";
+      return element;
+    };
+    const previous = button("←", "Previous page");
+    const next = button("→", "Next page");
+    const pageInput = document.createElement("input");
+    pageInput.type = "number";
+    pageInput.min = "1";
+    pageInput.max = String(pageCount);
+    pageInput.step = "1";
+    pageInput.value = "1";
+    pageInput.inputMode = "numeric";
+    pageInput.setAttribute("aria-label", "Page number");
+    pageInput.style.width = "5em";
+    const pageTotal = document.createElement("span");
+    pageTotal.textContent = `/ ${pageCount}`;
+    controls.append(previous, pageInput, pageTotal, next);
+    host.insertBefore(controls, container);
+
+    const showPage = (page) => {
+      const index = Math.max(0, Math.min(pageCount - 1, page));
+      viewer.goToPage(index);
+      pageInput.value = String(index + 1);
+    };
+    const update = () => {
+      const current = viewer.currentPage();
+      pageInput.value = String(current + 1);
+      previous.disabled = current <= 0;
+      next.disabled = current >= pageCount - 1;
+    };
+    previous.addEventListener("click", () => showPage(viewer.currentPage() - 1));
+    next.addEventListener("click", () => showPage(viewer.currentPage() + 1));
+    pageInput.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter") return;
+      const requested = Number(pageInput.value);
+      if (Number.isInteger(requested) && requested >= 1 && requested <= pageCount) {
+        showPage(requested - 1);
+      } else {
+        update();
+      }
+    });
+    pageInput.addEventListener("change", () => {
+      const requested = Number(pageInput.value);
+      if (Number.isInteger(requested) && requested >= 1 && requested <= pageCount) {
+        showPage(requested - 1);
+      } else {
+        update();
+      }
+    });
+    viewer.addHandler("page", update);
+    viewer.addHandler("open", update);
+    update();
+  }
+
   _showNoAssets(container) {
     if (container && container.parentElement) {
       container.parentElement.innerHTML = '<p style="color: #999; padding: 20px; text-align: center;">No digital assets available for this entity.</p>';
     }
-  }
-
-  _renderD3Graph(graph, mappingData) {
-    const nodeMapping = {};
-    const legendContainer = d3.select("#legend");
-
-    mappingData.forEach(row => {
-      nodeMapping[row.yaml_class] = { color: row.color, image: row.default_image };
-      const item = legendContainer.append("div").attr("class", "legend-item");
-      item.append("span").style("background-color", row.color).attr("class", "legend-circle");
-      item.append("span").text(row.yaml_class);
-    });
-
-    const graphContainer = document.querySelector("#graph-container");
-    const width = graphContainer.clientWidth;
-    const height = 600;
-    const extent = [[0, 0], [width, height]];
-
-    const zoom = d3.zoom()
-      .scaleExtent([0.5, 4])
-      .translateExtent(extent)
-      .on("zoom", (event) => { container.attr("transform", event.transform); });
-
-    const svg = d3.select("#graph-container").append("svg")
-      .attr("width", "100%").attr("height", height)
-      .attr("viewBox", `0 0 ${width} ${height}`)
-      .call(zoom)
-      .on("dblclick.zoom", null);
-
-    svg.append("defs").append("marker")
-      .attr("id", "arrowhead").attr("viewBox", "0 -5 10 10")
-      .attr("refX", 28).attr("refY", 0)
-      .attr("markerWidth", 6).attr("markerHeight", 6)
-      .attr("orient", "auto")
-      .append("path").attr("d", "M0,-5L10,0L0,5").attr("fill", "#999");
-
-    const container = svg.append("g");
-
-    const simulation = d3.forceSimulation(graph.nodes)
-      .force("link", d3.forceLink(graph.links).id(d => d.id).distance(150))
-      .force("charge", d3.forceManyBody().strength(-1000))
-      .force("center", d3.forceCenter(width / 2, height / 2));
-
-    const link = container.append("g").attr("stroke", "#999").attr("stroke-opacity", 0.6)
-      .selectAll("line").data(graph.links).join("line").attr("marker-end", "url(#arrowhead)");
-
-    const linkLabels = container.append("g").selectAll("text")
-      .data(graph.links).join("text")
-      .text(d => d.property?.replaceAll("_", " ") || "")
-      .attr("font-size", "10px").attr("fill", "#666").style("display", "none");
-
-    const node = container.append("g").selectAll("g")
-      .data(graph.nodes).join("g").attr("class", "node-group")
-      .on("click", (event, d) => this._openModal(d, nodeMapping))
-      .call(d3.drag()
-        .on("start", dragstarted)
-        .on("drag", dragged)
-        .on("end", dragended)
-      );
-
-    node.append("circle")
-      .attr("r", 18)
-      .attr("fill", d => nodeMapping[d.class]?.color || "#ccc")
-      .attr("stroke", "#000").attr("stroke-width", 2);
-
-    node.append("image")
-      .attr("xlink:href", d => nodeMapping[d.class]?.image)
-      .attr("x", -12).attr("y", -12).attr("width", 24).attr("height", 24);
-
-    const labels = node.append("text")
-      .text(d => d.label || d.id)
-      .attr("x", 0).attr("y", -25)
-      .attr("text-anchor", "middle")
-      .attr("class", "node-label")
-      .style("font-family", "'Crimson Pro', serif");
-
-    d3.select("#zoom-in").on("click", () => svg.transition().duration(300).call(zoom.scaleBy, 1.4));
-    d3.select("#zoom-out").on("click", () => svg.transition().duration(300).call(zoom.scaleBy, 0.7));
-    d3.select("#toggleLabels").on("change", (e) => labels.style("display", e.target.checked ? "block" : "none"));
-    d3.select("#toggleProperties").on("change", (e) => linkLabels.style("display", e.target.checked ? "block" : "none"));
-
-    d3.select("#search").on("keydown", (event) => {
-      if (event.key === "Enter") {
-        const term = event.target.value.toLowerCase();
-        node.selectAll("circle").transition().duration(500)
-          .attr("r", d => (d.label?.toLowerCase().includes(term)) ? 30 : 18)
-          .attr("stroke", d => (d.label?.toLowerCase().includes(term)) ? "#ffeb3b" : "#000")
-          .attr("stroke-width", d => (d.label?.toLowerCase().includes(term)) ? 6 : 2);
-      }
-    });
-
-    simulation.on("tick", () => {
-      link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
-        .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
-      linkLabels.attr("x", d => (d.source.x + d.target.x) / 2).attr("y", d => (d.source.y + d.target.y) / 2);
-      node.attr("transform", d => `translate(${d.x},${d.y})`);
-    });
-
-    d3.select("#modal-close").on("click", () => {
-      d3.select("#modal-backdrop").style("display", "none").attr("aria-hidden", "true");
-    });
-
-    function dragstarted(event, d) { if (!event.active) simulation.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; }
-    function dragged(event, d) { d.fx = event.x; d.fy = event.y; }
-    function dragended(event, d) { if (!event.active) simulation.alphaTarget(0); d.fx = null; d.fy = null; }
-  }
-
-  _openModal(d, nodeMapping) {
-    d3.select("#modal-title").text(d.label || d.id);
-    d3.select("#modal-desc").text(d.description || "No description available.");
-    d3.select("#modal-media").html(`<img src="${nodeMapping[d.class]?.image}" style="max-width: 80px; margin-bottom: 10px;">`);
-    d3.select("#modal-link").attr("href", d.id);
-    d3.select("#modal-backdrop").style("display", "flex").attr("aria-hidden", "false");
   }
 
   startObserver() {
