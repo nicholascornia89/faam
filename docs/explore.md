@@ -12,10 +12,14 @@
     </div>
     <div class="time-slider-section" style="margin-bottom: 40px;">
         <h3>Year Range: <span id="date-display-min">...</span> - <span id="date-display-max">...</span></h3>
-        <div style="display: flex; flex-direction: column; gap: 10px;">
-            <input type="range" id="time-min" style="width: 100%;">
-            <input type="range" id="time-max" style="width: 100%;">
+        <div id="year-range-control" class="year-range-control">
+            <div class="year-range-track" aria-hidden="true"></div>
+            <input type="range" id="time-min" class="year-range-input year-range-min"
+                   aria-label="Earliest year">
+            <input type="range" id="time-max" class="year-range-input year-range-max"
+                   aria-label="Latest year">
         </div>
+        <p id="search-result-count" class="search-result-count" role="status" aria-live="polite"></p>
     </div>
     <hr>
     <div id="search-results" class="grid cards">

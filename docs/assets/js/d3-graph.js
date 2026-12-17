@@ -224,7 +224,7 @@
             return Number.isFinite(value) ? value : fallback;
         };
         const linkDistance = Math.max(20, configuredNumber("linkDistance", 105));
-        const repulsion = Math.min(0, configuredNumber("repulsion", -300));
+        const repulsion = Math.min(0, configuredNumber("repulsion", -1200));
         const gravity = Math.max(0, Math.min(1, configuredNumber("gravity", 0.025)));
 
         const simulation = d3.forceSimulation()

@@ -479,8 +479,8 @@ tei-hi {
 }
 
 .filter-row .filter-property {
-  flex: 0 1 240px;
-  min-width: 180px;
+  flex: 0 1 360px;
+  min-width: 270px;
 }
 
 .filter-row .filter-query {
@@ -497,8 +497,16 @@ tei-hi {
   width: min(100%, 560px);
   height: 36px;
   margin: 8px 0;
+  touch-action: none;
+  cursor: pointer;
   --range-start: 0%;
   --range-end: 100%;
+}
+
+.search-result-count {
+  margin: 4px 0 12px;
+  color: var(--md-default-fg-color--light, #666);
+  font-size: 0.9em;
 }
 
 .year-range-track {
