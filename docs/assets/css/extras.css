@@ -462,3 +462,129 @@ tei-hi {
     pointer-events: none;
     fill: var(--md-default-fg-color);
 }
+
+/* Explore filters and dual-thumb year range */
+.explore-control,
+.filter-row select,
+.osd-page-controls input,
+.osd-page-controls button {
+  box-sizing: border-box;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid var(--md-default-fg-color--lighter, #aaa);
+  border-radius: 4px;
+  background: var(--md-default-bg-color, #fff);
+  color: var(--md-default-fg-color, #222);
+  font: inherit;
+}
+
+.filter-row .filter-property {
+  flex: 0 1 240px;
+  min-width: 180px;
+}
+
+.filter-row .filter-query {
+  flex: 1 1 220px;
+  min-width: 150px;
+}
+
+.filter-row .remove-filter {
+  color: var(--md-default-fg-color, #222);
+}
+
+.year-range-control {
+  position: relative;
+  width: min(100%, 560px);
+  height: 36px;
+  margin: 8px 0;
+  --range-start: 0%;
+  --range-end: 100%;
+}
+
+.year-range-track {
+  position: absolute;
+  top: 16px;
+  right: 9px;
+  left: 9px;
+  height: 4px;
+  border-radius: 4px;
+  background: linear-gradient(
+    to right,
+    var(--md-default-fg-color--lighter, #aaa) 0%,
+    var(--md-default-fg-color--lighter, #aaa) var(--range-start),
+    var(--md-accent-fg-color, #792b4f) var(--range-start),
+    var(--md-accent-fg-color, #792b4f) var(--range-end),
+    var(--md-default-fg-color--lighter, #aaa) var(--range-end),
+    var(--md-default-fg-color--lighter, #aaa) 100%
+  );
+}
+
+.year-range-control input[type="range"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 36px;
+  margin: 0;
+  pointer-events: none;
+  appearance: none;
+  background: transparent;
+}
+
+.year-range-control input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+  background: transparent;
+}
+
+.year-range-control input[type="range"]::-moz-range-track {
+  height: 4px;
+  background: transparent;
+}
+
+.year-range-control input[type="range"]::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  margin-top: -7px;
+  border: 2px solid var(--md-default-bg-color, #fff);
+  border-radius: 50%;
+  background: var(--md-accent-fg-color, #792b4f);
+  box-shadow: 0 0 0 1px var(--md-accent-fg-color, #792b4f);
+  pointer-events: auto;
+  appearance: none;
+  cursor: grab;
+}
+
+.year-range-control input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--md-default-bg-color, #fff);
+  border-radius: 50%;
+  background: var(--md-accent-fg-color, #792b4f);
+  box-shadow: 0 0 0 1px var(--md-accent-fg-color, #792b4f);
+  pointer-events: auto;
+  cursor: grab;
+}
+
+.year-range-control input[type="range"]:focus-visible {
+  outline: none;
+}
+
+.year-range-control input[type="range"]:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 3px var(--md-primary-fg-color--light, #c99);
+}
+
+.year-range-control input[type="range"]:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 3px var(--md-primary-fg-color--light, #c99);
+}
+
+.osd-page-controls {
+  gap: 8px;
+}
+
+.osd-page-controls button {
+  cursor: pointer;
+}
+
+.osd-page-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

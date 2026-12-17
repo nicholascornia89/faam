@@ -55,6 +55,11 @@ document.addEventListener("DOMContentLoaded", function() {
                 showReferenceStrip: true,
                 tileSources: tileSources
             });
+            addPageControls(
+                viewer,
+                document.getElementById("osd-viewer"),
+                Array.isArray(tileSources) ? tileSources.length : 1
+            );
         } catch (err) {
             console.error("OSD initialization failed:", err);
             document.querySelector("#openseadragon-container").innerHTML = 
@@ -68,4 +73,79 @@ document.addEventListener("DOMContentLoaded", function() {
             container.innerHTML = '<p style="color: #999; padding: 20px; text-align: center;">No digital assets available for this entity.</p>';
         }
     }
+
+    function addPageControls(viewer, viewerElement, pageCount) {
+        const host = viewerElement && viewerElement.parentElement;
+        if (!host || pageCount < 2 || host.querySelector(".osd-page-controls")) return;
+
+        host.style.display = "flex";
+        host.style.flexDirection = "column";
+        viewerElement.style.flex = "1 1 0";
+        viewerElement.style.minHeight = "0";
+        viewerElement.style.height = "auto";
+
+        const controls = document.createElement("div");
+        controls.className = "osd-page-controls";
+        controls.setAttribute("role", "group");
+        controls.setAttribute("aria-label", "Image page navigation");
+        Object.assign(controls.style, {
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            gap: "8px",
+            flex: "0 0 auto",
+            padding: "8px",
+            background: "var(--md-default-bg-color, #fff)",
+            color: "var(--md-default-fg-color, #222)"
+        });
+
+        const makeButton = (text, label) => {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.textContent = text;
+            button.setAttribute("aria-label", label);
+            button.style.padding = "4px 10px";
+            return button;
+        };
+        const previous = makeButton("←", "Previous page");
+        const next = makeButton("→", "Next page");
+        const pageInput = document.createElement("input");
+        pageInput.type = "number";
+        pageInput.min = "1";
+        pageInput.max = String(pageCount);
+        pageInput.step = "1";
+        pageInput.value = "1";
+        pageInput.inputMode = "numeric";
+        pageInput.setAttribute("aria-label", "Page number");
+        pageInput.style.width = "5em";
+        const total = document.createElement("span");
+        total.textContent = `/ ${pageCount}`;
+        controls.append(previous, pageInput, total, next);
+        host.insertBefore(controls, viewerElement);
+
+        const update = () => {
+            const current = viewer.currentPage();
+            pageInput.value = String(current + 1);
+            previous.disabled = current <= 0;
+            next.disabled = current >= pageCount - 1;
+        };
+        const goToInputPage = () => {
+            const page = Number(pageInput.value);
+            if (Number.isInteger(page) && page >= 1 && page <= pageCount) {
+                viewer.goToPage(page - 1);
+            } else {
+                update();
+            }
+        };
+        previous.addEventListener("click", () => viewer.goToPage(viewer.currentPage() - 1));
+        next.addEventListener("click", () => viewer.goToPage(viewer.currentPage() + 1));
+        pageInput.addEventListener("change", goToInputPage);
+        pageInput.addEventListener("keydown", (event) => {
+            if (event.key === "Enter") goToInputPage();
+        });
+        viewer.addHandler("page", update);
+        viewer.addHandler("open", update);
+        update();
+    }
+
 });

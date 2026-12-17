@@ -130,19 +130,7 @@
             });
         }
 
-        const legend = select("#legend");
-        if (legend) {
-            legend.replaceChildren();
-            classNames.forEach((className) => {
-                const item = document.createElement("span");
-                item.className = "legend-item";
-                const swatch = document.createElement("span");
-                swatch.className = "legend-circle";
-                swatch.style.backgroundColor = nodeMapping[className]?.color || "#aaa";
-                item.append(swatch, document.createTextNode(className));
-                legend.append(item);
-            });
-        }
+        select("#legend")?.remove();
 
         const degree = new Map(nodes.map((node) => [node.id, 0]));
         const neighbors = new Map(nodes.map((node) => [node.id, new Set()]));
@@ -231,10 +219,20 @@
             .on("end", () => svg.style("cursor", "grab"));
         svg.call(zoom).on("dblclick.zoom", null);
 
+        const configuredNumber = (key, fallback) => {
+            const value = Number(config[key]);
+            return Number.isFinite(value) ? value : fallback;
+        };
+        const linkDistance = Math.max(20, configuredNumber("linkDistance", 105));
+        const repulsion = Math.min(0, configuredNumber("repulsion", -300));
+        const gravity = Math.max(0, Math.min(1, configuredNumber("gravity", 0.025)));
+
         const simulation = d3.forceSimulation()
-            .force("link", d3.forceLink().id((node) => node.id).distance(85).strength(0.45))
-            .force("charge", d3.forceManyBody().strength(-130))
+            .force("link", d3.forceLink().id((node) => node.id).distance(linkDistance).strength(0.45))
+            .force("charge", d3.forceManyBody().strength(repulsion))
             .force("center", d3.forceCenter(width / 2, height / 2))
+            .force("x", d3.forceX(width / 2).strength(gravity))
+            .force("y", d3.forceY(height / 2).strength(gravity))
             .force("collide", d3.forceCollide((node) => node.collisionRadius || 30).iterations(2));
 
         function clippedLabel(text, maxLength = 28) {
@@ -438,6 +436,8 @@
             simulation.nodes(visible);
             simulation.force("link").links(displayedLinks);
             simulation.force("center").x(width / 2).y(height / 2);
+            simulation.force("x").x(width / 2);
+            simulation.force("y").y(height / 2);
             simulation.alpha(0.6).restart();
         }
 
