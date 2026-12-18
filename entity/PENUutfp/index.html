@@ -470,6 +470,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#digital-assets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Digital Assets
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -585,6 +596,12 @@
 </ul>
 </details>
 <details class="abstract" open="open">
+<summary>IIIF manifest</summary>
+<ul>
+<li><a href="https://gallica.bnf.fr/iiif/ark:/12148/bd6t5753489v/manifest.json">manifest.json</a></li>
+</ul>
+</details>
+<details class="abstract" open="open">
 <summary>has part</summary>
 <ul>
 <li>Anatomical charts.</li>
@@ -631,6 +648,23 @@
 </li>
 </ul>
 </details>
+<h2 id="digital-assets">Digital Assets</h2>
+<details class="abstract">
+<summary>Digitised images</summary>
+</details>
+<div id="openseadragon-container-0" data-admonition-title="Digitised images" style="height:800px;border:1px solid #ddd;border-radius:8px;overflow:hidden;background:#333;margin-bottom:12px;">
+  <div id="osd-viewer-0" class="osd-viewer" data-manifest='"https://gallica.bnf.fr/iiif/ark:/12148/bd6t5753489v/manifest.json"' style="width:100%;height:100%;"></div>
+</div>
+
+<script>
+window.kbGraphConfig = window.kbGraphConfig || {};
+window.kbGraphConfig.assets = {
+  base_github_url: "https://raw.githubusercontent.com/nicholascornia89/faam/main/",
+  local_path: "data/faam/assets/scores/BNF-b387186265/",
+  images: [],
+  iiif: ["https://gallica.bnf.fr/iiif/ark:/12148/bd6t5753489v/manifest.json"]
+};
+</script>
 
 
 
