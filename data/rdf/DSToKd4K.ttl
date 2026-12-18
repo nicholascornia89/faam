@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:DSToKd4K-V6xvKKYVBujS a rdf:Statement ;
+faam:DSToKd4K-BV5Gqto5Y3JT a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2gcwVQ4H> ;
+    rdf:predicate <> ;
+    rdf:subject faam:DSToKd4K .
+
+faam:DSToKd4K-E6XTdu9DdURD a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1856-03" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Asu9TycB> ;
     rdf:predicate <> ;
     rdf:subject faam:DSToKd4K ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:DSToKd4K-ZMzHVJqStCML a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2gcwVQ4H> ;
-    rdf:predicate <> ;
-    rdf:subject faam:DSToKd4K .
 
 faam:DSToKd4K a rdfs:Resource ;
     rdfs:label "Le Corbeille de roses" ;

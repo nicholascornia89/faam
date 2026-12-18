@@ -7,21 +7,21 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Ztx3sCEe-B6FEoXb4MWQK a rdf:Statement ;
+faam:Ztx3sCEe-4QPYgRAdQEsc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Ztx3sCEe .
+
+faam:Ztx3sCEe-WW9YSRgyAdtv a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/MpcFo7ct> ;
     rdf:predicate <> ;
     rdf:subject faam:Ztx3sCEe .
 
-faam:Ztx3sCEe-Jz2skqejfu5c a rdf:Statement ;
+faam:Ztx3sCEe-esn3K9qcPArs a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Ztx3sCEe .
-
-faam:Ztx3sCEe-TQCxJjvcjTba a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
     rdf:predicate <> ;
     rdf:subject faam:Ztx3sCEe .
 
@@ -54,6 +54,7 @@ faam:Ztx3sCEe a rdfs:Resource ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/RtkoMT89> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3288663/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <https://catalogue.bnf.fr/ark:/12148/cb432579682> .
 

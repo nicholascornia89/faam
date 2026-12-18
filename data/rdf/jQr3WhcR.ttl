@@ -7,24 +7,24 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:jQr3WhcR-2tEbEXwTnNDP a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
-    rdf:predicate <> ;
-    rdf:subject faam:jQr3WhcR .
-
-faam:jQr3WhcR-ZD9fXjJcd68Y a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/4bJXjG2F> ;
-    rdf:predicate <> ;
-    rdf:subject faam:jQr3WhcR .
-
-faam:jQr3WhcR-kGV4pMsK58MK a rdf:Statement ;
+faam:jQr3WhcR-Bh4Sw8mNDrjP a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/mSjvHyCe> ;
     rdf:predicate <> ;
     rdf:subject faam:jQr3WhcR ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:jQr3WhcR-KKDeEgFqowKN a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
+    rdf:predicate <> ;
+    rdf:subject faam:jQr3WhcR .
+
+faam:jQr3WhcR-MEjSR9DpXHn8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/4bJXjG2F> ;
+    rdf:predicate <> ;
+    rdf:subject faam:jQr3WhcR .
 
 faam:jQr3WhcR a rdfs:Resource ;
     rdfs:label "Clavecin bien tempéré, [1re partie] pour piano. J.-S. Bach. Avec analyses et conseils sur l'interprétation par Georges Sporck.... Premier [-deuxième] recueil... [BWV 846-869]" ;
@@ -43,6 +43,7 @@ faam:jQr3WhcR a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/T9uNf9Ax>,
         <https://nicholascornia89.github.io/faam/entity/YLBjfZTJ> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k3211995/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb428267676> .
 

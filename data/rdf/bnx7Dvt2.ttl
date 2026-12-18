@@ -7,25 +7,25 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:bnx7Dvt2-LGREVJCMhM3v a rdf:Statement ;
+faam:bnx7Dvt2-Ey9ftqZXgvpx a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GecAsFfL> ;
     rdf:predicate <> ;
     rdf:subject faam:bnx7Dvt2 .
 
-faam:bnx7Dvt2-UGvyu78C5XXj a rdf:Statement ;
+faam:bnx7Dvt2-Xhhud8d5wgR7 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DVfZGTfW> ;
+    rdf:predicate <> ;
+    rdf:subject faam:bnx7Dvt2 .
+
+faam:bnx7Dvt2-oCbMFuwsWbBu a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1865" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/QE9UrJXo> ;
     rdf:predicate <> ;
     rdf:subject faam:bnx7Dvt2 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
-
-faam:bnx7Dvt2-d4FVNWL6kSM9 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DVfZGTfW> ;
-    rdf:predicate <> ;
-    rdf:subject faam:bnx7Dvt2 .
 
 faam:bnx7Dvt2 a rdfs:Resource ;
     rdfs:label "Trois Sonates pour piano et viola da gamba ou violoncelle, composées par J. Seb. Bach. Edition nouvelle, revue, doigtée et enrichie de notes sur l'exécution par Fr. Grützmacher" ;
@@ -60,6 +60,7 @@ faam:bnx7Dvt2 a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/WiBZjkbR>,
         <https://nicholascornia89.github.io/faam/entity/gKMU7J89> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1509011z/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/2nFJpnZ8>,
         <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb42826443c> .

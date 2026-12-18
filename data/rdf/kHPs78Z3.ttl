@@ -7,25 +7,25 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:kHPs78Z3-JorGt6d4Z43w a rdf:Statement ;
+faam:kHPs78Z3-72tiFBhQyfQF a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5PuKvYa3> ;
+    rdf:predicate <> ;
+    rdf:subject faam:kHPs78Z3 .
+
+faam:kHPs78Z3-UHmp8xLBgDrk a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/eBGrzZAP> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:kHPs78Z3 .
 
-faam:kHPs78Z3-THYyBk799JzD a rdf:Statement ;
+faam:kHPs78Z3-W35sZK3NR6S2 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1892" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
     rdf:predicate <> ;
     rdf:subject faam:kHPs78Z3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:kHPs78Z3-jmydo3y9xCvh a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5PuKvYa3> ;
-    rdf:predicate <> ;
-    rdf:subject faam:kHPs78Z3 .
 
 faam:kHPs78Z3 a rdfs:Resource ;
     rdfs:label "Les lettres" ;

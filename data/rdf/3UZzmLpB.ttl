@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:3UZzmLpB-4PJEjDvy5YqU a rdf:Statement ;
+faam:3UZzmLpB-3T96otxtmLpE a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3UZzmLpB ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:3UZzmLpB-EVeq7yZeNQga a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/iY78UHRF> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3UZzmLpB .
+
+faam:3UZzmLpB-XA7SZUxfmNMP a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-11-05" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:3UZzmLpB ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:3UZzmLpB-5RA69GGt9onr a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3UZzmLpB ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:3UZzmLpB-Qq8sGM6snW7K a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/iY78UHRF> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3UZzmLpB .
 
 faam:3UZzmLpB a rdfs:Resource ;
     rdfs:label "Offertoire. Pour la messe de minuit" ;

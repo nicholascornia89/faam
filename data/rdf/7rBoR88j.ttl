@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:7rBoR88j-Grm6L5GzdiAq a rdf:Statement ;
+faam:7rBoR88j-4eRAitGW4Tdf a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DreX65dv> ;
+    rdf:predicate <> ;
+    rdf:subject faam:7rBoR88j .
+
+faam:7rBoR88j-o66YBBwPhihb a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1930" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/eCcHXAup> ;
     rdf:predicate <> ;
     rdf:subject faam:7rBoR88j ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/iA5dSjTz> .
-
-faam:7rBoR88j-joX9bXRDLUkE a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DreX65dv> ;
-    rdf:predicate <> ;
-    rdf:subject faam:7rBoR88j .
 
 faam:7rBoR88j a rdfs:Resource ;
     rdfs:label "Zes Latijnse lofgeVoiceen : 2 en 3 gelijke stemmen" ;

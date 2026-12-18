@@ -6,19 +6,19 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:A7VAiBNL-9M7Po3RzkUn5 a rdf:Statement ;
+faam:A7VAiBNL-945fyAoEdnaJ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/eVhiNHAn> ;
+    rdf:predicate <> ;
+    rdf:subject faam:A7VAiBNL .
+
+faam:A7VAiBNL-c4B5aybmjpno a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
     rdf:predicate <> ;
     rdf:subject faam:A7VAiBNL ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/DXnNuyxL> .
-
-faam:A7VAiBNL-d2z9qmTsNajW a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/eVhiNHAn> ;
-    rdf:predicate <> ;
-    rdf:subject faam:A7VAiBNL .
 
 faam:A7VAiBNL a rdfs:Resource ;
     rdfs:label "Introduction a l'exécution du chant Grégorien d'après les principes des Bénédictins de Solesmes" ;

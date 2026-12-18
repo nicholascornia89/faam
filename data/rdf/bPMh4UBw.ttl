@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:bPMh4UBw-FLLNS7sFX2id a rdf:Statement ;
+faam:bPMh4UBw-K4yM5GbmqhJf a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/j2o7VZsd> ;
+    rdf:predicate <> ;
+    rdf:subject faam:bPMh4UBw .
+
+faam:bPMh4UBw-WsZdSEjAuXXL a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/2pxTLyTP> ;
     rdf:predicate <> ;
     rdf:subject faam:bPMh4UBw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:bPMh4UBw-nUPGwxWn76bC a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/j2o7VZsd> ;
-    rdf:predicate <> ;
-    rdf:subject faam:bPMh4UBw .
 
 faam:bPMh4UBw a rdfs:Resource ;
     rdfs:label "Convoluut" ;

@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:JYDpKLTe-5ecCmtqqDcNL a rdf:Statement ;
+faam:JYDpKLTe-8dDoCyVrTncH a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2gUssDxo> ;
+    rdf:predicate <> ;
+    rdf:subject faam:JYDpKLTe .
+
+faam:JYDpKLTe-Vd6PCRL8zEui a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1897" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GK7UXWTC> ;
     rdf:predicate <> ;
     rdf:subject faam:JYDpKLTe ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
-
-faam:JYDpKLTe-h2qnWxXoCa9p a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2gUssDxo> ;
-    rdf:predicate <> ;
-    rdf:subject faam:JYDpKLTe .
 
 faam:JYDpKLTe a rdfs:Resource ;
     rdfs:label "Koninklijke Maatschappij van Dierkunde van Antwerpen. Symphonisch Concerten (1897)" ;

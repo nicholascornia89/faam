@@ -7,7 +7,14 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:XQnAdXCa-3nvFV4GALHge a rdf:Statement ;
+faam:XQnAdXCa-5dY4XnBVQUM5 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:XQnAdXCa ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:XQnAdXCa-Bpkssxcbjv9y a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1906-12-29" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +22,11 @@ faam:XQnAdXCa-3nvFV4GALHge a rdf:Statement ;
     rdf:subject faam:XQnAdXCa ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:XQnAdXCa-fJbLrUMEBFL9 a rdf:Statement ;
+faam:XQnAdXCa-PeGSDqzrvBUe a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/MAnxgT8A> ;
     rdf:predicate <> ;
     rdf:subject faam:XQnAdXCa .
-
-faam:XQnAdXCa-jZjshmTntbrZ a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:XQnAdXCa ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:XQnAdXCa a rdfs:Resource ;
     rdfs:label "Madame Butterfly" ;

@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:2YpGuwc9-5ZTguYMkp8Te a rdf:Statement ;
+faam:2YpGuwc9-Kk8DoU3sLoZD a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/55e2GrNr> ;
+    rdf:predicate <> ;
+    rdf:subject faam:2YpGuwc9 .
+
+faam:2YpGuwc9-hc3codQjTSfn a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
     rdf:predicate <> ;
     rdf:subject faam:2YpGuwc9 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:2YpGuwc9-ChZZ7DZBVTTU a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/55e2GrNr> ;
-    rdf:predicate <> ;
-    rdf:subject faam:2YpGuwc9 .
 
 faam:2YpGuwc9 a rdfs:Resource ;
     rdfs:label "Art moderne du piano, 50 Etudes de salon moyenne force et progressives... par Marmontel, op. 108" ;
@@ -36,6 +36,7 @@ faam:2YpGuwc9 a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/fCPKhUxw>,
         <https://nicholascornia89.github.io/faam/entity/mGvrzsgB> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k97499364/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb43135625w> .
 

@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:JviivpZm-RgnhsYivMKWp a rdf:Statement ;
+faam:JviivpZm-EBQNGrGGjuJo a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/23QfwpjL> ;
+    rdf:predicate <> ;
+    rdf:subject faam:JviivpZm .
+
+faam:JviivpZm-kdZ32ZcgvwoR a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1855-11" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Asu9TycB> ;
     rdf:predicate <> ;
     rdf:subject faam:JviivpZm ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:JviivpZm-b5xqn8a8hSQ8 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/23QfwpjL> ;
-    rdf:predicate <> ;
-    rdf:subject faam:JviivpZm .
 
 faam:JviivpZm a rdfs:Resource ;
     rdfs:label "Les lutins de Bretagne" ;

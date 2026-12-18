@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:DC2qrpcw-C58A6LMXEXZh a rdf:Statement ;
+faam:DC2qrpcw-AzRESXcEEDtw a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QwSKSFky> ;
+    rdf:predicate <> ;
+    rdf:subject faam:DC2qrpcw .
+
+faam:DC2qrpcw-oJ3XrLDpzaGh a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/h44Fwcxx> ;
     rdf:predicate <> ;
     rdf:subject faam:DC2qrpcw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:DC2qrpcw-EeT36v4ZCCAi a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/QwSKSFky> ;
-    rdf:predicate <> ;
-    rdf:subject faam:DC2qrpcw .
 
 faam:DC2qrpcw a rdfs:Resource ;
     rdfs:label "Le Pre aux Clercs : opera in 3 bedrijven : reductie voor zang en piano" ;

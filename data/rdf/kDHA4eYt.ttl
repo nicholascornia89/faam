@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:kDHA4eYt-2FGHdWxDFZWr a rdf:Statement ;
+faam:kDHA4eYt-PWiN7B5mKPin a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/gWqSeD3z> ;
+    rdf:predicate <> ;
+    rdf:subject faam:kDHA4eYt .
+
+faam:kDHA4eYt-ha7CAgT3Yrxs a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     dcterms:date "1859-06-13" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:kDHA4eYt ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
-
-faam:kDHA4eYt-i2ZnxirSwn7C a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/gWqSeD3z> ;
-    rdf:predicate <> ;
-    rdf:subject faam:kDHA4eYt .
 
 faam:kDHA4eYt a rdfs:Resource ;
     rdfs:label "Concerto N° 1 in C : voor piano enOrchestra : Opus 11." ;

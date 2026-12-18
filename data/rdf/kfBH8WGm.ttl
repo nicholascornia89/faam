@@ -7,7 +7,13 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:kfBH8WGm-8HDqVZgUmUxW a rdf:Statement ;
+faam:kfBH8WGm-RTg3VBPzLSVy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:kfBH8WGm .
+
+faam:kfBH8WGm-SWb58awgbfh3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
     dcterms:date "1843" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
@@ -15,18 +21,12 @@ faam:kfBH8WGm-8HDqVZgUmUxW a rdf:Statement ;
     rdf:subject faam:kfBH8WGm ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:kfBH8WGm-XYJWEdD9sdG5 a rdf:Statement ;
+faam:kfBH8WGm-oEv4pbFSCeug a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:kfBH8WGm ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:kfBH8WGm-cbjMPSGKootv a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
-    rdf:predicate <> ;
-    rdf:subject faam:kfBH8WGm .
 
 faam:kfBH8WGm a rdfs:Resource ;
     rdfs:label "Second concerto : pour le violon avec Accompt. d'Orchestre ou de Piano : Op. 32" ;

@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:cwEGfc4u-AExqijT3MVNH a rdf:Statement ;
+faam:cwEGfc4u-EvYKAq28AQsE a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/n9XVoQC2> ;
+    rdf:predicate <> ;
+    rdf:subject faam:cwEGfc4u .
+
+faam:cwEGfc4u-ND5zUjYsQ7ME a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1843" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/biAt5GhS> ;
     rdf:predicate <> ;
     rdf:subject faam:cwEGfc4u ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:cwEGfc4u-Yj9bEgRcUeK3 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/n9XVoQC2> ;
-    rdf:predicate <> ;
-    rdf:subject faam:cwEGfc4u .
 
 faam:cwEGfc4u a rdfs:Resource ;
     rdfs:label "Cours de chant ou méthode progressive et complète divisée en 2 parties, 1ère partie" ;
@@ -43,6 +43,7 @@ faam:cwEGfc4u a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k9745575m/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
         <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb43203582h> .

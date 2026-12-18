@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:LQmZ58bx-FXBh5HwXSP7d a rdf:Statement ;
+faam:LQmZ58bx-foCWHopahadW a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/j4DJfCC2> ;
+    rdf:predicate <> ;
+    rdf:subject faam:LQmZ58bx .
+
+faam:LQmZ58bx-g8D685QHon2w a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/cy2NFhfp> ;
     rdf:predicate <> ;
     rdf:subject faam:LQmZ58bx ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:LQmZ58bx-iDV2HHnxYPeS a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/j4DJfCC2> ;
-    rdf:predicate <> ;
-    rdf:subject faam:LQmZ58bx .
 
 faam:LQmZ58bx a rdfs:Resource ;
     rdfs:label "Traité de l'expression musicale : accents, nuances et mouvements dans la musique vocale et instrumentale / par Mathis Lussy..." ;

@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:3S5K8umC-DzZE5uHhPWmV a rdf:Statement ;
+faam:3S5K8umC-6ujx4XCi46uz a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/4aFMAhXz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3S5K8umC .
+
+faam:3S5K8umC-Q282ch4HtAWA a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1894" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/bDoAvKvc> ;
     rdf:predicate <> ;
     rdf:subject faam:3S5K8umC ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/neyfxrfu> .
-
-faam:3S5K8umC-ZGrNxcP8LyxS a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/4aFMAhXz> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3S5K8umC .
 
 faam:3S5K8umC a rdfs:Resource ;
     rdfs:label "The Principles of singing : a practical guide for vocalists and teachers, with vocal exercises / by Albert B. Bach" ;

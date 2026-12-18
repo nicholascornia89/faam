@@ -7,25 +7,25 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:hUSShLaN-7ZJc5DS3PCDd a rdf:Statement ;
+faam:hUSShLaN-4n4F9CrYvbo3 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/LCf5gW7Z> ;
+    rdf:predicate <> ;
+    rdf:subject faam:hUSShLaN .
+
+faam:hUSShLaN-7yUK2hEHyRFS a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QyGsVBr2> ;
+    rdf:predicate <> ;
+    rdf:subject faam:hUSShLaN .
+
+faam:hUSShLaN-mT3u7nrwyfcN a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1948" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
     rdf:predicate <> ;
     rdf:subject faam:hUSShLaN ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:hUSShLaN-H77pYkjzP7Nx a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/LCf5gW7Z> ;
-    rdf:predicate <> ;
-    rdf:subject faam:hUSShLaN .
-
-faam:hUSShLaN-dAYGySActPr8 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/QyGsVBr2> ;
-    rdf:predicate <> ;
-    rdf:subject faam:hUSShLaN .
 
 faam:hUSShLaN a rdfs:Resource ;
     rdfs:label "Sonates : pour violon et piano, op. 5" ;

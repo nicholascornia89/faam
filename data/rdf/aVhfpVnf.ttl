@@ -7,13 +7,14 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:aVhfpVnf-8rbrVTDRe7ie a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/PfBrZaPV> ;
+faam:aVhfpVnf-StQTQZs638Yy a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
-    rdf:subject faam:aVhfpVnf .
+    rdf:subject faam:aVhfpVnf ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:aVhfpVnf-UcR9pXHqSCho a rdf:Statement ;
+faam:aVhfpVnf-hFyxhUJwq5dr a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-01-30" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -21,12 +22,11 @@ faam:aVhfpVnf-UcR9pXHqSCho a rdf:Statement ;
     rdf:subject faam:aVhfpVnf ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:aVhfpVnf-bqws2YMbadBm a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+faam:aVhfpVnf-iHULHkaKCNy5 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/PfBrZaPV> ;
     rdf:predicate <> ;
-    rdf:subject faam:aVhfpVnf ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+    rdf:subject faam:aVhfpVnf .
 
 faam:aVhfpVnf a rdfs:Resource ;
     rdfs:label "Attente" ;

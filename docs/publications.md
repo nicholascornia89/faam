@@ -14,11 +14,17 @@ The whole FAAM database is available in JSON, CSV, Turtle RDF and YAML formats.
 
 ## Datasets
 
-Cornia, Nicholas. 2025. “Echos Du Temps Passé.” Version 1.0. With Viktor Lazarov. Zenodo, September 12. [https://doi.org/10.5281/zenodo.17105463](https://doi.org/10.5281/zenodo.17105463).
+Cornia, Nicholas. 2025. “Echos Du Temps Passé”. Version 1.0. With Viktor Lazarov. Zenodo, September 12. [https://doi.org/10.5281/zenodo.17105463](https://doi.org/10.5281/zenodo.17105463).
 
-Cornia, Nicholas. 2026. “FAAM: Flemish Archive for Annotated Music knowledge base” Version 2.0. Zenodo, December 17 [https://doi.org/10.5281/zenodo.25239430](https://doi.org/10.5281/zenodo.25239430).
+Cornia, Nicholas. 2025. “FAAM - Handwritten Annotations”. GitHub. https://github.com/nicholascornia89/FAAM-dataset.
 
-Cornia, Nicholas. 2025. “FAAM- Music Treatises.” Version 2.1. Zenodo, September 12. [https://doi.org/10.5281/zenodo.17105431](https://doi.org/10.5281/zenodo.17105431).
+Cornia, Nicholas. 2025. “FAAM - Editorial Annotations”. GitHub. https://github.com/nicholascornia89/FAAM-editorial_annotations.
+
+Cornia, Nicholas. 2025. “FAAM- Music Treatises”. Version 2.1. Zenodo, September 12. [https://doi.org/10.5281/zenodo.17105431](https://doi.org/10.5281/zenodo.17105431).
+
+Cornia, Nicholas. 2026. “FAAM: Flemish Archive for Annotated Music knowledge base”. Version 2.0. Zenodo, December 17 [https://doi.org/10.5281/zenodo.25239430](https://doi.org/10.5281/zenodo.25239430).
+
+
 
 ## Articles
 

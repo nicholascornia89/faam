@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:mdnHKw5Q-HDrbytDsXb93 a rdf:Statement ;
+faam:mdnHKw5Q-5NkqeTBk84gH a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:mdnHKw5Q ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:mdnHKw5Q-8nk9Mpue9nq9 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/iAHGpuVU> ;
+    rdf:predicate <> ;
+    rdf:subject faam:mdnHKw5Q .
+
+faam:mdnHKw5Q-oH7W9VqEtu8Q a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-07-16" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:mdnHKw5Q ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:mdnHKw5Q-TboP7MgdnFWW a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:mdnHKw5Q ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:mdnHKw5Q-UmNcB9qzS95J a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/iAHGpuVU> ;
-    rdf:predicate <> ;
-    rdf:subject faam:mdnHKw5Q .
 
 faam:mdnHKw5Q a rdfs:Resource ;
     rdfs:label "La Cabrera" ;

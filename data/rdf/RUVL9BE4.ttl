@@ -7,25 +7,25 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:RUVL9BE4-GbepPpVv8ndK a rdf:Statement ;
+faam:RUVL9BE4-72v3xvEBo4Gd a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:RUVL9BE4 .
+
+faam:RUVL9BE4-SXX23GvH6cHg a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/igKquX5h> ;
+    rdf:predicate <> ;
+    rdf:subject faam:RUVL9BE4 .
+
+faam:RUVL9BE4-Ub98BpAvJ8RJ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/LQND7DE7> ;
     rdf:predicate <> ;
     rdf:subject faam:RUVL9BE4 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
-
-faam:RUVL9BE4-Zi2JGajQXWwn a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:RUVL9BE4 .
-
-faam:RUVL9BE4-jxF2TVLMWvd4 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/igKquX5h> ;
-    rdf:predicate <> ;
-    rdf:subject faam:RUVL9BE4 .
 
 faam:RUVL9BE4 a rdfs:Resource ;
     rdfs:label "Sinfonietta, op. 48" ;

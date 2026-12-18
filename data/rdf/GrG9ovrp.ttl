@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GrG9ovrp-NQ42cyiAVNdN a rdf:Statement ;
+faam:GrG9ovrp-HUmc6Ruyef74 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/jWznwcYU> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GrG9ovrp .
+
+faam:GrG9ovrp-LFJB5ASw6WEX a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Ni5ELcfk> ;
     rdf:predicate <> ;
     rdf:subject faam:GrG9ovrp ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:GrG9ovrp-jaAmq8CFV3LA a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/jWznwcYU> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GrG9ovrp .
 
 faam:GrG9ovrp a rdfs:Resource ;
     rdfs:label "Fantaisie Pour Piano et Cor : Sur l'Air Ecossair ; Intercalé dans la dame blanche ; Dédiée à Mademoiselle Cæli Lainé" ;

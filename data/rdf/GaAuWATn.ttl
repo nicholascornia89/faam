@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GaAuWATn-BtEvbzi3rPDr a rdf:Statement ;
+faam:GaAuWATn-aesodbaUYPSL a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GaAuWATn .
+
+faam:GaAuWATn-kvvKwUZUWR6b a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-05" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/UKFh22Sf> ;
     rdf:predicate <> ;
     rdf:subject faam:GaAuWATn ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:GaAuWATn-j8WTVWACi2Dv a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/TZfafBBe> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GaAuWATn .
 
 faam:GaAuWATn a rdfs:Resource ;
     rdfs:label "Ballade de \"Mignon\"" ;

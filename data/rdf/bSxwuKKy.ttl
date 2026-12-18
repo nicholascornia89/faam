@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:bSxwuKKy-7AyH8fDwcUhp a rdf:Statement ;
+faam:bSxwuKKy-9KNwXSYjpRHa a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
+    rdf:predicate <> ;
+    rdf:subject faam:bSxwuKKy .
+
+faam:bSxwuKKy-AhcVzLqAZENP a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/Qpi4vWw7> ;
     rdf:predicate <> ;
     rdf:subject faam:bSxwuKKy ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:bSxwuKKy-8nnTeW5EvmX8 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/SfdhwsSz> ;
-    rdf:predicate <> ;
-    rdf:subject faam:bSxwuKKy .
 
 faam:bSxwuKKy a rdfs:Resource ;
     rdfs:label "3 études caractéristiques pour violon avec accpt. de piano, op. 37" ;
@@ -40,6 +40,7 @@ faam:bSxwuKKy a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/Fs2ZbaMQ>,
         <https://nicholascornia89.github.io/faam/entity/NkfcVjHM> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k11657713/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV>,
         <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb428466451> .

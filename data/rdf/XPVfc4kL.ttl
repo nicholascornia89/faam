@@ -7,7 +7,13 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:XPVfc4kL-CNKRrJZ2j6hL a rdf:Statement ;
+faam:XPVfc4kL-7j4HRkobSkNc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/kzP7cKR6> ;
+    rdf:predicate <> ;
+    rdf:subject faam:XPVfc4kL .
+
+faam:XPVfc4kL-FJfJSueAorfZ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-07-02" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +21,12 @@ faam:XPVfc4kL-CNKRrJZ2j6hL a rdf:Statement ;
     rdf:subject faam:XPVfc4kL ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:XPVfc4kL-gZ769AKU3NRv a rdf:Statement ;
+faam:XPVfc4kL-d9T9wfBdvwt2 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:XPVfc4kL ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:XPVfc4kL-jswSox6P2qrg a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/kzP7cKR6> ;
-    rdf:predicate <> ;
-    rdf:subject faam:XPVfc4kL .
 
 faam:XPVfc4kL a rdfs:Resource ;
     rdfs:label "Joli mois de Mai" ;

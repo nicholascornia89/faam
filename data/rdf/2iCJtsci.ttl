@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:2iCJtsci-E5BDuWjjHHwv a rdf:Statement ;
+faam:2iCJtsci-BigL4ERBgKYM a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
+    rdf:predicate <> ;
+    rdf:subject faam:2iCJtsci .
+
+faam:2iCJtsci-KpPcgihkNsKK a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1925" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/H9Vpi47r> ;
     rdf:predicate <> ;
     rdf:subject faam:2iCJtsci ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
-
-faam:2iCJtsci-HmdbWZAnrYT5 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2yHpmJQV> ;
-    rdf:predicate <> ;
-    rdf:subject faam:2iCJtsci .
 
 faam:2iCJtsci a rdfs:Resource ;
     rdfs:label "In memoriam : voor piano-forte" ;

@@ -6,7 +6,13 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:gv7BFzz2-GBoMA8HMizaC a rdf:Statement ;
+faam:gv7BFzz2-4W2RFiNzPU6B a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/7P9nLMH8> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gv7BFzz2 .
+
+faam:gv7BFzz2-7fydj9wRqYSt a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1907" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
@@ -14,24 +20,18 @@ faam:gv7BFzz2-GBoMA8HMizaC a rdf:Statement ;
     rdf:subject faam:gv7BFzz2 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:gv7BFzz2-ZXXFtjrWqGnd a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/7P9nLMH8> ;
+faam:gv7BFzz2-8FFAdPtwRFLJ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
     rdf:predicate <> ;
     rdf:subject faam:gv7BFzz2 .
 
-faam:gv7BFzz2-fKWRzucsWaW2 a rdf:Statement ;
+faam:gv7BFzz2-hmXEtpCtomMY a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
     rdf:predicate <> ;
     rdf:subject faam:gv7BFzz2 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
-
-faam:gv7BFzz2-kUWNmdSU2fnt a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
-    rdf:predicate <> ;
-    rdf:subject faam:gv7BFzz2 .
 
 faam:gv7BFzz2 a rdfs:Resource ;
     rdfs:label "Salve Regina." ;

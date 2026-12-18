@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:UWSwdWvi-Swv6u97oPWXn a rdf:Statement ;
+faam:UWSwdWvi-JgF894j2xvN2 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Y7stG82h> ;
+    rdf:predicate <> ;
+    rdf:subject faam:UWSwdWvi .
+
+faam:UWSwdWvi-STJrD9YU2rAE a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/XSsy2sVu> ;
+    rdf:predicate <> ;
+    rdf:subject faam:UWSwdWvi ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:UWSwdWvi-nGuDDNNnicFi a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:date "1867" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
     rdf:predicate <> ;
     rdf:subject faam:UWSwdWvi ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
-
-faam:UWSwdWvi-d6qyNGAy9ZAk a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Y7stG82h> ;
-    rdf:predicate <> ;
-    rdf:subject faam:UWSwdWvi .
-
-faam:UWSwdWvi-jTzdps4RLGcr a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/XSsy2sVu> ;
-    rdf:predicate <> ;
-    rdf:subject faam:UWSwdWvi ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:UWSwdWvi a rdfs:Resource ;
     rdfs:label "Le farfadet : opéra comique en un acte" ;

@@ -16,6 +16,8 @@ statements:
   score_complexity:
     - value: https://nicholascornia89.github.io/faam/entity/WJHHh56W
       label: Mechanical print
+  IIIF_manifest:
+    - https://gallica.bnf.fr/iiif/ark:/12148/bpt6k321193w/manifest.json
   note:
     - Volume 2 instead of 1 as stated in the item description in BnF.
   editorial_annotation:
@@ -84,6 +86,7 @@ assets:
   local_asset_path: ./data/faam/assets/scores/BNF-428267676
   thumbnails: ./data/faam/assets/thumbs/BNF-428267676.gif
   iiif:
+    - https://gallica.bnf.fr/iiif/ark:/12148/bpt6k321193w/manifest.json
   image: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/thumbs/BNF-428267676.gif
   graph: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/graph/Vbm8a4j7.json
 content: {}

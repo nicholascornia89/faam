@@ -7,26 +7,26 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:gPW3QpRw-V69PnAsRELDk a rdf:Statement ;
+faam:gPW3QpRw-EzsmfibT44tm a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5PuKvYa3> ;
+    rdf:predicate <> ;
+    rdf:subject faam:gPW3QpRw .
+
+faam:gPW3QpRw-LkRZBLDQL5jb a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:gPW3QpRw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:gPW3QpRw-XLDJNfRX6XXW a rdf:Statement ;
+faam:gPW3QpRw-gYCLmrKZYgg7 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1903-12-19" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
     rdf:predicate <> ;
     rdf:subject faam:gPW3QpRw ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:gPW3QpRw-jiRG9Jq8dAuv a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5PuKvYa3> ;
-    rdf:predicate <> ;
-    rdf:subject faam:gPW3QpRw .
 
 faam:gPW3QpRw a rdfs:Resource ;
     rdfs:label "Carillon" ;

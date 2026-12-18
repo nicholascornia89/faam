@@ -7,7 +7,15 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:PoGNkuM3-GPCyWounHMvY a rdf:Statement ;
+faam:PoGNkuM3-2A3yZNQnmhBB a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    dcterms:date "1858" ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:PoGNkuM3 ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
+
+faam:PoGNkuM3-RjPhB3T3fGpo a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
     dcterms:date "1858" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
@@ -15,20 +23,12 @@ faam:PoGNkuM3-GPCyWounHMvY a rdf:Statement ;
     rdf:subject faam:PoGNkuM3 ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
-faam:PoGNkuM3-HDnWxgV4ktcL a rdf:Statement ;
+faam:PoGNkuM3-Vawmc2ZHUEnC a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     dcterms:date "1837" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/h7iqGs87> ;
     rdf:predicate <> ;
     rdf:subject faam:PoGNkuM3 .
-
-faam:PoGNkuM3-LQBaNhr2CWSd a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
-    dcterms:date "1858" ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
-    rdf:predicate <> ;
-    rdf:subject faam:PoGNkuM3 ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/AYShtw7v> .
 
 faam:PoGNkuM3 a rdfs:Resource ;
     rdfs:label "Concerto (en RE mineur) : pour Piano avec Accompagnement d'Orchestre ou de Quatuor : Op: 40" ;

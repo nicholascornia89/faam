@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:7Em5kT8R-3x32u8pfWasJ a rdf:Statement ;
+faam:7Em5kT8R-UYgsnUTGH7QG a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2gUssDxo> ;
+    rdf:predicate <> ;
+    rdf:subject faam:7Em5kT8R .
+
+faam:7Em5kT8R-gG2gs6FQGA3o a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1900" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GK7UXWTC> ;
     rdf:predicate <> ;
     rdf:subject faam:7Em5kT8R ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
-
-faam:7Em5kT8R-MSmdncX5ubPE a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/AcFWzeQH> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2gUssDxo> ;
-    rdf:predicate <> ;
-    rdf:subject faam:7Em5kT8R .
 
 faam:7Em5kT8R a rdfs:Resource ;
     rdfs:label "Koninklijke Maatschappij van Dierkunde van Antwerpen. Symphonisch Concerten (1900)" ;

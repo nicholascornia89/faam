@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GcrjFznX-XVPH2eifYzuK a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GcrjFznX .
-
-faam:GcrjFznX-Z8UgF6E8EaCJ a rdf:Statement ;
+faam:GcrjFznX-Yz2t2SGPwEfn a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1873" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/dUpngPy6> ;
     rdf:predicate <> ;
     rdf:subject faam:GcrjFznX ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4GU7NjmQ> .
+
+faam:GcrjFznX-h9vUya7DzHkR a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/2LiJbewP> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GcrjFznX .
 
 faam:GcrjFznX a rdfs:Resource ;
     rdfs:label "Suite (Menuett, Gavotte, Siciliano und Gigue) für Violine allein : op. 43" ;
@@ -48,6 +48,7 @@ faam:GcrjFznX a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/Rn2iLGJr>,
         <https://nicholascornia89.github.io/faam/entity/Y5VdxeTi> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://content.staatsbibliothek-berlin.de/dc/1677119810/manifest> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/G8tgNnWV> ;
     schema:url <http://resolver.staatsbibliothek-berlin.de/SBB000299F700000000> .
 

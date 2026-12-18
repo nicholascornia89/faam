@@ -7,7 +7,14 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GXFWfE7D-5SYQdHqowjq7 a rdf:Statement ;
+faam:GXFWfE7D-7bLSSMh9MxbC a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GXFWfE7D ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
+
+faam:GXFWfE7D-Hi7r7ksrwXQd a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1948" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X8CowJzi> ;
@@ -15,24 +22,17 @@ faam:GXFWfE7D-5SYQdHqowjq7 a rdf:Statement ;
     rdf:subject faam:GXFWfE7D ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/4g8XzGFP> .
 
-faam:GXFWfE7D-7hRPPCRFLgJf a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/QyGsVBr2> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GXFWfE7D .
-
-faam:GXFWfE7D-PNvi3GNFpzqu a rdf:Statement ;
+faam:GXFWfE7D-LtVoH4ifTdp3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/LCf5gW7Z> ;
     rdf:predicate <> ;
     rdf:subject faam:GXFWfE7D .
 
-faam:GXFWfE7D-QvrnWyH4qVfu a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/oMERLdSN> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/DDH7fEFM> ;
+faam:GXFWfE7D-kotRP8aMYmNL a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/QyGsVBr2> ;
     rdf:predicate <> ;
-    rdf:subject faam:GXFWfE7D ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/bSzLPudk> .
+    rdf:subject faam:GXFWfE7D .
 
 faam:GXFWfE7D a rdfs:Resource ;
     rdfs:label "Sonates : pour violon et piano, op. 5" ;

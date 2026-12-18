@@ -7,25 +7,25 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:AwC94Gkb-2vEwXdwhvmBD a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
-    rdf:predicate <> ;
-    rdf:subject faam:AwC94Gkb .
-
-faam:AwC94Gkb-UaA7E2eeFikH a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
-    rdf:predicate <> ;
-    rdf:subject faam:AwC94Gkb .
-
-faam:AwC94Gkb-gBMcQzMkZNus a rdf:Statement ;
+faam:AwC94Gkb-HUnvBLRxLrTc a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1908" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/MpcFo7ct> ;
     rdf:predicate <> ;
     rdf:subject faam:AwC94Gkb ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:AwC94Gkb-KBvAYS4L3Fyj a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/PXYCpRXf> ;
+    rdf:predicate <> ;
+    rdf:subject faam:AwC94Gkb .
+
+faam:AwC94Gkb-LUWGMdXKTV2s a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/6UPEJgTQ> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/agWvDDr6> ;
+    rdf:predicate <> ;
+    rdf:subject faam:AwC94Gkb .
 
 faam:AwC94Gkb a rdfs:Resource ;
     rdfs:label "Sonate n° 8 (sarabande) / Domenico Scarlatti... ; révision par Vincent d'Indy" ;
@@ -43,6 +43,7 @@ faam:AwC94Gkb a rdfs:Resource ;
     dcterms:subject <https://nicholascornia89.github.io/faam/entity/Gx3B7DJH>,
         <https://nicholascornia89.github.io/faam/entity/RtkoMT89> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k328871j/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb43257952p> .
 

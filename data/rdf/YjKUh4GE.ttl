@@ -7,18 +7,18 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:YjKUh4GE-9Gsp8JpZLpj3 a rdf:Statement ;
+faam:YjKUh4GE-9xm9HJxdkxsT a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5vPvVrHJ> ;
+    rdf:predicate <> ;
+    rdf:subject faam:YjKUh4GE .
+
+faam:YjKUh4GE-WR5oshcRYqng a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/HyU2Z63V> ;
     rdf:predicate <> ;
     rdf:subject faam:YjKUh4GE ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:YjKUh4GE-CSrM9aLRW5BA a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5vPvVrHJ> ;
-    rdf:predicate <> ;
-    rdf:subject faam:YjKUh4GE .
 
 faam:YjKUh4GE a rdfs:Resource ;
     rdfs:label "La Romanesca : fameux Air de Danse du XVI.e siècle : transcrit pour Piano d'après la Partition originale" ;

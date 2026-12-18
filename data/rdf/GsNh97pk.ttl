@@ -7,19 +7,19 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:GsNh97pk-6faaPj9UoPsE a rdf:Statement ;
+faam:GsNh97pk-7Y3ygZH7woxt a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/5zYxp5vL> ;
+    rdf:predicate <> ;
+    rdf:subject faam:GsNh97pk .
+
+faam:GsNh97pk-aryHVqBaPThd a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1854" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/5zYxp5vL> ;
     rdf:predicate <> ;
     rdf:subject faam:GsNh97pk ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
-
-faam:GsNh97pk-LG44BTE85Yhq a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/5zYxp5vL> ;
-    rdf:predicate <> ;
-    rdf:subject faam:GsNh97pk .
 
 faam:GsNh97pk a rdfs:Resource ;
     rdfs:label "Nouvelle méthode de chant des jeunes demoiselles (convenable aussi aux voix de mezzo soprano ou de second ténor, oeuvre 66)" ;
@@ -35,6 +35,7 @@ faam:GsNh97pk a rdfs:Resource ;
         <https://nicholascornia89.github.io/faam/entity/QMkarpd5>,
         <https://nicholascornia89.github.io/faam/entity/ZS9h3s2q> ;
     dcterms:type "NotatedMusic" ;
+    wdt:P6108 <https://gallica.bnf.fr/iiif/ark:/12148/bpt6k97499987/manifest.json> ;
     wdt:P870 <https://nicholascornia89.github.io/faam/entity/NFAxdnVA>,
         <https://nicholascornia89.github.io/faam/entity/PyGNLcfw> ;
     schema:url <http://catalogue.bnf.fr/ark:/12148/cb43004086d> .

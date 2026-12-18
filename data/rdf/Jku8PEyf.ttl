@@ -6,7 +6,13 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:Jku8PEyf-4dr4yjvsuYQ3 a rdf:Statement ;
+faam:Jku8PEyf-7s68gNfSiRvc a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Jku8PEyf .
+
+faam:Jku8PEyf-Lo4mnYUu46ue a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1950" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
@@ -14,24 +20,18 @@ faam:Jku8PEyf-4dr4yjvsuYQ3 a rdf:Statement ;
     rdf:subject faam:Jku8PEyf ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:Jku8PEyf-GNnBg6f5Hqvc a rdf:Statement ;
+faam:Jku8PEyf-ZENE4NhgyYro a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/Xdxu2ivX> ;
+    rdf:predicate <> ;
+    rdf:subject faam:Jku8PEyf .
+
+faam:Jku8PEyf-bVt5hvdaRGf3 a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
     rdf:predicate <> ;
     rdf:subject faam:Jku8PEyf ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
-
-faam:Jku8PEyf-aKhJo8UaMuA2 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Jku8PEyf .
-
-faam:Jku8PEyf-mJQrtm4EeEoo a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/Xdxu2ivX> ;
-    rdf:predicate <> ;
-    rdf:subject faam:Jku8PEyf .
 
 faam:Jku8PEyf a rdfs:Resource ;
     rdfs:label "Missa in honorem S. Elisabeth. Ad duas voces aequales comitante organo" ;

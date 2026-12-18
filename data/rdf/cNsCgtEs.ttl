@@ -6,7 +6,14 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:cNsCgtEs-MHkbcxBWAZQY a rdf:Statement ;
+faam:cNsCgtEs-8AwT79oTTm3y a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
+    rdf:predicate <> ;
+    rdf:subject faam:cNsCgtEs ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
+
+faam:cNsCgtEs-CVVAJjZWj5pT a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1932" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
@@ -14,24 +21,17 @@ faam:cNsCgtEs-MHkbcxBWAZQY a rdf:Statement ;
     rdf:subject faam:cNsCgtEs ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:cNsCgtEs-U2zDGvby87Mb a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/R32ZWczF> ;
-    rdf:predicate <> ;
-    rdf:subject faam:cNsCgtEs .
-
-faam:cNsCgtEs-VB5LSGqBGhsT a rdf:Statement ;
+faam:cNsCgtEs-CxjwjYq6CHWQ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
     rdf:predicate <> ;
     rdf:subject faam:cNsCgtEs .
 
-faam:cNsCgtEs-faoyES4hvqJ8 a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
+faam:cNsCgtEs-nYEyqrryraYQ a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/R32ZWczF> ;
     rdf:predicate <> ;
-    rdf:subject faam:cNsCgtEs ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
+    rdf:subject faam:cNsCgtEs .
 
 faam:cNsCgtEs a rdfs:Resource ;
     rdfs:label "Tria motetta ad Benedictionem Sanctissimi Sacramenti. Ave verum. Ave Maria. Tantum ergo" ;

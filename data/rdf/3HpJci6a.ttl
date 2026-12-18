@@ -6,7 +6,20 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:3HpJci6a-D5EoDujmksCJ a rdf:Statement ;
+faam:3HpJci6a-6t5Xei95nug8 a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3HpJci6a ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
+
+faam:3HpJci6a-cA2tdDDhMafX a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
+    rdf:predicate <> ;
+    rdf:subject faam:3HpJci6a .
+
+faam:3HpJci6a-eKsF2637bQNR a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1935" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/CGy68nTi> ;
@@ -14,24 +27,11 @@ faam:3HpJci6a-D5EoDujmksCJ a rdf:Statement ;
     rdf:subject faam:3HpJci6a ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
-faam:3HpJci6a-XeC9CxaobstN a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/9QaFAsRL> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/73rx6srk> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3HpJci6a .
-
-faam:3HpJci6a-ZGgfEmxjiZzV a rdf:Statement ;
+faam:3HpJci6a-nkRG8yqqmHYc a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/GzWH52Di> ;
     rdf:predicate <> ;
     rdf:subject faam:3HpJci6a .
-
-faam:3HpJci6a-Zm8dibfrcQKp a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/X3yMqYb6> ;
-    rdf:predicate <> ;
-    rdf:subject faam:3HpJci6a ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/QRuTEdwa> .
 
 faam:3HpJci6a a rdfs:Resource ;
     rdfs:label "Antiphonae. In honorem Beatae Mariae Virginis. Op. 32" ;

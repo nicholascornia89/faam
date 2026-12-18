@@ -7,7 +7,14 @@
 @prefix schema: <https://schema.org/> .
 @prefix wdt: <http://www.wikidata.org/entity/> .
 
-faam:fKwMvYFN-8LWcDpWjej76 a rdf:Statement ;
+faam:fKwMvYFN-66ysxS6o6RhV a rdf:Statement ;
+    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
+    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
+    rdf:predicate <> ;
+    rdf:subject faam:fKwMvYFN ;
+    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
+
+faam:fKwMvYFN-aXBzEWgTYfkX a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
     dcterms:date "1904-02-27" ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
@@ -15,18 +22,11 @@ faam:fKwMvYFN-8LWcDpWjej76 a rdf:Statement ;
     rdf:subject faam:fKwMvYFN ;
     wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
-faam:fKwMvYFN-DWYGGTcPQJxW a rdf:Statement ;
+faam:fKwMvYFN-dugGgMe8qdwQ a rdf:Statement ;
     bf:Role <https://nicholascornia89.github.io/faam/entity/YvQmwaaW> ;
     rdf:object <https://nicholascornia89.github.io/faam/entity/hEdrUvf9> ;
     rdf:predicate <> ;
     rdf:subject faam:fKwMvYFN .
-
-faam:fKwMvYFN-LoMDCBSx3oQQ a rdf:Statement ;
-    bf:Role <https://nicholascornia89.github.io/faam/entity/7tdgMgre> ;
-    rdf:object <https://nicholascornia89.github.io/faam/entity/9JZUardt> ;
-    rdf:predicate <> ;
-    rdf:subject faam:fKwMvYFN ;
-    wdt:P131 <https://nicholascornia89.github.io/faam/entity/dtkJhYLf> .
 
 faam:fKwMvYFN a rdfs:Resource ;
     rdfs:label "La Bourbonnaise" ;

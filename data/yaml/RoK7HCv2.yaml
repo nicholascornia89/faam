@@ -16,6 +16,8 @@ statements:
   score_complexity:
     - value: https://nicholascornia89.github.io/faam/entity/WJHHh56W
       label: Mechanical print
+  IIIF_manifest:
+    - https://gallica.bnf.fr/iiif/ark:/12148/btv1b52517692z/manifest.json
   holding_institution:
     - value: https://nicholascornia89.github.io/faam/entity/PRjsXYR5
       label: Bibliothèque Nationale de France
@@ -33,6 +35,7 @@ assets:
   local_asset_path: ./data/faam/assets/scores/BNF-43334227k
   thumbnails: ./data/faam/assets/thumbs/BNF-43334227k.gif
   iiif:
+    - https://gallica.bnf.fr/iiif/ark:/12148/btv1b52517692z/manifest.json
   image: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/faam/assets/thumbs/BNF-43334227k.gif
   graph: https://raw.githubusercontent.com/nicholascornia89/faam/main/data/graph/RoK7HCv2.json
 content: {}
